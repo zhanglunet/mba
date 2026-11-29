@@ -2647,3 +2647,34 @@
   source_type: media
   note: "LLM 预分类建议(high):官方科研支持计划，品牌生态举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-11-26-kimichat-173
+  date: 2026-11-26
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "如何看待路透社报道称切断蒸馏和计算资源确实有效，并大幅减缓了像GLM这样的中国模型的发展？"
+  quote: "如何看待路透社报道称切断蒸馏和计算资源确实有效，并大幅减缓了像GLM这样的中国模型的发展？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxNOWo2SEtfMzBzSldqdnNtZXdIVElpRVdsYWsxYnYxWXo0QlJHUEt4amZHU2lBREtNWnNZdjRDVDdFNzYtWjd4UGZfUnVNYmozTnhXOTFMTmczTXJQU2xzMTdYQ0t3OGphWm9yLUtEVDRNY3BFcE1Vc25qOGsyVTlqcS1fTQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):涉中国模型受限传闻，与Kimi间接相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-kimichat-174
+  date: 2026-11-27
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面开放 Kimi 科研支持计划：面向自然科学与工程学科，送 API 额度和技术支持"
+  quote: "月之暗面开放 Kimi 科研支持计划：面向自然科学与工程学科，送 API 额度和技术支持"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2VVJ1RVN0bmRWVGhJLVl1VHNJSkdtWXJ6dzlPdUMwT1VFbFUwT3JPSDhWUXlaT1ZpMTVmcFpYVzVFLVlCcjcyZ1MtUDE2UQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):官方计划送API额度，生态举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

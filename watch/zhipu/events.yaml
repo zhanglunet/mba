@@ -995,3 +995,19 @@
   source_type: social
   note: "LLM 预分类建议(med):社媒对GLM模型架构技术讨论，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-11-28-zhipu-063
+  date: 2026-11-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美堵AI算力後門 中企模型發展遭雙重斷供"
+  quote: "美堵AI算力後門 中企模型發展遭雙重斷供"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xNm13dDdBcnYtYWdpVE1ZZk9aaGVROGF1VDlvQUtzNnQtT0JPazhkMUFNeTZaa2QzR0dlWnV6a1dJOThxUlR1VktxZWdDbk9OUGl1NDhWMTBUUU5pX2RiVHk1OF9vUGfSAWdBVV95cUxNMTZtd3Q3QXJ2LWFnaVRNWWZPWmhlUThhdVQ5b0FLczZ0LU9CT2s4ZDFBTXk2WmtkM0dHZVp1emtXSTk4cVJUdVZLcWVnQ25PTlBpdTQ4VjEwVFFOaV9kYlR5NThfb1Bn?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):美国算力断供涉中企模型，影响显著但非正式禁令。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

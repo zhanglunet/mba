@@ -3492,3 +3492,64 @@
   source_type: media
   note: "LLM 预分类建议(med):核心产品路线图时间表表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-11-28-tesla-230
+  date: 2026-11-28
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉FSD V15安娜堡市中心压力测试，避让救护车与窄停车场"
+  quote: "特斯拉FSD V15安娜堡市中心压力测试，避让救护车与窄停车场"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1KME5xRXlVRzBOczhiUmswVUZPTkpCdHJXREU5TEo0bTc3WWt6UEtrbWU3akRoaDRyTzZBek5UN0FBWXVjOEZGb195eHNtNUlrLXZiNUJSa0pnT0MxN2Q3MlFfSE5mRFpvUF9mT3duVzV3Nlk?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD V15实测，产品能力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-tesla-231
+  date: 2026-11-28
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "国内网友苦等特斯拉Cybertruck七年等来一封1000元退款邮件- Tesla 特斯拉"
+  quote: "国内网友苦等特斯拉Cybertruck七年等来一封1000元退款邮件- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE04aW1SOEtpQUtTbldUMUd2M3laV2xGQno3RnBfc0wwTG53VHplckRmd250QjVib1MxN2VLMXktWUJYdGNRVUx1REpKSmJJTElRVW15SU9jY01ld0FOSTFpVg?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):Cybertruck退款涉产品承诺落空。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-tesla-232
+  date: 2026-11-28
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉用夏季胎走雪路，爆火打滑画面时速不到10公里"
+  quote: "特斯拉用夏季胎走雪路，爆火打滑画面时速不到10公里"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNa0hqSUtmYXJNSkZWakRobFhFQzFiaDhuWkduZUVacWFJU2MzQVNyR0VwX0FodXRPcng4UERCQ0hINko3ak4yUXpURWJ3VDZSaUdZY3ZMOXozUmFBeWczNGdqREpvWFdHZ1NKQ1ZyUVdva3ZjNlJfTVJGTmIyQUwtTlE2UXRXUQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):车辆性能安全质疑，负面传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-tesla-233
+  date: 2026-11-29
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉拟收购德国机床商Emag 强化Optimus供应链掌控"
+  quote: "特斯拉拟收购德国机床商Emag 强化Optimus供应链掌控"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5aHFGWjZycXVPTkFrdHJTZVh3WnhPLWNfQjBudDA2U05OVjJSa1VQME5WOXR0NzNSSEdUa2ViWjJIV1lzVnJQR2xRNVY?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):拟收购供应链企业，尚待落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -500,3 +500,19 @@
   source_type: media
   note: "LLM 预分类建议(med):创始人巨额增持，信心信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-11-28-palantir-033
+  date: 2026-11-28
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "波兰押注美国战场人工智能技术。"
+  quote: "波兰押注美国战场人工智能技术。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSGNiQmJEay1ZTG9vUHZ5Mk1VajczZ2J6WlUtRHpNT3hYS2hfUXFJdVZoODQ1R0E3a0hfT3FOc0NHSkJxQlpXX2tiY1NUSTV6TUFIVlBScWZjUW5ROUtfa1VIZnR5cmhNU2Q0eERGVURtSXBBY1F4clY5Y1Q1cURsV2FYMVZrb1Zz?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):波兰采用其战场AI，涉地缘业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

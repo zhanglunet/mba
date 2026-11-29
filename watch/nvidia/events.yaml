@@ -3657,3 +3657,79 @@
   source_type: media
   note: "LLM 预分类建议(high):CEO接班议题涉核心高管治理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-11-26-nvidia-241
+  date: 2026-11-26
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "黄仁勋回来了！我们复盘了英伟达今年的56篇工作，他们把Physical AI推进到了哪一步？"
+  quote: "黄仁勋回来了！我们复盘了英伟达今年的56篇工作，他们把Physical AI推进到了哪一步？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwd1dac2wxcnN6dnR5S2pYVUdQc0tiZ29YX3l6RnVESjhrb1lIN2tleFNma2YtczlLLUN2Um9aMmdrcE9rQU5sX0JxUDVWQi0wZGxFR0xxSGNPR3Vn?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方复盘技术进展，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-nvidia-242
+  date: 2026-11-26
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达 Auto-Ontology ：本体是怎么建出来的，Agent 又是怎么用它回答问题的？"
+  quote: "英伟达 Auto-Ontology ：本体是怎么建出来的，Agent 又是怎么用它回答问题的？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUU3R0TjMzal9WRDhZZmoyWkluWWs4cDZpZUdjZ1BkLV96ejhxOENxeXdPVUhLaXNUeUlKVnNyN0NMWFZ5ci00UURmcmJ0VDFwb3BaaXpsNnk3T3Vw?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):技术解读文章，涉核心技术。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-nvidia-243
+  date: 2026-11-27
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋复职：英伟达风波如何暴露亚洲押注AI的风险"
+  quote: "黄仁勋复职：英伟达风波如何暴露亚洲押注AI的风险"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE53S3ZDb3RqZnVQLWplNTRxN053cVh2MG9WdDJzUDFjTmhrN1FDc2l4NVp6ZkFUVXhoSzZOSjhoMHVTN3JyTkdBYUFvaVVzUkZIbUNySG85bjlZdG14Z2ZrNkxsWVNsdjjSAWxBVV95cUxNSjFManh6VTJZZUdnM05tVGpJdzJ0TjYwRGI1WG5WX3JyY0tEdnAxM3hBaXNIbGdzQlJmZ1B4X1V1QXdTUUhQeVVJR2ZCZWxPT25xeFg5TlJ5TTRfeDl4UU1NMXhhbU1uWFpHZnE?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):高管复职风波，涉品牌领导层风险叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-nvidia-244
+  date: 2026-11-28
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia Blackwell 芯片在中国出现，引发人们怀疑该网络与 Alice Huang 有关。"
+  quote: "Nvidia Blackwell 芯片在中国出现，引发人们怀疑该网络与 Alice Huang 有关。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQX0RIRVNERWlkRU9HQ2NxOWx3b3I3emU2aXFkRGhMdW95SUhlR3NGZkRtUmcyVW9VaGJ3a3JtRWhIV082eXNaR2dSakFqYjJ1aXVldFUzUkk1WFNnRnctbDB2bkJFTjdCb0laeHlmQ1k5Nm1Yc3p5MmJNektiSXVONHNwbHV0Z3RvQXRVMEY0VlAyZm9KQS1VWE5xc0RiTU45cHJoSGF1ZWg1cUtq?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Blackwell流入中国涉合规疑云。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-nvidia-245
+  date: 2026-11-29
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Soars 20% in a Week on Jensen Huang’s Return: “I Can’t Wait to Get Back to Work”"
+  quote: "NVIDIA Soars 20% in a Week on Jensen Huang’s Return: “I Can’t Wait to Get Back to Work”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxOVnpkUTVQbFBycm05Q09MdHlJN29GT2xVb21TM1JHSm9UZHE0YjIyNTQwQWFlYXFTamtwMEE5OHp0X09QQUtUOVhHeTlLNWxGc1pYcUhpUkd6NnBMWUJMTW1HUFJXelZDd1VsMFVrR3FpMkVkdE5tb0hmc096Y1dobVM2VDFVRkt2WHMtNEwzNEVDejNUTjNNSHhLMTdEcm9jV0kwbjJ1UGRETVVnY1cw?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO回归带动股价大涨，核心高管事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

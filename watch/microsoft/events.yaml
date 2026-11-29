@@ -3525,3 +3525,94 @@
   source_type: media
   note: "LLM 预分类建议(med):官方解释移除原因，产品调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-11-27-microsoft-232
+  date: 2026-11-27
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软为非AI订阅用户升级Copilot应用搜索功能-云资讯"
+  quote: "微软为非AI订阅用户升级Copilot应用搜索功能-云资讯"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tNUg4YW9wcWVzeVRrbG9JYnIyN0V4VlBYMXBUeEwxZWg3cXRYS29URU1jbjNBSnhGdnpfRkJfOWs1eGQ5alhZQkJYUmdsaVBHcHBmUElMWTA2WDN5OWFsSA?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Copilot功能扩展，产品动态一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-microsoft-233
+  date: 2026-11-27
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Vinci RAT 利用微软商店进行恶意软件投递"
+  quote: "Vinci RAT 利用微软商店进行恶意软件投递"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxNeFNYVHZ4OVI5SUhzaEs2bWE3SjNDaUhjSV96QUZWNnhUZHJhRksxckxJV1g0bkJCNDJvRWY0eUZlU3lDYzdiTVRuMXBoeHBuT2NaTTFnNFkwQy1oY2pxVnhLYWdZekxuUjZxVzFITDZpTUY2dDhJYUh0NTVjMTk1ZTZnRDA?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):商店被用于恶意软件分发，平台安全负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-microsoft-234
+  date: 2026-11-28
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软Copilot被指可擅自修改企业网盘文件"
+  quote: "微软Copilot被指可擅自修改企业网盘文件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5wczdqUmcyQUc0dGVtSGlCRGhpd0locHJMWUNzLUxnWXYwemFjR3VBbGk1YVIyd3ZtOE43SWhTNGNJdmNpalFiNy1lWnU?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):Copilot被指擅改文件，产品安全负面指控。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-microsoft-235
+  date: 2026-11-26
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软总裁史密斯警告：AI让漏洞发现更快，开发者仓促打补丁或引发更多宕机"
+  quote: "微软总裁史密斯警告：AI让漏洞发现更快，开发者仓促打补丁或引发更多宕机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE93LWM5bGdrYjdQMVpQREU3cXVMQnRpSmlaWnJocGVURWRubGJ0OVdqNUFNRGQxYy1IZXAxeHpmYU9HcjFNNGpQXzNIY00?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):高管行业观点言论，非具体事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-microsoft-236
+  date: 2026-11-26
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "奥迪率先推出赛轮思AI移动办公智能体，将企业级可信的Microsoft 365访问体验引入车内"
+  quote: "奥迪率先推出赛轮思AI移动办公智能体，将企业级可信的Microsoft 365访问体验引入车内"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTFBaY1lkY1Rfa1lnWkpVR0FyX0E4ZU5LbzRUUzU2UHJMVnN0RGd4X3ZDYmZxX3ZYb29salVPYzJzaFhuNmlqRlhhOC1NNXROZTcyamZkVlJtNF96NXIwbUZIaHhOTkI3bFN5dXI3ZXBVeE9vSDBWc2c?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软365上车合作落地，生态扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-microsoft-237
+  date: 2026-11-26
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Microsoft 将 Windows 11 自带应用的内存占用减少了 860 MB 以上"
+  quote: "Microsoft 将 Windows 11 自带应用的内存占用减少了 860 MB 以上"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxQaGZSV0ktdjdiaG1rVnJSeFhsT2pWWWRQNXFfblJHNF90N1FzdklaRHRSWkN6R0dVcV9tNXc5LUhxSG9IVFpqRkVGemhkLVJ2WERxRFpEQzZfWkIzWWNwOHRVS3VwRUNTbGxHUUFlRGRPZnZUVWdTRmpHTGZvczJlTw?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Windows 11性能优化，产品改进。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

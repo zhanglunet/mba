@@ -1600,3 +1600,79 @@
   source_type: media
   note: "LLM 预分类建议(high):财报关键数字公布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-11-26-meituan-104
+  date: 2026-11-26
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "继京东之后，美团也杀入检验赛道！"
+  quote: "继京东之后，美团也杀入检验赛道！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yNkxaNUZUdXpZZnlVblVybUgxN0Jtemx6YU9TSDRhejRYdXl2R0V3djktTzB1bk5FMnRWaFZ5U1ctMXJ0X0tjX1dYZXhuOWNvczNrOXl5bjlIdUls?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):美团进入检验检测赛道，业务扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-meituan-105
+  date: 2026-11-26
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团：预计到今年年底，妙手酒店版·既白将覆盖近40万商家"
+  quote: "美团：预计到今年年底，妙手酒店版·既白将覆盖近40万商家"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTFA3WmpNVTJIRzVwMklVaW5uSFVkTlprZGwxLVVCSDdvdXJjSXRXR0tVaTBOZG9SOHlXa203eWlOLUFIejF6RTRoaDZzRWtsbXlrUjBOTHBUWkFGN2N1d1NLem9YN0pjTC1uMENlUVNiZmpSTVpud1Mw?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方公布商家覆盖目标，业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-meituan-106
+  date: 2026-11-27
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团：AI持续强化主业，“小团”国庆用户量增长超六成、“妙手”服务200万商家"
+  quote: "美团：AI持续强化主业，“小团”国庆用户量增长超六成、“妙手”服务200万商家"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxQTGFqbG5qMTYzY09tMGx1bVZvYVhYRGRJQVBpMW1jeUJUblNCQVhBSkJFMk1NZmRBbXFCblQ5M21QemY4YkdNaDhQb2tucmMzeTRTM1dsU1U4cUNnVUYzLUg1V1N5VmdTeXViUmtsV0NwRXVNczVwMEFIdFNidE1FUFMxS1ZncHVqSlJZaUIyNkpFMFdKYzNmQUFXSGtqZmsxZ2NabElB?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AI助手业务增长数据，正面进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-meituan-107
+  date: 2026-11-27
+  dim: W6
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "美团Q3营收1155.56亿元，同比增长21.6%，市场预期为1133.71亿元；经调整净利润18.50亿元"
+  quote: "美团Q3营收1155.56亿元，同比增长21.6%，市场预期为1133.71亿元；经调整净利润18.50亿元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxNSVBLaFY1UnNHS25CS0UySElkY0VBV0QtNV9iN2QxMXd5WG5hZU9tQ1JzcjNSWkFKNE9Md3VZdkJfa3R4WTBzUm94NVp3TFZJZWs0V2hPM1dscmpoZ3Zka0Z5M0NReUhkRGFXM01iN0ZWMTRzQlVKYnFxTjZYbTBKNnVXd1FtcWluZHcyLXJZNHQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):财报关键数字公布，超预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-meituan-108
+  date: 2026-11-27
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团：与微信AI助手小微试点按计划推进"
+  quote: "美团：与微信AI助手小微试点按计划推进"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNTG9lT0JkSzlZcEpOeFYtRC1Cc2V2NkljMGFEU1lzNXowc2IyZVhqRzhvRkhxTUNMN2FvT1k0dF9Va09qR1NabmFQQm5VLWJDUGFTNXJTdzI1MWQzdU5HX0ZfN2hpZlVpekpZY3MtZGNINkpwVFliOGczemtKT0xZSEJQMTZ2Z3d2YUpUdjFkNUI0bVp6UjdwZllzUzc4WUNwUmZLSEZSU0RxOUU?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):与微信AI合作试点推进。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
