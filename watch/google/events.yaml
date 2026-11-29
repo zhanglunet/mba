@@ -4261,3 +4261,49 @@
   source_type: media
   note: "LLM 预分类建议(high):数据中心工程被政府叫停。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-11-28-google-281
+  date: 2026-11-28
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Google搜索首页改版：搜索按钮将成历史AI对话成核心- Google 谷歌"
+  quote: "Google搜索首页改版：搜索按钮将成历史AI对话成核心- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wYk9OQ3hRaTFXRjJWaWJRNnk0QTl5bC1KQVN2T2M3MFZ2QzlWVFZ0ODhBWGtuRGNwQ2NVTEhpa0l0YUhPUWFWRTJkSldyS2t0NU92MkJrRXYyazVscG9sNw?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):搜索产品重大改版传闻，涉核心业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-google-282
+  date: 2026-11-28
+  dim: W4
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "Google Gemini 4基准团队11人同日被解雇 举报工程师称基准分数系“热交换”伪造"
+  quote: "Google Gemini 4基准团队11人同日被解雇 举报工程师称基准分数系“热交换”伪造"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5kTlhwLThoLXFERzlnZEYtYTdscjN2RS1hVk1HSEVRWGN6X1dncjB2WHcxOVRqRS1tQy1HaWU1a1FCWnhLbGZhMEU1alhqcGxKT2FiM3NyV0UtdnJwVGIxZA?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型团队解雇+基准造假举报。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-google-283
+  date: 2026-11-28
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "谷歌发布新一代 TPU，开发者：真正重要的不是芯片"
+  quote: "谷歌发布新一代 TPU，开发者：真正重要的不是芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBUZE81c1Q2aXpOajdLdFl6YzJ0djBOVU9Gck1zNGphNTJJSENyREM2a0IwSU91TDVtRGw2empwNk14YlktTW13OGhzdHdSMVYxX29XVjQyMk9EYmxUdUE?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新TPU发布但标题质疑价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

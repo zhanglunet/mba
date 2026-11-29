@@ -2865,3 +2865,49 @@
   source_type: media
   note: "LLM 预分类建议(high):国家级监管禁令风险，负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-11-26-deepseek-188
+  date: 2026-11-26
+  dim: W4
+  severity: P3
+  direction: mixed
+  direction_by: model-judged
+  title: "如何评价DeepSeek网页和App端开始展示消耗额度？"
+  quote: "如何评价DeepSeek网页和App端开始展示消耗额度？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOMlRjLUdwSUhMWGhpM2M2OTl6OHlIMDZaS04zLXpGN2trcGZIUWp6alRYYW5JMDE1Z0luWDVfSFdBeHhZc3psRHpPT3NoX1BnM05oeWhMdjJLemtGYXlRR1VlZ3Z4YWJqYXRJTHVxZmdJdEVrMkhjV3JXbndpVGx0dEoyRQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(high):产品功能更新引讨论，轻微事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-deepseek-189
+  date: 2026-11-26
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "深度求索新增进出口业务"
+  quote: "深度求索新增进出口业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE5pN0tEeERtNzhiODRtaVRBUkd0OU5nSndoa1QwaHNjek5vQnZ6UTg2cnN6Vkc4Z0JWQ3NBb0VYWUQxZkh1aDg2RlpMNy12VlkxVW12WQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):公司业务扩展动向，具信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-deepseek-190
+  date: 2026-11-27
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "警惕，这条大肥鱼是银狐装的：搜到的是 DeepSeek，装进来的却是木马"
+  quote: "警惕，这条大肥鱼是银狐装的：搜到的是 DeepSeek，装进来的却是木马"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YZXFGWWw3dmlaNl9qOEx5d2pLTGR0ZHRhb3R1QkdwQ3l6WnNnYlhOSEtJVzdoQnV0Q0xkT0d0V3Y2aHZEek5vOGEzRUs1UzhmY3Q1UURtMDR2VDAx?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):品牌名被木马仿冒，安全风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

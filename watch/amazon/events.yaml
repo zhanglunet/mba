@@ -3179,3 +3179,94 @@
   source_type: media
   note: "LLM 预分类建议(high):亚马逊汽车出海英国，新业务扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-11-27-amazon-209
+  date: 2026-11-27
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊将于2027 年初在英国上线售车"
+  quote: "亚马逊将于2027 年初在英国上线售车"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1tVzloVzg4bkZvUlptSms5U210NXpXSmFVVXpFcEJTbldPVjNuR1pOeWhlTmNxU1BwRVNaRWY1V0VXVDdWUHo4bUFhVWZLNzF5?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):亚马逊英国售车，业务扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-amazon-210
+  date: 2026-11-27
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊汽车业务2027年初登陆英国现代与Vertu首批入驻- 业界"
+  quote: "亚马逊汽车业务2027年初登陆英国现代与Vertu首批入驻- 业界"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFB0SFB4OEFtdmlpTkF6WDRXeDkzQXlQZUhWYW9NZGJrSU4tTmhfc09NM2FfQVBRdWhHbm9SaXBJRXFTTThlbG1CNl84d0RoaXdyaGNYTFZB?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新业务扩张计划，战略信号显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-amazon-211
+  date: 2026-11-27
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊盯上站外商品，电商平台开始争夺买家的第一站"
+  quote: "亚马逊盯上站外商品，电商平台开始争夺买家的第一站"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5HbjZYUThuaFdQejlZb2RSY21IWnFmOUtJTFNGSXFPZlFrdjVkZEdXVDdWRnpLR2hmbXlpUnRVOXJpWTdLTEtFRGhiX24?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):电商流量入口之争，行业动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-amazon-212
+  date: 2026-11-26
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技披露《侠盗猎车手VI》云交付峰值122 Tbps"
+  quote: "亚马逊云科技披露《侠盗猎车手VI》云交付峰值122 Tbps"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TMzdsQ3NidTNTM2pIYnlvdGdVZDRucmhCN25vSTdRSGFNOGZDU0d2eFE5ZVFzZWItSm1pQU5tNDVFR0tEZ08xWGxOUTFmZw?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):AWS能力展示，技术实力背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-amazon-213
+  date: 2026-11-28
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Amazon Blocked Meta’s Muse Two Months Ago. Now It’s in Talks to Let It Shop, and Walmart Already Did"
+  quote: "Amazon Blocked Meta’s Muse Two Months Ago. Now It’s in Talks to Let It Shop, and Walmart Already Did"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOaURQbXYxdUNwSlBoOU9TR0QzWjNNR2QyNjFNOXlNN3EtajdIQWNacm93SzkzZVJzWndGNUwyWlVWY04wdms4bVFfY0swV2czUkt3cTlFNWJTaTFXYXJNdWlEU1FjdmVtUWdKX3Y0U0UzeVJkR2tnc3plaW9UZkRIYjl4TE53SjNGbllGeWNtQXVFbVFuTjNsbUpobFBPZzlaTGRzalRDZnhTMGYtTWVVTXFuX2p1R2ZwSTlpZHMtdVVObXc?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):平台政策与竞争博弈事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-amazon-214
+  date: 2026-11-26
+  dim: W9
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊CTO预测2027年及未来的五大科技趋势"
+  quote: "亚马逊CTO预测2027年及未来的五大科技趋势"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQc0FKVVZuUUZGLXhWU3N4U1JlQm92QUt0OHNvMVJoaEd1bHlmUkJ2dDlCS0hEVnVmQ1kzTnFUb0pwalEzaDNDRDNCV2RrT0JhWEdqVWFvOXdpSG5QRkdQaUZFX2VncUZzTUl0SEx2U0ZqWTZ3Z1U1eEpVb3ZUc2kwRzhkZ1V3S0ZSanNLaw?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):CTO趋势预测，思想领导力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

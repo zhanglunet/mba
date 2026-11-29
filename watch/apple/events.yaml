@@ -3961,3 +3961,124 @@
   source_type: media
   note: "LLM 预分类建议(high):AI宣传面临韩国监管审查。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-11-26-apple-261
+  date: 2026-11-26
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "iPhone 18e CAD设计图流出！ 苹果重新打造平价外型，4规格升级曝光"
+  quote: "iPhone 18e CAD设计图流出！ 苹果重新打造平价外型，4规格升级曝光"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RanJRaFVKZ1BjRmZndU43ejlzNWhhTHlUaVpwYzV2UXMwZVAtUUExWjdWZVdQMWRKaU80bGtzQ1lrQUhQLXlZNGJSUjh4T18zeC1fcjdGS2pPQldS?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):iPhone 18e设计图流出，未发布传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-apple-262
+  date: 2026-11-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作| 极客早知道"
+  quote: "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作| 极客早知道"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0SHY1aWFjS0JhS2hnU0NYeXY1U2hrVXhEanRRdl9uMzNXdTR2ZkVqVzVuZDVBOGI2dmp4UnNfZnVQMlFGSGFmZXJzclFabUd5dXFXdk41MVN6M0Ja?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):OpenAI反诉窃密并量产推迟，涉法律与供应链。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-apple-263
+  date: 2026-11-27
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "iPhone 20 Pro或将采用3D打印钛金属边框- Apple iPhone"
+  quote: "iPhone 20 Pro或将采用3D打印钛金属边框- Apple iPhone"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2bXpTMnNTelNVeUl5NzJZQ0E0RzlpUHU1QlQxUkkxQnBzS0VFSDRMZFZJS3c4Q2FmZHpCdmYtaENoSDZsSGxzSzBxbDZQSjV1dGtwU1JyNk1fT2RlR2N2bg?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):未发布产品供应链传闻，信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-apple-264
+  date: 2026-11-27
+  dim: W1
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "据称 Apple iPhone 20 Pro 将采用钛金属边框，并推出陶瓷限量版"
+  quote: "据称 Apple iPhone 20 Pro 将采用钛金属边框，并推出陶瓷限量版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1yN3VuS0FjbjVHSjBxODI3UVB3XzhHbHd6QWlBdUtkbENHNDNoQTY0NjJxRHRfVmhic3NVTlpJdlI1ZWZPY21PZ2JneVJ6eVQ3Q1dsck1BbGFpSFJUajZWZGpWWEZVelIwcTNselpHZU1qUkh5ZHc?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):iPhone 20 Pro材质传闻，含陶瓷限量版。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-apple-265
+  date: 2026-11-28
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "Apple Watch Ultra 4 泄露信息：更薄的设计和超长续航，让你忘记充电器！| Phonegram"
+  quote: "Apple Watch Ultra 4 泄露信息：更薄的设计和超长续航，让你忘记充电器！| Phonegram"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQYkl4NEdzdWFYWVdBbVFONW95ZjNwaC1QZVhsTTZNUzllSnI2U2VSaGF5ZWM5a29zN2dMTzVUWnpWWFJlS2ZGM1hRYUhQZDNFcXBWMnJEcjhUeGszcHl0Y0FsY0FORUUxeWFlalRHSF85SGZxdlpNakhFbUJjRTQ2TTAyazZScHlDVS0wNHdvaHliZlVqWlE0VmFMZUdGd1A4M2RhaGd1VTNNenMwaWdRUVR5WTlNeVd6MW5TNGk5N1VGelY3UjN6TG9oX3kxRlBSaDRUQ1BTY0NocXhOSVE?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple Watch Ultra 4泄露设计信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-apple-266
+  date: 2026-11-27
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果 MacBook Pro 14 M6 评测：没有 OLED，但单核性能最强"
+  quote: "苹果 MacBook Pro 14 M6 评测：没有 OLED，但单核性能最强"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE5FRHE1TnllREp3cTJIbEYwMi13TFNpWnFqekt4ZlBmSTQxdFE2VGpIal81VXJMNGRfRmxrVEFEc21IU2tTTGlZTFJKTGUxVlJhQ1pDUTRERHRVbXRwRkVHZTZxMjQ0RGVMYVFwUTB3XzFkQk1LbFJPMWxB?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):MacBook Pro M6评测，产品口碑事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-apple-267
+  date: 2026-11-26
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果Apple「黑色星期五」打折清单来了！iPhone Air也参加！"
+  quote: "苹果Apple「黑色星期五」打折清单来了！iPhone Air也参加！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yVzRPOTFVajR6RHc0YkdLencxbG1LLTg1ME9rMzJRYVEzaUJoLVIySnRGX3R5eEl3dHdEbEhBN21NTWcya1lxYnBUeFJBVjdUNmhlcDJMUE9JdzIt?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):常规促销活动，非重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-apple-268
+  date: 2026-11-26
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "印度第七家门店：苹果 Apple Kukatpally 下月开业，专属壁纸已上线"
+  quote: "印度第七家门店：苹果 Apple Kukatpally 下月开业，专属壁纸已上线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE04QjA0bDF6UDhJcDlNT0t6MVhwQWlKNVZHdUl4OVA4Nmo4QVhSVG5EcjdKcFdUTzNackpKbVBnT3RaVlFtVWNGZ1RPWk9mVDd4TmxNT2gyMlNXS3M4OWpER2ZsQ19OZWxyMzhKekZaY2dlNTRCOU02R3hjUDRyQkU?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):印度新门店扩张，轻度正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

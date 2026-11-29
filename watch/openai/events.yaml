@@ -4599,3 +4599,79 @@
   source_type: media
   note: "LLM 预分类建议(med):重大诉讼，反诉苹果窃密，需持续跟踪。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-11-28-openai-301
+  date: 2026-11-28
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作| 极客早知道"
+  quote: "AI 硬件竞争白热化，OpenAI 反诉苹果窃密；iPhone 18 量产再度推迟；王兴回应美团与小微试点合作| 极客早知道"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0SHY1aWFjS0JhS2hnU0NYeXY1U2hrVXhEanRRdl9uMzNXdTR2ZkVqVzVuZDVBOGI2dmp4UnNfZnVQMlFGSGFmZXJzclFabUd5dXFXdk41MVN6M0Ja?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):OpenAI反诉苹果，重大法律纠纷。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-openai-302
+  date: 2026-11-27
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "独家｜前 OpenAI 研究员王若宸去向落定，将加盟任少卿具身智能独角兽"
+  quote: "独家｜前 OpenAI 研究员王若宸去向落定，将加盟任少卿具身智能独角兽"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IZVNNTWlxM1dSRGlEMHFacHFRa1FuYlBaOW13UUl4TXpIdy1ZSUdYcXNjRVhNcHVnYlF4SXBsRTEtTzl1emtmazRYRTdRbFJueVZ6WG15TXZpZk9U?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):核心人才流向竞争对手。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-openai-303
+  date: 2026-11-29
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI指控苹果施压供应商，不择手段开展不正当竞争"
+  quote: "OpenAI指控苹果施压供应商，不择手段开展不正当竞争"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE9zZkMyaEVJOWY4RS1yQVVTMk9Ka2Y2VVd2RkFYRmpFc0dEX3Z6Z1dPbVY1blR4Z2xoNkp0TzQyalNveW1jMEo4ajBDRFJxS0JjYjBfT0k3X0xsbzVWUVFsbUZidERBVzVSWFdnOGpSaFR0ZnQyNi0zQQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):指控苹果不正当竞争，实质冲突。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-openai-304
+  date: 2026-11-28
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI 指控苹果试图阻挠其 AI 硬件布局并窃取其机密"
+  quote: "OpenAI 指控苹果试图阻挠其 AI 硬件布局并窃取其机密"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTFA1UDBsUnhQbzR5QUlVUDhBcVNNM1c5T2N3ZTZ2T0lBWW5OVEMwS0VNVWpKOUNad3RsYzRBSTRRRXJKTnJlRFJhV25QSHUwREVlSEhKUTViQVc0RVpURmhWa0NsTGNhSkhH?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大诉讼指控，涉商业竞争。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-openai-305
+  date: 2026-11-28
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI反诉苹果 指其窃密并施压供应商"
+  quote: "OpenAI反诉苹果 指其窃密并施压供应商"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxQUXJFLXBaTzZfQ0FEWWluVm9LUFp6a3NUbUM4WWlvVFlXcDBqaUJzSzlXeU1LMHJRVXg3NmcxSTBqZ0owcHppYkpqY25CTUNfTW9TdkhQM0JTTlFEWXF6V2dKaTVZMVYwbEp2RUlKSW5WbDhhWGdTQUtLM0N2d1BvM0RHUmwyMmxlQzVfVDFnZUpXTjBvN3FsWThMTWxnWEEtM1RnSUFCZVN3R0tNNWI1enBxdkNWNXpNc3prWUU5dDZVQzV5V3FYZTRuQVdyQ216dFRseXF1ZkFhUjZscWozUFBNMDVNSDA2XzNr?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):反诉苹果，重大法律事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

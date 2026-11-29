@@ -3924,3 +3924,124 @@
   source_type: media
   note: "LLM 预分类建议(med):火箭碎片引发外交关切，涉安全责任。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-11-26-spacex-258
+  date: 2026-11-26
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX to Invest in the Next Generation of Americans"
+  quote: "SpaceX to Invest in the Next Generation of Americans"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQNzZNRzRDNWFlcVJJaUlfaGEyRGRNOWQ4UU9aem9Rc3I2X25GMmZVYXlnOWlQWGl0QjhISkt1WExBaUJwRzZNVlRUMmU4b2pGSlVUYVAzaGhQSk9rNjBrSVVSTFE3OE54dlBTWnlOVU4ycV9NRVdDcHh6cHRyYzRmYVdqOXBMdHlmcXJnZ3pURVNlMzVYckxLSHNHRndNUzdzYmZSVmtIT3FqajlkN3lMYzJoa0tJa3pKQnBpUHNn?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方人才培养投资公告，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-spacex-259
+  date: 2026-11-26
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "历史首次！马斯克放100万颗卫星，建太空数据中心，美国批准了"
+  quote: "历史首次！马斯克放100万颗卫星，建太空数据中心，美国批准了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YTVZYS1pjMUZqNDVWbFJIYUg0WkRzaUJMM3d4R091YzVFb3JpWFRQVXl6QXhUb0hDUVU0aEo3ZXp3SUZTOUxKR0hkdlcxZHVlVU45Y3RnOG5wa2d6?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):重大业务获批，含天文界争议，非一手。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-26-spacex-260
+  date: 2026-11-26
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "天文学家反对无效！美国批准马斯克百万卫星太空数据中心"
+  quote: "天文学家反对无效！美国批准马斯克百万卫星太空数据中心"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfVzNHUzZwUDROSzU2T0tZc3FxYW5XNTNDQnV5WlI0SGp2UmhMQko2Ml9tTWFFcWhyWmlTZDliSU5PRVVmTUlubXI5aGtNc3hQQlFJOEZGQzdXMmJk?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):监管批准+天文界反对，舆情事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-spacex-261
+  date: 2026-11-29
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉与SpaceX合并预期升温，两大巨头联手意味着什么？"
+  quote: "特斯拉与SpaceX合并预期升温，两大巨头联手意味着什么？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE54UWtuUTNhTGpzVzNiVGJHN0cxaFNEN3RFcWpKVlN6THlGbFc5V0JNOEJPRnNCYTFCanU0Rnc3aWxvVG8xNjM3Z3hFMDZ4R2oxVHRNNHU4cklfVC1nRDdOSg?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并预期升温，市场关注事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-spacex-262
+  date: 2026-11-28
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力|埃隆·马斯克|Grok|OpenAI|AI模型|Google_手机新浪网"
+  quote: "马斯克：谷歌已表示有兴趣从SpaceX租用更多算力|埃隆·马斯克|Grok|OpenAI|AI模型|Google_手机新浪网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNcE10QUo5S21sNjdobDRNQlVqZEhaT2VDVzhoQVRrcGVJbWlZMmFBQU1GX2ZFS3UycHNVN2oya0d6RDJoWUVmWDk5UXRoekRBUFZncC1XTVBiSWRkN3NlZVpYdWsxbmU4VkYtaFZBbW9wRnFZb0FBREROTXp4SHZaZjR0VElqODl2Z3FfMUNHVWpIWVky?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):谷歌租用算力，重大商业合作信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-spacex-263
+  date: 2026-11-29
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "伊朗在袭击美军行动中使用了SpaceX星链服务 提供者 Investing.com"
+  quote: "伊朗在袭击美军行动中使用了SpaceX星链服务 提供者 Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTFBQVE9faFhRS29SUUVJS19DV1Axb3U5UEhRanA1aHVRMnBER1d0RlVWRkowemdBWmJoTk5qTzFZa0R6eDc4WENIVHhJNGZqT3NQYzhHODRmYWpfZk5QUVJuRUVMUmVLODFxT1E?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):星链被卷入军事冲突，合规与声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-spacex-264
+  date: 2026-11-28
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克发帖称谷歌有意向租用更多 SpaceX 算力，扩租规模未披露"
+  quote: "马斯克发帖称谷歌有意向租用更多 SpaceX 算力，扩租规模未披露"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1TakliWjF2VzRnZi0wMXI1d3RnYV9LTHU2UUF4LVBtVWNzTzV0SHBSYjEtTnNVbGY2X0FWS1VVVFNfUDdjQjRjUA?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌拟扩租算力，商业合作利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-spacex-265
+  date: 2026-11-28
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "FCC有条件批准SpaceX部署最多100万颗Starmind卫星，设定2033至2040年分阶段部署条件"
+  quote: "FCC有条件批准SpaceX部署最多100万颗Starmind卫星，设定2033至2040年分阶段部署条件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ZQUpqMVd1Tk9KS1FxZWZYbmdlNkt6TFlFcWg4RmloWXBwZUtpbnNhb1dsZWlNYTVlMFpRckxCYm1QLW5CcWZyVVdpeG8teWxsRUtndQ?oc=5
+  fetched_at: "2026-11-29T02:27:10Z"
+  lens_map: [category, leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):监管重大批准，业务扩张里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
