@@ -1427,3 +1427,64 @@
   source_type: media
   note: "LLM 预分类建议(med):爱马仕拍卖高价成交，反映二手市场需求。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-11-27-hermes-093
+  date: 2026-11-27
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Hermès reveals its renovated store at Sogo Fuxing in Taipei (Taiwan), inspired by the city’s vitalit"
+  quote: "Hermès reveals its renovated store at Sogo Fuxing in Taipei (Taiwan), inspired by the city’s vitalit"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxNZWVCbnhndWpqalhVdkVpS0F4Tk5ESVhXN2cwalQzcXM4OFhMb2dYN2U4Tm4zWHBwSFJ1NXg4cFpjOHRGcTJocmVCRi1MUngtMUtkejVpN241QlZNSWFFU0hkRThuaTJEdWtoc2lJTUNaSTA4aDh4eVJIOS1HcGlqd2tNTHZSemdWMk9yUGdfZTBmTzMzUV9aRWQxaUc5Mzc4VE5fX01nQkowNTlBRG5VdGZlUmp6R2w3TkRfZG85TjNVWUpoWjV5U3pB?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):台北门店焕新开业，品牌扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-hermes-094
+  date: 2026-11-27
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Hermès unveils its expanded store at Chengdu Taikoo Li mall in China, a contemporary expression payi"
+  quote: "Hermès unveils its expanded store at Chengdu Taikoo Li mall in China, a contemporary expression payi"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixAFBVV95cUxNV2REeTVXc3c0RmV2a2pPVkV2NXBzMXVRcURycE5QUW4wdUZlZFhHQlItWGt5cDRqWnMxOGZzbW16anpRZ28wZ3IyMEp5bDRrRzRNcnZQVlRCdlVPenlRbFkxNUk1OWp6UGl1V2tkcWdRckFWeUVuUjQxU3FRQnpQZFJQWnQ1elJ6TFJleUlqZnZPM1d1a2VxUF9Rb2F6ZV9QN0JBZXlCNGszc2lmYVdyaHRFYjlqNkttNTM0TW1DdDZ4aFdF?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):成都门店扩店，中国市场布局事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-hermes-095
+  date: 2026-11-29
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "向华强陪向太赴巴黎买包，向太买爱马仕无需配货"
+  quote: "向华强陪向太赴巴黎买包，向太买爱马仕无需配货"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE4yenp4Q2taNUhmUjBfLVYzR3BZQk01eE1JdFpOeEw4cGRxTFlfQ1J6X2xxRmRmNGlfMkFWRTYycFlPRE5YM2I1YXhtWTlUcnlkM09FMDJYdXREMnFhQlB6MmNZYzR2eWJYeTlIOE1lSkhqRjg?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):名人购买无需配货，正向品牌声量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-hermes-096
+  date: 2026-11-29
+  dim: W4
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "爱马仕包和耐克鞋都搭上了 GTA VI 热潮的顺风车。"
+  quote: "爱马仕包和耐克鞋都搭上了 GTA VI 热潮的顺风车。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE5kSGNhVEZ6MW40X3I0bG9VQzdPanR6LWZ5VXNRNmMzTTZySEFfcUUxWFZlUFpxVllVeVRkY2JxZlE3aGJFeTl2a0NsRGVhNkFGeUJOLVVkZ2FxUmtzSzJKTUdwam56UTVNWWZGbll4OGxTeVJORHkzajd1aXQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):借势GTA热点，轻度正向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

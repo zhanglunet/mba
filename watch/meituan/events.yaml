@@ -1676,3 +1676,49 @@
   source_type: media
   note: "LLM 预分类建议(med):与微信AI合作试点推进。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-11-27-meituan-109
+  date: 2026-11-27
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团：补贴退潮，利润回正"
+  quote: "美团：补贴退潮，利润回正"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxNZi1McDJ5bzg3bTN1eFM0RHJ4S1ZFeXB1SWQ5QXV1ZWN6Sm5pUHVtb09WUS11aXhISVBLV2V3c3psWTl4cFlHSE83OTduaV92VlhwS2FNSlYwTVFNNWhIZlRVNkRfNF9ySkZjUmlWNFNMSzBoY205bHJlTkpUb0FDSmFTQjVlMHd6Zk5GQlpzWQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):补贴退潮利润回正，涉财报关键数字。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-meituan-110
+  date: 2026-11-28
+  dim: W2
+  severity: P0
+  direction: neutral
+  direction_by: model-judged
+  title: "美团（3690.HK）：2026年三季度财报速评"
+  quote: "美团（3690.HK）：2026年三季度财报速评"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxQVDBLX1ZxQnpfOVhPS1k1UjdibHRHakFRUXRCNlhaSy11VV9FTUdrdkZ2VDVoa2dqcVRiekxlUVlFdTRiM2o0NFVVMFJQZVNRRTVTQjRiU0ZENldQcHQ4blN0bzNDLURhUV93UXk1T3c3MEYyS3NVS3NGRElXSUh1QzFIUHREWlNFZ1NRWFNxejFpMEVabUxURw?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):财报关键数字相关速评。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-meituan-111
+  date: 2026-11-27
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "美团(03690.HK)：2026年Q3收入为人民币1,156亿元，同比增长21.6%。"
+  quote: "美团(03690.HK)：2026年Q3收入为人民币1,156亿元，同比增长21.6%。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPaEFKanVZX0RpbVMtSnRDWUZxcXF2WlZMaFZ0dGdoWGhocUN0QnM5WUhqczkzcUxTRERsRWFYQlBiNHlrY1BXT1hpak9SNTZ3LTlBQlVVMUNfdVQ1ckROeWlLZUs1el83d3liQ0tOZ3pLZ1NpNGNGVV91a3E3VDF6enkySlQ4aGoxRERMT1NBbDNpVkczNDNjTA?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):财报关键数字公布，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

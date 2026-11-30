@@ -3270,3 +3270,34 @@
   source_type: media
   note: "LLM 预分类建议(med):CTO趋势预测，思想领导力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-11-27-amazon-215
+  date: 2026-11-27
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "欧盟法院明确亚马逊的配送活动在何种情况下可能需要邮政许可"
+  quote: "欧盟法院明确亚马逊的配送活动在何种情况下可能需要邮政许可"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNNjZYMWNoME8zczNDZ3F6UTM1cFIycjlSNE9qS21yTHg1T3lIMzVESFl2ZU84aEhpbmdHMkF2eEh2Z2F3SUVZa29xYTlEZml1N3JZN3hGeENYdi0yWGJ1c1IwM0k4bHhQXzNMT3FhdTRpVG5ZanlITnVPQ2R5cTFpT1RZcTNiempTT2c?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):欧盟法院监管裁定，涉配送牌照合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-amazon-216
+  date: 2026-11-27
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "亞馬遜退貨退款爭議3億元和解 消費者須12月1日前申請"
+  quote: "亞馬遜退貨退款爭議3億元和解 消費者須12月1日前申請"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNWWVJVnhENkdYSnVwMk90OWhVaUlPcUU0ZHNCWDFIdmM2MzltSnRZTUFjOXZ3ZWRvMkgzUWI2WEJVZXdJeUdNdkhqc3p0c19CLXR5VmpQeUMzZGlJdE5pS3ExTEkxTWdlTzRBUDl6NThnTVdBWkY1eW1WV3piWkxTSUtfZlBJd9IBZ0FVX3lxTFBuQ1FsR0x3a19ReHZUY2d4Qk9DVWk4Vm5QNk9zWVVTV0lPbFJ6Y2tRZU1DTzV0bmplTGhZZUFscFVwa1EwWjhrWnp1cXBxcm9BOVZjY0piOUJIOXVmLWZZblNOMkI0bFE?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):3亿美元和解已下达，涉消费者权益。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

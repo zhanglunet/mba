@@ -516,3 +516,19 @@
   source_type: media
   note: "LLM 预分类建议(med):波兰采用其战场AI，涉地缘业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-11-27-palantir-034
+  date: 2026-11-27
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "波兰军队采用Palantir公司的Maven人工智能系统"
+  quote: "波兰军队采用Palantir公司的Maven人工智能系统"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgJBVV95cUxNMWlEWjE3a0E3UTdOcE9LZkZlRDRvcnpBY1AydjR0R3dIOGRIX2hScjcySV9EYm5BOXE1VnBmZUdhTW0yVU4tYUpYdmpPZjNSNEllRE1qQXV3Vy1PUUx4Nml3eGNIYm1aWmVuX0hOUHc0TzZ0X1JRQnJUdmU5d2ZwOEVmbF9GTVBqZVh1SEZDYks1a2pQbXRKbEJGXzNZcm1QX2o0RUFacFdFQXJnQlo0VmsxWXVwQVdZRjFTTU9lMjVpQU5JOVdPdGdmdUpscUtpU19nQkR5WUZ2Tll3TkJuZGhoR2FoS1VGN3RfOVNJX05fNmwwWnV1blNLN1M1RWo5VEptR3lwWExJeDhiMFRzcFFla1FEN1JNOUh3VVVOZHlmeEM5S3c?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):波兰军方采用Maven，重大客户事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

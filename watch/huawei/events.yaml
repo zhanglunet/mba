@@ -3492,3 +3492,94 @@
   source_type: media
   note: "LLM 预分类建议(med):产学研合作，品牌人才生态利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-11-27-huawei-230
+  date: 2026-11-27
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为首款动态血糖仪上市，售价299元！"
+  quote: "华为首款动态血糖仪上市，售价299元！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BbjJDX3RTX1BpLXowTzhiTWRiSXhBSFpwVU55ZTJlVnhjdzNDMjFtazIzT1RCZEJ1UFI5V21YaWhXYklYcmQ1by1VS2dUZkNUalEzQV9PZFd4OWw1?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [origin, category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):华为新品血糖仪上市，健康硬件拓展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-huawei-231
+  date: 2026-11-28
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为乾崑加持、岚图全系集结：2027款岚图泰山纯电版广州车展开启预售"
+  quote: "华为乾崑加持、岚图全系集结：2027款岚图泰山纯电版广州车展开启预售"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yV29qRkNZaEotYjlPOE9sQ0Vsc1M5dWtvUXBaQjlSSG1OejhHVjFpejZMdGhTS2ZyU254N0J6Q2FibUFoRE55R2lnbXJOUGY4VmhDalptSXRVUHJE?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(high):乾崑生态合作新车预售，生态扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-huawei-232
+  date: 2026-11-28
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "晶科能源：AI 慧眼守护光伏切片产线-华为企业业务"
+  quote: "晶科能源：AI 慧眼守护光伏切片产线-华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxNZnNKU2lyQkJIaTBvNF82MTIyV01pN0U3YVpkVW5lUWdKckI4by1GdGhaLTBzOVlsbFpJMUQwODJ6QUdsNHRROHN5dGpVczEwQlZ0VXUzSFdob3VCRTJ5eE5jcGFrdzcydDYwdjhhQ3U1MDZSQkllRjc5VUJCSEVuSDZNclc?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):企业业务AI落地案例，客户背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-huawei-233
+  date: 2026-11-28
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "完胜iPhone Duo？华为Mate X8折痕仅15微米！磁控展平技术解析"
+  quote: "完胜iPhone Duo？华为Mate X8折痕仅15微米！磁控展平技术解析"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4gJBVV95cUxNT0k4dXV3M2MyOU5PdHpIX21FemVFYWkyWjR5dE9rbTdMZ2RmRk9WdFo3WnBDNjd0WFJyNXl6cllXRkJRNjZNWmZtYzNTb2JHNGMydkphU0N1bmNqLUVFbkhIMU0tQllpN0ktY2RuVjBRXzBUcC01b2hiVHVnc0Z3ZGw5bEIxLV9iVjdsV1JyY1JVdVlmVnRnYkxJUHRuM0FmVkRZS3laV1Z3TFRka0dvZXhXc2lqOXpKMDNFOXZHV1lwUk5GSy1EUm1MTWh6SzVrYVJLTHV6TU15dUVVaFVfMlI4amVFVGRuVmZSelB6NEZyRjd6dnZPRXpKTER5U0tZWFlBQmozSGc2MlZ5LWJkVjBVLU02LVFkRXVhY2EzU1Z1UXNIVUxrWUt4QTV2bWw2MjBUeEY4Y19DVl9heXpuX1d0LWhwUWtSTi1nMm1ILVRFVzFtUnpmZUtUVU8yajEtRFE?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Mate X8技术亮点对比评测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-huawei-234
+  date: 2026-11-28
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "从鸿蒙智行到HI Plus，华为系汽车品牌矩阵一文看懂"
+  quote: "从鸿蒙智行到HI Plus，华为系汽车品牌矩阵一文看懂"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBTR25lblZ3SThMV3hQLXRseGtTUFp4TmVSalY1N3hHLVExcW9RbVZnVjhfU1Z1djlKZUxkM3dnclo0aFRONVd3alUxcnlMZ1U2WGFFd085SklteG4wZXc?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):华为汽车品牌矩阵梳理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-huawei-235
+  date: 2026-11-27
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "6.9mm史上最薄！ HUAWEI WATCH Air 正式发布，健康与运动体验全面进阶"
+  quote: "6.9mm史上最薄！ HUAWEI WATCH Air 正式发布，健康与运动体验全面进阶"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOT1J0OXN4YS1rRGk2UTNiYWR6d3pYcFBKSFhlemdONzk5aUNxYWQ5Q1U3eWRoMG1OaEJqRmVUNHQ4YWdFZm9tLV81WXZsbE5lN2N2cWRFVzYzRkJaZTRqejVnbnFEUU5CbFdqbDgwWkt0VnNSdzFZRDZZb2ZGR1lCNlIxaXZySlRh?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):WATCH Air新品正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

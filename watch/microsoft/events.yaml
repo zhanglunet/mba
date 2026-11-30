@@ -3616,3 +3616,34 @@
   source_type: media
   note: "LLM 预分类建议(high):Windows 11性能优化，产品改进。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-11-27-microsoft-238
+  date: 2026-11-27
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Microsoft Switzerland Partner Excellence Awards 2026: EPAM named Country Partner of the Year"
+  quote: "Microsoft Switzerland Partner Excellence Awards 2026: EPAM named Country Partner of the Year"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxPSGY1VHBBQTE5VmQzWEQxajhKcG9oZmR6OVRVRjlablZNZjFNMGZFZlhhdG9QNGNLSEd6LVl4TEplMnhYNk1GSjlKQ0x2YXh1UFltdDVUUzVMWUIzVHdFUnQwZTI0d1BWUUQ0aDgwSFhSX29rYk1KbTJLdGl0TFQ4cHhiOHRoSkNKY0J4Vmlnanluc0lkeU4tMFB4UHplYUZIUUh2T0RMTDVna2JvTHJiODdvRWdOU1pMLVB5Z1pMeTg2Yk50SUhJRE9jbE1nTFAtT3FzTWFB?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):合作伙伴获奖，微软生态正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-microsoft-239
+  date: 2026-11-27
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Microsoft Ignite 2026：Azure 代理现在可以更改 Azure Policy 下的资源，11,000 个 SRE 代理正在运行……"
+  quote: "Microsoft Ignite 2026：Azure 代理现在可以更改 Azure Policy 下的资源，11,000 个 SRE 代理正在运行……"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNdHFzbnZPZ01SaEhBQVFacy1URjZDZnRtS1BQWmFYcU8xRmhENEgzbWlTUVlWMllzRDlIWW01WTA4MzJnbEE3Z1l5NVB0SlpKLXczQ0lZc1k5MTJQZ181VGNZS0tyVWZKU2N3V1ZCLXhlOFMzSlJwMTdnZVVHN2t3V25kbE8xNm5DZlltQkFFdFFEbnVOaHBiVnR3LXZrMWxpMktqd3Z4UXZkRG0tdzFhOWV30gG3AUFVX3lxTFA4cXcwS0ZsQ2hib3lybVhwV2JlRFZkdElhN3RiQzE2QjBsaVk4cXh5b1IzZ0xoS1JXYlR1YWg4U0JnYVYxUkw2dUpDaTMtOUduZl9pY19yNFprdElwQkVOTXZTZWRYTDBYcGI2dzh1ZVNhb1l0VVZENjJsUjdfQTVWTW0wclJDNzBWSWxqaGM1XzcxXzM5bTd1UWQzNml2WHhhcUo0R2xWRVpFV2ZIWmVBdE9TQ19rYw?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰AI代理重大版本发布，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

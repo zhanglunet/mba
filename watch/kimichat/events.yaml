@@ -2678,3 +2678,49 @@
   source_type: media
   note: "LLM 预分类建议(high):官方计划送API额度，生态举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-11-29-kimichat-175
+  date: 2026-11-29
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Kimi开发者关系负责人唐飞虎宣布离职，模型厂商围绕开发者的争夺持续升温"
+  quote: "Kimi开发者关系负责人唐飞虎宣布离职，模型厂商围绕开发者的争夺持续升温"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1jNmVoSVJwajg1X1NwLXJVOHNtV2ZMclVpMFM1YkpKcnhtT29xdWljaE1xRVpNZlJhQ0dGUEQxcnZLdFNZM3FCS29wb041dFJMSUs5ZQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):核心高管离职，开发者生态受损。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-kimichat-176
+  date: 2026-11-27
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi 推出科研支持计划 助力前沿探索与基础研究"
+  quote: "Kimi 推出科研支持计划 助力前沿探索与基础研究"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBzZVZkTFA3RUUtR1MxX3c3YV9NYkdKdTVzOWFDTlNwdF9EcWJPZ1R2OUJwM0VJWFpMR21fakNYVUtZRHNLOE94Qw?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):科研支持计划，品牌建设一般事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-kimichat-177
+  date: 2026-11-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美堵AI算力後門 中企模型發展遭雙重斷供"
+  quote: "美堵AI算力後門 中企模型發展遭雙重斷供"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0xNm13dDdBcnYtYWdpVE1ZZk9aaGVROGF1VDlvQUtzNnQtT0JPazhkMUFNeTZaa2QzR0dlWnV6a1dJOThxUlR1VktxZWdDbk9OUGl1NDhWMTBUUU5pX2RiVHk1OF9vUGfSAWdBVV95cUxNMTZtd3Q3QXJ2LWFnaVRNWWZPWmhlUThhdVQ5b0FLczZ0LU9CT2s4ZDFBTXk2WmtkM0dHZVp1emtXSTk4cVJUdVZLcWVnQ25PTlBpdTQ4VjEwVFFOaV9kYlR5NThfb1Bn?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(med):算力断供涉华企含Kimi，外部风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
