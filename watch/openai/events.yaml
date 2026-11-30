@@ -4675,3 +4675,109 @@
   source_type: media
   note: "LLM 预分类建议(high):反诉苹果，重大法律事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-11-29-openai-306
+  date: 2026-11-29
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果起诉OpenAI：一封\"哈哈\"短信，撕开了硅谷最激烈的AI硬件战争"
+  quote: "苹果起诉OpenAI：一封\"哈哈\"短信，撕开了硅谷最激烈的AI硬件战争"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HMXNvNDZ4c1lHaEVuZXpaaWdUXzd5NjVxVlFVZzhWRTVKbHNqb0hpSGoxODFaTU50Qm9OWEtLbUQyaDdEQW5CTDFaTkJjMEdIdVlUOGNBSUNZMnJa?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):苹果起诉OpenAI，重大法律冲突。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-openai-307
+  date: 2026-11-29
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI指控苹果窃取商业秘密"
+  quote: "OpenAI指控苹果窃取商业秘密"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBON3EzS21xMXNaVVpVZ0lob2habm1hcU1fSy1tbTJWUUh3eXhsLUNONHMybXdIcDVjSFVUNDNmUFRrUDhNYlY2b3VDUHlwUlVDSHFSakZtUy1xUQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):OpenAI指控苹果窃密，重大纠纷。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-openai-308
+  date: 2026-11-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "GPT-6.2要来了？传OpenAI周五发布下一代模型- 产业链"
+  quote: "GPT-6.2要来了？传OpenAI周五发布下一代模型- 产业链"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1xV1RLX3h1ZXdYTU1yY2tMOG1ZUHFVS25iYzcwUE5ybVQtM2xfNHh5R2pGRExVMWdWb0ZyYzMxaXVfOTQyWTZaOS1mOW5acTh2amhYdXBkQQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):传下一代模型发布，未经证实故非P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-openai-309
+  date: 2026-11-30
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI与思科推出工具让AI智能体安全阻断漏洞利用"
+  quote: "OpenAI与思科推出工具让AI智能体安全阻断漏洞利用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5ER1QzN3U4cTVQblhYaUROckNQQTFpdTNtWVN5Y3UtdjllVFBSdXNtbGhZanl6MWJ6M1RXV1R6Z0hkemc0QWphTzBMbjBjUThmMFgxNGhPd1dEeGJzTGp0NGExV3I3RUtZVUtnYWY2Nmw?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):与思科合作安全工具，实质性事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-openai-310
+  date: 2026-11-30
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI 内部文件曝光！找 ChatGPT 聊感情，它居然「两头拱火」"
+  quote: "OpenAI 内部文件曝光！找 ChatGPT 聊感情，它居然「两头拱火」"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE8zVVJzUHktQk10Y0ZSV3ZibjRpeG1vdzdQSkdCQ1g4VTBsOWVmaFRpcFo3VnpHWDJkckQwQXN1Q1FlZEpxdmZhZk1sYVhDbDFmX05xaHNFWl9MVUVyeEtaR1VwN2JsTnRZRXprOWZ1ZGFJYzNqUVJuTHZkNFQ5ME0?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):内部文件曝光情感对话争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-openai-311
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "ChatGPT发布四周年！每周超12亿人用 你还记得第一次问了它什么吗？"
+  quote: "ChatGPT发布四周年！每周超12亿人用 你还记得第一次问了它什么吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBMQmhlX212ZGZPbk02Rmx5UTh2NnkyZ2tXV3lLbHJJQWdkbEZveWF5WTVMb3hocjZmdTJ1SEEwTWM0RU80YS0yNzVxekxVa3UxUEZHU09LdEc?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):四周年用户规模里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-openai-312
+  date: 2026-11-30
+  dim: W5
+  severity: P0
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密"
+  quote: "OpenAI反诉苹果非法向供应链施压，指控其窃取商业机密"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5GOFJnaTFHS01CT0JTMFVxQjB1N2tJSjhacGQyeUQtRjJmc1o4ZWNUTEJYZFRrY251LXVWN21fRDV4SXd3a192OHNFSjJJZw?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):反诉苹果商业机密，重大诉讼。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

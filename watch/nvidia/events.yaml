@@ -3733,3 +3733,94 @@
   source_type: media
   note: "LLM 预分类建议(med):CEO回归带动股价大涨，核心高管事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-11-28-nvidia-246
+  date: 2026-11-28
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋回来了，英伟达的信用担保风险还在"
+  quote: "黄仁勋回来了，英伟达的信用担保风险还在"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JMjRTS1VENkk5YnFHc29iVVY0VUQ4cEh2dmY4U3dpdV9kRWR5RFl6LXFfTjZ6aHp2cEU2Mi1ySzFDbmNkejlkTjZrSlh5ZjdUTlhkWEtxMmlmeUZK?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):信用担保风险讨论，涉公司治理质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-nvidia-247
+  date: 2026-11-28
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "迟来的正义：英伟达因挖矿赔偿2.9亿美元｜显卡日报11月29日"
+  quote: "迟来的正义：英伟达因挖矿赔偿2.9亿美元｜显卡日报11月29日"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnN0s5NnRyUHVnOGxHQTNmMXJYWU9iUmJUNTFwbU0xajlta21rS2kyUEhmekhROFJHRnBSaTZXTURJdjItc0xKN3R3TFNXeXZ6VHZmRDE0ZVVZZFNI?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):赔偿2.9亿美元，属已达成和解事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-nvidia-248
+  date: 2026-11-29
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋周二起就中国获取英伟达先进芯片接受美国国会质询"
+  quote: "黄仁勋周二起就中国获取英伟达先进芯片接受美国国会质询"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwNBVV95cUxNOVhKYmhRRU9VNDEwQkEyQlUycHZtcVFnX0p3Zk5vTmJ4ck5sWjFHTnJJSU5xQnVFNDVmTEktMGgwNkl5anpvaUQ3RnFrSGhQaFlSZVRBSG5jRWtKMXktTW10SXpuVDU0V0Vlbzl0YXY5MjVfRWdHTjBPcXhkOEt6dlZtcVE0V3VFaFA1NEtwRXh4NllYSGh5X2xzaTcwMEJFbzFzcEpZYjQxQ0ZtdTVKOVdJYTFkRkFpT242REpSdkFSb0ZRZEk1RTFqYkNwWkZFQ0swZGtEWmJyODVIajljWE9nLXNqMFFrNEJOeThaMjdqcXVpRnFZTzg1blJCNkQ1R3A5dEhYekVUV0piM3lDYjh5X2U3c2NzbEVHajJuYUs0M0dEMGdIaHVCWWF3amN3NEZGVFBzODZMdzA5Nl9HWWJGU3hMd0g4aXh4Zkh1bkZXYVAxSm5lT2ZqNENycUlwcWI2Umw4WlFwUm9pZHRUSmtvX3FoTVFib3FwTEdhRzJPZ1RIWlFqMDk2NE1GVEFRdVVqNVpYRQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO受国会质询，重大监管风险事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-nvidia-249
+  date: 2026-11-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "与黄乐有关上海数据中心被指安装英伟达受管制晶片"
+  quote: "与黄乐有关上海数据中心被指安装英伟达受管制晶片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMFZaNzAtMnZGSkx4dTVxMDQxTlYxM2pNMV90eXlDMVoxRk92aHpQbmw0NmJwdXFxaW1lUm8yN1JxMDkyaFVfblRmRFZDLUY5NnRUcWplWnBQdXF4dWctR0k3bWRkWXFjOElBaE5SSTBlTk1VQThmTkVnWnctZlBtM1BqRFVKOXg5T1RYZzNaaWtLZmplVUZfS0VoWDVnWlV3aktPenZBWUs?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):管制晶片合规风险涉及英伟达。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-nvidia-250
+  date: 2026-11-28
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "分析：黃仁勳復職 但一切再也回不到從前"
+  quote: "分析：黃仁勳復職 但一切再也回不到從前"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xakZFZVJENlBjc20tYW1senVWM3A4aGQ0NGNhOHFRNmIwQWszM2lBdHJSWmVzeERfOFd1c1BIT05neG53M1doU0VIbDkxTnVlNzg2TnIyZ2JkZXJ6andxa1I5b2E1cEXSAWdBVV95cUxOMWpGRWVSRDZQY3NtLWFtbHp1VjNwOGhkNDRjYThxUTZiMEFrMzNpQXRyUlplc3hEXzhXdXNQSE9OZ3hudzNXaFNFSGw5MU51ZTc4Nk5yMmdiZGVyemp3cWtSOW9hNXBF?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO相关事件深度分析，涉品牌信任。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-nvidia-251
+  date: 2026-11-29
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar"
+  quote: "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxNbDIzdWthV1lPRkhER3pLdmhVaE9IYXd4Njh6N1JRMUZjbDhaejRLWERTZkJXMXFMT2ZnTWlZQjFvTGM4ZzRsSHRRSXNkS04waUdtdGthZ1JRU2l2WUJJUlVRRU5QWExKeURjMENRSVhvT09VZk5NbWE0b3RpTFpycjB2WmRHcll5RzBNSGJnNl9pbGNKZHFCNDY0OUlvYWVxQ3JmNw?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):竞品性价比对比，冲击英伟达地位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

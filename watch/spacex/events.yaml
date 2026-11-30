@@ -4045,3 +4045,124 @@
   source_type: media
   note: "LLM 预分类建议(high):监管重大批准，业务扩张里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-11-28-spacex-266
+  date: 2026-11-28
+  dim: W3
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "马斯克要合并特斯拉和 SpaceX：3.5 万亿美元背后，他要的是过半投票权"
+  quote: "马斯克要合并特斯拉和 SpaceX：3.5 万亿美元背后，他要的是过半投票权"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA5cWgxN202aTJ3emoxaDVfbUFmRFNlS0dsNTBHQl9WY2t5UzlxMmRIUnJyRWdKWjlRRVF3VTVsY05RSnUwSzZtRDktMU95dkVTd2pkdFpUR2UxRjJ6?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):重大合并传闻但未完成，涉及股权结构。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-spacex-267
+  date: 2026-11-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX被卷入美伊冲突？马斯克辟谣 国会民主党将加大审查"
+  quote: "SpaceX被卷入美伊冲突？马斯克辟谣 国会民主党将加大审查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JenM1bTVRSnNMRnlUaGY4ZmxiTkVNUlViUWhESnViS2ptaTI4Y1dheWszMktzcDRTMHpuakt1UjNkT1FDaWk2ZXNRNW0ySXBvNElreVpjYUZPZklFa3RVRQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):地缘政治指控+国会审查，品牌风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-spacex-268
+  date: 2026-11-30
+  dim: W3
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "【网通社快报】SpaceX与特斯拉商讨全股票合并交易 合计市值约3.4万亿美元"
+  quote: "【网通社快报】SpaceX与特斯拉商讨全股票合并交易 合计市值约3.4万亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE03UWVlNlNHUE16cHl3M19EekROYVU3SkQ0NGNiM2xfSnZSQjYxV3Jia2YySU5CYlplZlJuWWZqV3l4N0VoUF8ySkh2TEU?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并交易商讨阶段，金额明确但未完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-spacex-269
+  date: 2026-11-30
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "马斯克承诺给“每个”美国孩子SpaceX股份 但并非人人有份"
+  quote: "马斯克承诺给“每个”美国孩子SpaceX股份 但并非人人有份"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzNLQXhTcHJYbU8ydEZCV3BlcmxoeXFsUFBNRTZjTzM3YlRWeE50ZlpJMVI0T3NnLU03a25iRWRTc0pzUGV6OEtBUGtkckJVTWdEU3FOMWJOQkNrNVRoelJXV01xeVNfNlRQOEpiSTM3TXdmallHbTBFR1gycEpXdEFWVWZtQm8?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):承诺与事实不符，损害创始人信誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-spacex-270
+  date: 2026-11-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX否认伊朗使用“星链”对美军发动袭击"
+  quote: "SpaceX否认伊朗使用“星链”对美军发动袭击"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTFA4b3dTQXFick9wOG9XR3dRLUZOXzBJMlFCRHNSVUVuRVRDbFFyRGwtdFBOMDk3djFfTzRFZFhBSVFrWHROcWgteGRfa1hrT19Gbk1DRDZTZ3NnQ29UaDlmVjcwTno?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):星链涉军事冲突指控，官方被迫否认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-spacex-271
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "造火箭的和造汽车的要合体了！曝马斯克旗下SpaceX、特斯拉接近合并"
+  quote: "造火箭的和造汽车的要合体了！曝马斯克旗下SpaceX、特斯拉接近合并"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1kQ1RNOUpDZ25kaVljdFBxekVaODg0T19Xdzc1cTAzUGN4Z2xuQXhXQi1faGg5U19WWjdlcndHNlVhbXFjbk1mUUYwYVlIMjl0Y1FIQXpzODI?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并传闻，重大但未确认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-spacex-272
+  date: 2026-11-29
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "早读｜伊朗曾利用“星链”反击美军基地？SpaceX否认"
+  quote: "早读｜伊朗曾利用“星链”反击美军基地？SpaceX否认"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zTDktcDBPUGN6WTdlWENIQkgtWW9xMzhlVThkb0RaZkJjQUlkcEVUSWVtMi1HSDg1ZWhXQ29FbXJXVEd5RlZ4M1Zjb1hqMTM1TDZrZVNFZkxLQQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):涉地缘传闻，官方否认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-spacex-273
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX成为英伟达最大客户"
+  quote: "SpaceX成为英伟达最大客户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5JZktzMHlFeGtqUXFmcmNQWGFBZVRCa0d6SDJFM2IwTTNBT2JmVVJDZzV5d1FFeWdacUxzaUk3UmhGTmdESHhjc0lGZDVSdF9TNXQ4?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):算力采购显示业务规模。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

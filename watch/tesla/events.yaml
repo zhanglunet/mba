@@ -3553,3 +3553,79 @@
   source_type: media
   note: "LLM 预分类建议(med):拟收购供应链企业，尚待落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-11-27-tesla-234
+  date: 2026-11-27
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "车主沸腾了！马斯克刚搓出来的FSD V15，比GTA6还牛"
+  quote: "车主沸腾了！马斯克刚搓出来的FSD V15，比GTA6还牛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9UcUZITGRSbnBzMVI3TlJ1d0hSV0NEYWFCX19LN0cwRU5NbElwUjI3N045WmVJOVBfNnkwVjBnZmUtLW9NOEx5eWgydXQ3eHI2YkZrRmxWbWVGUzct?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):FSD V15发布传闻，但标题党表述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-tesla-235
+  date: 2026-11-29
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "小米世界模型2.0，和特斯拉Reality View不是一回事"
+  quote: "小米世界模型2.0，和特斯拉Reality View不是一回事"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1TQnNPbHlmRkJoNHZJcVlha1NfdDNwRVQ2YmZqQTcwNExFX253RWxZVUxxQW5YcjR3RWFnNkxIQTBlby1KZl91c1ZRRmcyWlpOV0FKSVdwSGxuT0Na?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):涉及特斯拉Reality View技术对比。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-tesla-236
+  date: 2026-11-28
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉Reality View在欧洲被禁了吗？目前并没有禁令"
+  quote: "特斯拉Reality View在欧洲被禁了吗？目前并没有禁令"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxORW9Ea2c4UVp1OEotX3pOVUJtNkV4Yi1RUzI5a1E1cGlFb0lXTXJtdzk3dUFxWFlEWGdXLXAtdURoejJrUkNNRXZPcTk3Vm9IY0VUVEN3aG5VSEdhTElDaXFzVEFGQXA3X3E1bWpab0xJZ1ItaGpTMm43ZjUtMDdBdG13TQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):澄清无禁令，涉及监管传言。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-tesla-237
+  date: 2026-11-27
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "合同中的隐藏条款使特斯拉得以悄悄解决 920 起索赔，并避免了 12 起集体诉讼。"
+  quote: "合同中的隐藏条款使特斯拉得以悄悄解决 920 起索赔，并避免了 12 起集体诉讼。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPbTJWcUVGSXNxWE9UQTg3QXlVV3pxTVJLcTF1RzQxMDAzYXNjZWlIZGp6bTk4bldDN2VySG9oTUF2YV9pNzMyLXoxc3NIR1gyeXB4T3BVTFktSVJfU1U3Sm9PYUlKeWRDelo3WG0tbDcwQ0NWa2hEcXV5a0ZIU1pYSXlNMGdMb0V4aFZyWV9wd1RjZDJNRzIybU9oRVQ4dFdOYkVVbnAyaGxaVVV6aWJ5OVR2VGI0R3Y4dFMxVQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [origin, identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):隐匿和解大量索赔，涉法律风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-tesla-238
+  date: 2026-11-27
+  dim: W5
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "温市休班警员驾特斯拉失控撞死女途人 自己受重伤危殆"
+  quote: "温市休班警员驾特斯拉失控撞死女途人 自己受重伤危殆"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgNBVV95cUxOTjJKY3BFMjF4N1RmUkxiallJMUhqb3dIVnFRUTE4cHhGVXA4cThmZWFDNW1ZdjZ6SjhOZ2hwZkNOdHVBOHZTT1psSU0yRjZhd2x0Z2lUcDUxRlpDV3hDWUgxSnVIdzg2Wm8tZVdEa09KeUNfQzI5SGRhdElJR3BzanRxZVozbUdVNmtSQXBORjVNdkRtSHg1a1lGMW1iSzUyZ0cxNjJLOGo1UE5OOWpOR1ViWlFOSVZUa0I5eHBBUmZfMkRhXzhOZmJsUG1uTElYdmhkOEtMSmdGU0lQaDdydERDU18tUHc5dG82d21DZVNBYjZvcmJzT1NkRlNveDJuZXFGWnAtZm11dGlOQ0FHUEpsZm1VdkhsWW42T3NIdjRQVWhGV0RKeXRveDVUUDB2WWI4MU5CdHQ4dThuZjBidjdDUmZ1Y1ZMdnd2RmhYZzE0UklRY3BlVEprQzcwVkRmcUo3ZnJ0ckJ5TlVFQWRHc0NiWkVQNW5RTm1MT0lzMldtelNxSWpVYXNTdFd4cTZ2UEE?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):涉特斯拉致命事故，重大安全舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

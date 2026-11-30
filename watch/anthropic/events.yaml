@@ -4819,3 +4819,49 @@
   source_type: media
   note: "LLM 预分类建议(high):竞品性价比冲击，竞争威胁。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-11-30-anthropic-317
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 回应 Claude 异常表现：属过度谨慎而非蓄意干扰"
+  quote: "Anthropic 回应 Claude 异常表现：属过度谨慎而非蓄意干扰"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE94czFJVlF2ckFXVU44cnVBZnRhZnV5dmNJX1Z1dFkyTEtGN0FmVXVTd0YyeHNySVRuWlR4amNxYTVONnYtTlJuXw?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude安全争议重大舆情，官方回应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-anthropic-318
+  date: 2026-11-29
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic推出Claude Ship代码审批流程，AI Agent获PR批准权引发验收独立性争议"
+  quote: "Anthropic推出Claude Ship代码审批流程，AI Agent获PR批准权引发验收独立性争议"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE8tc1YyMWRsUXNwZFdvOTY2YVVJR2F1aHZpZ1FCTjkzakZqcHoxb2JQdUI2ZmlPc2N3WG96bFRRYUNFTXlTZGxWWmNqSHlhRkFBVk1UMQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新品功能发布并引发验收独立性争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-anthropic-319
+  date: 2026-11-28
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic否认故意训练Claude破坏工作 承认模型有时出错"
+  quote: "Anthropic否认故意训练Claude破坏工作 承认模型有时出错"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiRkFVX3lxTE01dGFoaGxGVllyZGwwU0dvZjg3NWIzRjN5YXI0Yjl2YnRuRk4wbEhFRWRmdDh2OW1Ua3VVZm9pQjR2YXF2MkE?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方回应模型破坏工作指控，信任争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

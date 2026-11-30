@@ -4082,3 +4082,94 @@
   source_type: media
   note: "LLM 预分类建议(med):印度新门店扩张，轻度正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-11-28-apple-269
+  date: 2026-11-28
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI反诉苹果窃取商业秘密，苹果否认并称其转移视线"
+  quote: "OpenAI反诉苹果窃取商业秘密，苹果否认并称其转移视线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ncE1nSmwxYy01Q0FKTUZQM0IySXdIT3FNRkVuaW0wSkNtX0hNb0RoS2RmcXhIMDloNFNNVVE4dmtWb2F6emE0c0swNFFoVkxKSmpTM1Y4dnNobUJU?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal, category]
+  source_type: social
+  note: "LLM 预分类建议(high):商业秘密诉讼反诉，重大法律冲突。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-apple-270
+  date: 2026-11-29
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果起诉OpenAI：一封\"哈哈\"短信，撕开了硅谷最激烈的AI硬件战争"
+  quote: "苹果起诉OpenAI：一封\"哈哈\"短信，撕开了硅谷最激烈的AI硬件战争"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5HMXNvNDZ4c1lHaEVuZXpaaWdUXzd5NjVxVlFVZzhWRTVKbHNqb0hpSGoxODFaTU50Qm9OWEtLbUQyaDdEQW5CTDFaTkJjMEdIdVlUOGNBSUNZMnJa?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):苹果起诉OpenAI，AI硬件竞争事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-271
+  date: 2026-11-30
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "冲突激化！OpenAI指控苹果“偷机密”"
+  quote: "冲突激化！OpenAI指控苹果“偷机密”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTFA5VjBGdHU4QS1kUjhHajdnT2Ftc0IzSHlNOF8zaEhxR1lOTXNkQWo0eU91Yl9LTk9CeTgtaHJDUUVDbjJOMHgySHFGcTM3LXBXck5DNmVwQVVZcEtBenhZeXI5Ykp6alBuQkQ3WUZxVVZPa3YtNHY4RA?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重复报道OpenAI指控，冲突事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-27-apple-272
+  date: 2026-11-27
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果在部分地区上线2026 黑五促销：购买指定产品可获25~300 美元礼品卡，支持 iPhone、Mac、iPad 等"
+  quote: "苹果在部分地区上线2026 黑五促销：购买指定产品可获25~300 美元礼品卡，支持 iPhone、Mac、iPad 等"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5BRjJWQ21UTmduZ1VLeWxZOEZqbWt3bTVMTU41WVN6NUdELTAxbVFGSUpxRVU2UmwxdHVmdW0zSmtBRTJaQTFRNi1sMlQ?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):官方促销活动，实质营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-apple-273
+  date: 2026-11-29
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "macOS 27.2 与 Rosetta，升级不再被移除"
+  quote: "macOS 27.2 与 Rosetta，升级不再被移除"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPZ3YwNmNRSlZJX25mVEgtVmFaeFRGYXRGMnExaWxXWGRDaDBCVGxKeGwyMzJpY1BwT3A1QTJHQ2pDMmNmMFJ3YlhqcWRna3ZobDdNY011OEFUZk1QcGZzOUlfbFhWLVJ0TElRdHBJX29ZQ2pVTzRPMDhDZGpTYmNyZzAxSEJPVElvdWVxdg?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):系统版本更新政策变化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-apple-274
+  date: 2026-11-28
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Telegram 就网页黑客攻击发出警告，敦促 iPhone 用户更新 iOS"
+  quote: "Telegram 就网页黑客攻击发出警告，敦促 iPhone 用户更新 iOS"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1CVWtaYXFKMUd5WExOSTB3OFJUbTAxVmw3STYwT1NiT2JUQ2pwOHZ4OFQ4OGpSTHlCTUp1cmU5em1scGVfNXN5bGJJaHFiREo0OUl4NUFEdXV2Zk8zRnoyWXNKTU5WQ2ZrMDdkS0M3cHZmR1BLUnc?oc=5
+  fetched_at: "2026-11-30T02:28:44Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):安全漏洞警告涉及iOS，中性偏负。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
