@@ -1722,3 +1722,49 @@
   source_type: media
   note: "LLM 预分类建议(high):财报关键数字公布，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-11-30-meituan-112
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "第3季业绩亮眼 美团连两日受追捧 | 财经"
+  quote: "第3季业绩亮眼 美团连两日受追捧 | 财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE1NR1lCeEttSGRpejVKTHFhckJsNU9pZi1XRlNBOWo0UnFzeEJSZ21TYTBTc3V2S1JQc3pRUnM1RjBmUUtOQ0xBc2lLbWktTTl4VjU2RXVJTFZNYzBUeU5Qb3UwSzN5UzI3WW9hWFkyQTN3QQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):财报关键数字公布，正面反应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-meituan-113
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "汇丰银行将美团的目标价调整为100港元"
+  quote: "汇丰银行将美团的目标价调整为100港元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNcDdSeXA2TGxaNnBvaUVVdi04VUtlbFRyNVdiQVZnUXNnMUd1d0hZaENNeDVyOEY3TFlHU1MtN3JoMUhLdnZLYTQwU2pvMy1iMkZMWmRpZlpNQ2dVSXA3OXBjUm1xVzNFT21ybmRhRWVkeVY2LUQtNVJXdV9uc0ZYTE02eWlxWkhBU29mME1mN0l0Tm4ycWN2QlJ3?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):投行调整目标价，轻度信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-meituan-114
+  date: 2026-11-30
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【券商聚焦】中信建投维持美团买入评级 指外卖竞争缓解利润有望打平"
+  quote: "【券商聚焦】中信建投维持美团买入评级 指外卖竞争缓解利润有望打平"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXBiZHp5TVNKVzNUTnp5X2x0MGJnWWtFaUZnOFZWZDZ5bWxhSW9BOThaaE5IVG9uT19ENWFoNlNBOVRmZkZrVjNVMWRBU2RKSW1SRGNGYW9MYjVyc1V0dW4zT0c0RDVlLUJoQTF5MmxUMVZQQi1nRktmdWxyQkRETlFLVjBCaWxIY25GazQ0Tm8zY3NGa2VPdm5mVHd0LWdremtGU1lFRVVfNXZzTXpwcQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):券商观点含竞争格局与利润判断。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

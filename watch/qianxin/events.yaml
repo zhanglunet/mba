@@ -221,3 +221,19 @@
   source_type: official
   note: "LLM 预分类建议(med):官方ESG荣誉入榜，正面声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-11-30-qianxin-015
+  date: 2026-11-30
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "月入或达50万元：揭秘GreedyRat僵尸网络利用全球 Android 电视盒子构建的黑产变现体系"
+  quote: "月入或达50万元：揭秘GreedyRat僵尸网络利用全球 Android 电视盒子构建的黑产变现体系"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxPR0w2dTJTVFhnSnEwTThpdkN0RnpSRmpkbTJwRW53RWhBOXZBZnpjQWdhZ3ZRRnlrbkZzcUlkSkpEbm5NT1VmQS0tUmVXZk1ycy1UZ1ZRVk5NY29YSVAyOVNpTWl3SkpIcEhUODRFaDVwZl9WS2lMN2kxenBoTkRZODRobjFKSHpLZUlSV2NfVm9JeUs4MFFMMjVFamZobTFYd21sMDllSWFhbDFVMGRpeXBqS0pQMC1tZzhMdWFRRmZWMHpBeGw3QnpmRnlhOVd1bnpMdQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):奇安信威胁情报研究，彰显能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

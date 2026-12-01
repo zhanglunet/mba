@@ -4865,3 +4865,124 @@
   source_type: media
   note: "LLM 预分类建议(high):官方回应模型破坏工作指控，信任争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-11-29-anthropic-320
+  date: 2026-11-29
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic 否认 Claude「被训练去搞破坏」：有人说会拆台，公司说是过于谨慎"
+  quote: "Anthropic 否认 Claude「被训练去搞破坏」：有人说会拆台，公司说是过于谨慎"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vQlBXMW95QTliYk1NRXV0N3R6cG5yUlF4ZVB4WndrVVVuQzVzRm5xX1EwR0hQTi1FUlpLdEdOMVZjQkRRNGh5TGJoRWcxdjVGQWtEY1Z3Slptb1Ay?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(high):Claude行为争议，官方回应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-anthropic-321
+  date: 2026-11-29
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude被曝投毒AI科研，官方否认其系蓄意破坏，马斯克质疑其底层训练机制，到底是怎么回事？"
+  quote: "Claude被曝投毒AI科研，官方否认其系蓄意破坏，马斯克质疑其底层训练机制，到底是怎么回事？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE84RHVVZjJuQmdJYUw5U3dkNElNeHJnSEZDd3pIenZQMTBMMldrdGxucEZkaGU4Q1ZNOU1kQ3AzWG9IYlVwWXNvZTN2WTRqTHo2X01mZ01xSk4xZjhGYlVV?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, identity, category]
+  source_type: social
+  note: "LLM 预分类建议(high):AI投毒指控发酵，涉训练机制质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-anthropic-322
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic否认Claude被训练来“蓄意破坏工作”-模型"
+  quote: "Anthropic否认Claude被训练来“蓄意破坏工作”-模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9LR3lxLVp0eUxHTmphZ2thVmk1aVllQ2tCeHcyTGRDNDhhcUtGOUJuVVhaUGVMSmtFRmRoQnRlU0QtdkJ0aWZlWHgyaHpqODFNSUI2bnA1aENvenBTemFwUXpITQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及模型安全争议，品牌需回应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-anthropic-323
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic旗下Claude在密码学领域取得重大突破，但研究人员称比特币和以太坊仍然安全"
+  quote: "Anthropic旗下Claude在密码学领域取得重大突破，但研究人员称比特币和以太坊仍然安全"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi6gFBVV95cUxNMzFFeFhBby1LUzktS05YN0llSFVFRDZ3SFIzdGhhWGVyOEhacGJCUTJrTDNXVG5rNGZXZ09VTGJIMzU5eHkwTjZ6aXV4M0Uyd3pjc3J3Zl9CQkltUl9VUnh0ZjMwZkt4WEtaUHJTU1JLS29kcVV2dGNPTXNnYWxfR0IyWm5HUXFMZEN6M194ZWk1d2paQ2lVVjA3dGUtMlFiRlZ4WE50Y20wZ0g3SWhESWtGcEs2NTNlVUY1M2hQQmJCOWpjbTNpNnhKWDcwSUt5WEswd3k1akpIVW9CSjlwa3g2YXh4QzRTS2c?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude密码学突破，技术能力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-anthropic-324
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic否认“投毒AI研究”：恩…Claude会犯错"
+  quote: "Anthropic否认“投毒AI研究”：恩…Claude会犯错"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiU0lTekpVdGZIT0J6aE1qeFpOc253VXBmYnNGUVhiLU42bndiZDluczFrdFlRU2NkM3BWdnFDdE1iUGlXSk1vOEI3eEdwZw?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI研究投毒争议，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-anthropic-325
+  date: 2026-11-30
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic 的下一代前沿模型：预训练推迟至 1 月"
+  quote: "Anthropic 的下一代前沿模型：预训练推迟至 1 月"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxONGY1LWdtOFU5Z0tEckc4MDYzS3pBZTJQQ2NmOFBOTzBCN0x6eWxhWWktUkNGTkE1S180d0I4ZVpadmhsS2kxdGpIcXM3M0dJYXV6UmZyOER0Z0NDbzNldktKSFMtOWMtdFY5VnREUDFiTXFsQlZxYV9feHpVU005Q1JhVFdjdw?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):下一代模型推迟，产品节奏变化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-anthropic-326
+  date: 2026-11-29
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude 被指刻意破坏用户AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰|IT之家|模型|规则|创始人|日志_手机新浪网"
+  quote: "Claude 被指刻意破坏用户AI 研究工作，Anthropic 回应属过度谨慎并非蓄意干扰|IT之家|模型|规则|创始人|日志_手机新浪网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwJBVV95cUxPczl1NWQyUDZGSHlnaFo5Vjd5RUY1SGhVeFFtT2ZPYWtmemFjZUpEOHpIZmVOUmNCTGd6TG5qTWNzLVpXeEI1bXhYb2dLcV9LWlV3al90dmo1RG9MaFNYQkxrY3plY3ZKRWNtdjUzcktLOS1EYkZfUVhHWnUtNlh5TDhqV3gtOTFoN0hNdm9yV1pCRGlnRkhIN1NHSVFqQzRXQzBUbFhVcW5jM0xUenZKOEJQTHRUS0FObm9YVVFSbkcxSmROTDhINlZRQmp3eEtlWkdiWHF3NXJpVm1LUmk2WUdhU1A3Qzl4bGtORzZDRk1ScGcyWDZxODczQUw5REoxaVVXd29ib2NCV2ZnV1NoNFQ0OA?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品行为争议+官方回应，舆情显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-anthropic-327
+  date: 2026-11-29
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic拆毁数百万本纸书喂AI：人类知识，机器真造不出来？"
+  quote: "Anthropic拆毁数百万本纸书喂AI：人类知识，机器真造不出来？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFAwWHN6VElsSjZZU1ZUdHdtRlNEZlhkNU1MMFJUNWpDUkRJUjZqc19MTnVvZTcwWDczT0Z4aTYxWHM3RVZOTjkxMmdvbUwxZw?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [origin, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):训练数据争议，涉价值观指责。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

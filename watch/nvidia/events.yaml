@@ -3824,3 +3824,109 @@
   source_type: media
   note: "LLM 预分类建议(med):竞品性价比对比，冲击英伟达地位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-11-30-nvidia-252
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA GTC Washington, D.C.: Building the Future of American Technology"
+  quote: "NVIDIA GTC Washington, D.C.: Building the Future of American Technology"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBSX1F6ZDVnVUNrODdsUWgwTGczamc5bGF4Y3FPNTl2WXViTThVUEcwM2MwbDk5cmVWcExKdGd5ZURXcDBhYUZYLWprQl9qQ3lUc1pvLUNEYm13OTBINmc5dDRVOA?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方GTC大会动态，重大行业活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-nvidia-253
+  date: 2026-11-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达B300在华强北公开报价300万美元，美国出口管制为何失灵？"
+  quote: "英伟达B300在华强北公开报价300万美元，美国出口管制为何失灵？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HYS02bG42ZU5xVlpiWlBZTk5UZTQ2TVpmVzdrM2x6cHhnX2RSb1cwbTk2Vm1mSkJ1S29Qa2xyVXZLcXlGdG9wZGJpRFVBOVFSYl9OUEQweG9QRDNi?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):出口管制规避涉品牌合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-nvidia-254
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋即将接受国会质询，英伟达宣布设立合规职位"
+  quote: "黄仁勋即将接受国会质询，英伟达宣布设立合规职位"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxPbUh1a1hGNTRyVzc3d0hoZWJ5V1RZVm4yMEM3WFpLamRUYjBob0x4dW9lV1lSSnVFdDhELXpwY1JaWE5MV2FkMjdnSUdPeEd1bzN5REp6ZHBMdUhqQlBMT3dOQVN4djluNnZtM1ZlNlRJVDFxdU9RXzNmcFN6azl0N2pnUVY5LTdKeE9QVWVkMk5COVBZNzRIWE1MM1Y5Ukw3NW1Wd2NycHFfbFZsSEp0SjhUVTdxOFdUZkstWlRpUDVEanUya1BFbnRyQ1VmYmNEMEZpVGRrMm9UTDhsZWVINdIB4wFBVV95cUxQd3E0VmJscHFadFM1YlJqdWFsQlJOWkgzZWQ2UEFGNlJ6bzNpYTdOME54cmdwZUhabUxOdmhBclBNelQ3Y0tRcHZ6N3FVMmFfMWFuTFF2NllsTHRWOE53b3ZVNnlZeTZTWi1rT2l0T0NSVENSZ1FNMUNkRVU1NzJTNGsyZi1MVEFieWdzQUZwSlpUbkdOUzBwOFZrTnZRcWFFQjZDS0J0R2wybmpmQmJiTTRIMlBrZnc5TmpRdThTcDhmSmJwMWtLaVc2a3FjTXBpc21EVkxMZTdLbzhERkI5TF9kQQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):国会质询涉监管压力，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-255
+  date: 2026-12-01
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "以色列到2030年将拥有包含20万块NVIDIA GPU的AI工厂"
+  quote: "以色列到2030年将拥有包含20万块NVIDIA GPU的AI工厂"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBmSnN1YzQ1bmZobFMxQXNkWmY4TVdOVlNkUUYtSXNINE01NEV1a1UzdjdWX3BrWjFSeVdqTnNqTi1yZFhzR2FQbnhKa1o?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):海外大规模部署，利好需求。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-nvidia-256
+  date: 2026-11-30
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "黄仁勋回归以色列一周后，英伟达宣布了面向以色列的20万颗芯片计划。"
+  quote: "黄仁勋回归以色列一周后，英伟达宣布了面向以色列的20万颗芯片计划。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE44bkNJM2ZGVHYzVWt1X1Y3cEdaS0dKSnVXaWR1MTVyMDRqYUZVaUJCT0ttdkV1dDJoZGNjbldEUTI2MEYtaWNqVG9KOWY3ZG0tNTlJRG5PNEptb0RfRFRlLW9pQmJvZw?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):20万颗芯片重大商业合作计划。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-nvidia-257
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达收紧出口管制 加强海外AI算力监管"
+  quote: "英伟达收紧出口管制 加强海外AI算力监管"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPYWJodlBIOEQxSHpQM3VCb2pubXg0TFNzQ0NyM19wS1R6aUliNmxhSURoN3VaTmktWWpjbmJJS2RhcFRhYlhMOHRYTWpob1Q5cTRJWG5JUGx3SUkxb3h1SXVWOGZuaTAyN3VrOWdGQTEySW45MUtRUmF0ZjBUNXhnVDg5TS1hcXRDZmRZbmk2NFEyMU0yOWQyOWtWb0ZSVWxSUXFGQg?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [origin, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):公司主动收紧出口合规，地缘敏感。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-nvidia-258
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达宣布扩大出口管制合规计划，新增首席合规官等向CEO汇报"
+  quote: "英伟达宣布扩大出口管制合规计划，新增首席合规官等向CEO汇报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQWTFFRUlNak15WkY2U0w5WXdpYU9RSkdXaHNlaXp1SUZHNXVHeTh6enBCQkp3VzUyVFp5OHVaSmVxZmxkS3lGcmxyZ1J1SjNCYzdGVE9SUlRCYVRlVi1rWkdBV0J0NUJtazdjLU92RzlTcGVrQmpjYUZmY0NYSEVVbkpTMkh3ZS00UUZOYQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [origin, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):合规组织调整，含首席合规官任命。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

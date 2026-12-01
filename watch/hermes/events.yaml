@@ -1488,3 +1488,34 @@
   source_type: media
   note: "LLM 预分类建议(med):借势GTA热点，轻度正向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-11-30-hermes-097
+  date: 2026-11-30
+  dim: W1
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Valextra为什么被称为意大利爱马仕？3个真相说清+FAQ"
+  quote: "Valextra为什么被称为意大利爱马仕？3个真相说清+FAQ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE1WSll2XzhkdzR3dXNWdkFxQVJScnJ1cHVuQlhWY3hPMTVHZFZ5LW85WVlJYmR5U2Yxdl9fYUZRekdPaGQzRTVWM0l4R2Z3Rk1aZ3lmSG9YUmN4Q0dGT3R3ODJQMmZGN0pkZ0FBdXlpTkZ2UQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):借爱马仕对标定位Valextra，涉品牌身份联想。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-hermes-098
+  date: 2026-11-30
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "2027年巴黎大皇宫爱马仕马术障碍赛：日期、赛程、门票"
+  quote: "2027年巴黎大皇宫爱马仕马术障碍赛：日期、赛程、门票"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi_wFBVV95cUxQRHNkZHVZTm10REtQYmVSSmxBUjV2WGJtNTNsSzFLQ293aEZjSWxsMUdVUWk1U0dyUl9NS1VVR20tVHVpRk53dU9SNm0wOXV0NVoxbDBxNnBDSml6bDlZaVdscERmbS04SExZNDRxbWZLbFVodTl3SGhSc3d2TXFaNDhCOGVPQnkyVlVOVEg5UnIwM2VMaEJJSjlYSEtpMXg1Z0RaQjNZdDJObnZ4UFdDLXR2VkgxangwUzhzNTVqck5wWU1vd3R3Q2Nwc3B4WkxnVFBFSGlsUkxQWThBTU9vTmVteVFyVjhPVlBHOFpsSHU2MkQ0bUk0WFVsX3lsbUU?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌马术赛事预告，轻度正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

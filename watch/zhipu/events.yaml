@@ -1011,3 +1011,34 @@
   source_type: media
   note: "LLM 预分类建议(med):美国算力断供涉中企模型，影响显著但非正式禁令。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-11-30-zhipu-064
+  date: 2026-11-30
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "国产AI直接战未来 智谱GLM-5.4一周时间悄然升级：性能大变样"
+  quote: "国产AI直接战未来 智谱GLM-5.4一周时间悄然升级：性能大变样"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9ka1dpcnZLSkNWNDRDOWNMMmw4T055MHNRdDZ2UFlrdlpITXZLMzM0UEpVb0txWGVsejRZV2xGSmxZWXU0WjBnRDVkRXA?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):主力大模型重大版本升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-zhipu-065
+  date: 2026-11-29
+  dim: W3
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "AGI军令状下的中报：MiniMax与智谱的技术路线对比"
+  quote: "AGI军令状下的中报：MiniMax与智谱的技术路线对比"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFA1SXYyd1M2MXhwa2hJSzEwbV9pLXM3THhVR3hJTHJWTGNjZThxb2xJbEFyaERhZDBpUHRHNkM1ZjlCY3cwcGJZZG42ZEVTNG1iSjlDNmg0S0pwM3lJczIw?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):技术路线对比分析，含中报信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
