@@ -2972,3 +2972,49 @@
   source_type: media
   note: "LLM 预分类建议(med):AI安全议题涉品牌，但非实质事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-11-30-deepseek-195
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "李开复透露黄仁勋曾亲自拜访DeepSeek向年轻工程师请教技术，怎么看待此事？"
+  quote: "李开复透露黄仁勋曾亲自拜访DeepSeek向年轻工程师请教技术，怎么看待此事？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE4xck1wVUNlTm1zWDY3bmNkOXFUY2h3c05uRk5laDhtN2ZVel9rWFhwQW9ScTJEb3BDRHNFN2x3TFlDcGZ1ZEZHVV8xMG1ONFAxLXpJZkh6UG5wZmRBTlFv?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):黄仁勋拜访传闻，正面声誉信号但非一手。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-deepseek-196
+  date: 2026-11-30
+  dim: W7
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek融资背后的产业资本局 青岛国资抢筹入局"
+  quote: "DeepSeek融资背后的产业资本局 青岛国资抢筹入局"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5jSXpRSHQ4WlQ0LVdzWXRmMFh1Q0ZpcFk1VUlmdkFHY2tNaFhsY3hZckVlclBMYkVyWUJreDRPUmtWV3pWYXlZYkhqbDF6blpKaWRjSDRpdjdJVXFmRy1XSmFXdDhxeXg5VHgyd0htMDg?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):融资动向及资方分析，金额未明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-deepseek-197
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "穿女仆装出圈 Kimi工程师离职喊话Anthropic“捞捞我”"
+  quote: "穿女仆装出圈 Kimi工程师离职喊话Anthropic“捞捞我”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9yYzh2T0FCbGVNZXZTX1J1UVBsN3R3eTR4YjZ0WkdvMWlubWZYM09UQV8xNmthSUYtc1h2WF9ETWJsWUxaUTVIUklOdVdXQnNfWDFweENxbkdQYkhFcHNrVlROUWV3ZlNv?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):员工离职喊话事件，涉及雇主品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

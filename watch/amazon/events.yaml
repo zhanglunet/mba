@@ -3301,3 +3301,94 @@
   source_type: media
   note: "LLM 预分类建议(high):3亿美元和解已下达，涉消费者权益。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-11-30-amazon-217
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "AWS Quick’s new AI-native productivity tools transform how work gets done"
+  quote: "AWS Quick’s new AI-native productivity tools transform how work gets done"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE9iQXJBNnRUak5DazkxVFBKX0R5Mk0xU3lQWTdZdGhmVG9mNGpkUlFEYVdOUUNzMzhsN2FXd0c0X3YwYjIzZWNGOV9WUDRZeGUxZy1sQVdmMFFhNU1DSDNkTTJpRVYtUXJsSUE?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布AI生产力工具新功能，常规产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-amazon-218
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Connect Customer adds new AI capabilities to tackle complex support cases"
+  quote: "Amazon Connect Customer adds new AI capabilities to tackle complex support cases"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNTGQwRVVIekp3b0dKWUJzQ2RmY1BlWXNUX3BtQmx5MTM5UkxlYzNpZ3hDZVUtWUx5X3lrREhvNGk0R2NjSW5FanRIWFI5OTRRUnBmN0hXRXVkVFY3THRPZGlQME5mR1JGdVdsNXpRZ1pNdjdQNlVlS2VKdmhvMUpYM0Q0dDRQUQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布Connect新AI能力，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-amazon-219
+  date: 2026-12-01
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊AWS推出EC2 M9i预览版实例，基于英特尔Diamond Rapids处理器"
+  quote: "亚马逊AWS推出EC2 M9i预览版实例，基于英特尔Diamond Rapids处理器"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1nZi1yTEQweThWX0Nmcm44UlhfQ3VfZF9Oc1ZGZmYxWmktZDNZdHp0SE1tdE41b2VVbXJETmY4cUl5NHQ2UVB2UHNONHp6Nk1TY2RxbVl1azloc1htdlZST2RZaE9oVzVIUzkxMXpYU2k?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):AWS新品实例预览，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-amazon-220
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Salesforce与AWS深化合作：将企业业务数据接入AI工作流"
+  quote: "Salesforce与AWS深化合作：将企业业务数据接入AI工作流"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxOUzNMcW96THpTU1RSTWZVNmpHTzFSeU1fTng3d2hOZmF4em5IU1ZHM3RERi1RM1djTUN3OGhhZzZlNlZqMVU3cGF5TkRheW1KTnRWUWwwb1U4RkhVYy1kQjYxTC1yX0NVU2N0T1VLQS16dVBCeXdrQ1ZZNUZWMEYtc0hfTkVGalF0cnc?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):合作伙伴生态动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-amazon-221
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊发布Quick Docs，挑战Word、Excel和PowerPoint"
+  quote: "亚马逊发布Quick Docs，挑战Word、Excel和PowerPoint"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxNajdqWi1Tai0ybW5nNWhyXzIyVzh2OXpQVE95S29OZjhYa1JIc1BGU0NWV1ZlSEVkVy1JTFBFSUlGSWkybW54bVhBNEM0Nk92T1ZscTRMN0xnSm04c2pIUXRTRHMxd0hUOHBKaHJGRW9BTWxuSl81dHIxZGxMSWktbjJOOU9kWTVhallLcF9Zd1E3a1QtcVJZ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):发布办公新品挑战微软，产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-amazon-222
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "十年磨一剑，亚马逊推进自研AI芯片外售，欲撼动英伟达霸主地位！"
+  quote: "十年磨一剑，亚马逊推进自研AI芯片外售，欲撼动英伟达霸主地位！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxORXcwWldNUGVvVGFpWWdMUThDYXRzTTBSX1BEMXFVNl8za0lLVlZaQzlkcmZPOGc4XzdPRkgwVVRiZW11WmxrTm80U0oxMmpJVE81dnhzVXVXV2xiRldqR254X1lZbUkwaXh2Q00wN1A5bWlxSUo4UEJLQnB5UnlQMDNfRkc?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):自研芯片外售战略，重要产品动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

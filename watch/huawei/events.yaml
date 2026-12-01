@@ -3583,3 +3583,124 @@
   source_type: media
   note: "LLM 预分类建议(high):WATCH Air新品正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-11-30-huawei-236
+  date: 2026-11-30
+  dim: W3
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei's Real 5G Microwave Backhaul Solution Wins \"Connectivity Solution of the Year\" at Africa Tech"
+  quote: "Huawei's Real 5G Microwave Backhaul Solution Wins \"Connectivity Solution of the Year\" at Africa Tech"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE1aRFF3Q1ZDNFl5N1R1djFyMzhNenhLVXJLaTc3V01zQXRlN3ZUcmg3cjN5NGFJVGgwZFEtVEJPdzRpZ1RZOHBTcVhYTUEtOFZUX3FPbzFUSVRocGR5TVpmdUtOTk1PMlFSZXZRTzNrZWtQZlM1enNrU0hR?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方获奖，正向但轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-huawei-237
+  date: 2026-11-28
+  dim: W9
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "解读丨鸿蒙终端破亿，华为下一步如何落子？"
+  quote: "解读丨鸿蒙终端破亿，华为下一步如何落子？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OMHRtLXJMWEdnbEtuMDVzdFJoU3hGUG9Yai1fQXB5Wms0dDY1RW5SWkE1Zk4wMXZseF8tQlhLbFRfZlo1THhVUDBCQVBwd0hyY080VEg5V0w1bHV4?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(high):鸿蒙终端破亿里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-238
+  date: 2026-11-30
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "抢走Mate90风头！Pura X View出货超150万，友商彻底跟不上了？"
+  quote: "抢走Mate90风头！Pura X View出货超150万，友商彻底跟不上了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNcmtnX0pKMGc1NC1HQkVHQWVIQUZQVVBEQU95VGtGMmtybGMzTDRQa1ZzbWJ3eXFoRU01a0xOQ3ZFNDVEUHRTMXk1aTFiYlJhTUZMdEZjUy1RYzNyZWNEa3k4Um9ySmdNc1YwYjQ0RVZxSmRIUG1pN1dZS1FOc2lEaXpR?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):出货数据，标题党但含信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-239
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为第三款阔直板来袭！nova 17最快12月登场：首发麒麟8030"
+  quote: "华为第三款阔直板来袭！nova 17最快12月登场：首发麒麟8030"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOT1NlcWIyWjhGMlN0RTNPZVY0VW9XR2lhZnM4R2JUdTl6cElXa0FSemxnQWJVdUF2TFJjdGh0Wl9lT19ENDdDM09ReWtpazZPUkVCNEcwZWQzN1ktX1B1ZmM4WjFnZTI2X01ZdV94QlRoc3cxVzlXdW9Bc1pUX2FwbTBn?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新品预告，麒麟新芯片首发。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-240
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "时隔6年，即将发布的麦芒新机，将重新印上HUAWEI标"
+  quote: "时隔6年，即将发布的麦芒新机，将重新印上HUAWEI标"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZG5UYV9rQUkxUEUtdUpGRldpREZET2JXMU9EWWZldGhLenFWTzUzNHNMWG5PRnlKV3JSbEZwQUNYZDNjTGJYNnN6YkIyWWxfbW5BdFFFNUlpMXhyYkJTZlhfR1Iwdnd5QnVobEhiV054UzVfRkNHM2g4R1JnZzlWSjFwS1JJVWtm?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):麦芒重挂华为标，品牌回归。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-241
+  date: 2026-11-30
+  dim: W8
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "美国称华为案判决是“非常重要的审判胜利”"
+  quote: "美国称华为案判决是“非常重要的审判胜利”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxOVE9XUFNTNFJ3QUZrNzRZdVZLaGJrX1VhdEZlLS1IUE9fb21yY3BfUEQzaDB5Z1RTNnpzSnVYNm1hZVdVZEhvNmstbkl0MmUtYkdXYjZ0S0gxbGVqRTJCUUx0em1haUlRSDRMakktSHQwVnliempONk5TWWc5cF9Na3ZvdzlVbWRudTdpTVJsNFp5SEhwSTFfRVRqMlFMOTJnaW9WNDJ5V2FueF9u0gGsAUFVX3lxTE5UT1dQU1M0UndBRms3NFl1VktoYmtfVWF0RmUtLUhQT19vbXJjcF9QRDNoMHlnVFM2enNKdVg2bWFlV1VkSG82ay1uSXQyZS1iR1diNnRLSDFsZWpFMkJRTHR6bWFpSVFINExqSS1IdDBWeWJ6ak42TlNZZzlwX01rdm93OVVtZG51N2lNUmw0WnlISHBJMV9FVGoyUUw5Mmdpb1Y0MnlXYW54X24?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):美司法判决涉华为，重大监管。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-242
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为自研第三代音频AI芯片情报公开，已搭载于HUAWEI FreeBuds 7耳机"
+  quote: "华为自研第三代音频AI芯片情报公开，已搭载于HUAWEI FreeBuds 7耳机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9sRGQzaW1pVGpoZEU4TGZMbkh5TmkxeWttX3lBRDhDejJRYmtjREV4ckVFWGhxaUxqRHU4ODhEai1BUFRkcEJjS3lqbFU?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):自研音频芯片已量产搭载。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-243
+  date: 2026-11-30
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为PuraXView一周出货量增加66万台"
+  quote: "华为PuraXView一周出货量增加66万台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOVHR3Zm1Rc3Q5LWwzdFR4RGRVNmhVdUtFQ0tqbHQxdWdKRV9oRmIzNmlJLWNhc0I2eWhHVUNTZl9SNnhUcERlVkpvbmxjckI2R3ZBcmNmS3hYdGZrTnM1QmNwQTFrLUF6aW8tamVvOEN5TUFtYm8tNVJ1bnhqX3hhc3Zn?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):出货量数据，销量向好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

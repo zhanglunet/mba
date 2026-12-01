@@ -4413,3 +4413,139 @@
   source_type: media
   note: "LLM 预分类建议(med):平台政策调整引开发者争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-11-30-google-291
+  date: 2026-11-30
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "We're rolling out a new model training control for Search Services History."
+  quote: "We're rolling out a new model training control for Search Services History."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxPaTRxX1Jvc2Zyckt2c18xVFRVeGdQWm5LX3c0d1l4NWJQOURCaGNzeFBkVU1qcW1Fdm1LeWdwcjNpYkowSEVRbmFEYTlicmN0bFdheEVXYXRWQVZDQ2U4ZW91SWpzWlJTSW13Y3R3VmN6cHlNWTBQRjlCVUdpTXp0WDlBZWFnaERyWFpkUWRuSUhaa0x3ZDVN?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(med):搜索历史训练控制更新，隐私相关产品变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-28-google-292
+  date: 2026-11-28
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "反重力Antigravity登录不上？谷歌官方规则 + 保号红线"
+  quote: "反重力Antigravity登录不上？谷歌官方规则 + 保号红线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oZnVtRzB1TDMxU0Q2Si1ycGpBTGRpWTNVVG9uRThfRTV4S0ZPQ3BmZ1Y3VDgyOXpFZm9CN29fS3hDc3ctY05oN0hKMFZvT0lZR3JwcmFsaGVwZFlP?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Antigravity产品使用障碍与账号风险讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-google-293
+  date: 2026-11-29
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌搜索按钮将成历史，50万学生学区关掉AI摘要"
+  quote: "谷歌搜索按钮将成历史，50万学生学区关掉AI摘要"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BRnVNT2IxVFZ3MXVEMmJ6X0tYMWY3SzVxRFZJOXhuX1JzOFZlQktIdld3dUVwUjV5Qm85NkF2SzhvUW5KSm0yRmt4My1FaUpiQ2Y5QkZFeTVtQThR?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AI摘要遭学区抵制，搜索改版引发争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-google-294
+  date: 2026-11-30
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Google将推出短信验证以解决自动封号问题- Google 谷歌"
+  quote: "Google将推出短信验证以解决自动封号问题- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MaWxVeWUzVF85OWhtNDF3TVplSmx0ZkFON09vNHVkOXBJTlRMelREcURNRGl5V1VidE1CY2wwQzExZEFCb1dFLXMyTm5MOS1SX2xocDYxVlZvWHNrSGoteA?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):封号问题应对措施，用户服务改进。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-google-295
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "买份炸鸡，号没了？！谷歌「连坐」封号惹众怒，马斯克都看不下去了"
+  quote: "买份炸鸡，号没了？！谷歌「连坐」封号惹众怒，马斯克都看不下去了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9LUlNyOEpFX0VISVYzV3BjbGNvMDdoeXNlblRMdlZCS29vUmVXMHRmMFJLNy1NalRQYmFoa2JKNHJ0dkIySFJMTXpGazBhMG1rTjJYQmdWRXVyV1dfRVJoWndRakY4UUM0ckxZYk9jX2hCdW9lUU56amp3cUlWZTg?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):大规模封号引发用户愤怒，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-google-296
+  date: 2026-11-30
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌搜索历史与AI训练分离，新增专用设置"
+  quote: "谷歌搜索历史与AI训练分离，新增专用设置"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTE1adlBlU1Y1eWxITERIMHRVS2xrTzF3UzJicGlpbWVLdlhGcFhyaUhXVTlZVGZjbndLOU5JWmxWRlkzN3hmb2VSOUhUOG9nZk1zdjQ0ZUN0VHdKU2dGRXp6Uk9RbllkYXQ3WnpUWHZZX19VREQ4V3FB?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):隐私政策调整，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-google-297
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "GrapheneOS指责谷歌用虚假安全检查封锁竞争系统 北美用户最受伤"
+  quote: "GrapheneOS指责谷歌用虚假安全检查封锁竞争系统 北美用户最受伤"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9STFI4MVV0U2RQQ3N0RUJMUTVBeHMtTFhFak9tMVRuVzRnQlJ2c0dIc2FCeGRwN2hWVE9IbUNoSmpmRC1IcHNVc2pGTmE?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):被指反竞争封锁，品牌声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-google-298
+  date: 2026-11-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "7周连发4款新模型，全网排队给“北美大豆包”道歉"
+  quote: "7周连发4款新模型，全网排队给“北美大豆包”道歉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1pX3o2d1dnV2c1R2llbW83SEp6bl8tejQyZTF2MVFuRlFQc0JTTjRMMVVNdDBkdEg1SHhaVDE0S1BNUGdJM09mUEpkS25GQQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):连发多款新模型，技术实力获认可。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-google-299
+  date: 2026-11-30
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google撤回争议性AI训练政策用户搜索历史可与AI训练数据脱钩- Google 谷歌"
+  quote: "Google撤回争议性AI训练政策用户搜索历史可与AI训练数据脱钩- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lY2hoNVB6cFlaRi1ISFZYVkNEUlM4M05oRjlSbDlpREVINjRlNnY0VXZWTTNYQ1JZUWtHcUZCbGRVanM1Nl85MHo3cnFIYzZBemtpYUJBR241amZJNmxrLQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):撤回争议政策，回应用户关切。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -3629,3 +3629,94 @@
   source_type: media
   note: "LLM 预分类建议(high):涉特斯拉致命事故，重大安全舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-11-29-tesla-239
+  date: 2026-11-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉拟收购德国机床制造商 EMAG，瞄准机器人量产上游据路透社及德国《商报》11 月 27 日报道，特斯拉已…"
+  quote: "特斯拉拟收购德国机床制造商 EMAG，瞄准机器人量产上游据路透社及德国《商报》11 月 27 日报道，特斯拉已…"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KRUJKWnh3NWR1UHhkUmhScy1Ha0NiSDVXZm5CMVlZTlhKN3NEN09remp2Y0VsQk1pbGpsVVdldGJVYWFqZkJHemZsR1lvT19sNzYta0dIT28?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):传收购EMAG布局机器人量产，涉战略上游。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-tesla-240
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "美媒：马斯克旗下SpaceX与特斯拉 料年底前敲定合并协议"
+  quote: "美媒：马斯克旗下SpaceX与特斯拉 料年底前敲定合并协议"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5DMm5iTk1yWVJFamhwekR3TUp4U0V0MVcxQVEyQXU0WmkteHZPemxyeXpJeFBJX0ZISjd1M09XNkhzWEdUcWw5cVhfbVBUMUtoQ1I4WTV5V2R1ZHlmWVE?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):传SpaceX与特斯拉年底前合并，重大若属实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-tesla-241
+  date: 2026-11-30
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "A SpaceX-Tesla Merger Would Finally Give Musk the Control He Seeks"
+  quote: "A SpaceX-Tesla Merger Would Finally Give Musk the Control He Seeks"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxQeGdQVkZyejlPcE9OSmQ3MU13bjNNU2lWbWppVFJrMzVOSF9WaENWd1JZdE1kNXlUNkFrLWg0QWNxdEVyTGlpVW5WaENIUHlYNEluNVhUMVpTNVRvczBEZkNnc0NTTmNodlctMktUdmloZUVSRUJCUExTd0ZTYUI4TGFwbWFjNXU0QXg4SHM4T2wzQ2ZHbzZWNEFyYkJUQQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):英文深度评合并动机，属观点但信息量足。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-tesla-242
+  date: 2026-11-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉首席执行官埃隆·马斯克的薪酬方案将遭挪威主权财富基金反对投票"
+  quote: "特斯拉首席执行官埃隆·马斯克的薪酬方案将遭挪威主权财富基金反对投票"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPVEIxeXZ5QzFUQjlraW9LdlJfMTNwdktrZHJtU1VjX3AyQ3hTenFuS0NUZV9tUzVEQ0lTUVlzSHFFaDFYUHg5R1I4cVZWbEZWeFdYSks3WVJVWUVLbUppVGhBdm5sQ01paXpUMlZMT2N3TFcyUmNIZUVBNm9qdHNDNm9PQ09TQnpRY0gxcUhoVHE1WjhzcGh1QVJLcnVrX1MtaHdHb0lJUklDQ2w0M1E?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主权基金反对薪酬案，治理争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-tesla-243
+  date: 2026-11-30
+  dim: W9
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉AI5前期供给受限"
+  quote: "消息称创意电子优先向数据中心芯片分配产能资源，特斯拉AI5前期供给受限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE53VGFYdW1oS01DbHBUV0tIZ0M3VGlpeU5sNHc3dU50Y3I0Y1ZTcVl6eldhTWs4Q3BVYU9PNHN6cGtOdzloNFBkeWZhSkQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI5芯片供给受限，供应链风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-tesla-244
+  date: 2026-11-29
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX与特斯拉接近达成合并，马斯克商业帝国进一步整合"
+  quote: "SpaceX与特斯拉接近达成合并，马斯克商业帝国进一步整合"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNTDB0eGtDaVVHTUdfOVhXbHZxQlpXSHBZRkMyTEtIbTlkX3dERGk0NlUwU25OMklHdFhpNUxKdHFma3BuSWRqQWRvcXU4SG5JMkdsVDhpQ0VNSHNLODRza08tQm81d2w5R1YwUEdUMUktSnlOMkhkbWdDZTFNVERiU3N2OUVpbjEyWDVmVzVtZ0d2VmxsTVJuX1lXQU52Q2N2Rmc?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大合并传闻，值得跟踪但未完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -1839,3 +1839,19 @@
   source_type: media
   note: "LLM 预分类建议(med):官方AI库营销内容，轻量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-11-30-lenovo-120
+  date: 2026-11-30
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "一面赞助墙，解码五大联赛的商业版图"
+  quote: "一面赞助墙，解码五大联赛的商业版图"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE16UVhwdTB4bGlWdWNFUFlGT1VUUTdzR2VzczhyMmZHeTB6cE9FWlR0cERjU1FwVUxaNVJIdklnaVZfR2tvTFlwWi1vdjZrLTdodFcxZ3Y2Vkg2Ujlq?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):体育赞助版图涉联想品牌露出。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

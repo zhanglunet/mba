@@ -4173,3 +4173,124 @@
   source_type: media
   note: "LLM 预分类建议(med):安全漏洞警告涉及iOS，中性偏负。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-01-apple-275
+  date: 2026-12-01
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Apple Music Replay launches redesigned highlight reel and all-time view"
+  quote: "Apple Music Replay launches redesigned highlight reel and all-time view"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPelRadVl5RWEzV3Rzc1l3RDNfclQyMWdUcUhCd1ZxZTZzRVNNUnpsUTAwQ00zcmpBVWprUFdqdU9uSnJBamY2T1hkaWo5WklteXZORWE4OE9fZm1wSUJsSExILUdKYXVNbTMyV0dJLUdKM3JrdzRQb1ZwWDFWaE5rVjF3bFdYZUl4RDZQS2Y1aTl4bC1vV3VhblpUVUJWX3M3RmlUTFZDY3F3U3Bab3JRdg?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方功能更新，常规服务内容，轻微正向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-276
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple partnerships expand access to news content in Siri AI responses"
+  quote: "Apple partnerships expand access to news content in Siri AI responses"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxNMGlNZENucmlVZmtuTFdqY0RVMmNFUm13TDBpRzRTdGhmdC1QRUlJNHEzTVZoZWZnR0dZZnQzRGdWZ3dzbjBXbjQ0X0RoclNDZHY0MThQNkRUbEttVkRlNHBJV0JtTUVOWTJvb255dTRMeXJLSDBhYUxUVjdKUktKX2FPcHNDcEh3MTV6YWZ0NEE3cEJrcjBWaVhhUlIzZ1ZKU051UWNlbXltN1I1V0E?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):Siri内容合作扩展，AI服务能力提升。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-29-apple-277
+  date: 2026-11-29
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？"
+  quote: "韩国主播展开iPhoneDuo时手机当场爆屏，问题出在哪里？苹果是否有必要主动召回或更换问题批次手机？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1kMDBQYzlpUXN5OWtfekJrQTNOeS1BdHZiSkduZWlqaVh5eFBZaDVlNXl4Rks4Y3BVUzlCQzRSQ0JzMmc0VENQMDIyZjM0Y1NMeDdFd3g2aHNwVEpoOE5N?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):产品爆屏质量问题，涉召回讨论，需关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-278
+  date: 2026-11-30
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "苹果、Beats、声阔各2款上榜 这些蓝牙耳机在11月美国亚马逊卖爆！"
+  quote: "苹果、Beats、声阔各2款上榜 这些蓝牙耳机在11月美国亚马逊卖爆！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OUGJpY2F3NzZ3Zzhfb19qTVM1cDVMV28weXFKMUQzLXVDNjVjSm01SmtOUmhlZ0hPdGIwd09OdFJBdTB5WFotUnhkaTd3VkI0U3o5cDk2ZXVoOWxF?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [category]
+  source_type: social
+  note: "LLM 预分类建议(med):销售榜表现，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-apple-279
+  date: 2026-12-01
+  dim: W7
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "全球首发9GB！iPhone 18这波“1GB升级”把网友看懵了"
+  quote: "全球首发9GB！iPhone 18这波“1GB升级”把网友看懵了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE9xMmVwUEZTVHZONm1vTVlVcm1ZYWZRQ0tIZ2syV3E3OFZVSnpvVnozYWZLM3gxeXFCeDJXbm5zREFEV2xUbWg1R0tKcUI4Sy1VUGRMeElPbS15blFjNWFYdGxIbS02M3JkYkhvQUxB?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):产品传闻报道，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-280
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果发布五款红色特别版产品：AirPods Max 2、Apple Watch S12等集体换新"
+  quote: "苹果发布五款红色特别版产品：AirPods Max 2、Apple Watch S12等集体换新"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5udWxsYktmdlRGbEtJdjNNa0Y4b0tqSThhdEJuc3g3VkJKRXloTVBxUm5JZjVvTlV1OERmUnVWVEZMSUlkNWYzdlNXeEJPSjdRMDEtMVVibGg?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(high):新品特别版发布，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-apple-281
+  date: 2026-12-01
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "花几百上千买了Apple Care，苹果却不认账"
+  quote: "花几百上千买了Apple Care，苹果却不认账"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCM2xfajhuc08zRk9keXhDQTZhaV80Y1Y1ZWxqYXJJX1F0OTBKaTJBbUZ4bVRSV0JhMUU0aVB4cER5OWM4ZmxnYllVU09VV3ItRHZLZzN6MVhNbWVvWkhDUQ?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):售后纠纷投诉，负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-282
+  date: 2026-11-30
+  dim: W8
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "你的2026音乐故事，苹果Apple Music帮你剪好了：可保存、可分享"
+  quote: "你的2026音乐故事，苹果Apple Music帮你剪好了：可保存、可分享"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWmxVWFM2RkZlV1lpUmtNeWU0UVhKVlFmN1h0MGNFY0tLWk5WdEU3ZHdSTHF4WjRnMEFTNmhjYWd0MUVCVW8tQU5OY1JCYkhzVE9kNE56VTlZc1Q4cXhZbjJoMnV0WXg0Q1FsQk1QQVR1ckFVdkpDdG04d05oMElOcXZJWWQ1MFRR?oc=5
+  fetched_at: "2026-12-01T02:35:41Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):服务功能更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
