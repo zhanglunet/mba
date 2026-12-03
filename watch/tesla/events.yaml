@@ -3720,3 +3720,79 @@
   source_type: media
   note: "LLM 预分类建议(med):重大合并传闻，值得跟踪但未完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-02-tesla-245
+  date: 2026-12-02
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "自媒体被特斯拉警告风波后，挖出了一条破解FSD的隐秘灰色产业链"
+  quote: "自媒体被特斯拉警告风波后，挖出了一条破解FSD的隐秘灰色产业链"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBwWTdXYUc1WGdqUjJUTlIxOTY2cDI4LURLQWs0RnpqQk15VVljcnRXX3V5aVl4cmNIV1NTMmUyNlZ6LW05b2tlVzZhV3A4TnpPaGItV3NXM1oxdjk3QUE?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD破解灰色产业链，涉产品安全与合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-tesla-246
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "指哪停哪特斯拉FSD v15准备补上最后一步- Tesla 特斯拉"
+  quote: "指哪停哪特斯拉FSD v15准备补上最后一步- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zMWxfZUt3ZGZKeGg3UHRaZHB0SzE4Wkd5cG9UMTJnRGdpSkF4OXZPV0lGeDUwaDZRVktxUXBVbmhjcWFDWjcwYXNHQkJEelQySW5leF9hTXJKYUFwUFdsTQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD v15重大版本更新，产品力提升信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-tesla-247
+  date: 2026-12-02
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Tesla FSD 14.3 登陆欧洲, RDW 确认这是最新获批版本"
+  quote: "Tesla FSD 14.3 登陆欧洲, RDW 确认这是最新获批版本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxPVWxhLXhiSXRtQVoyWjBZZE03dUZiNXlzalZ3SHZuTzJSSkpOZ01PRVJTTlpPSDRuU241NjBzZEQ5Tmg2RURqWWxkSkxHV0RYdDNuTUNMSkRhVXJNaXNJUG1VX0RMMy1za3BvaENhYkI4VE1iSEltYTlDT25XLTFJU0JKTVduM2ZRaEdpOHJsNFY1YjA?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD重大版本获欧洲监管批准。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-tesla-248
+  date: 2026-12-02
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Tesla机器人出租车自动驾驶里程突破1000万英里——InsideEVs"
+  quote: "Tesla机器人出租车自动驾驶里程突破1000万英里——InsideEVs"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxQUzFkeGFibkNZLVh2S0s1WWxWam9UNThNWHFPRGt5MGM1emtFeWFab3pXbEhoa3lJWDYweVE5WDBvRnRZRDBXckxXT3YyRkhZS1RUakRVYlplOERjVDExUFE3TzJlemhNeVltRzdVQVN5dkZZVm5xelhtbk1mcENwd1Z2ak00T3BzSzdxOFlkdUk5X0NfVFNrZkNoVFhqWk0?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Robotaxi里程碑里程数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-tesla-249
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉与SpaceX合并预期升温，双方共同推进Terafab芯片项目，英特尔深度参与"
+  quote: "特斯拉与SpaceX合并预期升温，双方共同推进Terafab芯片项目，英特尔深度参与"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxOVGstcDlNc3FESjBYWk5hT0tlemxRSUNXaXhiQnVQcnFQNTkzNTZldGtseWtWSVJRSkRKbGFqZFBiNHJYZmxGcEZlaWRDX0dYbjY4bVRQb0liaUlGeC1hX2RXdlZRZVZsNHlLMFNuUGNuTThhQjRhSnd0UkxkNGc1ckRmNVpWQkI3dDYxa1lkNGlkSktkams0N25RdzlzWEQ3V0JB?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并预期加Terafab芯片合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

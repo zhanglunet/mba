@@ -4986,3 +4986,109 @@
   source_type: media
   note: "LLM 预分类建议(med):训练数据争议，涉价值观指责。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-01-anthropic-328
+  date: 2026-12-01
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告"
+  quote: "Claude找到后量子加密新弱点？Anthropic连发四篇论文，密码学家发出警告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9MSWFtN3NodTJvbXk0OWVvOHJrUzFscTVKcDBZNmxCSF8zTE1tQXVlTFpHWnZ5d3BqdGJIazBMSWZxOVZjS1o5Qkp3cjV3aGZWYVBqdFhRT2tLNF9H?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):重大研究成果连发，密码学影响力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-anthropic-329
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？"
+  quote: "如何看待 Anthropic 宣布推迟下一代 AI 模型训练至少六周，并呼吁立法限制 RSI 的速度？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE01V1J3eTJYTDVLWGVjbDZvQUxNbTdIMmJlQWx5UFhGZ2ppUnlkcVQtb3VwdFpHRDVOcUh2bUQtLUgyRE4wTzdEVVdFazk2d21lZl81OTlCV3FVSmNvWXVr?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, origin]
+  source_type: social
+  note: "LLM 预分类建议(high):推迟训练并呼吁立法，安全立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-330
+  date: 2026-12-02
+  dim: W8
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "不满Claude回答，男子扬言炸Anthropic总部被调查"
+  quote: "不满Claude回答，男子扬言炸Anthropic总部被调查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBjNW5lM1pSd1VFM254VzdJb3BOcXlkeWlma3ZFNE1hZGVweUd5Z29oUWlxMXM4X09lc1hGRTMzZzkwWmk0cWwxQlJJXzdqQmJNTnViZkFXbWhrSk51X2RucmRhVm5aOGU0cmtVclQ5d2k?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):涉恐吓调查，安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-331
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic发布Apple Watch版Claude应用，支持语音交互"
+  quote: "Anthropic发布Apple Watch版Claude应用，支持语音交互"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5UVi1qcTFBMHBlVlJhb1lyanpYWjRsbVRsSFNWX19fSVVablNWd29XcXJLYzdxUFQzeUZZZlA4MzdxYXZ2cERmTTFtaWw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):产品扩展发布，非旗舰更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-332
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 推出 Apple Watch 版 Claude 应用 支持全量用户语音交互"
+  quote: "Anthropic 推出 Apple Watch 版 Claude 应用 支持全量用户语音交互"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1fdGFJNVFsZHlUeWhCOUdYdlVrMzlWQ0hqenEtNlBtUXB0V0R5SEdLb1o3UGJsZGdydzVHUDZsNk94bDZYWHNERg?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方产品新渠道上线，非主力模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-333
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AWS将首次把Anthropic的Claude引入客户数据中心"
+  quote: "AWS将首次把Anthropic的Claude引入客户数据中心"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxQUHdyVkIzbVhXRmV0UDlSRU1DbEcxMlpXTGZfbXBBN1YzcUdoZE9fVjlabU1YUWtGa3QxZ3BORnNRaGZXUWt1TXhNMUFWbzdhYlRvbnlVd2s1YU5KX3EzOVRVbXFQU3loZjR5Sml3QUpUQzFFSHNjaE1TS1U1aEpfR1l5V05pUGkxR1NYb1pVcU9iTDQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude进入企业数据中心，重大渠道扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-anthropic-334
+  date: 2026-12-01
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic公开四篇密码学论文：Claude发现可理论求解ML-KEM与ML-DSA部分格难题的新量子算法"
+  quote: "Anthropic公开四篇密码学论文：Claude发现可理论求解ML-KEM与ML-DSA部分格难题的新量子算法"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTFB2VWtEZnJnX3BsM29oUnFpNExTcndwazd6Y2R1Tk0tZGxDT3lGSFRKdGJrVG9GdW9kVE5vNmhrZzJPZ0I0SHFNd2JGU3ZJUGhWaWFsbg?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):AI发现量子算法突破，重大技术声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

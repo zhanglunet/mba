@@ -4872,3 +4872,154 @@
   source_type: media
   note: "LLM 预分类建议(high):481项商业机密指控，重大法律事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-02-openai-319
+  date: 2026-12-02
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+  quote: "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE0tR2FaTHd2QkRXLVRNWTV6MGRXNjQyY0ZCU19oVXNaOERtMThDRVpGZzNvam9KVmRMclIxbm9XYmFYRW4zRUlCY01vMEFmRVJLeGdMdEtTNkFwY2hOaFV0eUd5NkdUOTNCeXp0TTFSaw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方宣布扩大合作，规模不明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-openai-320
+  date: 2026-12-02
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Bringing dots to more people in ChatGPT"
+  quote: "Bringing dots to more people in ChatGPT"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Ud29mX0JZMlZxdEZQVUUtbjhURXQzcUt1RlZwNUd1MGZwbnFfQUtrWDM4aFZaUkVOQmxiZFBjVU9rR0dkVjFxVkZKVmdBLWFQLXQ3b0pyN3owb1RteE5QcXUxZDFQbFVPVDYxcTlYUFRiRzQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):产品功能扩展，常规更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-openai-321
+  date: 2026-12-02
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI and AWS expand partnership at re:Invent"
+  quote: "OpenAI and AWS expand partnership at re:Invent"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5MUltdVJJUXpTVGRNalBnY0x4MDcyRlRONVgxY1Y0clZMb0FyZExoOHhlc0pneURkalFuNEZpOGczTkt4c1o4ci11ZVljZ2F0SFlsbEJVOTFDSkJqWkhr?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方扩大AWS合作，非金额级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-openai-322
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 股价飙升，OpenAI 融资遇冷：华尔街正在重新给 AI 定价"
+  quote: "Anthropic 股价飙升，OpenAI 融资遇冷：华尔街正在重新给 AI 定价"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UTThyOHhNNVgxbjJvUU9ockV6U1VmUXVnNFk1bUJoWEpZY1J6ejFFQjZLU081X0hBSnlGUUpyc1RYRU91M0dpUVh3YjFSRFpObERHWWUzUkJNd0oz?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):融资环境不利传闻，影响融资叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-openai-323
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI Research：两到四小时的研究任务，自主成功率从 23% 升到 46%，但不同任务差得很远"
+  quote: "OpenAI Research：两到四小时的研究任务，自主成功率从 23% 升到 46%，但不同任务差得很远"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GN1RHdzBiNmd0djVYc3ozaEdDNS1BeU5Gd1VRN3lySUhjWE1qbE52cG1lMlNBZFZVRlR1dmtDOThEcV9IYjlmZjU4bUdxb29OamRrWjVIYldlNjJr?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):模型自主研究能力显著提升数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-openai-324
+  date: 2026-12-01
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI：把威胁模型和安全策略写进仓库，再把安全审查接进本地、PR 和 CI"
+  quote: "OpenAI：把威胁模型和安全策略写进仓库，再把安全审查接进本地、PR 和 CI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PZjJMV2wxUFR2Y0RpSlNIaGppTTdMSkxyVTdIdUd5ZTFFLVUxdmhKVVE4V1NmdlYyenplWTY3X3h5NjM3MDBRNzRoTTB3OXlzNGE2LWZLUWhRWHBs?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):安全工程实践，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-openai-325
+  date: 2026-12-02
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "A社OpenAI同时踩刹车！Dario：新模开练至少推迟6周"
+  quote: "A社OpenAI同时踩刹车！Dario：新模开练至少推迟6周"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE50NW4xMW82UVFLbmtmajliTm1oSlNsNGJIUDJMcUVvVWdncWkxSVh0MlU0UDFUSS16dE1zT2VqSHAyaXJIanczMVVKZHZXcUhWTW10NDhuLWJHcXRnZURHOQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型延期训练，进度放缓。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-openai-326
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI与SpaceX达成协议，前者AI模型将接入Grok Build"
+  quote: "OpenAI与SpaceX达成协议，前者AI模型将接入Grok Build"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE4waDV5azI0cjRlTm1kRTVEYlRxamgtSnJoUTBoUVVuWjNCRllMaGpHaDhrZWVSaXVYbXE0WkMxaUpDSmJEUTN3dHRnSDU?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):跨公司模型接入合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-openai-327
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI将ChatGPT Dots扩展至欧洲并推出新功能"
+  quote: "OpenAI将ChatGPT Dots扩展至欧洲并推出新功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPc2V0Y1d1SEZZbXFMblhCMGt1eEgyekVQR1RfdWE4bEJfMXBGcWxkZ2Zoay1EazBzaHVyOVFJZmFFWTl4RVQ0YS1TMDBxaVNZZzRKRHhRMVhOYnVWdGZLV3FTYVpIUXdBdnhBTmJVNE14Wms4cXhqVlVTNU1ETlA4QkFYQTdqSW8z?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰功能海外扩展，属产品重大更新但非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-openai-328
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI向更多ChatGPT用户开放智能体Dots，力争扩大AI数字助理市场份额-36氪"
+  quote: "OpenAI向更多ChatGPT用户开放智能体Dots，力争扩大AI数字助理市场份额-36氪"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6RVBQcF9UWnY4eTRfYjE5V0pwZENJN0diQ3FGN09hQmJDeVpwbUk3dk4ydk5PMEt3dldHMVZ3QVVhY0liSDQ4Yk1zaXRzZlE4ZTY0OTYwajhEUlVuVlE?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):与上一条重复的扩量报道，降级保留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -1768,3 +1768,49 @@
   source_type: media
   note: "LLM 预分类建议(high):券商观点含竞争格局与利润判断。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-02-meituan-115
+  date: 2026-12-02
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "曾宪勇的想法: 骑手建议让美团落地“红灯停表”，商业的长远价值藏在这些细节里| 7月31日，\"红灯停表\"的首个…"
+  quote: "曾宪勇的想法: 骑手建议让美团落地“红灯停表”，商业的长远价值藏在这些细节里| 7月31日，\"红灯停表\"的首个…"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5SUV9zV2RuT25LV1NpdWk2b05URTl0RWQwVE9LNXBWeXZCMk43M2Q0T1lia0pkaEdjSS1DSEg1MHBSd0hVeGNuRmJlLU1sT3JZZ2xxeXhzbmE?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):红灯停表落地，骑手权益改善。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-meituan-116
+  date: 2026-12-02
+  dim: W8
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "超时免罚、红灯停表陆续落地，骑手们关心的问题有哪些"
+  quote: "超时免罚、红灯停表陆续落地，骑手们关心的问题有哪些"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE00OXE2bWc1MHN2cHhMR1NMSXdoSzg0ajNLQUJYR1FEOG5rZFRoNGRlSTZ1VFdiajc3cHNkNnhkdkVGM0ZfbUczb21JV1JRLWZjT3VsRi1pZ04wQQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):媒体报道骑手权益政策落地进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-meituan-117
+  date: 2026-12-02
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "中餐申遗成功，美团携中国餐饮人非遗美食走向世界"
+  quote: "中餐申遗成功，美团携中国餐饮人非遗美食走向世界"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Gb1FNSjczaGExU0pzZnJCMFBZZmdRa2NhZFdCczlScWpESVlPZkZ1TXAxbVJMT2g2UUNXNnJ6eG9RdWZNX0N2bDFJdGJMLXEySzNVeGhMYjZJdw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):借非遗出海做品牌叙事，正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

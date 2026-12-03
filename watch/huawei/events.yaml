@@ -3704,3 +3704,109 @@
   source_type: media
   note: "LLM 预分类建议(med):出货量数据，销量向好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-02-huawei-244
+  date: 2026-12-02
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Yalong River Hydropower Development Company, Ltd. and Huawei Jointly Win Emerging Solution Award in "
+  quote: "Yalong River Hydropower Development Company, Ltd. and Huawei Jointly Win Emerging Solution Award in "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1OeFdQVlZtTTFhOEJjaW1raDU3OFd1b1hnb1FCb0lyVVllakEtd0Z5SE1DSklXYTlabXdOZXZWa2tiMW9iNWhIcVJzbWNqbHJPMHJJckNqMkRsU3RoT0FR?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):联合获奖，实质正面事件但影响力有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-huawei-245
+  date: 2026-12-02
+  dim: W6
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei Honors Over 70,000 Internal and Partner Employees as HarmonyOS Crosses 100-Million-Device Mil"
+  quote: "Huawei Honors Over 70,000 Internal and Partner Employees as HarmonyOS Crosses 100-Million-Device Mil"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxObDhobWZqLTBkWW5TamJKS2pXUlo5cXRKaUxlam1FMGZDYTcyWDZFdHZlNFF1Ml9oOUs3czl4OGpBOFZXb21aZ0p2NERKTDd6akNDaTNLNURZdnJGdThuNXkyTHR5c002bThmamVmN3hNdnBrcktpbWx2MDNLYUdpeV9UVQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方宣布鸿蒙破1亿台，重大里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-246
+  date: 2026-11-30
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "小折电脑首销热潮下，鸿蒙电脑生态如何迈向“爱用”新阶段？"
+  quote: "小折电脑首销热潮下，鸿蒙电脑生态如何迈向“爱用”新阶段？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JYU9COUotZW1McFYwUnBDWGJWUTdSUHM1TGVmdlNKanZMNjM0Q2RVcHdKZ01sUWhvUmZBaklQN3VFaVdaSjdJSXZGNFlwNFRjYk1EVmtlYlc5QURY?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):鸿蒙电脑生态进展讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-huawei-247
+  date: 2026-12-02
+  dim: W9
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "雅砻江公司与华为荣获联合国“全球可持续工业AI解决方案奖”"
+  quote: "雅砻江公司与华为荣获联合国“全球可持续工业AI解决方案奖”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE93Z2RONXYwZ19NSnBaVHV0NkZ1NUxPREw1VFNieFpDeHM5TURqLW4zUzZYTTVMa3ZMaVBDS3pod08wZG1YVWVRQlg2NzRNUWlmdzZkallTSERXWE5Bd1VN?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):获联合国奖项，显著品牌声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-huawei-248
+  date: 2026-12-01
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "“HUAWEI”标志回归！ 麦芒50定档12月3日：搭载麒麟8020"
+  quote: "“HUAWEI”标志回归！ 麦芒50定档12月3日：搭载麒麟8020"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBKMnhSbjJwV0hUdmpPcWRwcVNDaXRwamIwZXpoMFhKcHpaSzdPdUFTbnpDVkZadFJtMFF0OUtmRlNLU2p5emFiLWJZbWdaeGVJdzd3?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新品定档+麒麟芯片，显著产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-huawei-249
+  date: 2026-12-01
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为云昇腾950智算集群服务在海外商用"
+  quote: "华为云昇腾950智算集群服务在海外商用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxOS0Rkd3JaeDlYMmhvYXFPc21DR202Z0ZhYWF6NTFoaHRmOE1UNFRrQlpYSUpqX0ZqZkNRNktNbkR2NTFyRFhKczZlSzdBY3p6aEtpVEJXTEtWZnF1dHRJQ0szZkFJdE5DSzZEYzZqRmRHU1JaODZ3eW5iZl92VjE2dHAwMDB2RFlYSUtId01zSC1CMHFFVlY0?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):昇腾智算海外商用，业务拓展事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-huawei-250
+  date: 2026-11-30
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为真5G微波回传方案荣获2026年非洲科技节“年度最佳联接解决方案”奖"
+  quote: "华为真5G微波回传方案荣获2026年非洲科技节“年度最佳联接解决方案”奖"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE5obldCZ01XS25mV3M4blN5Wm00LU9vMmhUbTNBS2RPM3pYSURpZGtkUmpBTlFQQmhWaVhObUlMZmlzaXJvYVRaNnBJMWJTZ2lvMmIyeU9sVnRGZUpIcEJlNmd4dFIyODdMeW9HYWdVYzJlcmc2SjRZUk1n?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):海外获奖，正面影响力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

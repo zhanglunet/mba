@@ -4227,3 +4227,109 @@
   source_type: media
   note: "LLM 预分类建议(med):重大并购传闻但未落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-01-spacex-278
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "600 亿美元收购交割 108 天后，Cursor 正式更名 Grok Build"
+  quote: "600 亿美元收购交割 108 天后，Cursor 正式更名 Grok Build"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0Z0ZPYXV4b0xvcFRqMTFsWFpnVEd3aEVWekVacXdld0ZCa3ZSWFJJVlFWc3dWQWw0dUNJYWNnQ3lXbWh6aGU0ODd6U2xWT2UycGhWeF9odmE3a0RP?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):重大并购后品牌更名事件，虽主体属xAI非SpaceX但舆情关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-spacex-279
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "程序员最熟悉的Cursor，今天正式没了"
+  quote: "程序员最熟悉的Cursor，今天正式没了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE93WlRYUFM5UHI2UkFkbU4tQlRQaGlIYlNsWFpJMU9aVndPb1RPMDdObEVFclpNRUZldFFsZXA0VHE2SWhGSFdjY05HUGUyV2NpZ290Vm1tclBvV0xm?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity]
+  source_type: social
+  note: "LLM 预分类建议(med):知名品牌消失引发负面情绪，实质同上条。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-spacex-280
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美国批准马斯克的百万颗卫星计划，中国卫星互联网面临何种竞争？"
+  quote: "美国批准马斯克的百万颗卫星计划，中国卫星互联网面临何种竞争？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2bFNTNkRxTVgzczlNdkFvSWs0NGlSYXc3S0I0b1h0RFBSVF9Ray1UNWd2VkI1ZkJDNWhPcFg5bDJFMFozWnBMN2FaSmgyTmY3QTZ0S1cyUklwZlpm?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):监管批准星链扩容，SpaceX重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-spacex-281
+  date: 2026-12-03
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX 欲借助法规解释为Starmind 数据中心供电，规避主要空气污染监管-AI基础设施"
+  quote: "SpaceX 欲借助法规解释为Starmind 数据中心供电，规避主要空气污染监管-AI基础设施"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE1VU0RrR1c5NHFaamg5cHpFTEVzVjZTNnRncVRDcFp5dlBTYWhJdEtvQl9YZk1xckFENjJQYmgtWXNLTms2VE9UanNjRkpabWgtSnBpMTl6Z3VwMUlqVW1OcEgtdmI1cEk4MWxLMFhEZVY1Zw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):监管规避争议，负面舆情事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-spacex-282
+  date: 2026-12-02
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "再见 猎鹰9号？SpaceX四年来首次整月没有用其发射星链卫星"
+  quote: "再见 猎鹰9号？SpaceX四年来首次整月没有用其发射星链卫星"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9weEdackRtNW1FZmxNOXBGcXM3eklTeXdjeHV1anhOcUJCNnVUQlJBTUFSZFVIY0hYd0VZYm5jVWx3MmRfa3oxeFlLYTk2NUhHM1pPQ3Juc0dRQjFFZUxNLUZnZWtLdw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):主力火箭月度零发射，业务信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-spacex-283
+  date: 2026-12-03
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI与SpaceX达成新协议，Astra模型将接入Grok Build"
+  quote: "OpenAI与SpaceX达成新协议，Astra模型将接入Grok Build"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE4ybkVYMjd0X2FkNnhLZjduNEdvQXJhN0lrWmtESXNIX1liZ3ZFaUJqdEg3Y2dOVm1wVHRvWjQ0a2hUTjM1Wk9kWUxKMVlSc01hWEd1MHRSODVHVDV0amc?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大跨界合作，模型接入协议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-spacex-284
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉与SpaceX合并预期升温马斯克的Terafab正在模糊两家公司边界- Tesla 特斯拉"
+  quote: "特斯拉与SpaceX合并预期升温马斯克的Terafab正在模糊两家公司边界- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DS3UzTUp0UFZoV3FWMTZMc2x0blJJUzZQdGhOdzRkM2xsX3N1VnMyS0p2NS1WZEpaNmstQ2Z1b3M4Mm0xcndha2Vxd1BKZ29tRTg4ZzcxWTJKcjFXTjRWUw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并预期传闻，无实质交易。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

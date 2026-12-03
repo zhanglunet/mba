@@ -3930,3 +3930,139 @@
   source_type: media
   note: "LLM 预分类建议(high):合规组织调整，含首席合规官任命。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-02-nvidia-259
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C."
+  quote: "Jensen Huang Joins Agent Safety Panel at GTC Washington, D.C."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE8yQTdfdUhGU3ZvYmZORzluUmwwOFhzWXJvck1KMVpyajhIMEFPVW1CaU90cFZhYmlwMnJ3Z081Vmo3alZGUEZ1a3E4ak5FQ0RiQ2F1ZTVFbnZnQlZLRzREMVp4aXByNW9DMzZneXA0bUhrRjl4UjB4SQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):黄仁勋出席安全议题官方活动，非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-260
+  date: 2026-12-01
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+  quote: "NVIDIA GeoNeMo Helps Developers Build Agents to Speed Geospatial Intelligence from Earth to Orbit"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE4zQ01MMkdJd3JHcjdDNjNqemdMUWgteHN2YjdjcHdjRFdERVBKYktCRGhoeDhLOUlWR3lQVDY5ZWt2bVoteHJQbE9Xa1FENEVMY1BjU1pWZWZRcHg4aHgyZQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方技术工具发布，非旗舰大模型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-261
+  date: 2026-12-01
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operat"
+  quote: "NVIDIA Local AI Systems Give America Private, Secure Access to Open Source Models, Agents and Operat"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE1SZFh2SnE1UnZBM3lXZ2RaVU8xYjh3UWJsd0hjSk1wWUM5ME9kOTFBUmhvTVFrTlZOOGJvQVJhXy1ndGVXOEVZZkY4OXlnTThQamtOeHR3Njl1X0tXZlliME8tZnJUY1dteEpTclNwdHVtNTcz?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方AI系统战略发布，涉安全定位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-262
+  date: 2026-12-01
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
+  quote: "NVIDIA Advances Wireless Networks as Platforms for Physical AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibEFVX3lxTE9CZnU1ZlZYeHRwc2NURWVGYUtOeWtyb3VqZ05XQm5mQ19qaXBnX2k2bGxMTXgzY2hqWkpnMjJXa19md2ZJN0pOd3Z0eTJva3B5MzQ1WkhJWEd3QUlRY1NOWWtFWXRuTlFKWk56bA?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):无线网络技术进展，常规官方发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-263
+  date: 2026-12-01
+  dim: W4
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energ"
+  quote: "NVIDIA Expands Its Genesis Mission Work With New Fusion Technology to Advance Discovery of New Energ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE9kazZpXzE4QWRzMFRsWlhteVRCNFBkY21nMFNTVU5zT2xzWTMwMkFXeHk0aTVyTU1tUDFtanA1YWJpQXNZTE1tRk9xdUpfZHNSYkhSVTJHM1d5Wm5VYnRNSHZqVFU4NkFuYzUzZEx4MA?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):新能源研发技术合作，一般性进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-264
+  date: 2026-12-01
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
+  quote: "NVIDIA Announces Model Risk Bench to Help Identify and Mitigate Safety Risks"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE5qb1VHSmlEb3pXaUZGUFdhNXotSGNGVWhGbzBNUGFUSXBUN0VhcjJlemtEdTdxVmVXOHNpMFY3YUNSX2pfWFIxSC1YTmEyLVozelVwWXYzQWcxZjUyb25kWktkdzYtVE8wVDRiREVRZFo2SFBUSnc?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):安全风险工具发布，常规产品公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-265
+  date: 2026-12-01
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？"
+  quote: "DeepSeek 宣称开源生产级昇腾推理代码，官方放出对比图中的「某竞品」可能是谁？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vd1B2UUNuX1NONTZJQnB5UmJ6dExOT0VZWTlyeHN5MVZOMVZQRE1jV1AxTnNfa1dtYXZkb181aUtFSE5tVzJrUnJ3a1BpZWlGcmh6N19qX3hld2tkYnBJ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):竞品开源昇腾推理代码，涉英伟达竞争压力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-nvidia-266
+  date: 2026-12-02
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "黄仁勋告诉国会，他不认为自己向所谓的中国间谍泄露了敏感资讯。"
+  quote: "黄仁勋告诉国会，他不认为自己向所谓的中国间谍泄露了敏感资讯。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44a0I1Z3JSSmY1TmVHSW1EZWRVR1F6VGN6bUt2Q1R4NmlfTGQ3SjJWM1FlV21GY0F5TEgwb1Vob3liTnZ3WmdoOXVaU2FyNXVzUVRuSXJDcFlWSFVDYVgtaDdjRW1PbnPSAWxBVV95cUxQenI3YVFibHZLLWxGbi1jWGxISFBPWUVkQlVrcDNpYUNYeU5IQ0pvNDdVUGR2M0pJajRxcVRkcGVMZWFuZ1I0REkwWEIyTC1FUWdDTXU3Z0VnOW12WHdDUll0MDNKNjl2TFlGOVc?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO国会作证涉泄密质询，监管关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-nvidia-267
+  date: 2026-12-02
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "众院结束对黄仁勋近12小时的闭门问询，黄承认英伟达部分芯片被转运至中国"
+  quote: "众院结束对黄仁勋近12小时的闭门问询，黄承认英伟达部分芯片被转运至中国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxQOEE4VDhENEZQSXFLNjFxWUpDTWh5MmJWZDNOOVBoa1RrMVhQS3c0ZnRmT0FlRzBoTERrRTViM19veFlZMUtxMWUySUwyRkFqUE9ZUmRXMmp2RDdDSHJZM3EzQVB5ck4yZkNGa0ZPUnF6cGVhLUROU0hwRE5vTkNaMlphNk1sS0ZLbk1jQTJUbmdXYzBWbkhscDhHMURiM3NNbUFGcFd5SERQX3ZVQ01EUTc5bjlaY21RWW9LOWdR0gHAAUFVX3lxTE1neG5Nb1pFckRKZ3VNdGRYc1JsM09Sa005ODhhWm1iYTV6M1FKeFRJWmR0dTFZZDlHb3QyVE5sLUdkTXBfeHZLLV9NanpSVmMxWkZTeGFnR1o0T1B4N3l4WEhxb090MTBoRmRLS3hmRldGeUJPb3hhMXRrc0ZSR1JVdEZHUW9VYlU4NWRYUEFZcENFblV0amFtSlNFTzlzTkVZVHg1ZVk2ZDBQNUFLdDAwZnVQZ2pXOTltby0tWXA2TA?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [origin, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO承认芯片转运中国，涉出口管制。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

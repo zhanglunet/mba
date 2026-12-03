@@ -4549,3 +4549,109 @@
   source_type: media
   note: "LLM 预分类建议(med):撤回争议政策，回应用户关切。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-02-google-300
+  date: 2026-12-02
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing Gemini 4 Live and Gemini 4 Live Translate"
+  quote: "Introducing Gemini 4 Live and Gemini 4 Live Translate"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxNMVVPa3JYRFFia0hBcG1qUFBTS010eUZwTWkzU2llNFBHVGptdGxGZzdqWGc3MGpNU1ItUmxqNXJNSGFNLXU4azhwZW91V3lqMk5ZQWVsUjFadDgyTWNIRk5sd0lhU3RlbkRQbENGRWFWaEVmQ2RJYVBLbTlzZVRmY2xoakZLY3N0ZTZ2SXRDQUlRQ1IzOVNBcWVKTlY4OFhQWGRWLWp6LVFCcUdncTQw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布主力模型重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-google-301
+  date: 2026-12-02
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia."
+  quote: "We’re announcing new energy, infrastructure, and community investments in Columbia County, Georgia."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPeUM2dmF3QkptYkVONm53MjQybGlKZGNMTnMxX2l1Qmd1bXRJZlM1ZDJqYS1iNm50WHNGdWUwMzhKdWdkeVJfdmtBOVhNUUZKNTZjQ2xyMHZvZDhaZHVzX25xZ3ZucXliUFpXTkU5NENGRkpCdEt5ZHdiYmEzd19Hei1Xdy02WkYxWTAtbDJkSkJpaGNmdktqNVRyWGpGX1lxREh2Yw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方宣布重大基础设施投资。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-google-302
+  date: 2026-12-01
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "4 new updates in the Android 17 December release"
+  quote: "4 new updates in the Android 17 December release"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQNEtacVNPbHpuTnJRWGMtQVpSUHd4bDc1QXNpenVhVG5tNlp6SHFaNTd0QzBBLTFnUU1JNkxfT0UtNGNpWnYtTzc2WnM1a01wOFVxSXJSMTN4MjhFQU93T2ZmeFNCOGhBZUE1UFNFUVc5U29IdTdvN1VJRjZjWl8yWjhxUkQ1QktSSUNmeExRRThrcW1kc0liOFpB?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Android例行月度更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-google-303
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "CellGemma: Predicting cell responses to help accelerate cancer research"
+  quote: "CellGemma: Predicting cell responses to help accelerate cancer research"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNVHo4RUROaEh3RXFQZXF4SHpWRzBWWEdMQjhEYnZlaDZBU1hJOVgzOFpReklIbi1DdTkyMl9waFRyMFp2Q3ZoNzBibHhlOVczRkFOTHJYa1ZlLVBUWGFTYkY1ZFp5dF9qbjFzUXhLVlNOMGJiOHhhb0Npd09hU2plUkc1ZlBPQUJqQmVDbA?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):AI健康研究成果发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-google-304
+  date: 2026-12-01
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Build your audience and measure performance with new Search updates"
+  quote: "Build your audience and measure performance with new Search updates"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOczc4aU5jbnRPMW5zUjhGRFRqRVhrVWtmOUpQQXBuMF9YWFRqaEt2YUMzaDh4MEhfNXdDdGwzOVczRlRXbmdYTS0xbk5zb0lCRFNLbzNRVWJBQXA3amlZaDFxc0RfQkM1cGV6YXlXNXA2bllWNVFIX0FaeVd1VktBRkNVRnVnVGl5cDFSaWN5aw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(med):搜索产品功能更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-google-305
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Gemini为什么突然又行了？DeepMind新掌门人：因为RSI"
+  quote: "Gemini为什么突然又行了？DeepMind新掌门人：因为RSI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kSUExQXdqQXk4TlhWTVUxMVBwMW5oYzNaVFpoWE9Bclh2djlDaGYzbGpGRkEyUzkxLXVDZW42c1VLMVVScnFXV1ZZTXMtcElDS1EwZGM0M2duemJG?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Gemini表现回升与技术归因，有事件价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-google-306
+  date: 2026-12-02
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google搜索将变身“个人知识管家”：从帮找答案到把事办妥- Google 谷歌"
+  quote: "Google搜索将变身“个人知识管家”：从帮找答案到把事办妥- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1rYkZnYXFVeTBDdkFXaGJ1c2dwRzVQdk5MWjFSVGVEOEkzUGpmOVYyR252UWIwLVM3VFpacnVuRy1nek1xeGZIRUxvWi14dF9UWi03Qld1OUFxc0xJWWhNeQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):搜索产品方向性更新，中等事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

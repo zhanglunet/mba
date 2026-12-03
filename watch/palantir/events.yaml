@@ -532,3 +532,19 @@
   source_type: media
   note: "LLM 预分类建议(high):波兰军方采用Maven，重大客户事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-02-palantir-035
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Palantir CEO炮轰欧洲科技决策者“半吊子” 称其已无基于AI的防务和情报替代方案- AI 人工智能"
+  quote: "Palantir CEO炮轰欧洲科技决策者“半吊子” 称其已无基于AI的防务和情报替代方案- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tNUF3cmxWaG84ek1mN3ZTWnlSQ1dYb3hMeG9raWtiM1dUZTdsTFNINEdBUWJKYnpzM1hzNFEwd3R0eHFMT2ZtWUV1Q0pEd0hqMnhUaDROTUN3MGl5WVAwbw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO争议言论涉欧洲监管关系。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

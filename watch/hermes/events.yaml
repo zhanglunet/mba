@@ -1519,3 +1519,34 @@
   source_type: media
   note: "LLM 预分类建议(med):品牌马术赛事预告，轻度正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-11-30-hermes-099
+  date: 2026-11-30
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Hermès opens a new Maison in London at 166 New Bond Street, reaffirming its presence in the United K"
+  quote: "Hermès opens a new Maison in London at 166 New Bond Street, reaffirming its presence in the United K"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxOell5eHQyWFBNcEpWS1ZuLXFlWTRYejVmck9yRldsRFJIYUsyWnBTNFZGZ25KR1luakdNQnV2UjZRdGpQSURmX21aQTBlOFhpT3BwanBJTzBkU2RUOTFzWWZBSWJkY0FDY3pneWE1QzRWckNwSlZ2c0JnaHJ0cXcyMWhrdF9nNGFQUHRDanJab3AzdGJId1ZaS3A2WHlYbF9QQms4Y2VtVklxLVVZZjJqRkw5dEFRekhYRldnNHptT09XOF9POEtQNw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方新店开业，渠道扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-hermes-100
+  date: 2026-12-01
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "高雄傳統市場竟有知名精品店 警查扣581件侵權淘寶貨"
+  quote: "高雄傳統市場竟有知名精品店 警查扣581件侵權淘寶貨"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6LXF6OWpkTXctb0Y5UlhaX0lMXy14YlZNd2Y3ZDhTcG9KVnJXMlNhR09BeGNVcVZ5Wndab09na2tFeHZocXk2QklENENWR0d5TWFuenAzQTBCNG9yYUU0WNIBZkFVX3lxTE5QSXFaSUl6dk8zd1ZIRHFGY3U4cUQzRDVDSWxDNFVIUHhMLXJLbzBRbTh5SUhDNUlwUUNOUHlRRGphVlhiT0U3V2xuVlduR2dKV3pONnVWRVpUU0dfOTRTNEtBcnNsZw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):侵权查扣涉品牌打假，轻微负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
