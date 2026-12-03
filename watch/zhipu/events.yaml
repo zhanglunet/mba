@@ -1042,3 +1042,19 @@
   source_type: media
   note: "LLM 预分类建议(med):技术路线对比分析，含中报信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-01-zhipu-066
+  date: 2026-12-01
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "联通数智与智谱华章达成战略合作"
+  quote: "联通数智与智谱华章达成战略合作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNZzlmUVRqQnprZjJGMHVUMUVfX2xpeG5WZlQ1dkYydDY2bG5QU3Uxcks5TElrUDlfbUhIbFVJbTZGTzZjNUJOSEJwZUlxdDQ4R1RrNGZLYjR0ZjlpcTRCVEItRzZWT2JMUmlCT3BVWmVpV052V0VQSW9LZndUaDFSRmN2YVh5NkdfYzh2VDk2bVVrRnBZbG9KeUtwX1FCZFUwVF9DekswZmtSSU54d3pOQUR3?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):重大战略合作公告，影响渠道与商业化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

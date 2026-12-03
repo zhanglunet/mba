@@ -3723,3 +3723,49 @@
   source_type: media
   note: "LLM 预分类建议(med):产品缺陷官方解释，质量问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-02-microsoft-245
+  date: 2026-12-02
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "How Microsoft and BE-terna Are Bringing AI into Finance"
+  quote: "How Microsoft and BE-terna Are Bringing AI into Finance"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2RQQ1ROazZ5dERrR0J1dzFveVk2S2JBaWR0YmVlaHBWR21UNVAzMWdiREM3Z2lfRVpzcXR3dy1PQVJISF9oNldiQ1FMT3ZOTV8ySHBzWEFvT0JaeVp1dXlQZkUtTkdJT1NBSjYyMWJuRTZMNjJST1c4MjNCZE1CZXBVVXQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):伙伴合作案例,轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-microsoft-246
+  date: 2026-12-02
+  dim: W3
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Making every drop count: How Johor schools are turning rainwater into a resource"
+  quote: "Making every drop count: How Johor schools are turning rainwater into a resource"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixwFBVV95cUxNMHBwdDEybDBjQ0dNT05PRWxDOE1DZ0ZRVDZtS0lMSVVsT3lSSEpsUmRMMElub2JoR01rLXRPd2p1T0FnX0tjeUQyQUNYYmVHOFJmVXlPWTZSQmh4d25yaDJuSVRaSjE5OE9qR2tXQlgzdGx2NURNOW8tcDJ5Tzd4S21vU292bkdHNkh4MnBoVEplWVFnTFQxbVRPX0hRVW1nbUhncTAzdVd3OFFndTRrVXJjZEtZV3dVS0NOOUR5ZUh6NmcxaXJZ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, category]
+  source_type: official
+  note: "LLM 预分类建议(med):CSR公益项目,轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-microsoft-247
+  date: 2026-12-02
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软推出独立版 Copilot，无需 Microsoft 365 许可证"
+  quote: "微软推出独立版 Copilot，无需 Microsoft 365 许可证"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE1xbW1tR1Qxdkh3dlVObmVqcVM3N1BPWlVMQTAxeWhhNmh5NnYtN3NyMDhJdFpQVFFnTHFfbWhOZDdRd1ZwWjcxWlRPdE9JamNDOTI0TWtCRTl6OXlLRjJldXZLaHFwTGNfc1RKaDZIMnZ5UVlTTmFCTg?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Copilot独立版发布，产品策略重大动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

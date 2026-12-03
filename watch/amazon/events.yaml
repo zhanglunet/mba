@@ -3392,3 +3392,109 @@
   source_type: media
   note: "LLM 预分类建议(med):自研芯片外售战略，重要产品动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-01-amazon-223
+  date: 2026-12-01
+  dim: W6
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "AWS Greenlight lets organizations trust AI agents with their most complex work"
+  quote: "AWS Greenlight lets organizations trust AI agents with their most complex work"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQeXlIT2VYSGxiWUVTTTFqWGV6cy1IRGhrMU52a0ctVVVGZWVZbWFKdHBabFpnb0JEeW5iSmxGLVozXy1kRENZMjBaZDhpNHVqWWtPM1FyYXlhRnA3eVJXaHpfMWJ6NGI2V3pVQVFyMG1wX0NhQWRBRDRhRFZKRzJuUEdLQWRnVWVs?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布AI代理重大功能，旗舰级更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-amazon-224
+  date: 2026-12-01
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AWS goes all in on DuckDB to power analytics for the agentic era"
+  quote: "AWS goes all in on DuckDB to power analytics for the agentic era"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxPVTFMUGx4NEc3WGdKNzJKV3dDYnB0d0hMN0t2SEVFUE9hNFlraGtMLW1PckZHcklKaVAzUWJ2eVNENnhoVTFIQVhReHh4Qk5jVU9rSWl3Mkd3UUlLUDhjaFVIMXFYQW1KcFA5cTJuRTlWSkQ5cDJYNnVIT05oZUY5MGhzVXZINjJ3Qmc?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方正式公布AI技术路线,产品级更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-amazon-225
+  date: 2026-12-01
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advan"
+  quote: "Amazon unveils Trainium3SR, a faster AI inference chip, plus new Trainium, Graviton, and Nitro advan"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTFBKSUZ5cDZpRVNkLWRVUGd4NjY3bGdtYndfMVh6RE9sOU1BT21jb1RLQ2cwQzl3QXJaRTFfUmlVWjMxQTBBTTlPUWRsRnN6Rk9ibjJRYndtOEFSeERtellIYUhfdHV3bk5pM3JPLVZNeGpWdE10Y0F3eXlR?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布旗舰AI芯片,重大产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-amazon-226
+  date: 2026-11-30
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business"
+  quote: "Meet eero Enterprise: simple, reliable, and secure Wi-Fi for business"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE4yWndyV3RKSmR6d3djaHhxRlMwazFUd19acWpoWGVOdm9JNk9oRGtvWHJtb1hpRUktZmhBaEd0bno0SExSMFBNODlwdmVSSGQxSFJJZk5UcEZDRUx0Tk1NTFZVOXZmWVA4cXNHRmVWbGkxSTZVTnZTUk13?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):新产品线发布,非旗舰但正式公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-amazon-227
+  date: 2026-12-02
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了"
+  quote: "刚刚，「云计算一哥」首个开源大模型发布！有美版DeepSeek那味儿了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBELVo2N3o5QXNDRW8ySHpFVFhPQ1VfLWI1YzdvSFhONE55WmFmTlhVbjZ2b0F2TzRQNzBsRXhhQ0NWcjhFT2dEVEFYRlJucmRVcnFUOFNCMWp3TUVB?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):亚马逊首发开源大模型,旗舰模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-amazon-228
+  date: 2026-12-01
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊突然开源首个编程模型Ergo！冲上全球开源第二，仅次于Kimi"
+  quote: "亚马逊突然开源首个编程模型Ergo！冲上全球开源第二，仅次于Kimi"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YTXM3aEJMYXpUNXd4X2ZoTXF1aThHZ0FSXzM4ci0xLVdfR3daei15RXdVU3RoS3pKRGY4RnJhRm9XMXRGNmVGbEZTbE5JZHFXR3Y1aG1ERWVNWHFv?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):亚马逊开源编程模型，重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-amazon-229
+  date: 2026-12-02
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技推出前沿开放权重模型Amazon Ergo"
+  quote: "亚马逊云科技推出前沿开放权重模型Amazon Ergo"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5WY1dZNDhNMEVKTVIwX01HZE1qZFBITEpyRXdSNFNNSnNSaklZYXNVS3o4NEhHaUZ4SEQxcG1Dc3ZQZ2h6Z1VwM0dDZ2RwVHJsTGpEUXBFN1BFNTA0WGpfWXFHbnBfQQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):官方开放权重模型发布，媒体报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

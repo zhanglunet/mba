@@ -1855,3 +1855,94 @@
   source_type: social
   note: "LLM 预分类建议(med):体育赞助版图涉联想品牌露出。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-02-lenovo-121
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Hitachi Simplifies Global PC Operations and Supports Future AI Adoption with Lenovo TruScale Device "
+  quote: "Hitachi Simplifies Global PC Operations and Supports Future AI Adoption with Lenovo TruScale Device "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX29aT18zajZ2eWlCWE9MWlVNdDVXZ19kR2wtRDJNdWJRZk94TE1mVTBSWTdjMmM1WXIxLTZ4SVVwbk0wNERMUUtRbzBqMU5EZ3dVNXNlWGFlZExTUzNQTjVsQ01LYndPSVNVVzl3T1R4Y3NJdmJkLXhOem1pdzJZWHc1bUczSVltaXJZ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官宣客户合作案例, TruScale 落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-lenovo-122
+  date: 2026-12-01
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "From technical debt to AI capabilities: how Newport News, Virginia, is building its AI future"
+  quote: "From technical debt to AI capabilities: how Newport News, Virginia, is building its AI future"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE01QW5JbVh0czRZckN3QlhVSFJmdVl2NjZBMVpnMWxGck9BWFNvYV81dlNibUp4eVk3SXBOVzN6bjVzb3RaZ3J0Y0VlZnZkYmN5b1RVWUNVRTNaRGhVWm81M21qMkxtMEFCVHluUmp4Q0VSSzdrNTdpWjYwMEctUQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):客户 AI 转型案例,展示方案能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-lenovo-123
+  date: 2026-11-30
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "国产“信创电脑”拆解！"
+  quote: "国产“信创电脑”拆解！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rNW1qZWdFaEdLNDZhZWRJMkhmSGI3NE01VENiM1c1TTJMOXhJU3hjUVU5Q0xJeU1STkF6bWFISDIwRGpLUzA4V0pqQmlRekRON3c1LUhtamZJSjZq?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):信创电脑拆解讨论,涉国产化评价。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-lenovo-124
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Lenovo Neptune Liquid Cooling Debuts at NVIDIA GTC, Integrated into Enterprise AI Computing Expansio"
+  quote: "Lenovo Neptune Liquid Cooling Debuts at NVIDIA GTC, Integrated into Enterprise AI Computing Expansio"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOTDIzenE5RWtpU0V0ZDBPUW9VSHo1Z0dSanBHWHRYZ0h5c0pwenRYZExUNDBhbGNtNGIyN2FXOWo4RVdYQ214TmZRQmN2d3ZsRWx0d0FFQXdfZDZucENCTWpRNlRvUmtWdUYwZlVPSTFrM2w4cGtPcE5HNnFOR2tLcEZiUDRCZVRoLUpvcHplekd4MVR2Y2pRM0NnNE8xTk5UdWN3UmNrR0ExVWpsaWc?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):GTC发布液冷新品，AI基础设施重要进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-lenovo-125
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "エヌビディアが新型AIサーバー「Vera RTX PRO」を発表、レノボグループは2027年上半期より供給を開始"
+  quote: "エヌビディアが新型AIサーバー「Vera RTX PRO」を発表、レノボグループは2027年上半期より供給を開始"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE83LTRFeHZVOG5fSmVrUGg5YWtEUzFLZDBNMGZPN0dsa2xqcEg2U2M0NzgweGU2U2tOU1FmWWJ0MU9ZUEViWTA2alNRRWltSGlEQlNpdG9ObzZlUQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):将供应NVIDIA新AI服务器，重要合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-lenovo-126
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "联想与合作伙伴和客户合作，定制AI 解决方案"
+  quote: "联想与合作伙伴和客户合作，定制AI 解决方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxPZDktei1ER3laSmViMFJQWEJfUFZHNW15OWo0X0NEMnV5MkxHQmRMX2xJdGZDNVMzMVIxdFVJRzM4SmFfVk9XZEtaX2I4TDM0NGxQWG5UMXo4b3JlMnlLYzhFOWQ2aFNUTzhfcjVvX1gtaUlDS0lhTF9nSkxmOUxwWWZJVDZ4SkJoQjg5Y1Z1NTZuOWkxR0tNclhoQQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):AI解决方案定制进展，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

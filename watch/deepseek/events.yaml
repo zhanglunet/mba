@@ -3018,3 +3018,79 @@
   source_type: media
   note: "LLM 预分类建议(med):员工离职喊话事件，涉及雇主品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-11-30-deepseek-198
+  date: 2026-11-30
+  dim: W6
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "DeepSeek 平台服务不可用 （DeepSeek Platform Service is not available）"
+  quote: "DeepSeek 平台服务不可用 （DeepSeek Platform Service is not available）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wTkI0c3QyWHhMbmRFM3Ita3pFakt3aUttZndYdjlDQVFLTi01WUlTdVdWWkRNaXpKQkRDam9IeUtuVjRHQkh3d3RZLTBqZWRTRTVtTXdzQ0lsdGZ6NHIyOQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方确认平台服务中断，重大事故。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-deepseek-199
+  date: 2026-12-02
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【国产github】DeepSeek开源昇腾推理代码，普通人该关心什么"
+  quote: "【国产github】DeepSeek开源昇腾推理代码，普通人该关心什么"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9obnJnOE0tenR5dlhsU2FwakNnRGVhMGlZbmJNWGoyZjNvRU81Y0FuX2pwYnU2Qm42QWdRVEJpX1VlWGt0QWZybXdTbDYydVhSNWRzdC16MFZSNTlw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):开源昇腾推理代码，算力适配实质进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-deepseek-200
+  date: 2026-12-02
+  dim: W9
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek 单款模型周调用量达 100 万亿 Token 刷新纪录，这反映了什么？"
+  quote: "DeepSeek 单款模型周调用量达 100 万亿 Token 刷新纪录，这反映了什么？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxNSG1oXzhyOGlIVDB3aW82Tld1Q0UwM09yQnktLTBnbzhFTDBkWVdRREFGZXd6R1VpNHBfWkkySkc0dVJjZWpldk9YRTZGZkszb1ZkS1l1cll1WGo4N3o2Q1g4TDhTUzZKVGZLZjA2T0M3Z2NWQm9QY0ZEX0JXRnNCdVZZaw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):调用量破纪录，反映市场地位数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-deepseek-201
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek揭秘，昇腾单卡推理收入或为B200的1/3"
+  quote: "DeepSeek揭秘，昇腾单卡推理收入或为B200的1/3"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE16ak9QZElldGQwY2R4S3BicThzTmFrWlowOEppLWl3bEk2MEUzQWVPdEd1ME9oRDI1UXJOSmpERkRjMVViNUVXM1ZDb3NQelVxMURJZnln?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):硬件推理收入对比分析，涉及生态位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-deepseek-202
+  date: 2026-11-30
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek，刷新纪录"
+  quote: "DeepSeek，刷新纪录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5RVlZPbnR0cEhub09HUmdKRFgxWi1heWdLZG1OVHREV05EZ2pmRHh2ZjExRVNzYk82R2pPRkJsRE40Y1lQODhidUFCMTVLdw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek刷新纪录，正面成绩但标题信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -4294,3 +4294,154 @@
   source_type: media
   note: "LLM 预分类建议(high):服务功能更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-11-30-apple-283
+  date: 2026-11-30
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple Podcasts reveals the top shows of 2026 and introduces Replay"
+  quote: "Apple Podcasts reveals the top shows of 2026 and introduces Replay"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmwyZGZURDltZGRZa2F2eTVOeDhXZ1BxMnJpRGhnejNYT1lHcExDV256MExhWTAtQnFhdzZYSy1RMW1rT1F3aHd2SXlROXJ2NjVFZm1oR0RaUVlUaWRldHJtMW1udU9nRndMa3BmYi0zREE3QThacHdoSWw3V1Z2aU1IZXk4U3hDcHQyWGhIa1FrbHczWFVCeTd4UzktRGVWM3QtT3U3RGE3QQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方年度榜单与功能发布，属日常内容。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-284
+  date: 2026-11-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products"
+  quote: "20 years in the fight against AIDS: Apple unveils all-new (RED) collection of products"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxNY2NjZGthd1l0Z2RjanRSRVVGRmNTTGg3T2FYNkp3ZTdEa0w2WmVwc1JfdlJBZkFhS01vYTVOSVFnZVpPakNUWDJ5TWljYllqV0xLcHpXU1E4Z25pbDVlTnJjX2ZMSlhFOUJaWjhCVWVhaWttRkxCd1ZDM1BaMnFKeUdZYkxQV2RnRy13ZVZ2U0ctQQ?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方公益产品线更新，非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-285
+  date: 2026-11-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI反诉苹果指控窃密：AI硬件商业秘密战升级为互诉"
+  quote: "OpenAI反诉苹果指控窃密：AI硬件商业秘密战升级为互诉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JQ0xuX0NoMkp4aVJYVGlWYThpSEg0RU5LaGNHNHo3dUliNndJTmM1TnhPYzQ4aXhJOHNFR3FrZmIzbFR0bmJxcmVOUFllYXNXRHNQYlhWNjdWdWds?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):涉诉商业秘密纠纷，诉讼升级但未判决。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-apple-286
+  date: 2026-12-01
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "iOS 27.3 Beta 3 推送：App Intents 新增视频架构域，Siri 视频能力再拓展"
+  quote: "iOS 27.3 Beta 3 推送：App Intents 新增视频架构域，Siri 视频能力再拓展"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5aaWdrMk1LaWo0d3pSZmVwak5tRENkcllRalNjM19lRExETXBxNzQzd2JwQVl0QzVkVDNTa1laZkMzOXBqMkQ1Q2Fibk0zRUNYNzZHSVFGQVBSSVFE?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Beta系统更新，属日常迭代。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-apple-287
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果12月新品前瞻：中国区上线Apple Intelligence"
+  quote: "苹果12月新品前瞻：中国区上线Apple Intelligence"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOTG9JT2ZTT01tUzN4WFpBcmMzLTdXNjE1ZXNsMUphdkJ0TWpRa1YzWEVOcVRpSGJ4TWxPR0hhekRxSGJEYlVmTFlPenVBVVpsZGIzSHVVb01neU9sSWtNYTZXd3Jvck9JRVJKbnlIeENTaWc2NlBmMkdQbnptRWhKSUZNSGlta0Yw?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI功能中国市场上线计划，属前瞻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-apple-288
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "刚刚，Claude上手表了，Apple Watch直接开聊"
+  quote: "刚刚，Claude上手表了，Apple Watch直接开聊"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1JelpILXB0M2pJb1FqcVZWay1Rb1ZEZFVGYmhJOHBuY2VjSGppM2ZYU0YzdE1nVkpBZlZjWEpqNFBVT0UyNkh0Mg?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):第三方AI登陆Apple Watch生态事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-apple-289
+  date: 2026-12-02
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "苹果门店出现iPhone Duo维修零件短缺状况- Apple iPhone"
+  quote: "苹果门店出现iPhone Duo维修零件短缺状况- Apple iPhone"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuMnltWmppM2lDbWtRSk10WDZJcUppdVVDazZVLVpsWktnQkFFY3VIQWJIYkxFS2NlN3VNMmdTTlBvei1BTXAxZU5QV0tkQUJHWFFlem04Xzg1X2QtRGxBUA?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新机维修零件短缺，服务质量问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-apple-290
+  date: 2026-12-02
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果周二将举行智能家居发布会！要和亚马逊、谷歌正面抢客厅？-市场参考"
+  quote: "苹果周二将举行智能家居发布会！要和亚马逊、谷歌正面抢客厅？-市场参考"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5RcEd1cEY2NWp6SzFoS2VwaVZ5WFlDUDBWdXFtTUFMemdiSWRiUERKZ3hYbWxtcWN4cW9qR2Myazhpaks5bzBNRDFrSFlNa0E?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):智能家居发布会预告，竞争性布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-11-30-apple-291
+  date: 2026-11-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果推出全新（RED）系列产品：含AirPods Max 2、Apple Watch Series 12等"
+  quote: "苹果推出全新（RED）系列产品：含AirPods Max 2、Apple Watch Series 12等"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE95RnE4bWxndFQ0YTRVUkIybXpxd3pBUUtIdEhWS2Fwa0JCOXp1NGNhVEQwQ1lEZy1jZmxnSU9GYkJqQ0l1X3JMNXFNTkM?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):公益产品线更新，常规但正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-apple-292
+  date: 2026-12-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了-36氪"
+  quote: "刚刚，Claude登上Apple Watch，小扎的AI电子宠物刚开卖就尴尬了-36氪"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9BT01UZUJ5RW1FV3FNZWVJc3praVZPWmQxb2htNGR1QmtmUzhxR0p3cnoyb0FUckVLUW9ueWRCWlUybXU1QlZjckVMTHEySkti?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI生态扩展并映射竞品尴尬。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

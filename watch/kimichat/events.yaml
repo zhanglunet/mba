@@ -2724,3 +2724,34 @@
   source_type: media
   note: "LLM 预分类建议(med):算力断供涉华企含Kimi，外部风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-11-30-kimichat-178
+  date: 2026-11-30
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "【轻量化复刻大模型 / KIMI K3】MXFP4 / MXFP8 量化感知训练（QAT）& 演示"
+  quote: "【轻量化复刻大模型 / KIMI K3】MXFP4 / MXFP8 量化感知训练（QAT）& 演示"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wclI5bV9sazFiaTNrUUZNRjYyYko0Q3RjQWh5TmE3QjBMcjBhMjNWT2VNcHFRcDRvNjVtNktNeHRIeWJJUWs4WS16NndBLXNqcWhCaWZ3Tlk3MGJf?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方K3量化复刻演示，社区技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-kimichat-179
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Kimi前工程师唐飞虎因争议言论离职 转投Anthropic"
+  quote: "Kimi前工程师唐飞虎因争议言论离职 转投Anthropic"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTFBqT211VXFIX2NoSXBBcjBDVjE4TWozZ0JOY0hRaS1LSUVEQWpPVDFhYWxGN0xuZVNvd1FsMkZpR2MwZ291cGkzZUd5RmZqa3BZaG9Hb0U3b0tYQWxNQzBGdTBSU2pRN1h2ckpv?oc=5
+  fetched_at: "2026-12-03T00:39:25Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):前工程师争议离职,涉品牌人才声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
