@@ -3498,3 +3498,139 @@
   source_type: media
   note: "LLM 预分类建议(high):官方开放权重模型发布，媒体报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-03-amazon-230
+  date: 2026-12-03
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satell"
+  quote: "Amazon and Blue Origin sign 120-launch contract to deploy more than 5,000 next-generation Leo satell"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxNS0dtR2tpa3NRdDFiakg2cjM3WDFEMVJaNjFxT2VBSFUzQlhxVjZXaERyU05ZNDloUEFCbmw1V2FieE5lRERSNTBMYlJ6UUIwWGNzRTdTc25LS2FJbU1HNEp2Z1FENVNjTjFDYm1fTFZRS1lSbVR1djdWdlQ1YkR1Ti14ZkU?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布重大合作协议，120次发射合同。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-amazon-231
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AWS and Anthropic extend partnership to help even more organizations expand their use of AI"
+  quote: "AWS and Anthropic extend partnership to help even more organizations expand their use of AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPQXRFa2JVZHZidS0tOUdqeDlZVktDSzBTQ2RGOElrbEw1M0hVbzNSWEhDNVlac1diRjBmeTFXODJXaWxEQ2NFd1YtNVlBa3owZlMtTnVIWmQ2NDJPcHgzTXY2R3RPR2tzdG9uTWdMdDNjX2dvNnlXQnR4aDNSQVZqZTFFYUtpd2daTEJ5OA?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):AWS与Anthropic扩大合作，无明确金额非P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-amazon-232
+  date: 2026-12-03
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches"
+  quote: "2026 AWS re:Invent News Briefing: AI innovations, AWS news and launches"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE5zLXRCSWN0UFhUT09RTmpiLVQ3XzhzbjNBeHRKbUJOTnZFdGcyQVBrVmxmMVBWcDJNR3hYcHF5ZXVPcERFU3ZtSERLNzcxaEd5bzhhQTFESWlMYmFvSzlubGlMa09zTmJVdEhpdVVieXFOYVFudkg1YmozWQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方旗舰大会发布AI创新与新品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-amazon-233
+  date: 2026-12-03
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "New AWS research shows that AI systems are the fastest-growing target for threat actors"
+  quote: "New AWS research shows that AI systems are the fastest-growing target for threat actors"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE9JdmxCX3BGaEgtOF9keWJic2VWU0hzZWVUam9vVG1zdl9sRHJ0UUtxSFdqUnVzTlRfYUFKMU1GbGdBNC12Qjl0b3pDUWQ4clJKdVdtcmFGdHRrU19hS25SYmlEczg0eEpXbllEOUd4dHdXaGNYZVNvYU5B?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, category]
+  source_type: official
+  note: "LLM 预分类建议(high):AI系统成黑客最快增长目标。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-amazon-234
+  date: 2026-12-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Project C2: new AWS technique spots the rare bugs the most advanced models miss"
+  quote: "Project C2: new AWS technique spots the rare bugs the most advanced models miss"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxNZzFYb0N2NG4xdENwOEZVUVRSTUFYMUlFY1lvcWsxdXlzeGtkak9lbUgtNVpDV2pVdW1zdTQ5RGphdHJqYW1fRzdLcEo3WmpLU0NhLTByWmxPcFBEZV9vNi1kZGt4XzI1d18xdzJvZFE4VnFBUFNQMmdzRkRIZlBuZERpWQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):新技术发现高级模型漏测bug。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-amazon-235
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "基准领跑，自主可控！ 开放权重模型Amazon Ergo来了！"
+  quote: "基准领跑，自主可控！ 开放权重模型Amazon Ergo来了！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fZ2hxSXh5eWF0TVhCOGtWN3pnSWtJQW9FcVF2SjgzaFd3ckViWW1vV2RVVFBnNmY5OXZHT09hQjBDZXBKYXZwaXY2VmJtZG9TRGkxMlpSOEFvN3l1?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):开放权重大模型发布，社交媒体转述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-amazon-236
+  date: 2026-12-02
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Leo invests nearly $2 billion in satellite production and R&D facilities in Washington state"
+  quote: "Amazon Leo invests nearly $2 billion in satellite production and R&D facilities in Washington state"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxQbXdKWEhGU3hLOHptc2VCZkVQNlBqWko2cXhnYjdpbU1ETmpxb2wwQlp0Y0R1WlRjek1iVGtZQm5ScW1zWDJDWjJXNVhHcWhYVkNIeHlFNnpac1hNZHJpUzBlM3lwb3R2VmVKNUF5VXVaaHlvTTJRY3EyajVUUFZrWFJPaWd1X2U4SVpxRjdtT3VFcTg?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方重大投资金额明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-amazon-237
+  date: 2026-12-01
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon launches Discovery Labs to find new materials faster"
+  quote: "Amazon launches Discovery Labs to find new materials faster"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxNc1g1WHE0cUJQemNwX051LW5rcFBBTHZYdGJLd3N2bE1jdEFpMTN1MzZsRWtMWElMTTFLdThlaC1jS3FYRDNScUdzdTg4RWwzVUtEclJFRkJIVGx1c2xxazl3UWxQS2xIT1QxelIzUm9yMFFkb1VNVEVNcVAzNjBrdlcyYVl1VlY4ZGwwejh3S3ItbGs?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):新研发机构正式上线。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-amazon-238
+  date: 2026-12-01
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AWS Context now generally available with free graph creation"
+  quote: "AWS Context now generally available with free graph creation"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxQVDdGM0NjUEJDYmZKY2RpbTczQXZUcnJsbFNBa0JRRUdzUmE1dllwOTBxMDR6MTFTTUhzdGpPQVB2T1pnZEMwN3RkV1MxZTdLV3drZ0RBMU42WDAxQWZTOVRmNTVlMFFCZzJpckRRajRzeXhjOVcwbXdWU1hnTElDbE5oYWtmY1o4eXRjR0ln?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):AWS正式GA重要服务发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

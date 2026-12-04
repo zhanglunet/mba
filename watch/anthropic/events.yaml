@@ -5092,3 +5092,124 @@
   source_type: media
   note: "LLM 预分类建议(high):AI发现量子算法突破，重大技术声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-03-anthropic-335
+  date: 2026-12-03
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Joint statement on transition to post-quantum cryptography"
+  quote: "Joint statement on transition to post-quantum cryptography"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTFBpVDM3YUpPdzNMNnQxZEFFZUh6TDN4X254UGZuQUYwLWFiZk9SRUgwTHkxczJKeTh6ZnpKRkhNNmNvWk9xTWdsb0UxTjFNNTVjVVNMcVZnempLR1JiN1JLRzY1M3JtR3VIOUVMZE1ScngwLUpJWEpFOHZuNEY?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方安全政策联合声明，重要非日常。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-anthropic-336
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 称 Claude 找到了希尔伯特空间不变子空间问题的反例，这个结果靠谱吗？"
+  quote: "Anthropic 称 Claude 找到了希尔伯特空间不变子空间问题的反例，这个结果靠谱吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuWGQ0SHdwU1BRMHB3M011NjNCSkIxNDRNZHg3VFp0NVdJUGdWdHlOb001OHBWNUpBOERPNjdqb0p5cDdQMFpldzhpaW1LYmVueUxqV0pLUUktZEFK?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Claude数学发现讨论，涉能力声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-337
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何评价 Anthropic 给出希尔伯特空间不变子空间问题的反例并完成 Lean 4 形式化证明？"
+  quote: "如何评价 Anthropic 给出希尔伯特空间不变子空间问题的反例并完成 Lean 4 形式化证明？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1Tc1ZRMjA2UzY3cTdlbHNHc0laTzNkaDh3MWpCX2hSRFpYTVRHVzdoNmFzVk5vclBPbnh6eE1tWGF6bGxMUmYyZnBSbE5HT2FaMF9zQXZXdlRfdFNKZlZJ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Claude反例+Lean形式化证明热议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-anthropic-338
+  date: 2026-12-03
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "韩国男子与Claude聊天扬言炸Anthropic公司，惊动FBI"
+  quote: "韩国男子与Claude聊天扬言炸Anthropic公司，惊动FBI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE15TjE0WWdHeUlreG92cDY0WlpXdTFLQjdmWHFDY19aSVYzN3d1WS1hNEUtUzgydGdrUzgxSDJ3OHFjQW95MVVnWEpybjE?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):威胁公司安全事件，舆情风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-339
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic宣称攻克希尔伯特空间“不变子空间问题”，近百年数学悬案迎来AI反例？"
+  quote: "Anthropic宣称攻克希尔伯特空间“不变子空间问题”，近百年数学悬案迎来AI反例？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBnc3hrM0xDT2c3VF9ncnB2UHpwNElWSXluTDhWakhsTmhneUhDaGNNQ3NSN2RXNXNyV2EyN0ZfdE9Wd1ZZWTlUbDJxUmpuZVBVZll5aEZEbw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):重大研究成果，或系误传需关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-340
+  date: 2026-12-02
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "每天花1300美元调用Claude，竟被Anthropic突然封禁，AI公司“喊冤”：代码和日志都可以给，可解释一周无人回应"
+  quote: "每天花1300美元调用Claude，竟被Anthropic突然封禁，AI公司“喊冤”：代码和日志都可以给，可解释一周无人回应"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBiclBoV09DYlJTdlZhcUpNOS1YQXVCS2U5VXc2eW5tZzhQeDdUVDNLMWdGN0NvQVRJWkZack9JOHZsMjZITmQxYU1oSnpUQQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):大客户封禁投诉，服务争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-anthropic-341
+  date: 2026-12-01
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "“AI破解网络加密”传言引发恐慌，Anthropic称发现后量子加密潜在漏洞"
+  quote: "“AI破解网络加密”传言引发恐慌，Anthropic称发现后量子加密潜在漏洞"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBGejRXM0V4X0lNRGF1VXBPU3JPdktfOUk0NWhHdENycmdvOEk2WFZnUTJISXFzdDN5OGJVMDUwakV0UmhXeUxDc3k0VXprRWR0YjYtdTNYT2l6SFEwTmJGdw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):疑似夸大的安全传言，涉品牌声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-anthropic-342
+  date: 2026-12-01
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic论文震动密码学界，人类最强加密防线被破解"
+  quote: "Anthropic论文震动密码学界，人类最强加密防线被破解"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jUHF6aUluTVVfeFRiQ1haVWhRUE1xemFFa2JCeG9fSFNvX1kzMlZCekNCeUtBUE1fOVJfZlgtYUJtR3dvQVJNcHo1Y3RtSlpuRFNZSkpR?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大研究成果报道，标题党风险存在。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

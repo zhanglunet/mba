@@ -548,3 +548,34 @@
   source_type: media
   note: "LLM 预分类建议(med):CEO争议言论涉欧洲监管关系。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-03-07-palantir-036
+  date: 2026-03-07
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence"
+  quote: "Palantir and FIS Transform Pharmaceutical Manufacturing with AI-Powered Intelligence"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5fOXBiOWlBQW1SLXpEV041elRhUVBfZllrMGd6c3o3TWRzRElMYlJVekFlR05aa3ZjSG42U3d6RExjci1pR0l4MVp6bmQxMXRtOTR4cFg1dko4bWRDX1E?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方案例落地，行业扩展信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-palantir-037
+  date: 2026-12-01
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "伯恩斯坦法兴集团首次覆盖Palantir股票，给予跑赢大盘评级，目标价$274 提供者Investing.com"
+  quote: "伯恩斯坦法兴集团首次覆盖Palantir股票，给予跑赢大盘评级，目标价$274 提供者Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTFBtcE9yc1ppOS1VRHZJMVBsUml0QndrM2drLXBaX1h4UGRILWRmUmxzT3RMWmk2bzVhanZndTYtazl6cW1yRkNrNmJ6YnBobGdlbjZmNnBDWk4tbzNkUXFzUFBMenY3cjVRLUJ0R1JqWVRkbUxM?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):大行首覆看多，具市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

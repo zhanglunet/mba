@@ -1440,3 +1440,19 @@
   source_type: media
   note: "LLM 预分类建议(med):大疆系子品牌业务进展，关联度尚可。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-01-dji-094
+  date: 2026-12-01
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "影石Ace Pro 3 正式发布首款自动对焦运动相机3298 元起搭载徕卡可换镜头与可变光圈_轻便_导购_器材"
+  quote: "影石Ace Pro 3 正式发布首款自动对焦运动相机3298 元起搭载徕卡可换镜头与可变光圈_轻便_导购_器材"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWc3NMTk5RZXU0Y3d1V0ZFVWwxdWttQi13cnpldUdfM2hCaUxtX2E1NmZFWUJlckE5NGJBenV6TDdpbUMxb0lHVE1UX0dtREtCNU1BX3I5aTQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰产品正式发布，媒体转述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
