@@ -2755,3 +2755,19 @@
   source_type: media
   note: "LLM 预分类建议(med):前工程师争议离职,涉品牌人才声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-02-kimichat-180
+  date: 2026-12-02
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美收緊芯片管制 中國三大科企投資計劃生變"
+  quote: "美收緊芯片管制 中國三大科企投資計劃生變"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjZlBjSkdsVFRZM3k5ajNjbHBad1VfbFNMMTlBY3hHY3dwZlN0U3hLNE9mRVJHbzRIYkNxQWNqUFdZcVhxY0p2U2hVSTBHUEVpWHVDOWV3YWV3UGFHTmNlTHYxZlNXd9IBZkFVX3lxTFBjZlBjSkdsVFRZM3k5ajNjbHBad1VfbFNMMTlBY3hHY3dwZlN0U3hLNE9mRVJHbzRIYkNxQWNqUFdZcVhxY0p2U2hVSTBHUEVpWHVDOWV3YWV3UGFHTmNlTHYxZlNXdw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):芯片管制影响投资计划，涉及公司外部环境。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

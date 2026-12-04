@@ -1946,3 +1946,19 @@
   source_type: media
   note: "LLM 预分类建议(med):AI解决方案定制进展，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-03-lenovo-127
+  date: 2026-12-03
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Lenovo Reinforces Sustainability Leadership with CDP Double A Rating for Second Consecutive Year"
+  quote: "Lenovo Reinforces Sustainability Leadership with CDP Double A Rating for Second Consecutive Year"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxNdXgyMGhIaTctMmk4ZE9EY0xZb3YzbWM2WG5yN2RESTdxUGRaZVM5MDlkbm5sckV4Q2RaWERCcGZtMzNGWXJoOFY2LTVfSHVYTThLVjl6NFJpQWVsaHZ2ZGFRRXBpMVkwd0Q4VkhVVGt5ZTRGbFZTZzJHbnJnQ19sc0hOejFfbHp3VkZoeFBxVk5MUXZDcXBGSDd4RXZ5Y3ZlTlZXdFhJSnpVS0dpWXdPcmptTmhUV0dRd1pXV0xGci1JeENCei1UcDlR?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方ESG评级获奖事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

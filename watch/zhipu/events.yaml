@@ -1058,3 +1058,19 @@
   source_type: media
   note: "LLM 预分类建议(high):重大战略合作公告，影响渠道与商业化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-03-zhipu-067
+  date: 2026-12-03
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "AI行业动态20261203：智谱开放GLM-5.4 API，首次采用Loop Transformer架构并保持上一代API定价"
+  quote: "AI行业动态20261203：智谱开放GLM-5.4 API，首次采用Loop Transformer架构并保持上一代API定价"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GdVdSTW9NWnJaU0Q3M21uNThOVm9meURaWW16emo2RWlZYW02dmNEY0JNZDROU0RQR2hITnlMbmF4VzBtcURVTFVyczc3YkszSDAwUGMtcVVpLWM1?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):主力模型重大版本API发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

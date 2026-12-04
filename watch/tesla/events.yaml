@@ -3796,3 +3796,154 @@
   source_type: media
   note: "LLM 预分类建议(med):合并预期加Terafab芯片合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-01-tesla-250
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉宣布暂停Cybertruck生产后，二手车市为何出现价格倒挂"
+  quote: "特斯拉宣布暂停Cybertruck生产后，二手车市为何出现价格倒挂"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFR0tudEZtUDZ6ZEd5eVpVc0FzdkQ0ZVMxRzFoSTNGeEN3Tndaam1KREVZV3JBWldxNmJQY2JEeW5SNWVyMHhRQ1cwRS1OdHUyQVo2Vkt1OGF0SFQw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):停产致二手车价倒挂，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-251
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD V15渲染画面沉浸来袭"
+  quote: "特斯拉FSD V15渲染画面沉浸来袭"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxPcC12UmJ6Ny1RTWdXSjZlc1ViQ2p2elVhSF9YRkNEZFh2YllwXzFYak15UHJnVC1jdjdnYWJSR20zQU5sSnBHaFI3ZC1hNEVWdnpDTHpMVjNWTy1EVDZjdC1vbG5NemNSQ3VibVBfNjloR3BTQ2RqX25nSkJRVF9Gdg?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD重大版本渲染更新，产品进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-252
+  date: 2026-12-04
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉或继续在德国收购自动化企业， 加码机器人制造"
+  quote: "特斯拉或继续在德国收购自动化企业， 加码机器人制造"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9yQi1WaTc0dDA1UWNVaWRwRTh4N2RLd2ExcXk3R1MzaXRBYlJhaDMwUnB0NVc1aTdEVGdYRnhlbGJjT0pHdi1rSVNCa2tYNDdz?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):或继续收购德国企业，传闻性质。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-253
+  date: 2026-12-03
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Tesla Chair Says No Deal Yet With SpaceX -- WSJ"
+  quote: "Tesla Chair Says No Deal Yet With SpaceX -- WSJ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOODJWU2Q0eUJUT3lwS2I2Z3VPbzhhRmxzSFFkX2NCZjU5UGFGTEd1djFveks2alRCcWlFdFVWN1VrRlRaMWQ4Nlg3elBDUzNjNVd4bFZTenU1ZHlDZGNiVXA4eEc5TzVFeXduemZmRUZWNEh5U3ZtWWE3cDAtcU9fTE9YOGQ2V1c2Ym1jcw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方否认SpaceX交易，公司治理动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-254
+  date: 2026-12-03
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "市场传闻：特斯拉股东可能向Musk施压，要求更新SpaceX合并谈判进展"
+  quote: "市场传闻：特斯拉股东可能向Musk施压，要求更新SpaceX合并谈判进展"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxPVFMyVmEwY3BHSlZadndrcjl5Qk1XbVdJUXlESnpNRFQzc1dCZjBKSWIxSUNuTzZvNzNCekZWQ2pwVm1LcVF5bWk1bjhJd191TUc4NnZIR2pBNUFBYWRlZkpidnZRcVJYYzBwWFNWX292cEx1Ull0eEpvMnZoWDRwTFNVaTk4T3BGa1JGUnRhWGh6clpYR1NvTlhYMzBuUUlTTW1Nb0wtdVEzVnJXd1hDeHpLcnE?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):市场传闻，股东施压合并谈判。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-255
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克称可能向企业出租擎天柱机器人 生产力有望达到人类五倍 - Tesla 特斯拉"
+  quote: "马斯克称可能向企业出租擎天柱机器人 生产力有望达到人类五倍 - Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE44Q0ZrdktDcVFsc0hPQXhtVld4OGJ2eUlWR0U5SzRZZXNOd1cxUGluckh5eGNfZzRRS1BSLTJrYjZscXBBdENLVklEOVYtZlBKUjNUYUV1SVhTa2NKLWtNOA?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):擎天柱出租计划，产品战略表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-256
+  date: 2026-12-03
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易"
+  quote: "特斯拉据悉与SpaceX加速合并谈判 目标圣诞节前宣布交易"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNRWF0bXh5UXVIQzJOZTc2ZEhua1ZzQ25MUk14WUFydFQzS01saU1sekQtYnktRjJkMEM3UVFCOE1DYjRFc185dVpvZzE4Nmx3TnplNFpUNFNpMlYyOXZQQWVoLUtKTi0wRDZyY2Nzb09BNHdMclZjQ0VVRlVKRW1nSE55dFNSNVVNcXZHejR0TF9tWFhicTFnWm1lSl81R3hib1p5RGdLa0hQSVlXRmgwaWln?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大合并传闻，未最终敲定。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-257
+  date: 2026-12-03
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "市场传闻：特斯拉股东加州公务员退休系统投票反对Musk的薪酬方案"
+  quote: "市场传闻：特斯拉股东加州公务员退休系统投票反对Musk的薪酬方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxQWFFIM2xFaWdHLUxhTWdLamRjNVF5eXdYOVF5NjNBS2hvT01BODI3R0pBenhkbjJYVDZSSW1NZEUwNnl5X1FodU5Yb1pwVExzLWI5ZU1jNFJBTTFMRGlSWWNhS2FrWTFGOVl4aENOaHU2X2NMN09sMTh6VUd5Sm8xaHFuNjA2SGZsYTgydEota3FJTzl3ZEhsaUFyaXl0bi1xdHJZYmppN0pjWk1TN0d5aVZsZXRCTTBhcTktMl9uVWN5U3hCZE1ZSjNWOEV1UQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):大股东反对薪酬方案，治理舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-258
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Tesla：与SpaceX合并谈判仍在推进，尚无最终协议"
+  quote: "Tesla：与SpaceX合并谈判仍在推进，尚无最终协议"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVWJJenZlT2ZFWVNLUktrR092Nk1TalJieHhaQ3dfSDZOVFBSWHJ1Y0Z0aTV5cnp6c3laY1NKTUd0QTNVaFdUdXpWa2wwSmRkclFXS3pTV0YyTzFrVE85SUtaTVZrcDY5a1g5UFQ1S2t4WWtpN3Y3QXQtaDVGNnA3OWdrcDloQWt0aVlwb1BwUGVCN1NDOWtqUnBFclhPX2ZNaGhMcmo4VGRUMnNFWS1nbjVYVXlZUy1O?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):合并谈判进展澄清，实质相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-tesla-259
+  date: 2026-12-02
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Tesla and SpaceX nearing $3.4 trillion merger, potentially setting up the biggest deal in history"
+  quote: "Tesla and SpaceX nearing $3.4 trillion merger, potentially setting up the biggest deal in history"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9HQURlWUY2c05FbkYyamRrLTd6dnQ3cVNka29GX0FRWkdPTkEyX0lKTkMySUNJcWlaT1FnYW9qWFBTWXVXQWx2aTJDZnMyeG8?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):史上最大并购接近达成，金额明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

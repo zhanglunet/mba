@@ -5023,3 +5023,109 @@
   source_type: media
   note: "LLM 预分类建议(high):与上一条重复的扩量报道，降级保留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-03-openai-329
+  date: 2026-12-03
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "How we measure alignment"
+  quote: "How we measure alignment"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xNVBUdmlBTDRLdm45NURXNHZ3cUV6djAzdEV4eHE5ZzRlNy0yMFR6SmN5U2w2dW1PTEpuT29UX1g1MWZEbFZUR0szQjhxYTN5SFA5UTJ4dTNLZnJ6bVI0?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方安全方法论展示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-openai-330
+  date: 2026-12-03
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Joint statement on transition to post-quantum cryptography"
+  quote: "Joint statement on transition to post-quantum cryptography"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTFBqNE5ZUG5yeDdjallabDRLcXN2WkFFSGJnNWVuRlE0UXp5amNsLUUwVlBDaTJuVE5TY1FBNXZWOERmelR6LXk1YU1Kc3hwMklIQzVlUWFvRUhnSk9FekEwMkktcEtGXzZJVVV4SnFLSS0yUEJZNWc?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方参与后量子密码联合声明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-openai-331
+  date: 2026-12-03
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "AI又双变强了-OpenAI Astra发布"
+  quote: "AI又双变强了-OpenAI Astra发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxNUnVCXzQyZVVralhUOU9MLTFic19rWHpZVEtHcXRUcnBscDJQeFFuNTA3ajgzcjBfUEpzcU02LURobkZEajh4bGkzUHpkZUVoNDNOQnhZMmVSOTBxM2g4NlI2djB3WjFHRm1mbzJYV2RCeE1vcnRKQ0FNOUlZMU9zcmRZOTY1bG1qQXJrTDhGbEVKNFN6ZG5sbmw0Um1zU21DN0RV?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):主力模型Astra正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-openai-332
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI第四季度营收未达内部目标，GPT-6.2增长乏力 提供者 Investing.com"
+  quote: "OpenAI第四季度营收未达内部目标，GPT-6.2增长乏力 提供者 Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE9JOE9MVzBmZzhTdHM3YjNUamtZdTJfNFYydnpXdFlkcDdpNlV0TUxUUEE4T0VLUnV4WDZaTWRhTmgySGxidWoxSmRqeG1nbmhFdjJ4aE9hLTZoc1NJTFJQT1FBR2hQR0g1eWtPeEZ6d1k?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):营收未达目标，关键财务负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-openai-333
+  date: 2026-12-03
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI被指排放将超挪威爱尔兰，两机构向联合国投诉"
+  quote: "OpenAI被指排放将超挪威爱尔兰，两机构向联合国投诉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9oS3R2TVVzLXNQWk1XaEVGZ2ZHRWdQeUR6Y010UUJBck5RNHByaXhfTVJ2UWtkeWQ2NEhBZ1lJMVY3TXRDSlI0N1Jna1Y?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):环保组织向联合国投诉，负面舆情事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-openai-334
+  date: 2026-12-04
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI年末力促增收，营收仍低于内部目标"
+  quote: "OpenAI年末力促增收，营收仍低于内部目标"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwJBVV95cUxQRFJaNFVhLVJOVWRqd1RmbXpiNVU0SUx0ZDN0RE45amFZRUlBdFMyNEVkWDZvMGlNN0NhWXcyVXFiOG1OWml6Z2pZa2M0SmJVOVgtWGNqWVA4UTdLLXZ2eGVPRHlrQU1uT3JGeHZLVmpzZ3JRdTJhTVc4N0p5RFR3RU1VbWFYTVl0QWxQRHhQWVZPYWphdDM4Sm9zUFBXeFlQS0c5eXRxYzhRVi1NZ092UFJMRVJ0VGdfNlhMTEtmZ1ZUcGFwdkt3SnBKQjRCdnFENWVRNFB0dmpOelhWekJ3ZDZHdHdWOXZEY3RkMUdSSUxiem1VWjJFTTctYWhINXdLdkVhaFdCYVFtdzg?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):营收不及内部目标，涉及经营基本面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-openai-335
+  date: 2026-12-04
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "华尔街日报：OpenAI年末冲刺增收，营收不及内部目标"
+  quote: "华尔街日报：OpenAI年末冲刺增收，营收不及内部目标"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQMUotS0hsM3c2LVYyZlJQajk3MmFNTTc2dTNVZnZXcG1IQlExYTRkamZJendoN2s5MGNOS1g3UUVuWWVza0RoOEZkN2J6QzBpM3o4d3djWndLZnFfSFN5R003dzBaM0JJcDB4Wk8ta0VDSGNhOEVya0VKWTdWRnBKcmhNb1UzbVBTY1AtSDdNeHJxN2hPU294TF93?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):官方对齐衡量方法报告，安全叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

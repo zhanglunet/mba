@@ -3810,3 +3810,109 @@
   source_type: media
   note: "LLM 预分类建议(high):海外获奖，正面影响力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-02-huawei-251
+  date: 2026-12-02
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "鸿蒙终端设备数跨越1亿规模临界点，华为表彰七万余名公司及合作方员工- 华为"
+  quote: "鸿蒙终端设备数跨越1亿规模临界点，华为表彰七万余名公司及合作方员工- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxQbEFudFRnWXltWmNGZ0lDdmN4eGI1NWhIc2h1SW50OVJNQVZTR1J1N3E4bERnZEUwbU1oVl9DeGNDYmFOZ25hN0J5b0ZPLXFUWWdQb0xidVc3d3UybjFpQ2dzcG1laVh0bGs3QVQyazZ1WnFITGdTc1A1bzNIN2hqU0s4RQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):鸿蒙生态里程碑数字公布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-huawei-252
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "中国电信和华为联手，麦芒50换成麒麟芯片了"
+  quote: "中国电信和华为联手，麦芒50换成麒麟芯片了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxONUJHT0hjMklQOC1Wa0l1WFdmbzhlVnhHZnFSNU5VUklOUURtbklyR2M2WWcyQ3B4UkFBbW14WXBHMGpNY1dKc0tmdWRqRDNJSVpWT29oZnRaZS1RWUVKalJ0X1BKREl2TndiYlJjTmVWaEJ3NnNoajJUUzc2YXZrTlowQURvX3lq?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):电信合作款换麒麟芯片，产品实质更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-huawei-253
+  date: 2026-12-03
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "下放中端！王曝：华为 nova17 阔直板 12 月登场，首发麒麟 8030"
+  quote: "下放中端！王曝：华为 nova17 阔直板 12 月登场，首发麒麟 8030"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE1taGROVTJJM0JYT1BfZnVBLWYtNk9NbHUtUV9vN2pfcC02bHZTeHlGdHFNaFE0VU5JYjBfTEtxSTItM3J2WVNid21kcFNPNXNfSlRpcDgxQmU0bkF4bURVbnJXcUViZTZIMWF5SGFwV3FSZw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):中端新机传闻，未正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-huawei-254
+  date: 2026-12-01
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为“Widen the Wow”发布活动走向全球"
+  quote: "华为“Widen the Wow”发布活动走向全球"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9ycEdUbVdQV1pZcWxjZHlIZDNrMFpiOFdTemxDc24wYUhkOERHSlUzSzBaU0lnT3pYSHAxT2VMUEYxT1FFRkZlVzhMLU5hZXlMWTRiZVlhS2x4ZjJVMzU5OHJkbm0?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):全球发布活动，品牌营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-huawei-255
+  date: 2026-12-01
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "HUAWEI标杀回来了！麦芒50携麒麟8020炸场，曝12月3日见"
+  quote: "HUAWEI标杀回来了！麦芒50携麒麟8020炸场，曝12月3日见"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QSXIwVkhEQUppUFN0cXhmYU9LSElrdGhGNzQtYWVrQzlZZHBHaDdMbHhSOEJueERiRDlwMjRaUzR6akFOVHlHMU9HQ0FSRkFkN3BVaHFRbllHNnVVUHY1MQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):麒麟新机回归，重磅产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-huawei-256
+  date: 2026-12-01
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "华为全球创新产品发布会定档12月10日"
+  quote: "华为全球创新产品发布会定档12月10日"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxNYmxWQ0FGVkIzYzR1Mm1JZml2YnV0cjlfb0p6UnZhLUhuS1lXZmxLUC1CXzYwa2ZQQ0ltWGtfZC00eWpVZE5oamRaM3ZySkJaQjY2akpmc0l6UmZoc1h6M0hnUkNuei1pSzRhQXJRR1lPQmdkZFZ1d3MySURvVDRXVUd5dw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):发布会定档预告，事件性一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-huawei-257
+  date: 2026-12-01
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为标时隔五年回归！麦芒50官宣12月3日发布：麒麟8020芯片、支持星辰防诈"
+  quote: "华为标时隔五年回归！麦芒50官宣12月3日发布：麒麟8020芯片、支持星辰防诈"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE4teHYxUGlWQ1plQThmc0c1X3M1alcwaGtXcUVLZzhQN2ZSTGFqd3ZLcU5NSWlYamkwYzdFTU9KYTVOUnlxOE5FM3kyUmxHTURsOGZmbEZ5SjdHNWs5ZFFRUg?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新机官宣发布，芯片回归有品牌意义。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

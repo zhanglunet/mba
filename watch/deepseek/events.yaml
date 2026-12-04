@@ -3094,3 +3094,79 @@
   source_type: media
   note: "LLM 预分类建议(med):DeepSeek刷新纪录，正面成绩但标题信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-03-deepseek-203
+  date: 2026-12-03
+  dim: W7
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek AI Systemic Risk Management Policy Summary"
+  quote: "DeepSeek AI Systemic Risk Management Policy Summary"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcUMzMlpueGpITHdXS2QxMnFwRTNaMjBkZzA2VFNxczBLMDNZbkZQNUctVWV5bFB3MGRzSjVQQ3VGRnhDR0dBMWpHbVJIcllpcFZqc3dDOUZ3LWRIWHc2SG5PaUJFdHAwRVM4clRUV0xqMUJoV2YwcU8tZFltMmhXWmY3Q0F5c2xPQUR1VXhzVVh1Q1NwQkV2WDdwb25MelcwMTFGdHk3NGRnM3pPajM2TTh1M0p4Qld0?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方风控政策摘要，日常性内容。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-deepseek-204
+  date: 2026-12-04
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "深度求索推出措施 限制高风险AI模型开放下载"
+  quote: "深度求索推出措施 限制高风险AI模型开放下载"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxORTRWblJjMHBHUVpPUWhxZHVNa1lyclV3LVFrb0JjcS1uRklRUzlOcVZVZkwybXFfUGYyR1NaVlBZTEY0cFktOE4zbHFfOUEwQ1dlSTlyUVM2Y0JLRmxVX052UG5Nd0JKOTZkNFp3SkRhWXpGUDNmbDczT0wyOElqTDlLQ2hxLXpGcTRwa3pUQnp5T3RzSlVpZEhGWFY3clFSaW0zdGE5eW1Sdk1oaDgxSFE0NTI?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [origin, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):开放下载限制属治理举措，影响生态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-deepseek-205
+  date: 2026-12-03
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek公开华为晶片推理数据 国产算力商业化提速"
+  quote: "DeepSeek公开华为晶片推理数据 国产算力商业化提速"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE9ZdlhmYWdSaXhYRHNYb2ozMHVkcTMwdGo0ZDdOelVZd0NKMkZqRlduOE9lNEVrUURZS3ZqM1NHeWV4Rm9TclJhMnlzc1NYenRlTUUyeUstNm51TlhLdW1WNkttNVYwdUcwYjdz?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):披露华为芯片推理数据，技术合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-deepseek-206
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "国联民生证券:《计算机行业事件点评：华为昇腾+DeepSeek打造模算协同标杆，国模+国芯走向推理平权》"
+  quote: "国联民生证券:《计算机行业事件点评：华为昇腾+DeepSeek打造模算协同标杆，国模+国芯走向推理平权》"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE1aZENVWFA0aldfbUNSVmJETWxHbUtXN1Fva2Z2ZnhsQm1SLVhwQU9ENzkwdmFwSjNnWUFLVk1xMnhMd0ViZkJMN1lBTzhzTFZY?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):券商观点评论，补充视角信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-deepseek-207
+  date: 2026-12-03
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "深度求索发布 AI 系统性风险管理政策摘要，为模型权重开源设定三档标准深度求索发布 AI"
+  quote: "深度求索发布 AI 系统性风险管理政策摘要，为模型权重开源设定三档标准深度求索发布 AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE43TUF5LUp5YmNhMU1ROUZ6dTVrVG9yRmp5THZRN2lNTkhWUXlxa1dTM1V4M2FQLUc2OGtXMFF4VWN1NzJjNTBSelp0bkZZQkZYUFlaRm1Dck9PTDN4RXpfZ1dZRUlEbFFSWUJkMEtB0gFzQVVfeXFMT21BTUZUWWxYOW5ZMGFTVXhKVjMtMHdqSVJSRG0xV3VUeEdiSWtfVkJFZHFnUm1hRC16WnRPWkZiWDYtOHJRa0dRZjRwNUc5ejRTRW11LWg4VlRUN25paGo2ZTh6ZVRzemptQldRRFRMc3Vjcw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):官方风险管理政策，开源标准发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

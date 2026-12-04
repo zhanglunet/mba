@@ -4333,3 +4333,79 @@
   source_type: media
   note: "LLM 预分类建议(med):合并预期传闻，无实质交易。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-01-spacex-285
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达联手SpaceX，要把AI数据中心建到太空！72颗GPU组成超级计算系统，马斯克称太空将成部署算力最具经济吸引力的地方"
+  quote: "英伟达联手SpaceX，要把AI数据中心建到太空！72颗GPU组成超级计算系统，马斯克称太空将成部署算力最具经济吸引力的地方"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ES2gwZkJkcGtjRU5wSHRuemItOTZ1RWNlU0tLUE1vbFBBel9iNXZ6Znl6ZFZVVEhheEFGVmR6WV9uMFgzdTNHRmNheEVTdnAxZW16WER2R3lLZnhL?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):英伟达合作太空算力，重大战略动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-spacex-286
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI与SpaceX达成协议，前者AI模型将接入Grok Build"
+  quote: "OpenAI与SpaceX达成协议，前者AI模型将接入Grok Build"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5Obkl0cFBuZ2JneXBTNEdiVGlyYjJZd1lfZHhvdTRQcm1pRTRobXlQR2g2R2FGeFliX0s4ZWRwTUEzWk9waE9nbmE5WlUtNlQ5dzJhV3RYRlVQbnQyTEoyclBKTGx3ZXNKS05zZXVoUTNUeXRjZFZoXzdIWF8wOEU?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):OpenAI模型接入Grok，生态合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-spacex-287
+  date: 2026-12-04
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉称与SpaceX合并无法保证成功，马斯克：消费者或一年后用上机器人"
+  quote: "特斯拉称与SpaceX合并无法保证成功，马斯克：消费者或一年后用上机器人"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtaG9xOTZwQVpEZnNWM3RMa1JoSkRQbEZKc3RSa0dUVXdGdHFHNG9oYnNnY2czT2ZkRkFKTWlEQ0thVTk1eGxOa3ZMS1BzRTBhMHphV0hodndyWkFFclVOVw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方称合并不保证成功，实质性回应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-spacex-288
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉据悉与SpaceX加速合并谈判，目标圣诞节前宣布交易"
+  quote: "特斯拉据悉与SpaceX加速合并谈判，目标圣诞节前宣布交易"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxPSmVjeDZxY0JuOWtpY21fcnpyRHYtNUM3M2JYcVlXcGM4TXZxT2dRNDJiam5KMGlkUnFxdGlpS29OV3pOZ0xtc21aOVBQVTlWMFNTMkcweGFSeVc2dFdNbUxuSzJrMzBGZHhEVzdHOWRGZW8tcl8xWGt6M1I1TllNT0NxWXlsLXN1bmZxeFRMcw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):合并传闻重大但未官宣，双条重复。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-spacex-289
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "环保天地 - SpaceX火箭爆炸污染环境 墨西哥称将向美国提出交涉"
+  quote: "环保天地 - SpaceX火箭爆炸污染环境 墨西哥称将向美国提出交涉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogNBVV95cUxOejBJLXJLNmdfa19VTnBoMWc0aHpNOEVOQk9QWUoxWXF1VjZ3Q1NCbWwyWUJ3MC1ORmdxR3IyNTd0c21ZQkVhSnhEQTVEVjJSamVZaUxwRzRsS0RMbkllb1JhRkhOM2tPWlViNTR5NWZaVHNycDZGeUFhcGJwQlc5MGFzT1lCWmJPODhBSklxTUZtS0NUM2dXWktmVzFoNVhadGtkQ1lFbDFxMXdDQzMzTm90dVhHX0dTdDNSOEhTSWJEQ25obF9rRVdIeHpCSDRaN01PaE1POUNDbVQzR2NObTVFMXR4cTl0YkJvS19hdVhKNkhMNmpCQlJBejZUMlpiYmtIM1pDZGc5V3FJRzZyeUFxNDZ5TVFjdnlpV2ZNaFpvYWlZWUU0WExaY1RqMjVpUW0zQmN1dFRMZFNGNi1nUmllRUhVYWc3X2VRdmhwSkRieE9uTEZWUW5VUG5nQzhzY1dNNDJtOFpmVmZTTHJTVUVrZEZ6emVySEhCUmJtbEk3OFNPQWFES1g2NlplX3JVYU9QNnFYZ0FkY1V0M2JrTEVB?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):爆炸污染引发外交交涉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

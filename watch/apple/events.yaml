@@ -4445,3 +4445,109 @@
   source_type: media
   note: "LLM 预分类建议(med):AI生态扩展并映射竞品尴尬。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-03-apple-293
+  date: 2026-12-03
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple reveals the winners of the 2026 App Store Awards"
+  quote: "Apple reveals the winners of the 2026 App Store Awards"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNRlJ6YnVKdnNFc0hyRk9JOHpyU1A1cF9CQzQxWFlwQmNJaHhZMjlQYkljbG5LVjdoaTU5bGI5UUhCNHNwSndZZTdlb1NUYnMwY1J1ak9ENk1xSGRsTGJsNXA1RDQ4UjFmQzlxX0FTSE9TNUF4Z0lxMVF4cjNzZTdkTFBRM0Vla1lQalBIaTJkQzVfMXRneUdUdzNB?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方年度奖项活动，生态正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-apple-294
+  date: 2026-12-03
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看 iPhone Duo 内屏持续开裂，维修零件出现短缺，甚至需要同时更换铰链和两块电池？"
+  quote: "怎么看 iPhone Duo 内屏持续开裂，维修零件出现短缺，甚至需要同时更换铰链和两块电池？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zNEV0R2F1Y2ZHNjJWVzAwSW5jUGNiNVlaLXBHNkdSRkE1MXp4WEptZDNXeW43Y29kbUliYUVzSXFMNU1JQ1Bsbjc5LXNsbWRibjZYQ3pINGd0a0pIVmpB?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰产品屏幕开裂与维修短缺，质量事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-apple-295
+  date: 2026-12-01
+  dim: W9
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "今日科技晚报｜小米18Fold全系涨价1000，起售价升至11999元；iPhone Duo据称小幅减产；荣耀Power3或采用7英寸OLED屏，明年1月发布"
+  quote: "今日科技晚报｜小米18Fold全系涨价1000，起售价升至11999元；iPhone Duo据称小幅减产；荣耀Power3或采用7英寸OLED屏，明年1月发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJTzNtWEZiSzV0dVZ0OUFJVHpSTEtGSGZVa3pkN0hmN2o2YWtxTmF5Z0dCY2dqUkVsR2F1NFpqSUh2bVBGRV81ZDZfa0RhTENQTnRDWlRDS0pXVHNf?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):涉iPhone Duo减产传闻，供给信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-296
+  date: 2026-12-04
+  dim: W6
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果Apple Watch新专利曝光：触控条或取代数码表冠，集成Touch ID"
+  quote: "苹果Apple Watch新专利曝光：触控条或取代数码表冠，集成Touch ID"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BX2JyUU5tUkVMSFJPNmRFY0owOThHNzdqcFZjSTYwUjZHNGZxVlp2S3RILUExbWlUYlpOT2hfNDRuYU5PZTE0QU83S1Z5NnQ2Zjlhc0Z3bzhGcHRC?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Apple Watch新专利，轻微产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-apple-297
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖"
+  quote: "2026 苹果年度 App 发布：AI 退居幕后，「古法手搓」获大奖"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBmOHVYaFlDQlNYLXhHTFVDSFpqZWFTMGpUTXI4UmhHT3RwMEVZY0tkclpxaFlTN0N3ODRQV25fVjJzckk?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):苹果年度App奖项，涉AI战略叙事但非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-298
+  date: 2026-12-04
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果新专利曝光：Apple Watch拟用长条触控传感器替代实体按键，集成Touch ID指纹"
+  quote: "苹果新专利曝光：Apple Watch拟用长条触控传感器替代实体按键，集成Touch ID指纹"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRVBJLVM5RXp6UGs4d3lVYnBDR2NRU05MVVR0TVVzeUtLdW0zQ3c3SzJDYUlRbWVZVTlOelRPNWNDUWNYaUpSeHNzZllTWFhkRmREUl9lVWw5d1B5a1F4QW1lS2xBZ3lRRHMyeTBMczhvbU9hME40anVGT285VThLeHdQbm1YUGNJ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):专利曝光，常规技术储备信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-299
+  date: 2026-12-04
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "无需连接iPhone，200万辆宝马/ MINI车机将预装苹果Apple Music"
+  quote: "无需连接iPhone，200万辆宝马/ MINI车机将预装苹果Apple Music"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE5xUWVjcHFSWWVwOElpMjNCZW83ZnF3MGNwX1ZOb24yODZCTG9rd2VUd3kzalhlOGZhd3ZNMkdIa2VJSXBhYVE5aFVfM1lzNEM4SWlFbE1qdm5lM2t2RXRKTTZkV3NfcEw2SFdVNUpwaEdNbXZEMzc4M2ZBWGdlQQ?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple Music生态扩张至宝马车机。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

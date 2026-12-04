@@ -4066,3 +4066,139 @@
   source_type: media
   note: "LLM 预分类建议(high):CEO承认芯片转运中国，涉出口管制。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-03-nvidia-268
+  date: 2026-12-03
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate "
+  quote: "NVIDIA’s Sam Stanwyck: Super Intelligence, Simulation and Error-Correction Breakthroughs Accelerate "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9MV2l5ZXpJaTNDS1pUM29rdXM2S053RmM4MkdQXzl5djFmX00wRGJRZmNqcmF2NXZmc0tiZWRNV0gwY3BjVnJFR2ZvMEh0RF8taDk1SzhUa3M0YmphekFpdkp5ajZBVkRaRzk5SDhtWVpkSWlSVkNRSElsVzV0ZkE?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方博客，技术观点非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-269
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
+  quote: "NVIDIA Strengthens US Quantum Leadership With Groq 3 LPX Breakthrough in Quantum Error Correction"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE9PZWdvcVdTQ0UtdGRRQ0dRcjhQcDYwT3lJTGVVdTdWaFpyNkZxaV9tS2QwbTNZMnkweE1LeFR0aG9SU21ZdVp5azNWMk53eUNCbWFHdVZ3aDJXbGVPQ1BnbG02Qk5BS3pRSG1JZUV1TWVPQ3E2OFBqSg?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):量子纠错技术突破，属重大技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-270
+  date: 2026-12-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+  quote: "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE1ObjhNVmlvTXdka2E2dFAtdkxDWDhHSklveVdDcTBKRVZNeENuV2Z0ZWRMbkFvcGYyaHpGbGc0eXV3QWw2RUJQZFBEWHR0dFE0b3cwcjgwcDBZZWUweUJPdmhLeG9JOWNRUURPQWRQYUZNeUZfZjVOenl3?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category]
+  source_type: official
+  note: "LLM 预分类建议(high):机器人应用案例展示，非重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-nvidia-271
+  date: 2026-12-02
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "'What Matters Is Doing It': US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mis"
+  quote: "'What Matters Is Doing It': US Department of Energy’s Darío Gil and NVIDIA’s Ian Buck on Genesis Mis"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibEFVX3lxTE50ZXNuWk5XTVZwSW1GSDMwSl8tblVFMG04NFZhdGdGVl9WS2lNa2pHYmpUblNPVW5tdE9JLTYtYWhLX0Q5WEg2ZmkzRzNKR2JyeFVHbHptbTUxd2JvNWhRMDdNd3RVX25PV1E0Nw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):与能源部高层访谈，具信号价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-272
+  date: 2026-12-01
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit"
+  quote: "NVIDIA’s Ian Buck: America’s SI Infrastructure Is Being Built at Home, and Headed to Orbit"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBKa2ZoWVZ4NkF1SkJOWGVIYzBnTVQ3THd5RVNoSWFmZjN1LXFEbEEwTGtmZE42VW8wdVhPbmV3Mms0eWNFdU9uSXJJQjR3Q1c1UHE4cjRQNGxleTZhTXc?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal]
+  source_type: official
+  note: "LLM 预分类建议(med):高管谈国内基础设施建设动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-nvidia-273
+  date: 2026-12-02
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "黄仁勋结束12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？"
+  quote: "黄仁勋结束12 小时闭门质询、否认泄密，特朗普说没问题就让他回去工作，这场调查本质是在争什么？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5IVjRES0ZUWlpMbV8xVG83Ny10ZjlRd1hBeE4xTzR3WlFyZi0xZUdKWFR2eFlwYkF3OTdPWEJ3NzdEbllkOFVCSmFpSEVFRENQbHJMZTdYY1hDWWtETjFn?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CEO接受质询事件，涉监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-nvidia-274
+  date: 2026-12-01
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达联手SpaceX，要把AI数据中心建到太空！72颗GPU组成超级计算系统，马斯克称太空将成部署算力最具经济吸引力的地方"
+  quote: "英伟达联手SpaceX，要把AI数据中心建到太空！72颗GPU组成超级计算系统，马斯克称太空将成部署算力最具经济吸引力的地方"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ES2gwZkJkcGtjRU5wSHRuemItOTZ1RWNlU0tLUE1vbFBBel9iNXZ6Znl6ZFZVVEhheEFGVmR6WV9uMFgzdTNHRmNheEVTdnAxZW16WER2R3lLZnhL?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):英伟达太空AI数据中心合作，战略布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-nvidia-275
+  date: 2026-12-03
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋将公开作证　美国议员称其证词与英伟达首席律师不一致"
+  quote: "黄仁勋将公开作证　美国议员称其证词与英伟达首席律师不一致"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBrU3JscmVNVGh6czVCeThpNWVQeUNPUDFVT184N05TV0Y0ZHBqWU5MUUZrWU1nd25HX2NiRkNyZ0N1ZDYzZXQzTnBtWDVna09kUEJZeWR1RS1tZHFYY044Nk1oNllHWG_SAWxBVV95cUxPcmZIZGd6SGloUHhBQUE1VXN1QXRVd0lxTFItVnU0UlhwZ2NaN0E4dE4yZW04MG8xSW9RRkhhbTdicHJuVm5ZY0ZUUFRsNVptajRrR2FMemdpaTVoek5hUGNTWS1VU1lpYkZneFM?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO涉国会作证争议，合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-nvidia-276
+  date: 2026-12-03
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达（NVIDIA）退出科学碳目标倡议（Science Based Targets initiative）"
+  quote: "英伟达（NVIDIA）退出科学碳目标倡议（Science Based Targets initiative）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE84dlFRSmFTWG9PM0h4eGs1U19XLTFNZVpxSmFVbEJvalo1MjF4M2N0bWR4NFhDRkg5dmtxLUdxSGJVeVpoSmRJeXZ0MA?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):退出SBTi，ESG负面影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

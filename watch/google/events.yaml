@@ -4655,3 +4655,109 @@
   source_type: media
   note: "LLM 预分类建议(med):搜索产品方向性更新，中等事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-03-google-307
+  date: 2026-12-03
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing MedGemma 2: our most advanced open model for healthcare"
+  quote: "Introducing MedGemma 2: our most advanced open model for healthcare"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWTBtc0tYMVdyeU4zaVBES2oxQm82MTEzWE9rV2REWHRqQ3EzcmhRM1ZEWXJIcy0xTEdwc3pXUnB5aWNMZkhpSEVMT2xWOWhyUlhEeU5pSmZFMUVVZWpmcWF3VWVLWlQ3TFh0Q2wtZnpFQndYbXc?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):谷歌官方发布医疗主力开源模型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-308
+  date: 2026-12-03
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing mid-conversation instructions in the Gemini API"
+  quote: "Introducing mid-conversation instructions in the Gemini API"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxOVmNUM0VoZXBMZTAxT2tycjJkZmM1c29YRGVkTkFCemJUWTJXalNxNFh0aDFHZ2o5c09RZHc1ZFp4TF9OLVpPQzBaVWZsLUdCMnhVT0FnWEd3NjFzNVBORHVZTTFKTkU1LWZCVHlEcGxjUWdwS0pfYU90Rk11aXVHUURlMkZZVEotbzV5bDctWEh5a2VkOHZXbDBmelJZVUd3Wk1FMw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方主力模型Gemini API重大功能更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-309
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google Search Console（谷歌站长后台） 重磅更新：生成式AI 终于能看点击、CTR 和展示份额了，附后台实测截图"
+  quote: "Google Search Console（谷歌站长后台） 重磅更新：生成式AI 终于能看点击、CTR 和展示份额了，附后台实测截图"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRZ2RWcnhhZ2g2dUdxcG42c1JoX2dzV2tINDdhZHpSaTk4N1E0ejRHMkRPWnpUcWpyRUZXRVcyMHJDYlV1bGhoaDJVRGZhYjV3aElJMDN6UkdHenJC?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Search Console重要功能更新，附实测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-01-google-310
+  date: 2026-12-01
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "刚靠新模型赢回口碑，谷歌黑五搞促销就大翻车了"
+  quote: "刚靠新模型赢回口碑，谷歌黑五搞促销就大翻车了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB2NTlRVDZOTXAzclBKZ1hway05Y2FEcHAtdHBzSF9iNmlHNVRkUS1sdHZub01XdnJOcTVfZXBRWlpxY2dFYmV4Rkxfdm41emh4Wi13bjFRRzVmR0Rp?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):黑五促销翻车，负面事件但程度一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-311
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩"
+  quote: "谷歌Antigravity面向中国香港、澳门地区开放，Gemini 4模型权限与套餐挂钩"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ0JrNXkxWkRrSUVjNVRmN3R5OWZRVHJ6MjhRU3BpWW50VjN2SkI1QlJOelZrU3FtLVRuZlVDd2V4Mm40Ulg2bnJRZW8taXh6SndMV0xTUVFBdDNXNk5iTVdlYno2eHQ0QnlkLUFpSmJVeURsRzVNcXd1aVdTQTRNT1FEYmp2bXROdFlVXw?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Antigravity扩区并调整套餐权限，策略性变化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-312
+  date: 2026-12-03
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google推出Pillowfort 几分钟内即可创作可玩的2D和3D游戏"
+  quote: "Google推出Pillowfort 几分钟内即可创作可玩的2D和3D游戏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNS28xcU01eVhHWmtETWdqY216M19rMHlaeFFpSWo5TjRxLTlLWGRMcWFFeDFGRXE5Y1EwSDEza2hrd0lxSGhnQXRHYS1WVkNMYWlaWVJPZHZpQXJySV9OMA?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新创意工具发布，属产品拓展非旗舰。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-313
+  date: 2026-12-03
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布Gemini 4 Live系列语音模型"
+  quote: "谷歌发布Gemini 4 Live系列语音模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9yRXhIMmVpYmplMjdILWY0TXdockZzOWNkQ0tYNlVsVGtWYmFEWXhHeWM1ZEswUHMzN09LXzNOLWVDeEJReG9ydFFNYWJ3WTFxc0xUb1RtZVVVSEw2TUxtRHFQY0kwVE1LUW1zd29PUGhJbkpwRlJfelUtZGpxd0U?oc=5
+  fetched_at: "2026-12-04T03:17:41Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型重大版本发布，符合P0判则。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
