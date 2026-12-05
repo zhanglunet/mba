@@ -3634,3 +3634,109 @@
   source_type: official
   note: "LLM 预分类建议(high):AWS正式GA重要服务发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-02-amazon-239
+  date: 2026-12-02
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades"
+  quote: "New Kindle Scribe update adds easier navigation, voice search, and annotation upgrades"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5Ea2l3UmJRaWhGWWlvRFMtdVNYUTNFRGJYNmNxblI5TTRaR3lkVElITVlsdG41em9HZEVsLTJacy03VU03TXBiSlBCeFNZZ1paY1VGNE81THdEamRzeFotbVo5WWhKNFRVR003T3hreVZuSVI0MUlVWXRvOW1IVnM?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Kindle产品功能更新，具事件性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-240
+  date: 2026-12-04
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use"
+  quote: "The ‘closed-loop cooling’ myth: What the label gets wrong about data center water use"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxPeDB1SUpUWExzMzNDZXhQeDNSX2NnaEM0WU5CbWdDOHNLUWxabXMwbGgtM1lmaWZpTmRpakkyZlBOeS1QSzdLSDVkblFONVdIMk9YaTZBekxlbzRpbzBWNUNpaXhUMmUwQTBQVkoxM19sVGdYaTlxZDZpcG0xbGFLUGI3Um9aQlBCTVNsdlZOdWV2NHNoa2dlTU1mVmFfRjlaekJidFpR?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [origin, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):回应数据中心用水争议，有舆情价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-241
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Context正式可用，给Agent一张企业业务活地图"
+  quote: "Amazon Context正式可用，给Agent一张企业业务活地图"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFByLU5Gc210VjVMSy12NG1NZy0tcWVVTjhqWEp2NlZRSzU3Q2F0YVl1TDJkWjdnamZyVTVMdFRMbFZYN05Pb0s4azJ3YnNhREtkQVRESngyN3l2SVB3?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):产品正式可用，AI功能更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-242
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Continuum三大新能力发布！机器级速度为安全护航"
+  quote: "Amazon Continuum三大新能力发布！机器级速度为安全护航"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9KUHNfMHVySDUxa05UTFM1ZVdyX01UUGJYQ2xhWGRnbzREcHRWa01Jb2xESGJodnZRU19WM24yY1lDSWZXMGlzY18wa2Q5ZGxhMkhQTUF0Yk4wV21h?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Continuum新能力发布，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-amazon-243
+  date: 2026-12-03
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Greenlight重磅发布：给Agent画个圈！"
+  quote: "Amazon Greenlight重磅发布：给Agent画个圈！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9IOThqMWxlZk94a1dBcHgwRzdnLVN2eGlGWHMyOGJrRDhWUXVJaXhIY0hBTUFCWDB3cmdzdzE0anp4RjFMTkYyX3RYd0tiUFNOM2dsREQ3UDJxZVdD?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Greenlight发布，产品新功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-244
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技推出Amazon Continuum三大新功能"
+  quote: "亚马逊云科技推出Amazon Continuum三大新功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE03bnNScU45eTVvSWdJNnRhcF9TUU5WbV9Gb3djdVdjUlgzM2NWaHdWZ2dxMnhfQVpyZllSM2M0dFppOEhzdEh2SHhNSnFReDdFWUFQNVd4SElWZTBiMGVHX21td0U4VHRrVkI2MFVxUQ?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体确认功能发布，非旗舰。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-amazon-245
+  date: 2026-12-03
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本"
+  quote: "亚马逊云科技扩展基于 Arm 平台的 Graviton5 产品组合，推出全新高频版本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TM2RZS3lrZk5OUzRqZk9CQUFxcTg2S1VIQkpSOVI5NW9rVXAzWnhFVm92T0NLaDkwWlpmdEV6ZlFUS3p2NHpYaHR2ZUtKMGFwZVFSQkl6aUh2dTB1ZFE?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):AWS芯片产品线扩展，实质产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

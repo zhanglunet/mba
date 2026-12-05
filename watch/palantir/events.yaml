@@ -579,3 +579,34 @@
   source_type: media
   note: "LLM 预分类建议(med):大行首覆看多，具市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-04-palantir-038
+  date: 2026-12-04
+  dim: W3
+  severity: P3
+  direction: neg
+  direction_by: model-judged
+  title: "Palantir高管Shyam Sankar出售价值约2,018万美元股票 提供者 Investing.com"
+  quote: "Palantir高管Shyam Sankar出售价值约2,018万美元股票 提供者 Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE1GSXhmTzdGVUNHZUFSaWV6WmNSTXM2VTFUNTNDbS0weXFnT0NzZm5vZHFtc0wxeFNIcVV1Y1pqUHZSbkVBbzV1SDlRZUZaWjh6SkkzR1lESGhpV0NUQnJRMEZOWU1pUDh6WHk1dWNidFdNbUp0R2FYWkxoOA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高管减持股票，属个人交易信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-palantir-039
+  date: 2026-12-03
+  dim: W3
+  severity: P3
+  direction: neg
+  direction_by: model-judged
+  title: "凯西·伍德旗下ARK减持Palantir股票，买入Crispr Therapeutics AG 提供者 Investing.com"
+  quote: "凯西·伍德旗下ARK减持Palantir股票，买入Crispr Therapeutics AG 提供者 Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5raklveUR4dUFMWllrRHBNZWlSYmFMYTRCUzhBM2dSNm1iNVNnWXEtS2lQTkJ6dE1KUVFnRGEya1NvMHZ4ZGpUdVlQUjExTWpiaWpNM1JBSmowNFJ6YXJIV0tCMVFVZldiYm9EamFHczI?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):知名基金减持，负面市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

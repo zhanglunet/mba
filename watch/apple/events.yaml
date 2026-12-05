@@ -4551,3 +4551,79 @@
   source_type: media
   note: "LLM 预分类建议(med):Apple Music生态扩张至宝马车机。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-04-apple-300
+  date: 2026-12-04
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果联合LG为Apple Home Collection新增三款智能家居配件"
+  quote: "苹果联合LG为Apple Home Collection新增三款智能家居配件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOMExYemRXaDU4NGNvbXhLaTdfR3lpOW85eDE5QWc1M04xY3FONTF4YVpfWFpHOTBLUEV4dW1kQ0FkWkpvSVZlWWhldjBlTjFEODhqMThVRlRpY092cFNZN2JpdDcwNExYYVBrNk1fbU5mYUZjaEItcGl0YWltSUZONUhDMzRnQk85N3pmQQ?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):智能家居产品线扩充，常规合作发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-301
+  date: 2026-12-04
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "千家早报|华为重奖鸿蒙建设者；苹果新专利曝光：Apple Watch或取消实体按键，集成触控+指纹+ECG——2026年12月04日"
+  quote: "千家早报|华为重奖鸿蒙建设者；苹果新专利曝光：Apple Watch或取消实体按键，集成触控+指纹+ECG——2026年12月04日"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE85VWlFbl94WGVkTVp1RDVfVkYwZjF5Rlh6TEtpYklwY1FVdWgxR3poRjlmT3hPUW1WWjB1Vjl1b2x3aWVjMi1ZYldfaWl3UVk4TG40ejZCaC1tUEtuWlhBNw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple Watch新专利曝光，产品创新信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-302
+  date: 2026-12-04
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果聚焦残障父母群体：带娃这件事，谁还没两招？"
+  quote: "苹果聚焦残障父母群体：带娃这件事，谁还没两招？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE1xOHdMX3VXUGJsWWtqRGhUUFdxQ1BmU2V6VTRmdExtdTdscFBTallCYWQ0VWNXVmdrRXB6U2JiQ3ZNWmZYUWFSVFRLb0ctRjM2dFhwU3ZDOVlwZw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):苹果无障碍营销活动，品牌形象正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-apple-303
+  date: 2026-12-02
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "iPhone 18 确认！首发 9GB 运行内存"
+  quote: "iPhone 18 确认！首发 9GB 运行内存"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9MeGljT2Y3MkplSjNtc1lnRGZHOEZiVjNVU1ZJVEN1aTU3NzhmVWlLMHlma0ZBOS1pSFg2NEhMY2NyWVpFZkFiUU0ybk01aDJEVU41d1BqeHVqV2d4SjlXRllObjhXNlc3ZW5Yb0xxa2Y2M3NFUE4wc0k1WHl5ZFE?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):iPhone 18硬件规格确认，产品线信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-304
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果售价3,299 美元的Studio Display XDR 在部分搭载M5 芯片的Mac 上以120 Hz 运行时出现卡顿"
+  quote: "苹果售价3,299 美元的Studio Display XDR 在部分搭载M5 芯片的Mac 上以120 Hz 运行时出现卡顿"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxQblJsWE04Z3ZodEVuTXZRZUcxRVozcHNNaXhycXExOC1TcUZHYWprakZFbXV3X2RZSHpPcUhKSGpDTXMzcDVJazRWNWxnZEpvQk5IaDF0WUlBVFl1WGM1NGJFdm9aTEptWU9NVjY1dlNBMjZ5a3NBZy1GWldkNVZ1WWwzZE5GbDJQdXI0WE1kOA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰显示器新品出现性能问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

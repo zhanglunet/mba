@@ -3830,3 +3830,169 @@
   source_type: media
   note: "LLM 预分类建议(high):微软确认更新致系统故障，产品质量问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(11 条)──
+- id: 2026-12-03-microsoft-252
+  date: 2026-12-03
+  dim: W3
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "A philosopher’s take on AI: Responsibility must rest in human hands"
+  quote: "A philosopher’s take on AI: Responsibility must rest in human hands"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxQYnY1MVlkVno5RlVadHozQjBuUFdPd3NTQzRYeFpaRml3TEpRZXhkT1pxRDJ5b1NZWE92NVJEUTlCMmUwV3NFTUJGTXFSUzlaUy1ENmZaTWR3QmZiT2s1M1VHOGQ2aWhING9faVdRNlNqaXdLbXRVWTVkMjUwVERrcmRQbmNBYzR3Nzc4YldUeVVrNkRfU1B1alBFLTROZTRxalRUcUcxLVR1VFU0TEJpZzhkZmY?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方观点文章，AI责任立场表达。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-microsoft-253
+  date: 2026-12-03
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "NCSA turns global threat intelligence into local cyber defense for Thailand with support from Micros"
+  quote: "NCSA turns global threat intelligence into local cyber defense for Thailand with support from Micros"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAJBVV95cUxQeFpONy1MOXRoaDFMWEJWV2pzM1B0RW9qdXBGelFQcndFVk5JcF9ZVVJjakJ6bnotUDRnMldiY2stUlNwdjFVRmxIQmQtblBHNkxxdnhKa3hDWm41TUM0TDRuTmg1TjlBU3dobGZrUjlmazdZbVM4elpaMXZVd0JlUDVyNnY2NXpjWHFlNWExUDNKUXZ1Vk16aDFYYlpwS1dBV1AtaHZPS0l5MWxoYlBPZERSNjNKSDJCNTJ3YUFGdlRVUHFWMHBhNnlzUjcteG5NN2JLQV96LXBJeDR0LURBVVYxUXZxenRodXMxdFNnMUUwdVhNYjlOX3JyUUNZbjc2VGZ1TU1lRWRDa2w2OG5qVA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(high):泰国网络安全合作，官方案例。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-microsoft-254
+  date: 2026-12-02
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Yanna Andronopoulou for Capital.bg: AI can accelerate Bulgaria’s competitiveness"
+  quote: "Yanna Andronopoulou for Capital.bg: AI can accelerate Bulgaria’s competitiveness"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE5YUWd4UE94aU1xV3JXczJtTjJqYzlVUzhqRTU5YVF3M3dMZVQtM0dnM2lGcVlTVVp4UDZXNElqMEo4MFJRMVhYOVJid1JnUlNuUGMybjZKb1hrZ1FKWGlCajdLVjlFU1YybVAyZ2J1VGZjZUUzVTliMG90ODg?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):高管谈保加利亚AI竞争力，偏宣传。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-microsoft-255
+  date: 2026-12-04
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "微软 Copilot 支持独立订阅了，企业还需要先买 Microsoft 365 底座吗？"
+  quote: "微软 Copilot 支持独立订阅了，企业还需要先买 Microsoft 365 底座吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9nZ21NRmdHbzRRcjJ6bWdOdEs5Yk5BcHYwWnc4QUxUXzBoSEIxczU5ZS1xb1RNYnoycVlOSnl5ek1uNFVPTUx6VWR1eGU5cExOZnZFblU1ZmdfQWxC?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Copilot独立订阅引发商业策略讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-microsoft-256
+  date: 2026-12-03
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？"
+  quote: "怎么看亚马逊、Anthropic、苹果、谷歌、微软、OpenAI 呼吁迁移到NIST后量子密码标准？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFAzUnpNWndYLW9wT1JSeFdsWEdOdmR2eC1YNFBIUVRWaERwUlhQeVRhTkdUVXFQbkF2aFJSczRKbVdVTkYxV3JHakdmSV9UZ3JZb3RxTHZOZzZOS2lYTnNr?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):行业联合呼吁后量子迁移，签名参与。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-microsoft-257
+  date: 2026-12-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "技术速递｜Aspire 17 正式发布，已准备好投入生产使用"
+  quote: "技术速递｜Aspire 17 正式发布，已准备好投入生产使用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mRXRjTlp1WVpYTVhqQlFUd1RoTDl6UHNYOG5wSTB3cEh6RXpmMUN4QklYTTNPS0pXX2lYUUJmd2hRTzZKdld2TURGclRyT2t0RFhQR0hjaHhIZFN2?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Aspire17正式发布，产品版本更新事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-microsoft-258
+  date: 2026-12-05
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软更新文档澄清新版Copilot使用限额包括聊天功能- Microsoft 微软"
+  quote: "微软更新文档澄清新版Copilot使用限额包括聊天功能- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBYdm9JQ0dQVkdiTjRFajhVN1BMX3htSnJZYy0zNnVtTEV0SEdfMGt2LWg1TUVUdlVpRUktZ2c4SkhJWnlwdXNUTHpBS1hRWTdQQmlvQUstZnpHU2RrZ1phMg?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):官方文档更新澄清Copilot限额。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-microsoft-259
+  date: 2026-12-04
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软M365史上最严重故障后，设定一小时恢复目标"
+  quote: "微软M365史上最严重故障后，设定一小时恢复目标"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxObDd5VkJYSHdVaG45dVFubVU4RzZ5dDI3NFBEQndzUjZPUDJqQWN0RE5WZGxjRXRmQnE2a21JanNlMFNzYndSYTBrRUdNeFNvZ0sxM2xSRF9mREkyZXM4bmRGeXE4RktOcGNrVEd2dUowODZqbkRDTDlTQTA3YktPNGl6QWNVbVh4?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):重大故障后设定恢复目标，服务可靠性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-microsoft-260
+  date: 2026-12-03
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Microsoft 表示，近期的 Windows 11 更新可能导致部分电脑无法启动"
+  quote: "Microsoft 表示，近期的 Windows 11 更新可能导致部分电脑无法启动"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxNWkFYcTFJQ3BJR2g0X3FGcmoyWkpackJmZUFwem9rTEVjbURmWlJGcWdCRDZJY2hJYW9ULWdQSkotd0F5MFZZMlpuNkYzX1lWX2MwbGRUcUhibG5qR2R0YVBMVXdBS2hzaVJkVkEtN0pOR2psUVRMaC1MU2g0RC1FSEF1d05CQkQyeWN2UV8tcjREeVpuOFFvcm1MNG1VaFU?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):更新致部分电脑无法启动，产品缺陷。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-microsoft-261
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软发布MAI-Transcribe-2.5 一小时音频转录不到6秒"
+  quote: "微软发布MAI-Transcribe-2.5 一小时音频转录不到6秒"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZbW0yaGlMa3l6Mk5SS2d2LUtSckNuNTZNRXBQd1drZzMwLVNiMVA3S1BXRHlIVXZELUpuR0NoXzRwcnA5MUdRMGtiWU91WlhnRjdHVGg5bEF1VWlOTjMxag?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):发布新转录模型，产品能力更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-microsoft-262
+  date: 2026-12-04
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "微软发布Sico-GUI，你的电脑能跑哪个Android智能体"
+  quote: "微软发布Sico-GUI，你的电脑能跑哪个Android智能体"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxObE04ZU1KMkh5YUtUbUNXSmg2Wm5xbU14bUtjcEhDVjZFXzJpUThFWkZocTFKLXI0dkxHUWVYa2FJTWVJbjJGYzRkSFhPb0QxOVhjSXJmQTRkTWRCQklsVnJxeFEtX2Zhb0wyWTUySHN2aUpDS0hOSmdJeEVqM2dwQzFtano?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):微软发布新智能体产品，属产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
