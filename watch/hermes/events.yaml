@@ -1566,3 +1566,34 @@
   source_type: media
   note: "LLM 预分类建议(med):产品价格与入门路径科普，轻微信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-04-hermes-102
+  date: 2026-12-04
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Hermès unveils its renovated and expanded store in Sogo Yokohama’s retail centre (Japan), inspired b"
+  quote: "Hermès unveils its renovated and expanded store in Sogo Yokohama’s retail centre (Japan), inspired b"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxObWRmMjVPYWVYUEJsUHUwVkcyY05XYldSSVFSdHdoZl9scjgyamtKanExaGEtRnZ6NGx2SXdobVdMZ0NNLWhIcm9YamRUcWt2ZFVwRERQZEltY05jQy1BcGJlbThyZGJobWJFS1U0cWMybjdGaWlfWEtDb1ptaHVhNE9aMGxId2taajdFa1Z5XzVyVU9kR3doQzlXRGFVM01aZGFLNmNJX0J2Rl9fc3JGZWExTkhxMUtiTmZZNWU2NVNxbjA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):门店翻新扩张属渠道事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-hermes-103
+  date: 2026-12-03
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Hermès unveils its renovated and expanded store at Bangkok’s Siam Paragon mall (Thailand), shaped by"
+  quote: "Hermès unveils its renovated and expanded store at Bangkok’s Siam Paragon mall (Thailand), shaped by"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxONmlHZ1FkX2dTNlVxSzBpSk1aZEx3V1VuZHlPalg1RWJHMFBiMkc2aWxqZFJHSEpTY3ZUNDdJT1pIMncydjhhR0xGTm5JTXFBSXREbXNLWkVYRVMweWRfVFdwUjNkZEdveU5QUmhXUlExTTMzVFZ6d0ZSN29DdXI4XzhKU0hmSHVqTk9WSVpTVnYzdkdzTG9xVEFMZExLNU5qTkJpcE9Ia1prREw4dVRzRDVoNDZDQXhOY182VWEtV1BiQzdzYXhHVHFn?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方门店扩张事件,品牌渠道动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -1845,3 +1845,19 @@
   source_type: media
   note: "LLM 预分类建议(med):美团战略投资事件，金额未明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-04-meituan-120
+  date: 2026-12-04
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "美团等入股月比特科技公司"
+  quote: "美团等入股月比特科技公司"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxNd0xrZzQ2TlA1TTZVOG80blRVOEtHV0JBMWZNTlV0Q0ctSUMyUlNwakVKOHNTMjUyaXBrU1ktT09mR1UtZVZwZ0lCcy16RkwzdjNxdmdUU3JhRG8xZXlwM1FmMFVQZXlpNVk2bEtXdllwMEt5WGtuODRWT1FtMmlJb3ZMQmVYUUhVWDBlTExDU25oR1A4TE1vYUZhV3NZRHZqdzJpdnhLMW1uNUEwblFvRg?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):对外投资事件，但金额未明，仅一般动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

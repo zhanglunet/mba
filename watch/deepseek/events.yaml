@@ -3170,3 +3170,79 @@
   source_type: media
   note: "LLM 预分类建议(high):官方风险管理政策，开源标准发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-03-deepseek-208
+  date: 2026-12-03
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek AI 系统性风险管理政策摘要"
+  quote: "DeepSeek AI 系统性风险管理政策摘要"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixgFBVV95cUxPc3lSMkhnXzk0MGFlMWEwSW0yYzBwdzEwcVQwa3NrTmQ2SFRWWVR2eEdQNWhRYUtRZnBUSTdJTHdEU2pOM29oeHI0blYxckdzaXkzcUlPSFZUbFhvUlNzcUxpSTNkVlJvS1haZmtWQi1Yd0xjUlJuQ3lPZjBSMXJBVXhuOFg1dGNfMDJwanFvREdMV3RLN0pOcnh4REp6NkxEamdMQ3J6S0g3MFpod1FjTGxkZkE1akZjdTkyQ2FuWm1HLXVvdnc?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布安全政策摘要，常规公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-deepseek-209
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "搜索服务异常（Search Service Error）"
+  quote: "搜索服务异常（Search Service Error）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5odGppX3RDdFA4NUREQWczS0hNTGRxcmVrUGdFTEg1YkhXTmRSbVlBeVVsR1JyRXJBLUFHeEJkU1JOSXZ0Vjd0NmktWHRlc0xuU2NKYUFWZG1fTkJfRXJJWA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方确认服务异常，属服务中断舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-deepseek-210
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "如何看待DeepSeek发布AI 系统性风险管理政策，最强模型开源将面临更严审核？"
+  quote: "如何看待DeepSeek发布AI 系统性风险管理政策，最强模型开源将面临更严审核？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoWTlGZ25KSWlBTDAzemlYM3M2MGprOUIwUUhmTXBmWllla1Q0Nl9TalRHMXVueXI4cFdpQ1JtbEZVYjdOWVZCTnRqaVBGMDg4RWhoUWVfRi01Y2ltaUtn?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):官方风险管理政策引发讨论，涉开源审核。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-deepseek-211
+  date: 2026-12-05
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "梁文锋控制24家企业，DeepSeek今年增资近千万"
+  quote: "梁文锋控制24家企业，DeepSeek今年增资近千万"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxPak9DVElhYzE1NGotU2RJUFFEdnhReVZFbzdxejlwQ2JBQllrYlk3Qmp3WFZiLXpXbmRwcHZjYmRhYnhUN2JERW5wZmZvaWhRbXZkT3gyM2lVek1nbGxwekphaTltamg2Rk8zRVF2SmQyTjR5cEE5clBDdjdRb1V3SUtB?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(med):公司股权与增资信息，事实性报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-deepseek-212
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek公布模型风险管理政策高风险模型可能会暂缓开源- AI 人工智能"
+  quote: "DeepSeek公布模型风险管理政策高风险模型可能会暂缓开源- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9RZnNuN2lnLUxMVjZmcjVia0l5ajFpUXN2OUg5ZW9VanpUWFh5U1VzeVpISmkzXzQzdzNYRkl6VmxkTDlETHFZTVNFazhYZ0FrUWZpNzdDSTUyRXc1bHBQcQ?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方政策公布，涉高风险模型开源暂缓。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

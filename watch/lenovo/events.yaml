@@ -1962,3 +1962,19 @@
   source_type: official
   note: "LLM 预分类建议(high):官方ESG评级获奖事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-04-lenovo-128
+  date: 2026-12-04
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Powering the tournament, transforming the broadcast: Lenovo earns two SportsPro Gold Awards"
+  quote: "Powering the tournament, transforming the broadcast: Lenovo earns two SportsPro Gold Awards"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE1KOXRrVHY4Q3JuYWJqR0EwNkM3OEtqRTlFdUtWQ2Z4RlFOUjdiQUt4NS1uRzgySldDU29PdVlYUmhfNW1sblp0N2RTOHd1VXN5YXl5em44WHk4RG1NemZDYkRZc3BJQmo5R1Rxa0FVaUE0OFNCRUQxeFB2ZkM?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):获行业奖项,品牌正面声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

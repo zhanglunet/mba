@@ -4409,3 +4409,139 @@
   source_type: media
   note: "LLM 预分类建议(med):爆炸污染引发外交交涉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-02-spacex-290
+  date: 2026-12-02
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达×SpaceX官宣：2027年让GPU上天"
+  quote: "英伟达×SpaceX官宣：2027年让GPU上天"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hZmhkQUtQTGZnTnNsMHg5eFpJSHRZUE02YTByZktZYUxrNU1HT2dvSzB0MmRxZHprdXZZcGhwVDZwVkszbV81RXN3bEVtSUc2ckFBVlFxV2lMVm1s?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):跨界官宣合作，非旗舰产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-spacex-291
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX星链在轨超1.1万颗、亚马逊只部署430多颗：卫星互联网生意会按场景分成几张网"
+  quote: "SpaceX星链在轨超1.1万颗、亚马逊只部署430多颗：卫星互联网生意会按场景分成几张网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iaXlCbXk0MlpCTVVsZ0pHNmY3MjRwSHZ4MTZPNVctMXcyUkZmWEhib204Tnl6emNZN0JTZTNidDBfR2FISnRjMGRQQlVBVDhpdFF5SU9FeDZWLXd4?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):星链规模里程碑，行业对比信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-spacex-292
+  date: 2026-12-02
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX与英伟达联手，太空AI转向系统级竞争"
+  quote: "SpaceX与英伟达联手，太空AI转向系统级竞争"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRzcwZlYzQXVtRUQxalo3MkRBdzlXSmZrZjdzSGVHcUFvVDhhMjhBOGFYUGU1Wm91UDhNWEM5TTJOVjdadlRlRXFPZFdNSFN3dFpRYzcyblhtMlA1?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, category]
+  source_type: social
+  note: "LLM 预分类建议(med):战略合作解读，与i2同源但含分析。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-spacex-293
+  date: 2026-12-05
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉董事长称与SpaceX合并尚未达成协议，马斯克：特斯拉八成收入将来自机器人"
+  quote: "特斯拉董事长称与SpaceX合并尚未达成协议，马斯克：特斯拉八成收入将来自机器人"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1NMng3ZG5USVAta3pGQm1KZ0lfQmZlSVZOTEJTeHc5cHN5c290ZW84Z0UxOFBCM1UzTlJVb01YZWxYOWRkdVZramFsMnB2VFJlQkVLT2VCakl1Y2tmNFQ3bFpfcUZtZ1lYRkpPVk9Gb2JlVjlxbTNoYUtoT0taSEE?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并传闻辟谣，涉公司动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-spacex-294
+  date: 2026-12-05
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX与Apollo关联方将采购设备 交易金额最高达513亿美元"
+  quote: "SpaceX与Apollo关联方将采购设备 交易金额最高达513亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5lMFhvOC1hYWdXNVFZWkhOdW53QXl3NnViV094U29UbkNINWt6R2doaFEzWHZWc09MMHA0Y3F3UVFPRUQ1M0QtbWRrZHVyaFJ2Q2VBM3dSTmlFb2YwQ0VyaUdtNA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):巨额采购交易，金额明确，重大商业事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-spacex-295
+  date: 2026-12-05
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克宣布：每名美国儿童将获两股SpaceX股票"
+  quote: "马斯克宣布：每名美国儿童将获两股SpaceX股票"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE9ReHAySktCMzIwNVNRNVVmVjhuai1fTThaOVhPRjh3VjluS3o0eDEyaUpIQWpUcXZYN1ZET2llUzZWaWwwV1huby1iN2hFWXFQSXc1NjJUUkZMWjhGUmZNdWlYSVNzQ3MyaTY1cU5RSjJHdw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克重大宣布，涉品牌声誉与传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-spacex-296
+  date: 2026-12-05
+  dim: W2
+  severity: P0
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克旗下特斯拉与SpaceX加紧敲定合并条款"
+  quote: "马斯克旗下特斯拉与SpaceX加紧敲定合并条款"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNUmdSb2plRFdtZF9aTXd1a0lLaFUzX1ZwZTIwY2QzZmw5RE9tMzZSWkF4SGJJd1NDZWpXT3hsOUZzSG9vWW9iRW5oeFNDOEpDNEowdE1yZ293WHNjMS1KYjVjaXRVZURtMWRBeHgzc011VVU2UUUzdEk3emlvZzF3T1d3?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大并购谈判进展，属公司层面大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-spacex-297
+  date: 2026-12-05
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达联手SpaceX发布“太空算力”系统，黄仁勋称“把工厂建到太空”"
+  quote: "英伟达联手SpaceX发布“太空算力”系统，黄仁勋称“把工厂建到太空”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE53Wkw0VElxbkg4TVRzTzhjRllBRFVCNldTNmQ4dlZ6eXk4VUxqOW1RWENxaDRWN2NMdGVKTjNkall5TzZLSDdPd0pweXk3bzN2dm5CRGRoQlZFRTFRbi1vTDB3TVBSV0JkZW5z?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):跨界合作发布新系统，产品合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-spacex-298
+  date: 2026-12-05
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "马斯克透露特斯拉FSD全美铺开，SpaceX将正式合并"
+  quote: "马斯克透露特斯拉FSD全美铺开，SpaceX将正式合并"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxOM2ZEVjlGb1VCWTducE0zby1IN2prdnBLRXZrLTlCUFo4Zl9XT0hZZk1Fc2lJc3ZQOWdIa05zTEVyRS13ZXVEb2F4enBCclFKYmFUemFDcVJPai1ObzNqSi1NS3FjcXRQczczbno2dUtKcW80WE1CNGRMWUtkakd1ZE1uNWw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及SpaceX合并传闻，重大但未确认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

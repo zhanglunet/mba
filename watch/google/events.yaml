@@ -4761,3 +4761,109 @@
   source_type: media
   note: "LLM 预分类建议(high):主力模型重大版本发布，符合P0判则。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-03-google-314
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "The latest AI news we announced in November 2026"
+  quote: "The latest AI news we announced in November 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPd09TXzl1bGkzcEtsZGdwa0FJTUljd1NwYVJmZ2FVMmhkRFJOUEZWVkxBcDlvVGotWms0VllGUWs3dHpNMGUtZmZuSjVsdE9wUXpHYVQtc3B6SUllLVlGMGtsWVNiSEpORks1MWtUQkZ4LVJNYnIxRDViNEZwTWN2VUhPQk5iNWR4aThUcA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方月度AI进展汇总。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-315
+  date: 2026-12-03
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Supporting the U.S. government's guidance on post-quantum cryptography"
+  quote: "Supporting the U.S. government's guidance on post-quantum cryptography"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxQRGxGMGVKVzFUUVRiV25VZGFzci1DdUFGdUxUekpTaHFuN1g3dHhhUkhJR3dHMHJTVm9sMGZPUGNOd2UxNVpSQnVJbmwwZHV2VmNzRnc2Skc0Z3dYNG9kUkRBMGRQWXlHRk1HeGJhYTBFMEkxOG1vRV9tQ0l5bW9vSmdlNGhHYjRyZTBVZ3Y4ODcxdWM0andsdXFPWkppOTAzSGpZ?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):响应政府密码政策立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-google-316
+  date: 2026-12-02
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Google悄悄大改了多智能体架构！"
+  quote: "Google悄悄大改了多智能体架构！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvVnJzd3hHTkpRc2VqRENGRGtmVGpYNXIxOHhFUlpWVVZ4bjBRZ1M2aWlLMW94QW93M2U1Wm1Jbm5Ja0lNVG04aDZSNTM4SEFobnQ0NjZPeWp1MkRf?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):多智能体架构调整讨论，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-google-317
+  date: 2026-12-04
+  dim: W7
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "谷歌突然宣布淘汰P-256 CA证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？"
+  quote: "谷歌突然宣布淘汰P-256 CA证书，只留下三个多月的迁移时间，为什么会这样？AI 到底发现了什么？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KU0RoSEplMDBWZW1udHgxRHlLTGc1VDN0UmZjeHBDZnZYellNZGtQeHVOampOX2FNV00xNloyV3VFTF9DYUZHYkVEVVJUVExrb1B1R0lZZUxEeFNfTDVR?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CA证书淘汰决策，生态影响讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-google-318
+  date: 2026-12-05
+  dim: W7
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "谷歌将停止信任使用P‑256的CA密钥"
+  quote: "谷歌将停止信任使用P‑256的CA密钥"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTFBYU2JCal9Oamx2VFVMcVA5UHFlUXdscVJRMVlMVjQ2RlNKbDNXdlozVXdadFlURnNSU1VHSWJEZFVIV3dZaDg4bWhBTWVuRmtUM3FPR0VfT3FDRTVxbnRMNUswUEVLSkFDUjNzcjBfekJwZ214ak9Ucw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):证书信任政策变更，行业级影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-google-319
+  date: 2026-12-04
+  dim: W8
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Google Play交易者申报新规，逾期未报，游戏或被全球下架"
+  quote: "Google Play交易者申报新规，逾期未报，游戏或被全球下架"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9VdmxCRFhyLUhfd2lsOUxfelg0cGxLSHVIbWZQNnh3LVo4MjJXRndHUUdVZmk3SWZTWjBhN3pfb3FwclNsV2lsSFZ2dk0?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Play平台合规新规，涉及下架风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-320
+  date: 2026-12-03
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "一句话生成游戏，谷歌Playground实测：谁曾想AI先干翻了4399？"
+  quote: "一句话生成游戏，谷歌Playground实测：谁曾想AI先干翻了4399？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5ldmp0V1ZtUDFtMWJWc0FBbjZ4TzhZcmswbGw1QUpNTmZpVk8yaVBCT01zZWlLaWVYRHkyQzhlZTc5SFliMFE3eWNqS2loZw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌Playground实测，产品能力传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

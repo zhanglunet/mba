@@ -1074,3 +1074,19 @@
   source_type: social
   note: "LLM 预分类建议(high):主力模型重大版本API发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-03-zhipu-068
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "智谱新GLM-5.4 API近日上线开放平台，能否推动股价触底反弹？"
+  quote: "智谱新GLM-5.4 API近日上线开放平台，能否推动股价触底反弹？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNjFTTjV5ZF9VWFMzeVZ1ZmRpSG8wV29OQU41NW1wOTdKSlJUcUlNMjEtb3RRR0RJNDZHekJYTVdkMzJMQlJOcElJd0xpOGZSR24xMUJrVVpPc0N4RlRHVXUwUnNKSHY3MWE3RlhxbTJSSlc2aXF2TXEzaHFDSXM2MjFsc1RjOVd6OFYwVVhzWk5pbzkyM2VPb0REbjVSeUl4U1lnSzE0UlhERXFNelVkU0VWU3hnS184d3JV?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型API上线，但标题偏股价猜测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -3916,3 +3916,64 @@
   source_type: media
   note: "LLM 预分类建议(high):新机官宣发布，芯片回归有品牌意义。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-05-huawei-258
+  date: 2026-12-05
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为MateX8 、华为Mate90 Air、华为WATCH Air，10:08正式开售"
+  quote: "华为MateX8 、华为Mate90 Air、华为WATCH Air，10:08正式开售"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxNQzVUV1U4QzFfcGV2enVuRFBZSmdVSUlqZmUxQnc2eVJyU1h5dkJKTGZXMXR1UWdMYTRobzQ4LWIyWG1scmtNaHBIeUNINFRzRFBZclhuMzNlaTJqZFJmYjVGSWZKNGhDTDFMYXBjNDdjUjhqYzdiOUZOZVRfUHdLMA?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰产品正式开售，实质事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-huawei-259
+  date: 2026-12-04
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "从旗舰终端到全场景智慧生活：华为创新阵容亮相2026数智科技生态大会"
+  quote: "从旗舰终端到全场景智慧生活：华为创新阵容亮相2026数智科技生态大会"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNdWYxRUpxYUlsVGExV2QwQzdvR2VzNWJ0VXlSeWxQUHdDNkgtNVBCRUk5RnNadWRjT191TEU3UGc4djRjQ3J4Rk1QcHlZLUEzNmxZSWNRR0o?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):生态大会创新阵容亮相，品牌展示事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-huawei-260
+  date: 2026-12-04
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "HUAWEI标识时隔五年回归，华为麦芒50发布"
+  quote: "HUAWEI标识时隔五年回归，华为麦芒50发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE83ZmtRTGZfVV9IdFpuSlFjMW4yb0NjYm1jZlRvQ0NhbkxxcUpsTHR1cnoyN0N3cExPZW9DLTU2b2dTWG5BMFJZLVh4dWNhTmsydU1KdDh3?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):麦芒50发布，HUAWEI标识回归具标志性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-huawei-261
+  date: 2026-12-05
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为超薄钛金属智能手表在全球上市前创下销售纪录"
+  quote: "华为超薄钛金属智能手表在全球上市前创下销售纪录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvWWN1blVId0ctS21sbUd4NHB1cDdEU3poZ0tUVng0QzNyS1dHTlhMWU05MnZsMnh1c29ValA2R1hVUURkMVd5bm9QdDdKVW5RR3l2Y0NSSExkUmM?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰产品全球销售破纪录，实质性事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

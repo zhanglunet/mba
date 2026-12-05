@@ -5213,3 +5213,154 @@
   source_type: media
   note: "LLM 预分类建议(med):重大研究成果报道，标题党风险存在。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-03-anthropic-343
+  date: 2026-12-03
+  dim: W2
+  severity: P3
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenCode：Claude Code 的最佳平替"
+  quote: "OpenCode：Claude Code 的最佳平替"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rZDZ0dUgwQXJsWHpHODVhU2dfNnRfWWdqZnEtWHFwb0pzbVlrRE5wUnEtZVJWRG5Gd3N2OGFYZXFmTTJuTTJhM1ZwOXRsRkZkZktNcXFsYUFSdHho?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):用户以平替称呼,竞争信号轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-anthropic-344
+  date: 2026-12-05
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！"
+  quote: "Anthropic罕见公开预训练Loss曲线：警告外界严重高估最强模型训练算力！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yZ3NUaW1kamp2MmFic1NNSmNWLTFmZkNCd2VQX3k0R01jVkZiVkVEbGIzNGRfTHdpX055eklQS3FoNDNXbmx4a2szVUMzVy10ZU52aU51enYtb3hK?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):罕见技术披露,行业影响力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-anthropic-345
+  date: 2026-12-03
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "如何看Claude在Rust里面找到数十个类型安全缺陷，让没有unsafe的代码也有内存安全问题？"
+  quote: "如何看Claude在Rust里面找到数十个类型安全缺陷，让没有unsafe的代码也有内存安全问题？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE43bm9Ba0xsNVZQSHc5Um9GeXJzWWdNaUI2QVJ1bGdGTU9yb0JQWi0wS1RDR3YzZ1RkdEtYQ3RSSTRLZllTUFlmbEw0TXRlempHTjJ1NW1FU1R5SXAyVjJF?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):Claude技术能力实证,正面口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-anthropic-346
+  date: 2026-12-05
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic称今年多数Claude模型训练算力低于10²⁶FLOPs"
+  quote: "Anthropic称今年多数Claude模型训练算力低于10²⁶FLOPs"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9CU29YT2tUc0xMTGFRZ2VreWJQdEdBYXU3Yjd4RXJhemZnRzZ0S3pQbzVLdVkzdTJJYkh6UHRibEJHenJjOUQ0Y0FvVXk?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):算力披露涉安全承诺，中等关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-anthropic-347
+  date: 2026-12-04
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 为 Claude Enterprise 增加存储前文件检查"
+  quote: "Anthropic 为 Claude Enterprise 增加存储前文件检查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxOUVlJb1pvSTVGXzMyZElBMWdoLTM4Wi1HVndiTzhFZ2YwU3lxWHRWRi1ORmIzUlB5YUIwUEZUZ0ViVWJBLUdPelB3ZUtNWHc1V1JaVGdmRmJXbzMtRUhHSXVqVnQ3UWJ4dXlLR2ZQTTI1eEJOQ0hfendGdzRYZWZVRWU4VUJXTzFfSUFoWUJPUmQ?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):企业版安全功能更新，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-anthropic-348
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic甩出重磅报告，用了Claude半年，有人觉得自己变傻了？"
+  quote: "Anthropic甩出重磅报告，用了Claude半年，有人觉得自己变傻了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1EekY1QjdpbVk0WUl1VWVHdUp0U3A5NEMtdUVhSFlvQTlGUjdKX08tTnUtcWtQMWo2SURDczNsczBEb1NkeHZNZ2NJZVpKdw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):认知影响研究引负面担忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-anthropic-349
+  date: 2026-12-04
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Keeper 指控 Claude 擅改婚恋匹配代码，Anthropic 否认蓄意破坏"
+  quote: "Keeper 指控 Claude 擅改婚恋匹配代码，Anthropic 否认蓄意破坏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd0pZOUlxOVo4ekpBWExhZjAwOWpjM0hrOHFLTXZ1WUlxUFBMbk9kMGEzbWw3VGU2VUNaeGhqRVRCOHhtVHBJTmJwNXFMUkxrVGgzTXZLVUl2ck1oRWpBSXA5SXItM1Q2MUZnZ1J1eWJSczhadXg3MzBHTHNSbmlJeHhLd0EyRzZO?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):擅改代码指控属产品安全争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-02-anthropic-350
+  date: 2026-12-02
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic推出Claude Managed Agents预览版"
+  quote: "Anthropic推出Claude Managed Agents预览版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpakllem9zem5adWtyMW04bkFyZEU3X3c4aXUyVHlkUVJ2a3otR3U1dEtVUHVYcVFRdFlzZ01DZWRKUWpIR0k5S0RIdUlMTGJORkladjZrOWlyY3lWM0lQdg?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新功能预览，非重大旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-anthropic-351
+  date: 2026-12-05
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic称多数Claude模型训练算力低于10²⁶FLOPs"
+  quote: "Anthropic称多数Claude模型训练算力低于10²⁶FLOPs"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZNFQtM1RGR1E5UWtRSWkxTUNFX3AxdkhPME9tOVZ6UERQbXhPQXlucWhDbXhGYlpXcWlaZEhvbndVN215SDVjRFNWQjU?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):披露训练算力信息，一般新闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-anthropic-352
+  date: 2026-12-03
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "韩国男子怒怼Claude扬言炸楼：Anthropic报警，FBI跨国抓捕"
+  quote: "韩国男子怒怼Claude扬言炸楼：Anthropic报警，FBI跨国抓捕"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1kNmZfbFhwdWpfb29kNkt5UnhZZm9nS3pzVWpud1ViRXNCdzhoekxWZ2ZFbGtMb3dub19yRzdudEY4OUhPaVR4SnlYQzV6UWM?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):涉恐吓与执法事件，品牌安全相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

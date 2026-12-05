@@ -4202,3 +4202,64 @@
   source_type: media
   note: "LLM 预分类建议(high):退出SBTi，ESG负面影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-03-nvidia-277
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA 本地 AI 最新动态：DGX Spark 集群扩展至8 台，NVIDIA RTX Spark 系统现已支持实验性Linux 发行版"
+  quote: "NVIDIA 本地 AI 最新动态：DGX Spark 集群扩展至8 台，NVIDIA RTX Spark 系统现已支持实验性Linux 发行版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE50S05OMTZsY3pSMkVBVVQxNGNnY0w0WTY5ME9mM054UmdndXVTNml5ZkdneWVYRDlKSFFLai1Wa215ZHRIS3BGVjZQV2lCSkcyamotTTFTTXhPd2tk?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):产品能力扩展更新，实质但非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-nvidia-278
+  date: 2026-12-03
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "黄仁勋出席参议院听证会，称美国必须赢得全球AI竞争，力挺开源模型，未与婚外情对象分享机密，如何解读？"
+  quote: "黄仁勋出席参议院听证会，称美国必须赢得全球AI竞争，力挺开源模型，未与婚外情对象分享机密，如何解读？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iZU5NOTlRZHVrMUZsQnUxbm83NlF6OS1FeVZoZjFUSDhDb0tjRE96N05neWMxUG9PeVZITDdyNm1BTFJDOVBvN1Jvc3BVcGJhQzI3Uzk2dkJNT2VNTV9j?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):CEO国会听证涉合规与战略表态，显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-nvidia-279
+  date: 2026-12-05
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "在提交给SEC的最新文件中 NVIDIA称高管未能营造有效的合规与内控环境"
+  quote: "在提交给SEC的最新文件中 NVIDIA称高管未能营造有效的合规与内控环境"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8xQW56UmlnNXgxaEtWZ3hlYnU5V09LWWlOeWg5SjZFc3A1STM3WEdTeUZCVzNkc3hZMG43TGhzVkJ5VkhTWjRxRlVldllzZVozdHQ4M1UwWElYekdwUkp1aQ?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):SEC披露内控缺陷，涉合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-nvidia-280
+  date: 2026-12-03
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋：英伟达芯片确实存在被走私出境，与黄乐多次发生性关系"
+  quote: "黄仁勋：英伟达芯片确实存在被走私出境，与黄乐多次发生性关系"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisANBVV95cUxQVHBjVS0ySmZvZ0ZsNDBtUTlyYTJzSWxMcmVaVjI0T1lBMTJxSGZha2M0ODlrMHVscUFrUVFyQUw5SmozOUJrRjFseVZvUkI4dTJRYUZTYXNuMDVSbjY4SjRlZTMyWGREUTJZMUgyVHJtSzVIYU1IRXJ4ZFJGUENEcGtZZEV2RDRwQ1lEczlQdVN5UWRtRTN6QWpOUGZVNzFodDdORTRMdGs2YlVJYlA2djVZNEJ5NXU5VXlnMlRrUVdxNVpBU2ViTFNsVDJZbm4weE52d3dkTFJtYVIxdjE2M3Zud0ZfeF8zbGhmbk5QdnpzS0U5N2gzRV9rbTNqdXhGSnowNUEzMkRwTGlGNGdfUWxaMkxTWmVNVnpvMnlIMkNhTUZPSmpZNmpfVzQydUNDM1g3enF0U0ZSWU1pSXRraUhTNzVPcGZDT1BpSFZtWDVBN1hDTS1fZlBWRHBkSFlYM04zQ1V5SEJ2T2phZE1ZNjRyOTd2SmcxckgxRXRweF9LRUFHME5zT09kT1YtM1pKU0RNTFYyMnMtM3hFNnNEZUVHaFVHcWh3bnVRWGFKRTI?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):走私争议涉合规风险，标题后半疑拼接杂讯。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

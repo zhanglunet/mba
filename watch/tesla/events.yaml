@@ -3947,3 +3947,94 @@
   source_type: media
   note: "LLM 预分类建议(med):史上最大并购接近达成，金额明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-04-tesla-260
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉 FSD 辅助驾驶面向中国大陆开放，售价 6.4 万，意味着什么？这个价格值得入手吗？"
+  quote: "特斯拉 FSD 辅助驾驶面向中国大陆开放，售价 6.4 万，意味着什么？这个价格值得入手吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tTF9uMGdrdlR3eTR2X2dsSWlVNXBVS24zYUgwV1hsb2FMX3VRMkJQNVo0RUhQUmdkQXMzUktJZWpTemVpQkVrbkJmemN6NVJBNklqTGVTRTZaM2dDTmMw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):FSD入华定价6.4万，产品服务重大落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-261
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "刚刚，特斯拉FSD在中国大陆正式推送：首批适配10款车型 港美股资讯"
+  quote: "刚刚，特斯拉FSD在中国大陆正式推送：首批适配10款车型 港美股资讯"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9xVWJKSlozOWs4UmpxVnB0TUFvZ182anVMZ2JsMm94T2NvaEt5TWtDdVljVkVpRTdyMDgwNlViVHZJSld1VjVleE0xVnhNdUh6dFhDaWxEeDhuQUJpTVY4UGxB?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD大陆正式推送，10款车型适配。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-262
+  date: 2026-12-04
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Key progress after a five-year wait: Tesla (TSLA.US) receives partial approval for its driver-assist"
+  quote: "Key progress after a five-year wait: Tesla (TSLA.US) receives partial approval for its driver-assist"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxPM0xLWG9ieFVyaDFvbHozUkRoNFBXMXlsNjh6Nk53LXRiWHJLcWJjLUlsOEtWak1rQ0w0cjU4MHVWeVNtanBSdUtaU2xPWnJiT3ZCYTVuNmdPb0t4cFhBcldSYU1Ib3BLNHZaalZ0N3lrZ3ZNNUxDRnRoMjk1bTNvSC1nYk5TSjlSQ1JaSDJPY0JqY3B6OVhYNVJBNDNYSkpHa0E?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD获部分批准,监管里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-263
+  date: 2026-12-04
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "马斯克：特斯拉辅助驾驶会比人类驾驶安全100倍 长期来看人形机器人会占特斯拉收入80%"
+  quote: "马斯克：特斯拉辅助驾驶会比人类驾驶安全100倍 长期来看人形机器人会占特斯拉收入80%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ETHNhM0pSMWl4dGNSQXJtc1djMURzQjJrSHEwc3phUE0zYm9vOHlyaUtWellvLWJhbWh2aUJpX2V1a2V0d3VYQmxreWM3Zm4tbTRLOXhjeGN4aDM5RFpIdw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):高管夸张言论,涉安全承诺。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-264
+  date: 2026-12-03
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "抢购100台EUV光刻机？马斯克晶圆厂，公布新进展"
+  quote: "抢购100台EUV光刻机？马斯克晶圆厂，公布新进展"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjcUdYUXdZbmd0WHdkbTFoUGJ1a1VUVVhTMEZxM2pzbzc5Zk90emt6Tl9PRTVxTTduR0xmR0FTdUQxeFNZUUpteEx5VnFEdw?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):晶圆厂新进展,战略布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-tesla-265
+  date: 2026-12-03
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Tesla Cybertruck 为什么在国内上不了？"
+  quote: "Tesla Cybertruck 为什么在国内上不了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE1WdGJGZ2lLWFhDSXFTTVIxaUZJMklNdGtreU9MTFh6cHp4RThPS2o0MFVrVkNNRlN0TnVRcVVZcnl0QnAzU05fNlNiVzh4Z0hoWUhTcXEzbG84cU9pak0yUVlfT0xKTkU3VXA2RW9HOGstRFls?oc=5
+  fetched_at: "2026-12-05T10:52:26Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybertruck入华受阻，涉政策与市场环境。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
