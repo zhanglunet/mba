@@ -3996,3 +3996,79 @@
   source_type: media
   note: "LLM 预分类建议(med):微软发布新智能体产品，属产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-04-microsoft-263
+  date: 2026-12-04
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Freehand：微软刚开源的 agent harness，只给模型 200 词提示词"
+  quote: "Freehand：微软刚开源的 agent harness，只给模型 200 词提示词"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9VRksycEZEQ2FtNUNTem95NXlXczhQcDkzTkdoTWdHcVVsSnh6WmlrNDJFcktJTmRvMzlfYkQyUXVycVNnTDZtbmpFQ05SekVLMFJjUEpzSVRkT3li?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):微软开源agent harness，技术动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-microsoft-264
+  date: 2026-12-06
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "诉讼称，微软的AI雄心让这些家庭难以安眠"
+  quote: "诉讼称，微软的AI雄心让这些家庭难以安眠"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFA3Ynd1QlZ5NlBfUFROM2tMSUsxb3lseTNzVUJrQUZnUlhDREZNeGpOMW1iRmtRX3BfdHN6c00yZXIwbU9CZVAzWjc3QnZtQ2dKcGpjcFFaRHZyWGh5T2pz?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI 数据中心相关诉讼舆情，涉环境与社区争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-microsoft-265
+  date: 2026-12-06
+  dim: W2
+  severity: P3
+  direction: neg
+  direction_by: model-judged
+  title: "Windows 11 Beta 每次更新都会重建恢复工具"
+  quote: "Windows 11 Beta 每次更新都会重建恢复工具"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1aN1l4OVQ5c1c1Y3QzT1VtODBOTWxPRUwtQzVvYkNySzFHdXNjaEVxSGNLSDZFVFdSaFdwZTJaeGMtTmVvcXgwcURSUFVTREx6c3dWQWF5MW5GcHhybTJDdC1YTFAwTDhkMklTY1R1NEw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):Beta 更新异常，轻微产品问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-microsoft-266
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "微软敦促美国重新评估对华设备禁令，担忧拖累人工智能投资"
+  quote: "微软敦促美国重新评估对华设备禁令，担忧拖累人工智能投资"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ad25BRnpHLUpqWE9RQ0lSVXE0QW45NkJCWHBtVHRvRVgzaS1zZXFNQ2RuOW93NGROdHNmMllmMmJpdjBjc2hvMTNCc2otOWNjU2V4Z2VzTVpDNlI5MEFQQ2JTckQyWnM?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):微软就对华禁令游说，涉政策风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-microsoft-267
+  date: 2026-12-04
+  dim: W8
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "微软已恢复100%全面可用，确认与网络攻击无关"
+  quote: "微软已恢复100%全面可用，确认与网络攻击无关"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1rQVhIZmQ4T201V0ZaLTVZWjYtWG4xcVZJWUpZYjlPLWQ5aUNhenUxUGVMU0R0cVFYY1E0bTdhNTY2OFBPenV1ZS1OQ0xmbHdoM1QySlhSVQ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):服务中断后恢复，澄清非攻击。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

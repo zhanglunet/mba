@@ -4627,3 +4627,79 @@
   source_type: media
   note: "LLM 预分类建议(med):旗舰显示器新品出现性能问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-06-apple-305
+  date: 2026-12-06
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "苹果公布2026年度最佳App榜单，但多款在Duo上仍有黑边"
+  quote: "苹果公布2026年度最佳App榜单，但多款在Duo上仍有黑边"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1HVWNrTk1kOHk1dExpaHlrdXBid3RJRlVaQU84d3BNby00UG1wU2FtN0w4TFNCVnJuZHJBbllIdFNFdWxRWDhiNw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方榜单公布，兼有适配瑕疵。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-apple-306
+  date: 2026-12-06
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果2027年初新品大爆发8款产品蓄势待发- Apple 苹果"
+  quote: "苹果2027年初新品大爆发8款产品蓄势待发- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5hLXc4Y3huanNOWVFSdm1nZHU0LUphWlhoVkpYdV9aQkVHdjZONFFuLXBIVnhwd21Qd3JteTFSaTNsSlFUcXdnY2dhX3VQLXRhUTJVanN4Vm91VUdUa0IwOQ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新品路线展望，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-apple-307
+  date: 2026-12-03
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果中国区2026 App Store大奖揭晓：《明日方舟：终末地》获年度iPhone与iPad游戏"
+  quote: "苹果中国区2026 App Store大奖揭晓：《明日方舟：终末地》获年度iPhone与iPad游戏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JaG9wRk5aMUNKVWE0cGdWdmFIVkJVNXBwaDVReEV5dWVVOG1URS1sdDFjSG04V0xCbnNfbUZ2OHQ5U0FsRHE2NWdHNi1lNVA5Y1gydWhFY0Q?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):App Store大奖为常态年度活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-308
+  date: 2026-12-04
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple CarPlay终于也能播放视频了！"
+  quote: "Apple CarPlay终于也能播放视频了！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE96Q1c2SE91d3NqdFd1amhXVWltR0k1Mi1iMzdEZlVrbWtPR1otOGxlTGJKanZNSVlDc25zUzZhSnQ5Zmk1MndzbW0wMlpBVFptbl9xXzByZTJiNVdUekE?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CarPlay功能更新，影响一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-apple-309
+  date: 2026-12-04
+  dim: W2
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果Apple Watch新专利公布：利用长条形触控传感器取代数码表冠/侧边按键、集成Touch ID指纹功能"
+  quote: "苹果Apple Watch新专利公布：利用长条形触控传感器取代数码表冠/侧边按键、集成Touch ID指纹功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9ZZERsVl85TmRCMEpvcnVYQWg4VUtFaDBKaHhtWmpIRFkyVmN6eEF1cUQwR2VjMm4wXzJkRnJHZzVkMWRhSGh0OWNCZ2VjbGJqenc?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):专利公布属常规研发信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

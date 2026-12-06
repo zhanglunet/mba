@@ -3740,3 +3740,109 @@
   source_type: media
   note: "LLM 预分类建议(high):AWS芯片产品线扩展，实质产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-04-amazon-246
+  date: 2026-12-04
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "How Amazon cools data centers without water 90% of the year"
+  quote: "How Amazon cools data centers without water 90% of the year"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQa2RqczF4bUpaRWxDY0RleHI0TUdZQzgxcnMwMFhJaHpmZm1ZMkhCXzZZdmdTV3NLSkZXVm1pY2JxNjEtWTF2NGxMR1Q4Zlp1RWxycF9qUnBlQ05BdWd4RGJRbmJBWjFmY2h3TW1obFRZTDR5MFYtR2lZa0xwRkxDU1A3XzJhR1N4U3o5dWUyS1Btdw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方技术/可持续叙事，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-247
+  date: 2026-12-04
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "MiniMax 发布 2.74 万亿参数旗舰 M4，亚马逊推出开放权重基座 Ergo"
+  quote: "MiniMax 发布 2.74 万亿参数旗舰 M4，亚马逊推出开放权重基座 Ergo"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE50c3ZwZUQ5bEJDdEhyQ0pNMFlfWWlGOXBpSG9yQWhKMC1XNU5EYzdkSUJoQzJWbkNWSHdFSVBsdkYtQ1F1Nk5LSFhEamxGSkhHWDV6V1VodloyRzIy?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):亚马逊旗舰基座模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-amazon-248
+  date: 2026-12-05
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊拿出1亿美元押注Lila Sciences：让AI寻找下一代新材料"
+  quote: "亚马逊拿出1亿美元押注Lila Sciences：让AI寻找下一代新材料"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jU3VDNllYc0MzeFJybTFYSzJHQ2Z4MldwUU5BTWFld01aOU1pTGY2Y0hFRWZibkhGZVVycnd6Y0h3elFVcElrekFId0FMa0h6MDdJOVh4ZGxzZXo3?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):明确金额的重大投资事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-249
+  date: 2026-12-04
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数- OSCHINA - 开源 × AI · 开发者生态社区"
+  quote: "亚马逊发布开放权重模型“Amazon Ergo”：专为长时程任务设计、拥有 1.1 万亿参数- OSCHINA - 开源 × AI · 开发者生态社区"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE11NXd3TEFNV0oyUXJiaklVcEF1LVZvM0lya1Zic3NBQ0o5YUJVTjVXbWFYUzFMbVNKUlNzZEl1QTRrQmxtYlNhNnlWTQ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰开放权重模型正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-amazon-250
+  date: 2026-12-03
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "20年后，亚马逊云科技为什么要重做云计算？"
+  quote: "20年后，亚马逊云科技为什么要重做云计算？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9nQWVGcjM2SEpISHVjaE8tb2hBWVR1UkpIZUNiYTZRaGJYeFlPdEczbjh1OFRrekR0cGJIWUVYOHlwWDMzYjBQR2RCVFU?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):战略观点报道，非具体事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-amazon-251
+  date: 2026-12-03
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技推出Amazon Greenlight"
+  quote: "亚马逊云科技推出Amazon Greenlight"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE50OGxrTFA3MnAwSC1xajlaWk92OHJUNkE0eVA0QnRTRGV1NTZLRGpwTHVMYlB5aDN4T01xeEJTYVR5NUJ0X0w1akI3VktBSGY5ZDBPSll2MWpaZVFmMEJNOUw1OG5Idw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):新服务推出，信息有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-252
+  date: 2026-12-04
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Context正式可用，并支持免费创建上下文图谱"
+  quote: "Amazon Context正式可用，并支持免费创建上下文图谱"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SaWI5dEtIUk9WS245dDZrOXpLWmxHS04wSi1QTUFwWHYzNHhQRmFQUkhiRzM2eURBZFJ1LWlCbExRU3FLQklOU1UxTHpUSl9xTnFkMkJpYV9wT2s?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):产品正式可用发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

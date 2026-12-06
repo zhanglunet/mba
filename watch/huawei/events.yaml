@@ -3977,3 +3977,124 @@
   source_type: media
   note: "LLM 预分类建议(high):旗舰产品全球销售破纪录，实质性事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-04-huawei-262
+  date: 2026-12-04
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "又轻又薄又能打！华为Mate90 Air现已开售，一文看懂新品五大亮点！"
+  quote: "又轻又薄又能打！华为Mate90 Air现已开售，一文看懂新品五大亮点！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9POHJJQjhXRDhKaG44WmxVY2hpQUh5ZjRCQkFndnZraVdvRE1jTEtMMV9XbFp5c2lTOGRLMzZTM2VXWFJJUjhYSFduZTRIZEpyb0pYaGZ1U0s3dU5t?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰产品开售发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-huawei-263
+  date: 2026-12-04
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "全场景矩阵亮相2026数智科技生态大会 华为智慧生态持续落地"
+  quote: "全场景矩阵亮相2026数智科技生态大会 华为智慧生态持续落地"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PaWZmdG9SLWFNMUpGT3BHLW1peHNqVlFVeWZyTUFHUGRyRGxvOWlZR1FYNUJWQU5STWtUU29jUUNxUG9Sa3lRamlvNXM4Mm8xTng5ejRtU3owQzU2?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):生态大会展示，偏宣传。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-huawei-264
+  date: 2026-12-04
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "4.2mm！华为史上最薄最亮的大折叠Mate X8开售，鸿蒙积分当钱花！"
+  quote: "4.2mm！华为史上最薄最亮的大折叠Mate X8开售，鸿蒙积分当钱花！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yT2VPVVozXzVvQTlfNVBranYwaTVJVXdleUhuMTl6Y2xOVGZFSjkyVTJ4SkgyUGtzRFhvWERXN0JJWkd3Zm1yUmRsVVFCNTZTM0JEVkpndGs1cHpy?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰折叠新品开售，重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-huawei-265
+  date: 2026-12-05
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "2026数智科技生态大会：华为把手机、办公、穿戴和汽车摆进同一展陈"
+  quote: "2026数智科技生态大会：华为把手机、办公、穿戴和汽车摆进同一展陈"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBOV09Vb2lpc0Z3ZUkzb01peDdTUzkzOEtzeS1zdXExbV9KTi1hdW5hSl9zc3BOVHBMNnRHU1Z3R0UzR01BaVZlaHhWS05ZSmY0dU5FdFNDdnJIbWxfbERvYzBpb0g3QXZVWnRjTkpCSjNVUW9CdVhZSzRVckRxcnM?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):生态大会展示，常规活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-huawei-266
+  date: 2026-12-05
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
+  quote: "伯恩斯坦：DeepSeek+华为联手，击穿了英伟达CUDA的在中国的护城河！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPNHFUVUVxXzdhQmoxd2Y3U3h0UTNkdDZ2N2c3bnBSNmZadDNGazhqMmJ3Xy1ZUllWUTR4Z3pRaVI1UEhOVmVfdTliNURsRENjeDRaSmR4el85cWFSMFZsNl92MEJwUU5oTEh4SlpuQTIxSE5zSndxMzVKb0tuR3BwT2pHRzNqRXpUMUlSSWc0T1BxNWJ2NzlEMHJKVG00Tmlkc3lMSWFkaHRQQ0hhTEFVWVRwYw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):算力生态突破观点，显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-huawei-267
+  date: 2026-12-04
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "共赴智惠新程，华为全场景智慧产品亮相2026数智科技生态大会"
+  quote: "共赴智惠新程，华为全场景智慧产品亮相2026数智科技生态大会"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1VY3RZeEtCM1JELUdCb1pKbDllSko3Z3NONHY3NG41NGlZTUJvblkzQk9BRmN6M2wxdWh6dGF2dUlmUzNpV2FjSHVYY2FPUQ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):生态大会产品亮相，宣传性偏软。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-huawei-268
+  date: 2026-12-05
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "从麦芒50发布到三车同台，为什么只有华为摆得出这套全明星阵容？"
+  quote: "从麦芒50发布到三车同台，为什么只有华为摆得出这套全明星阵容？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1TQ3BycTNJV1p5UU1oTXlEVGwzaGFSWU5NdmpmLTdiUWpRblJ2UmkycXpCWDBQYzFoR2M5LTNIUGoxR3I0Y2JXTl9ObUVkekw2UDczajZ6VzBxX2t3akhsc01mRVBhdHBqSVZuQ0dmZE5LOC01RHBETnB3d3FxUXM?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):产品矩阵报道，含麦芒50发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-huawei-269
+  date: 2026-12-05
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为Mate90 Air上手 鸿蒙系统配7寸大屏"
+  quote: "华为Mate90 Air上手 鸿蒙系统配7寸大屏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxPdmx3Yl9HV1J4V0pINmN2bDJ3SUhKWHV6WkFkTHhUNG9Ta3N0VnYxaUVEcWgxS1QxWDJuUEc4aW9NWnhlMVpDTUJDZWNEMnpnX1NTMjVPb01Sb0Z1Tmkyd2IyWXFpQ0ZWZGpiNFZvX2lHWDkwYUNJa0tpb1p4bVV1eQ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Mate90 Air旗舰上手，非官方发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

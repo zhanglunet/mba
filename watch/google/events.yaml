@@ -4867,3 +4867,124 @@
   source_type: media
   note: "LLM 预分类建议(med):谷歌Playground实测，产品能力传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-03-google-321
+  date: 2026-12-03
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Googlebook’s December update makes organizing, multitasking, and gaming easier."
+  quote: "Googlebook’s December update makes organizing, multitasking, and gaming easier."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNeVBiNEtmX3BCYmprcE1INE1fNFZWa04yZmtvUlJRMDVVQ0l6cmlOckJzaEFCU2hleE1WRDhJSF9helg5cmJQUHhXNGQzZ0tFTUR2NWtSNTlPSU5Xc3RiT19kb21GVHBNWlY0UE56V3RlYlpLUGRxZE8tVHpKNUQtS1ljMUh2d002ZC1r?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方产品功能更新，一般事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-322
+  date: 2026-12-03
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Tasks in Gemini, now available to all Gemini users in MENA at no cost"
+  quote: "Tasks in Gemini, now available to all Gemini users in MENA at no cost"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZFRDT0g5SjRHM25NdFFjOUpEdGx0V2lkMDN5ODZYQ01oTHZsS25ENEttNUVKUXNEZGxkTXk1ZnBNQWg2eTZyUlYxSm1FemdaQW9yUGVxQWthNXZaTHVwenVWMWRnTHhYVGZlaFZKbnp0dzNJT3hfX2JCeFFweEZWcDNxRnJrOWluTXRnVkFLS3RrVDFMb3FIUDk5ek1oUWxhZjhEaTRvMWNqSV9lQVNncjFYeEtJTnpRN25TMU01NG9KS2RZUjZOeWVOOHVHZ2tiV3kySg?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):Gemini功能向MENA用户免费开放。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-google-323
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "如何看待谷歌Antigravity（Gemini开发平台）开始支持中国香港、中国澳门地区？"
+  quote: "如何看待谷歌Antigravity（Gemini开发平台）开始支持中国香港、中国澳门地区？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zYlY0dF9HQV9BMGpOLWtVUVd5TkZEdlNhSGRXbGx4WndRNzdPeW9fZWRQTl82U0FyaWVzdktkU0k2ZXNlWVlfVFpHWHR6NEE2Vmlmak1GWnJZbEJVb0hV?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Antigravity扩展港澳支持，社区讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-google-324
+  date: 2026-12-05
+  dim: W4
+  severity: P3
+  direction: neg
+  direction_by: model-judged
+  title: "当未来提前到来：Google Glass的陨落与启示"
+  quote: "当未来提前到来：Google Glass的陨落与启示"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZW5nR3UyX1BmLTQybzRoalU4Nmt6anAxNXREYXlMMXJMRi16MnNKdE9TN0kzR2tVWUlMaGZEb3cwN3U3blg2UmxnZlhEam5ZUDRWZkZOWW9CM2dL?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):回顾性评论，产品失败叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-google-325
+  date: 2026-12-05
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌12万美元狂跑47万次机器人实验，得出7条黄金法则！具身Harness工程来了"
+  quote: "谷歌12万美元狂跑47万次机器人实验，得出7条黄金法则！具身Harness工程来了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHazNKWmR6RmxFelBmaHY2b3NpSnZOYXRRVU4tRmxFVjNYWHJlaHRpY3dySWctSFJJd2JTSnJFNGhlMzhJaXdweld1R2J3OFBRTngzZUJ2Ykl6VVFn?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):谷歌机器人实验成果，具身智能进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-google-326
+  date: 2026-12-05
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌推送Android 18 Beta 1！覆盖22款Pixel机型 优化后台内存管理"
+  quote: "谷歌推送Android 18 Beta 1！覆盖22款Pixel机型 优化后台内存管理"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxQeEdOQXZPN1pZM1pjRHRpcmplMWVsRkdhRHJSc2dyLVdTNnVZbDdUMmJlWklXNEphaWdKWHVJejhRTWtzTmZUSm1sUElvWllHekphTFlNNzBUbnV3cldLVmtiT24xQ2dwQmNkU3JScUFjdk5NUW5OVlM2Zy01RmRkbw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Android 18 Beta正式推送，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-google-327
+  date: 2026-12-04
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌Meet上线会议视频摘要 AI旁白串联关键片段"
+  quote: "谷歌Meet上线会议视频摘要 AI旁白串联关键片段"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE0yekNDWERLTnRkVVRQcFhtS3JLSHRDQW42UEU1aVpjT2RpY1AwM3Z5UGpiOXJsTkpkV1oxZHcyTTlzdzdEQzlmcnNKRFlBMTktTXFudWwtRWVzNmNVWjBJTEFaUUJMWGx6d3Rr?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Meet新AI功能上线，产品功能更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-google-328
+  date: 2026-12-05
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌Google Flow内测新版Agent，主打全屏对话与长视频创作"
+  quote: "谷歌Google Flow内测新版Agent，主打全屏对话与长视频创作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE52NWNfRnBDalcyS3d6dE54aC1ZZml5d1lCUFF1NkxvRDBBbWViQnpvQ3Q3NXlWZzl3NXdRbDk5SjBXV1RiVExGcXN0TmU2dXNiVWU4LUtB?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Flow新版Agent内测，AI视频进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -4545,3 +4545,124 @@
   source_type: media
   note: "LLM 预分类建议(med):涉及SpaceX合并传闻，重大但未确认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-04-spacex-299
+  date: 2026-12-04
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉股东大会：从FSD入华、机器人到无人出租车，马斯克说了一切，只有SpaceX除外"
+  quote: "特斯拉股东大会：从FSD入华、机器人到无人出租车，马斯克说了一切，只有SpaceX除外"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1zOGtSM04tM3VYcGpubV9Fc2ZXYU50eFVSU3ZXTW5TWlIzQTRSUHBCLTN6bko0MnZGdEJPQlJDSV9qaHg0UWhzVGh3Vi1QaWhZWkJNdWpzcVl5X1Vi?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity]
+  source_type: social
+  note: "LLM 预分类建议(med):SpaceX被官方话题回避，侧面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-spacex-300
+  date: 2026-12-04
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克在特斯拉股东大会放话：业务聚焦自动驾驶与机器人，Optimus将撑起8成营收，FSD冲刺中国获批；与SpaceX合并交易仍未定"
+  quote: "马斯克在特斯拉股东大会放话：业务聚焦自动驾驶与机器人，Optimus将撑起8成营收，FSD冲刺中国获批；与SpaceX合并交易仍未定"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lbWtKVDVBUUlOaGhicVczMnk0aExZQkhrdjFiUEU0MXpiTW5nSURoUEV3OFk5MGEtWkUyN2o0enFwNVNTbC1Qb1lSWEJHM21od0lnUjl2UTg5YkRZ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):特斯拉股东大会涉SpaceX合并未定，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-spacex-301
+  date: 2026-12-06
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉董事长透露，与SpaceX合并尚未达成协议"
+  quote: "特斯拉董事长透露，与SpaceX合并尚未达成协议"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTFA3N01EdjdIQ3lNNXdNXzR5dElYaERGbFFHcmo0SmRNbDRBNUJCZ2ZQR2JPdzlWLUVocW1PdERPa3ROVDh3cGpMQm1TSGlyQ2NEc19GdGlzc3RPN3NPbU1iamFsaTRQRmJLbHZRcW9PZw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):官方层面确认合并未达成，事件性信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-spacex-302
+  date: 2026-12-06
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "[中国新闻]SpaceX计划主动报废千颗“星链”卫星"
+  quote: "[中国新闻]SpaceX计划主动报废千颗“星链”卫星"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1jeDlyS20ySllPRmtRWWktNVJkYW5ZcFZVTlJ5NHZ6aWJZeW92dTFRZkZvdVRkbzB1dVk2VUNJZjhpX3VoNjVfRC1pSUJ0NlVFNGxJejBPeVNyMUhQVkpGWkRLbDk5djlnTkgyMk5nZTdVU2ZSWFE?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):星链主动报废千颗卫星，实质性运营事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-spacex-303
+  date: 2026-12-06
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达联手SpaceX，算力要“上天”了_推荐"
+  quote: "英伟达联手SpaceX，算力要“上天”了_推荐"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5KNGVrSlJGbVVfNGc3NS1oOG1ab3RfaVpzOElGeWdaUUJ6eDJmXzRGSV9KMzN3cEY0Z0U3eFZBM2FQXzlRSDB1cDBNYTdLVGFmczdqRGFNOE00SFRHeXNaR2RrWGRzbmNvYXl3?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):英伟达与SpaceX合作算力上天，合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-spacex-304
+  date: 2026-12-06
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "纽约大学教授：为什么美国应该将马斯克的 SpaceX「国有化」？"
+  quote: "纽约大学教授：为什么美国应该将马斯克的 SpaceX「国有化」？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE9oUFdvSHVJTDBPRkFDRVZDTTUxRFk5UDhDakktNTBlZktJZ0I1SFdoRThpUGRYMFpPbTZhaUpWZjRZaGM5RENIMnpSYlZuNmdnSzVVLXp2cVBzY2FNS2ZpN1dnSW5ZR3VjTE1kSHpB?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):国有化主张观点文，涉监管叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-spacex-305
+  date: 2026-12-06
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练"
+  quote: "马斯克称大规模高互联GPU租金走高，SpaceX拟外租算力腾出Colossus 2用于训练"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFAzYzNmWW1tZlRzWTlLdlVFc0EwS3hCQXdUTTJwYS05ekl0c2xwalFCRERnUFpjUHE5MnZvaHYtZkQ2bXZiZFZSNWdRVEkxWEcwZmpxMWkzaVg0YzI1dDIzNg?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):算力外租扩张计划，实质业务信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-spacex-306
+  date: 2026-12-05
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "菲律宾向SpaceX招手：来我们这儿发射火箭"
+  quote: "菲律宾向SpaceX招手：来我们这儿发射火箭"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBLaFZaVUZpX2F6ZTRwM1hRUFNoRW1PT2pXdTNtY2NCTng2WWZlVjhWZ2tUSzNVczg0MGNVUFVhUWtqYlZNMUdkeGFuNXA?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):国际发射市场拓展意向，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

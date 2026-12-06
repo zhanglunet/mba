@@ -4038,3 +4038,139 @@
   source_type: media
   note: "LLM 预分类建议(med):Cybertruck入华受阻，涉政策与市场环境。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-04-tesla-266
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉FSD开始在国内推送，花6.4万元你能买到什么功能？"
+  quote: "特斯拉FSD开始在国内推送，花6.4万元你能买到什么功能？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpYXJHTFl6MzlnM1N4bWdXaGpkT0IwVVBKaUVidHhwelVyczdyc2J6R0lBblpxeTBuUjdRWktrQXlEYkFYQ0N5WXFoVmZ6aE83aTNXdjdDaERCTlAx?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):FSD国内推送，定价引争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-tesla-267
+  date: 2026-12-05
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉2026年度股东大会（原文翻译）"
+  quote: "特斯拉2026年度股东大会（原文翻译）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1XMTFlekxoUTVoMEV2X1ZfR3lRdnpjLThfM042RVVOTUgtc1dVR2p5Vzk5ZFVnTkluaDJLSkVUMUhBazR3alg3d3RINWlxZzBIemZUV2xnaWZSalVR?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):股东大会内容，或含关键决策。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-tesla-268
+  date: 2026-12-05
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉6.4万元买断“辅助驾驶”，仅限AI4车型L2监管"
+  quote: "特斯拉6.4万元买断“辅助驾驶”，仅限AI4车型L2监管"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE10bi1UQkxNLTVKMWo4Zk5lQXF2WmZjajFEdEF4WlphbTdxYVhiZTlLYmt3QzZMZG42SnJtcWl4WWpHaklUX0EtbkFVa0k5elViaXYyUU15bU5yeXFz?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):FSD买断定价落地，产品商业化进展显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-tesla-269
+  date: 2026-12-06
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉国内实拍辅助驾驶，窄巷子钻过，走神违规停用1周"
+  quote: "特斯拉国内实拍辅助驾驶，窄巷子钻过，走神违规停用1周"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE9aWnQ5aElDRUVZQlM0YWliTklyOUdmZnhFdGZza0JFd2JLU0JsaDQyNGdSazVmc0pZSTlrTU5yalpPT1BCVDhlUzlLNlBhQ3pRRk1GRm9lZjRVTVRPS3RyQ0stRzZ0ZFRiaTNJMVFtU2tIVm8?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):实测表现并存违规停用，功能口碑事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-tesla-270
+  date: 2026-12-05
+  dim: W8
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Tesla is in talks with Intel regarding the contract manufacturing of AI chips as a contingency plan "
+  quote: "Tesla is in talks with Intel regarding the contract manufacturing of AI chips as a contingency plan "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWlkS1hGLWdURVRKQ2oxQW9yZWhPLUhDM0F1d1Y0cl90UDY1bC1zbjZMc0hmVzZWUWdLVmI4aWl2dVJHWi1WcEUwUkhzVFpVWUF4cE9JUkpYOVg1YmJlVXFxM3BzTGhnYWpFaUZhMVFKT0cxQlJvQU50QmJ3TUpZa29sY1Z5dHB4S3FlWEdTakp2Q2dtNUNzYUw3T3RHUHNxbnp2WDFocTFWVmdo?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):供应链谈判传闻，战略 conting 讯号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-271
+  date: 2026-12-04
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉更新中国官网驾驶辅助选项，预示FSD即将推出"
+  quote: "特斯拉更新中国官网驾驶辅助选项，预示FSD即将推出"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQ05ERGduUVZZU2JfTkNYaFVkNTVyZlJmYWtnZFZOc0hvZ0FieG9yZ1dBVjVIbEc3bnR2eXB1TVNEQXlfcFJQcERPRUtMVkdrcEtsNzEyMHpwb29jaTRKcG43U0llTGFCLS1NZ2E4WEFCRFc0S0Z3Qm82cEJobERLNFpnQklzUDI2N0F4ckYzdHc4WFhKLXNhazNUQzlpOFFiQVhyNDA2Sk1aaFU2eHhuUTkycVJaU3pzWm9YNWRLQXJkdw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD入华临近信号，产品落地关键。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-272
+  date: 2026-12-04
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉辅助驾驶套件在华分批推送：6.4万元，仅支持HW4.0车型"
+  quote: "特斯拉辅助驾驶套件在华分批推送：6.4万元，仅支持HW4.0车型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1NOElxTm5fX1Z0dW1Zc3lkd0p4dGR4ckNKRVBQUGdlbU9uVG1IZHlrNWYyY2pPSk42em82anB3MUpQNTBTMGx4aDZ6a2tmLXZnbWI1N2h6bklLZ0tMV190MA?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD正式在华推送，重大产品落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-273
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉改造服务中心为Cybercab让路传统汽车业务连续两年下滑- Tesla 特斯拉"
+  quote: "特斯拉改造服务中心为Cybercab让路传统汽车业务连续两年下滑- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9NWEJUM3U3U0Y2RVBwaEpuME90ajJIVE5ac0Z0bkhya3V3YmxLMXVISnh3cXRCU3hiWFk4b0M4RHJqdi12MmFOU1B3aWNDSlkwNzZmRm5veFpEYnZYVEZRQw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):业务转型与核心业务下滑信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-tesla-274
+  date: 2026-12-05
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：FSD v15实景视图仅用半算力"
+  quote: "马斯克：FSD v15实景视图仅用半算力"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBXNVEzYk54eXhGQURqbUFhQUw1cW9oQkpnUlpTNFhSaU1WZmgzQkhGSlluNnFvYkN4T01waUxFMGxZVWlaUzF0cEMwcjk1cV8xMzFFMm5LWUZVeC1UYWc?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):马斯克披露技术进展，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

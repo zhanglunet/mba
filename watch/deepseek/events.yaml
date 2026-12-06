@@ -3246,3 +3246,79 @@
   source_type: media
   note: "LLM 预分类建议(high):官方政策公布，涉高风险模型开源暂缓。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-05-deepseek-213
+  date: 2026-12-05
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？"
+  quote: "怎么看 DeepSeek 下架划分开源AI门槛声明，目前传闻是法务误传？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFB2b3FwSEFFYXlaUlB5cktUODBQV21wRmVIU1VaY09hWXNTeWZ2ZjhHOUFESnRvanJLNGp4d1FkOGZaUXg1SlUzWU9sNVhSRkpTT01uWW81UEI4eWJwbUtF?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):开源政策传闻争议，社区关注度较高。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-deepseek-214
+  date: 2026-12-05
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "DeepSeek 给开源划了条红线：这几种模型，\"安全裕度不够就不放权重\""
+  quote: "DeepSeek 给开源划了条红线：这几种模型，\"安全裕度不够就不放权重\""
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FaElVQ0RUdzNiNFdXMlpVX25pa2Z6cmpHbGVpNm9hX1RPZ1NFbmtFWmRvVUtlQjhDUmQ4OTNpUDgzU2FNeEY1cXdGSHN6a3hvWjlVTDVkMGFWTFp4?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):开源权重政策引发安全与开放讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-deepseek-215
+  date: 2026-12-06
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "深度求索撤下DeepSeek AI风险管理文件 网传是法务员工使用AI 生成的"
+  quote: "深度求索撤下DeepSeek AI风险管理文件 网传是法务员工使用AI 生成的"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE9RamI2R09sTndoODc4Y18xS3pEOGp4ZW50UGpjaE53TXAzODU1V0h3WVU3ZW96c1lkNV9JZGRfRkRqSlZIYUJweHZXNUlRemNGSXpmcXBGWQ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方文件撤下，涉AI生成误传，显负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-deepseek-216
+  date: 2026-12-04
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "“国模国芯”最新突破：华为昇腾+DeepSeek经济性跻身全球第一梯队"
+  quote: "“国模国芯”最新突破：华为昇腾+DeepSeek经济性跻身全球第一梯队"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9MdXhFVlh3OTQxUTJxNU9xaWtfTmwxZkktNElIZ1RNUEZ4MmpaRzBzTmxNUTczOEVSN2V6U1FaeVo5REJqb2FzN2w1VlM5SFlnSHViQ1Fn?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):算力经济性突破报道，正面技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-deepseek-217
+  date: 2026-12-03
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "刚刚，DeepSeek开源三年首次设闸，下一代最强模型要闭源？"
+  quote: "刚刚，DeepSeek开源三年首次设闸，下一代最强模型要闭源？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tdGVXXzRUNVNyX3pQQmxqTjR1em5oUmNQSE9kV2NMbXdEOUZFQ1ozRXlWeVN3VUxrSVRwSnlVOXF0TFNwSy1BZnktdS04WDdpTm5DYlNYd0tWYXVy?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):开源策略转向传闻，涉品牌战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

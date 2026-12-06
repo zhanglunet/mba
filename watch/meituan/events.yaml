@@ -1861,3 +1861,19 @@
   source_type: media
   note: "LLM 预分类建议(med):对外投资事件，但金额未明，仅一般动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-04-meituan-121
+  date: 2026-12-04
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团技术团队RSI实践：客服模型自我纠错，能不能越用越聪明？"
+  quote: "美团技术团队RSI实践：客服模型自我纠错，能不能越用越聪明？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMG0td0c0UTBnU29jb0c1b0lEdmd6Y2xXQmRLb2xGLXcwTnlSYVlCdG02aXhmaU1PUXBhSzRDUXhCWEJVUEc1Z3FtME1aTkNvRlJXdS15Q3ByLWVZ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):技术实践分享，展示AI能力进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

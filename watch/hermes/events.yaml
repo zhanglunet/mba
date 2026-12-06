@@ -1597,3 +1597,34 @@
   source_type: official
   note: "LLM 预分类建议(high):官方门店扩张事件,品牌渠道动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-05-hermes-104
+  date: 2026-12-05
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "要闻速报｜Zara母公司前三季度销售额突破300亿欧元；开云集团珠宝业务目标2030年实现营收翻番；爱马仕拟投资1.5亿元翻新上海爱马仕之家"
+  quote: "要闻速报｜Zara母公司前三季度销售额突破300亿欧元；开云集团珠宝业务目标2030年实现营收翻番；爱马仕拟投资1.5亿元翻新上海爱马仕之家"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nLWtiTTBpWjVQQjhSd3ZTd0ZtX09zcm9IWk5YdC1nblAxNFNTWTh5QzVka2hmRGVGT2x6dm9uVGM1UmZWbkRha1N2QWRVN1gxRG5SVFZ6ZHphUjdR?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [origin, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):爱马仕投资翻新上海门店，实质品牌动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-hermes-105
+  date: 2026-12-05
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "匈牙利艺术家为上海爱马仕打造《向空而生》冬季橱窗，展现自然界的生命力量"
+  quote: "匈牙利艺术家为上海爱马仕打造《向空而生》冬季橱窗，展现自然界的生命力量"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTFBqTjlyUjduQzNBVkwwRzVEczBoeWNKQ180dDRwY3JhMFZmN1pHemFZNkVqdGdMZUdrQW5tMmMtaGY3Zl8zdTRkaHJjQ0JnRVoxWDBmSHhiVk85ZVBjVVhpU2dBeE5ZX2JtSGxXWHVDTklWVHZrZXd0TkxUcEVjdw?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):上海橱窗艺术营销事件，品牌正面曝光。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
