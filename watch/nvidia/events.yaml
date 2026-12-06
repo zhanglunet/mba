@@ -4263,3 +4263,109 @@
   source_type: media
   note: "LLM 预分类建议(med):走私争议涉合规风险，标题后半疑拼接杂讯。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-03-nvidia-281
+  date: 2026-12-03
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
+  quote: "NVIDIA’s Rory Kelleher: In Healthcare, AI Agents Head to the Bedside and the Bench"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxPSDJ6aUxhbGtraTZibHM5LVNLU2tmUUhyQ3FMLUFlTnJvU2ZCRjB3LXhBRFBFbXBHTG1KQ2dfM3h4Y3d1dlhSbDlNbGxfNF9BUzBxTmtBRGVRU3hNOUF3dzVhMk9WWHJmTDVycVI0dks1TzFfVWNpMmJaX3l6bzQtUDV4b20?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方医疗AI代理动态，属业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-03-nvidia-282
+  date: 2026-12-03
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity"
+  quote: "Every Watt Counts: NVIDIA Advances Energy Efficiency and Reduces Emissions Intensity"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxPOFRvZFlodHVudzJ5dEZmVExIb3UtczN4SHVYNlg3Q3RGZWZQTHFBbVFYSW9tdXJvaFIxWTh3SjBScW1yRmtzdXZNYmpic0tPckZiSTM5NWxhaGs3aVVOR09USENuQXJsOGEyZjZLbk9iNGVrQUhRNzdlc3BtdGE1ag?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方能效减排公告，ESG正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-nvidia-283
+  date: 2026-12-04
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "黄仁勋的美国参议院听证会为何议员会问出「猫王还活着吗」「晚上出发能登陆太阳吗」这种离谱问题？有何用意？"
+  quote: "黄仁勋的美国参议院听证会为何议员会问出「猫王还活着吗」「晚上出发能登陆太阳吗」这种离谱问题？有何用意？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9GbVhkMGpWZDBFWmpuU2dwLUdRRlZKd0tZYXlBNko0S0dXMm9MaDl5dmMzdUV6SFFYVFhDYTVscy00emFBLW5ORjByaWk3dEZpVzdXeHVPUXlsVFcxZzlN?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, origin]
+  source_type: social
+  note: "LLM 预分类建议(med):听证会话题讨论，涉品牌掌门人。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-nvidia-284
+  date: 2026-12-04
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋再次离职概率飙升，特朗普态度有所松动，为何特朗普突然表示有权撤回支持？黄仁勋还面临哪些挑战？"
+  quote: "黄仁勋再次离职概率飙升，特朗普态度有所松动，为何特朗普突然表示有权撤回支持？黄仁勋还面临哪些挑战？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9OM19PVWF4VXlSdDJTN2xCQVlzRnd3YmJ1RWNwa3hrajN0bnpZb1ljeS1Fd1NWa3EwQWpZdzg5X0phVGdxclRnZ1hhVHh4QVNWbUhaZjlFZ0ZCTUdFa0lR?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CEO去留风险与政治压力，负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-nvidia-285
+  date: 2026-12-05
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "《流放之路 2》正式上线，支持 DLSS 和 Reflex，全新 Game Ready 驱动发布"
+  quote: "《流放之路 2》正式上线，支持 DLSS 和 Reflex，全新 Game Ready 驱动发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNdFlHYUNOTDBKclhETEY5UFZKcGpZR2x6enRIeFgxd2RmZzVlQ2JWbTBFa0FoRThXM21rZlFKS0JKOHBDQ1NFWW1sTm1VNkpxN3RiSjRFZEJCRnda?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):游戏支持DLSS，生态利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-nvidia-286
+  date: 2026-12-04
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国国会议员如何拷问黄仁勋？"
+  quote: "美国国会议员如何拷问黄仁勋？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BdkJ6Mkt4aVF0cm83Q3FyejIxMGQyLXRDXzQzeXFIR21JdEpNY0w4Tl9pTjZJeVpXMm9rQkZINnVPNGkxY3ktV0JqWnVXOWlqY0VGcjFGZmZ6SmtYSXEza1hDZFZiOFXSAWxBVV95cUxQTHpzMERmXzN2RGFtV2xYM2VkMzVEN29KaTZVak0zMThqWkJ2eVd4WHdHQ1o5WFQtdkd4VFM0NXpETEJfRk1KczZSTGd0WkdRakx2ZlMwaEI3Vm1Na2dmX3QzN1EtMXliVC1SaFY?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO国会质询，涉监管关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-nvidia-287
+  date: 2026-12-04
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "黄仁勋参院听证会 你需要了解的五件事"
+  quote: "黄仁勋参院听证会 你需要了解的五件事"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxQTmt2ZFhUV3laZHBoSXZFUGZGOVVjS1ZrTDV6ZHFMWFh0Ymx5aFJMVHJfZ08xSENNNDAwbmtLRHl4SFROX0tObXVlUF9oSkR2bGhpT2t0QlJ3SXZ3N1hzZXo0b1lhMzU2SmdGdUhwakN6TkJ5TFBjdnotc1NUeUFUVktGWUFiUkVBTVY5X0hTdTh2OE16OUVHMtIBmwFBVV95cUxNeWROTFUzelVSRTNEUUZWaF9HQlVwUkJmZEw5aTRhTnRZOHl4OUVDcUtQNnlhRjhWZEkwa1B0YWpqdDNhbWFOcHRiaDBhVW5PUTZSc3pTR3NQRXVsQW9xb1JzbGpjOEZsWUJJVmk1ZU5RSUVVNm1UcWQ4Q0l0blp4ZDFlMUcyYmota1hYTGlZSklNMHNaRzRjdjhJQQ?oc=5
+  fetched_at: "2026-12-06T10:31:20Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):参院听证会报道，政策风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
