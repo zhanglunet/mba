@@ -610,3 +610,19 @@
   source_type: media
   note: "LLM 预分类建议(med):知名基金减持，负面市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-04-palantir-040
+  date: 2026-12-04
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "帕兰提尔或领投费多罗夫防务初创公司十亿美元融资"
+  quote: "帕兰提尔或领投费多罗夫防务初创公司十亿美元融资"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UZnZOakNlQXR2bWVTcnpid0NfRnB3NFRQdFdRTy1ZWkdGRUd6clJiV3hJZmJMQ3lsNFRaMVA4RjJoRmpvY1hlalgydFdMeWMtWklpT2RGOGNyNGJ2VW5CMEhkdmpGUFE?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):帕兰提尔拟领投防务初创融资，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

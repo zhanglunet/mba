@@ -4072,3 +4072,64 @@
   source_type: media
   note: "LLM 预分类建议(med):服务中断后恢复，澄清非攻击。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-07-microsoft-268
+  date: 2026-12-07
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线"
+  quote: "给智能体换模型，不如让更强的 AI 来找错？微软让 AI 提修改建议，人来决定能否上线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFQUlaLU1Iejc2b0tUYXpiNThkcWdpVUFieF9wSldyUlRYdzlZNVFHdW5SNFpUMFpldVNnZ3BlZ0d3NWVlQU1nWmJ5MHFLemlxRmVhdVlsVmlOcFVBWmc?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软AI研发流程新动态,有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-microsoft-269
+  date: 2026-12-05
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软推出Copilot Code预览版"
+  quote: "微软推出Copilot Code预览版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTFBrbHZKOHdqQzlmcnNzOTBobzhTWnJDWmZkaHFVaC1uc1dGYUFOX0xuRXU3QUJ2aWtRbnQ5OGdxWnN3ZlV0SnJ3cW5Ucy11WDJlb3BFMWU2eGhpRXpWaFN2RXREcVFGdlhCUWY2YlBUaF9ZTTNxMUtVcVRYUkF6dw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Copilot新产品发布，AI产品线进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-microsoft-270
+  date: 2026-12-06
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软宣布加快Edge浏览器向后量子密码学过渡进程"
+  quote: "微软宣布加快Edge浏览器向后量子密码学过渡进程"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE8wV01VUmx3S0FNZVJfTW81QnZsazBaVjB0NC1UWTNNMzhMSENJeGg4aVpUY1dwejBXNWJZTEZkb1ZHRDRFV3RBOFJUQ18?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Edge安全架构升级，技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-microsoft-271
+  date: 2026-12-05
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "微软承认Teams代码错误致部分用户无法加入会议"
+  quote: "微软承认Teams代码错误致部分用户无法加入会议"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBaVTFNMGJmdEpNc19ZM2I3eTVKMV9JcHZvVElCWWFlVi1KdmJtVjJ2UXdjR0IyYzlGSUNBYkRQeU5FYkw0WnRxY2tYMUtvc3N2cXIyck9R?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品故障致用户受影响，服务可靠性负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

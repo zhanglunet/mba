@@ -5500,3 +5500,124 @@
   source_type: media
   note: "LLM 预分类建议(med):重大安全漏洞发现，行业级技术事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-07-anthropic-362
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 摊牌了！比 Fable 5.2 还猛的神秘模型曝光，OpenAI 也在偷偷憋大招"
+  quote: "Anthropic 摊牌了！比 Fable 5.2 还猛的神秘模型曝光，OpenAI 也在偷偷憋大招"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xRTlyNElqYk1yRkM4ZnJQNWRsVHdGN0NSUEpJeFJhdXJKRVZtUUwwRGw1LVo2S2Zuci01YVYtMUZ2S3QwamJ0alJOUXRCTXFqemVnRTc3d1prYVhk?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):传新模型曝光，疑似新版本泄露，标题党成分。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-363
+  date: 2026-12-07
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic称Claude四项服务错误率升高问题已解决"
+  quote: "Anthropic称Claude四项服务错误率升高问题已解决"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBOMmFaaDgzTXdFTmhicEVUSWQtbmxKS2ZRaVRVUTdOWnZLVklIdlpfUmpPWnNGUnNjaTFvNTRiNkV0eS1IU2FuU1MxTTYyVlR2RVZMclpvaG1ubzdXOUNfNGxR?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):服务错误率问题及解决，服务可靠性事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-364
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic推出Claude Ship，将AI辅助开发延伸至拉取请求审批-人工智能"
+  quote: "Anthropic推出Claude Ship，将AI辅助开发延伸至拉取请求审批-人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1DekEweGhDR09rMG1kS2xKNEYtVm45VjNJdy1OSEJvWHdRWENHU0hSUk1MdUg3eEsxSHhERG1Gc3l4ekhtcDlPc3B6b3Jxckt4OFRUR3lMN2hoQzdoMUE?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):正式推出Claude Ship新功能，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-365
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic：Claude四项服务故障已全部解决，影响持续53分钟"
+  quote: "Anthropic：Claude四项服务故障已全部解决，影响持续53分钟"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAtMnBMS0VHM0NieDBoVlEta18zc2Z0blFnRkhGekVwbHo0S3FOTTdyQS1mY3lyV3hFbXJMa1RadllUYVpTbFliNlJHVXRXSjZPcFhrNm5IZGpKYzlFN3dPRmZPd0lyeEE?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):服务故障53分钟，影响用户。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-366
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Claude多个模型出现错误率上升，Anthropic：正在调查"
+  quote: "Claude多个模型出现错误率上升，Anthropic：正在调查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rUzl4ZGJxUGhuNXAyeDU4UnRjMXktcm16TW1XSFpjWFBYYmdzLTNTUFJ3VmhHQ3JXa2VrcEVxTmVnU2hFY1F4dEtxU19EbVhIUGJRU2tLR2NBU0kt?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):错误率上升正在调查，服务异常。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-anthropic-367
+  date: 2026-12-06
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic：已查明多个Claude模型请求错误率升高的原因"
+  quote: "Anthropic：已查明多个Claude模型请求错误率升高的原因"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NN1FmRkxTN1c3WjJZRUdoeFZsRUJ5bzF3ZFNLUnVsQkZHUXAzbnZ2RzBZMFFMT0RkT3hyTXpRZ04tcW5IeXc2TEFMaEtIV0dyemZkZjA2REszZnd4NzlfNmg1OGdNdw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):故障原因查明，属跟进消息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-anthropic-368
+  date: 2026-12-05
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic甩出重磅报告！用了Claude半年，有人觉得自己变傻了？"
+  quote: "Anthropic甩出重磅报告！用了Claude半年，有人觉得自己变傻了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9FT0V4aEhTcnZ0cHRMRUxLQ0ZMLVo4bGt3d1lJbE1rbTNZUjR4T3Z4Q2ZKcTJ3eGpQczJ0ZFRoZUwyajdUSUNpRw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):官方报告涉用户认知影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-369
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic已定位Claude多项服务故障原因，称多数模型已恢复"
+  quote: "Anthropic已定位Claude多项服务故障原因，称多数模型已恢复"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBhWmstSWl6TDYxeHgzRVU5M0VueGlQY184eFdpdUNpWE9KWkktVlluQmJnTmdjVG5YT095NUJwWlZfZE1Wbm5xaVJoZDBTcjdvV2REQ1RpWkh3MlBqMWF0YjNxbmF3QQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude服务故障及恢复，属重大服务事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

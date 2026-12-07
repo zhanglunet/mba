@@ -4098,3 +4098,64 @@
   source_type: media
   note: "LLM 预分类建议(med):Mate90 Air旗舰上手，非官方发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-05-huawei-270
+  date: 2026-12-05
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "华为Pura X View出货量破150万，星芒O1 Pro两周仅卖出1.24万台？"
+  quote: "华为Pura X View出货量破150万，星芒O1 Pro两周仅卖出1.24万台？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yVGt4cEduTVdZbU5JWHJNa0EyLW1ZNzcxeGczTE9UTkF2eHg4ZnRsdnlOWDVzc0VUOGxyLVRMRXB5dlpyYXU0WnJvS1FqU2c0QkliV2JtUHNPNjVI?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):出货量数据对比，含负面销量信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-huawei-271
+  date: 2026-12-07
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "根据华为公布的统计数据推算华为ADS辅助驾驶状态下每月严重碰撞事故数量"
+  quote: "根据华为公布的统计数据推算华为ADS辅助驾驶状态下每月严重碰撞事故数量"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE00UlpjVnpTRzU1VGJnNUxJaDlXTEVLS1A0NExjSmFfYWszTk5NemJmaDJDWXFSbW4wVUNzNU54RFJKS1hxeUVleUU2anlSQV9pdXFQVE9xQmQ3VEE?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):ADS事故推算涉安全质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-huawei-272
+  date: 2026-12-07
+  dim: W4
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "12月11日，华为MatePad Pro 12 S 将在印度尼西亚上市"
+  quote: "12月11日，华为MatePad Pro 12 S 将在印度尼西亚上市"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE4yQzQzNTdfYkJCOUk1Q0ZVYzczN1cwUGZreklmNFV1MU1DWjJYS2JpV21GRW1WVDlsRkdHbmhTZ1BnckxfZEtQOXIxWlc5MXM?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰平板海外上市常规动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-huawei-273
+  date: 2026-12-06
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "鸿蒙生态壹亿用户实体纪念章发布"
+  quote: "鸿蒙生态壹亿用户实体纪念章发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxPa05TNGo0OWZlaERCQmJvdjBRZEFQXzRYSGhkS2hzcHAyeHRxSjROZEVFWlE2aGU3RXBraU5IazR4dmxkMTdvRHl6T3pHdFgxY3EtVTBMVEZKbUlSbmppTjh2X2I1X0dYNDNZckJIUmJlTTNlcWpTT3Y3VUJnNzVNSA?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):亿级用户生态里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

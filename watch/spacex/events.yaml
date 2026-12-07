@@ -4666,3 +4666,124 @@
   source_type: media
   note: "LLM 预分类建议(med):国际发射市场拓展意向，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-04-spacex-307
+  date: 2026-12-04
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉股东大会马斯克释放多重信号：机器人业务有望占80%，汽车将仅占5%"
+  quote: "特斯拉股东大会马斯克释放多重信号：机器人业务有望占80%，汽车将仅占5%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xcF9WZmFwSFh4UjQ0N2FLb0phaTZtaENDYXdaaWNTUDFFWU5PTWRUUWM4UmhFc0tlRDZVR1NHVFcxM2xtazlMZDlONTczSkZtSzB2eDZ6Q1BTMFVo?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):股东会披露机器人战略比例，重大信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-spacex-308
+  date: 2026-12-07
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：赠送的SpaceX股票一周内到账"
+  quote: "马斯克：赠送的SpaceX股票一周内到账"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNbWs4aHBzNjhSVU0tcnQxVVVvUmxGNmFqbFY0djUxeFFMcGgtTGd5QlRkU1JXWDVhQmVNVmdtU0NOaGVGdlBFc25TOHJpaVZvTnFvaHdrMEtVeGdiaWlERVpMOVNHcHk4Sjd0Zmd2R3hKUl9LQWxSRGFybnZ1NE1ybzc2WUZnM3IwekFzSVEwX29rWkps?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):赠股承诺事件，具品牌相关性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-spacex-309
+  date: 2026-12-07
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：首批SpaceX赠股有望一周内发放，敦促全美儿童家长认领账户"
+  quote: "马斯克：首批SpaceX赠股有望一周内发放，敦促全美儿童家长认领账户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJWVpZREdIWm9YdlAyR0p2T2d3aE5XYVVwS2M3UXdMMnNSejhwTDZHT1M0MXlmU0NnaW5iT0E2eThEX0VEVnBvOFo0VElsVDUzVEJwTFlSYlV2OUs1RHFRcg?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):赠股细节补充，认领指引。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-spacex-310
+  date: 2026-12-07
+  dim: W2
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "美国儿童坐等圣诞礼物？马斯克：SpaceX股票或一周内发至“特朗普账户”"
+  quote: "美国儿童坐等圣诞礼物？马斯克：SpaceX股票或一周内发至“特朗普账户”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE53YTBpbkV0NFB5TlZFaFprMG1OVzE4RUlqUXpNVU5Qdzg2MmNPeUZydnVLVUxmRDNmZkpfQlBjbXFTaE1YMXFJcw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):赠股重复报道，视角略戏谑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-spacex-311
+  date: 2026-12-07
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：SpaceX有望2028年载人登月"
+  quote: "马斯克：SpaceX有望2028年载人登月"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOQ1kzLVR4X21lNFNIME9nX3JMMG1VeGZjd0c2Y1ZqaEhQOThXV3p1bWxiRVJQX091dmtHLWVRQ0hyVFd6V3VsYktOQmI4YmJBeEx4RmVsb2RleXFYMkVOZW0xamJEQlVMUk9maEpZcnZzVVc4Yk96bm41cmVjOWgtVXRXNUhrckpvMzlZdVpUZw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):载人登月时间表，重大规划。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-spacex-312
+  date: 2026-12-07
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克称SpaceX收到的GPU租赁报价“高得惊人” CoreWeave、Nebius收费几何？_全球市场_财经"
+  quote: "马斯克称SpaceX收到的GPU租赁报价“高得惊人” CoreWeave、Nebius收费几何？_全球市场_财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OWmFnQk1yd0FsdHo0YWZsazRIUzRhOVFhMDU2TnpnN2F6b3FRNUxoeTRJejhFX0tPekY5YU5pRHNOSkhOOHFTZ3UyVGM2SGJwTEt5SlpJYjJoU1J5QW82cw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):GPU租赁成本言论，涉供应链。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-spacex-313
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：SpaceX首批股票最快一周内发放 “特朗普账户”七天新增认领300万"
+  quote: "马斯克：SpaceX首批股票最快一周内发放 “特朗普账户”七天新增认领300万"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTFB0dHU1QlVwUVpMQ1prWXBEeHdybmJDdm45MW9MOHpNTVVWdHJUQi1kaWhIMld4Rk4tSHJlSHhobV9KZGhiaW9aSWhTYnZzbEk3U1VjSjZCUkRpWUExNFcxekhuRXZlU1lwU1E?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):SpaceX股票分配计划，重大资本动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-spacex-314
+  date: 2026-12-06
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克称约一周内分配首批SpaceX股票 明年6月再分一股"
+  quote: "马斯克称约一周内分配首批SpaceX股票 明年6月再分一股"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFB5WXRHbWpxNkc5bms0dlM3UWtvcHFBcm9zZ19yS01UUExEd0ZPNTB5QUNYZ3NvOGhVbm5WUVItRDNJZlBfRXB0cnVsaFlPOW14OVNEWXlpdUNmRXpyQzhyeW93?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):SpaceX股票分配，与上条同事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

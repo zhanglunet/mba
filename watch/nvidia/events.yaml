@@ -4369,3 +4369,139 @@
   source_type: media
   note: "LLM 预分类建议(med):参院听证会报道，政策风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-06-nvidia-288
+  date: 2026-12-06
+  dim: W5
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋安全许可已被撤销且暂无恢复计划，特朗普称有权撤回对其支持，黄仁勋是否已成为弃子？"
+  quote: "黄仁勋安全许可已被撤销且暂无恢复计划，特朗普称有权撤回对其支持，黄仁勋是否已成为弃子？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5TeC1ZZ0ZuZ0JGWjh3dXZxZGszaFM5eXFKbEtTNDZ4R3NIOUhfbXNRNjNVWG1Wd0x3OTFsdVZSU1lPWlg3d2ttSTFReDZXbDNJOExHYXNyNEJ1QlZIekg0?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):CEO安全许可被撤销，重大政治风险事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-nvidia-289
+  date: 2026-12-04
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？"
+  quote: "英伟达推迟提交10‑Q季报，称内控存在重大缺陷，股价下跌近8%，影响有多大？英伟达可能会做哪些调整？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBIM0I5WUJJZUMzMVdPSkxuZmc4bDd1U2xHMEc5NnJEcWY5ZjI5Ymo2c1dNa3FhQ2QxR0JqVy12LVI0UDlXVnRzcUhON2RaQ2hOa3gyeWs1aFA4bFZCdUZV?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):财报延迟+内控缺陷，财务合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-nvidia-290
+  date: 2026-12-05
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了"
+  quote: "屋漏偏逢暴雨！英伟达CUDA在GitHub被开源了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZendpUkZOT3MwUnMzN1RMYXlYN0QzUVhTemN5M0V5d0JzUk9SMUhfcnJ3SW95YWZBNWFjeUZrZWwxRVhlWUNBRWVmeXhjcjd2UEFuQUFmV19IZmNq?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CUDA被开源，生态护城河受挑战。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-nvidia-291
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋遭参议院严厉质询　美国科技巨头的考验或才刚开始"
+  quote: "黄仁勋遭参议院严厉质询　美国科技巨头的考验或才刚开始"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1QcXpLdXg5MGh4dnZ5TVVHbjlCYzlpWS10N0NKSVFqazV5SHhQWW4zdXNJM2pnTHJ2YVJwQ1RXUjFHTFBQZHpoUlEzNGphVEJSeEp5UjJOMzBhQll6S2NKTHhGWG9NVW_SAWxBVV95cUxNNllua0I1c3czUXBTVEdNT1lsR3NHc24zdEQzY21GLVd0ZUxrRDVVbm4tSVh2Si0ySmtGZ1FSWTdGQmlDajZ5NG1jTEgtek55TkQzcGg2clNlX01ZdkU2THNXZmVpejNiSnE0a0Q?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO遭参议院质询，监管压力显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-nvidia-292
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达夜盘下挫其GPU产品被曝重大安全漏洞- nVIDIA"
+  quote: "英伟达夜盘下挫其GPU产品被曝重大安全漏洞- nVIDIA"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XOWNuTE5teGJ2Ri1PWlVQZkU5NFFmYjB6Y0g3dU5GMFRaYV9RT0xTSFBJeGQ0bVZFN3MtTTRWdkZVLWpFdTR2UU1sZFdvT3pyLXN3YWkzMlU4SUhJbjU2VQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):GPU重大安全漏洞属显著负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-nvidia-293
+  date: 2026-12-06
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特朗普：英伟达将推两款新芯片、性能或超Blackwell，黄仁勋是“天才”"
+  quote: "特朗普：英伟达将推两款新芯片、性能或超Blackwell，黄仁勋是“天才”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSGZ6WE5RRWdKc0pqRlFtd3piYlRwcFd4X0JGXzh5RWdSdHI1MHJCVlRHd01FZkhRVndiQjlJNlFRLWZKd2h6WUR1TGM2eHpqb1dsT2NnRDJjMEh3WVVGam1ORWhkOUpHc09Id25iNjN0dU9kT250QUZBZmdDTk5walNCQ2FDWnFlaWhvbWRNUmgwZVFqc3p5N0FQWmFESnVWMnpWUUdhelE?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新芯片传闻获特朗普背书，显著利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-nvidia-294
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达可能推迟提交季度财报"
+  quote: "英伟达可能推迟提交季度财报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5ZZnBWZXFuSTduMTQ3aUZBOURlNkZiZ19WbmxQd0J5LVJkMTZTbmlicDdaeTZIZlRIWndWMl84aWZxN054NFhJTFFsd1hxN2lkazhR?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):财报延迟披露，涉合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-nvidia-295
+  date: 2026-12-05
+  dim: W5
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达调查黄仁勋及晶片出口问题 延迟提交季报"
+  quote: "英伟达调查黄仁勋及晶片出口问题 延迟提交季报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxQUXFqUXhSbG5qZldIbUZzcHBtTUZ2V2gtY1ZfR2ZHUkl1NE9xQU5qdTYzY1Uya3cyTjRYeTB6SmRMQThOOTJNOEFENDJUcFI3NDV6dFpiLWRJRkQwYzJJU1VuVjlQRGptaXVzUnZuT2xHRVBwWlR1VjJ1eFpydWx6SXE3Vi1rREFyekItQTI3aF82aVJHT01RQlNndm9qNjZoZmxCMGxDRXNZdUlKRThJ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):调查CEO及出口问题，重大合规事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-nvidia-296
+  date: 2026-12-04
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达宣布推出“NVIDIA DSX平台”，提供创建AI工厂的完整方案"
+  quote: "英伟达宣布推出“NVIDIA DSX平台”，提供创建AI工厂的完整方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE8wQ0t4NVdDNkNuWWp2ODdxaTY4VjFTT0huUlhjdlhjOHhSWEVuTS1USTU0YUZNMUNlbXI1S09ucVkyNEFWNThCU3FKMnZ3RlNlamYzcUJEVG82TlBkZ3B2blV5dWlZUQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):官方级平台级新品发布，重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

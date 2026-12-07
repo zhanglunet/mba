@@ -4988,3 +4988,79 @@
   source_type: media
   note: "LLM 预分类建议(med):Flow新版Agent内测，AI视频进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-06-google-329
+  date: 2026-12-06
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？"
+  quote: "怎么看谷歌 DeepMind 正在用 AI 大规模审核人类数学论文，发现错误并构造反例？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE92N3BOQU44aS1FX1l6MDhkeHpXZ0NfYlJWVGY1WUtQZ1JodzFMeHdNVTJEOTg1bFVfbHprZWdiZHIzYzl0SlJmeE5kMmhIS2x2N0g5UzF3ZjhOdnNHMk1J?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):DeepMind AI审数学论文，技术能力正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-330
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Google全新AI模型发力重新成为Anthropic、OpenAI的强劲对手- Google 谷歌"
+  quote: "Google全新AI模型发力重新成为Anthropic、OpenAI的强劲对手- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE51WXRHQzRJYm45NnU4QWczVUdiekxnNE1fWlk4VGtza2w2SXRRaVJmeFpFMllmQlpSTTRkcllvSkJ6bHFKbmdFYW1oTGdRR0N4SDVuMERiWDhzN09id3JhTg?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌新AI模型竞争力报道，非正式发布细节。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-331
+  date: 2026-12-07
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google “Should Be the Winner” in AI Agents, Says Ex-Twitter CEO Dick Costolo. Meta’s Muse Is Winning"
+  quote: "Google “Should Be the Winner” in AI Agents, Says Ex-Twitter CEO Dick Costolo. Meta’s Muse Is Winning"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxQYmY1T2R5OW5mMnIwR3JZa3VadkxfZy05bVAyQ0VpUHRMOXBESUxaZFBkZDJRdEJZbF9IZGNaTmlvWkZ3ZHhoQUJZbkdjejdOeGFUMzZ3eW1jVUk2RmtiMVY4cC1uNWptb0pjQVpVc2xiT0hvbEk2TXVKTUVJMGpZMnJuQW9Oc0xPbU5qYm1nQWNZUE9yb2JTN3JVb2Y2WDFWZ3lpOHhWMDV2NExMSGhQOE15Q05sdHpLZ25aTHBXZUw3MWlWSjZCSk9hNzY?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):前高管评AI Agents竞争格局，观点报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-google-332
+  date: 2026-12-06
+  dim: W7
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "17岁Kimi天才少年转投新东家！谷歌四大技术元老坐镇 刚拿下80亿融资"
+  quote: "17岁Kimi天才少年转投新东家！谷歌四大技术元老坐镇 刚拿下80亿融资"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFA4Q24yNFF3dGRITmo0OW9iMlczUi1MdUhpU2lmUjQtbDBldWVzVHk5SXZmQ1RQelFaVmZEcWNjSS1aR0hIVXFxTWM0S0Z0VmJjLTdYOTRrM0o?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):人才流动与融资相关，涉及谷歌人才布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-333
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good "
+  quote: "Google Cut Gemini Neon’s Cost to $445 From $1,129 per Billion Input Tokens, SemiAnalysis Says. Good "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi5AFBVV95cUxOdVNDeS1URlhYTmJNUmtBMW5qRXd5NDItUUFkYzhBcGVfeWNneEt5ck4ybnMxWTJKODhOMjVfa3ByZzZ3cF9SVGdYYzlyeHhYdHREZF95ZlNHdTV6cWFyeGY4Wi0xRXRQblNDVWdNYTNtcjQtTXZfN2FQMy1vQ1djRi1TSDJCcEZtM29CcHhMTU5PR2RkSmN1eVpXV0dFOGJFdFI4elVTc215RjJHRVZ3bVFLRGxkN2U4dXQ1cW5rN0VuYmhyWkdEOVNyT2ZFNmU1eE1LcWFUY3cwZ2ZWRWphTk40UlQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini成本大幅下降，具实质数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
