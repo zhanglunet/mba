@@ -4703,3 +4703,94 @@
   source_type: media
   note: "LLM 预分类建议(high):专利公布属常规研发信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-04-apple-310
+  date: 2026-12-04
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果公布 2026 App Store 大奖，《终末地》获中国区年度游戏"
+  quote: "苹果公布 2026 App Store 大奖，《终末地》获中国区年度游戏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WaG1yNW9sdXhyWWRzWkRDSXRybEdTbl8wQm9WbzFQeW1UbWg2RXhTSHVycnpnMGZsdHgwaFVKd3J1dVItcWRhZDRha2ZNZERZd2tqWGh5YUlGdjI4?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):App Store大奖年度事件，正向品牌信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-311
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果Apple Watch睡眠呼吸暂停功能正式上线，先一步读懂你的呼吸"
+  quote: "苹果Apple Watch睡眠呼吸暂停功能正式上线，先一步读懂你的呼吸"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE9QYzBmUC1JbU5ET29nWWFwMTUxeGFTcDVDS3Q3c04ycXBmT2wtODlQODk3MUtaNVNXYjFYYjhqb0s0QjBqOW1rdlpXdDZlcEVrc1NUWmN1elI5bFhyVVdkdHVGSGlkUnBIQlo5RFZWZ2I?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):健康功能正式上线，产品重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-312
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple M7芯片2027年上半年发布入门款14英寸MacBook Pro或首搭- 数码科技"
+  quote: "Apple M7芯片2027年上半年发布入门款14英寸MacBook Pro或首搭- 数码科技"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5mQUpoLXpoeERYREFRcGR4bXhNZjd0UjYtV29XamxvZzFJYXUzeWJkSnNZWU9fa2Z1dTkxbDVqNzVEZEUwV21qdTlDRGV2aGlkX1c0ZjFqb3U?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):远期芯片路线爆料，非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-313
+  date: 2026-12-07
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果考虑推出 AI 代理版 App Store，或将实现应用与智能体同步安装 ｜#AI资讯# #Apple# #智能代理#"
+  quote: "苹果考虑推出 AI 代理版 App Store，或将实现应用与智能体同步安装 ｜#AI资讯# #Apple# #智能代理#"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQU0p3SHVXUEpMcVVoSk5WR0VJM1psNDRhTVh4QjdGY2pOamVUejRzVC1TYTdaMlNhNWVlWVRQQnRWMFVSUGZTSFJiQ2pYdDVuUFZnd1pmX3YtLWE3N0MzaW9INXNYSEVTV0FjOFA3RGlRSHpnbjBMV1A4WUxDOUEwZ2M2UE5Sa2drVGNQQg?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):AI代理应用商店传闻，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-314
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple为20周年版iPhone准备了3D 打印钛"
+  quote: "Apple为20周年版iPhone准备了3D 打印钛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFA3S1lfOXdjZldMaWNONC14RExiNmIyal9fQlFuNndKWk82Ui1Qekp0M25oc1BSSXk2c3dQRi01R01jRFBUUFpxY2NwLVIwQWc?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):20周年iPhone材料创新爆料。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-315
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Apple Pay锁屏也没用！实试秒偷刷Visa卡1万美元！八达通安全吗？｜数码生活"
+  quote: "Apple Pay锁屏也没用！实试秒偷刷Visa卡1万美元！八达通安全吗？｜数码生活"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigANBVV95cUxQby1fc0R1NnJ6N28zeEdnNmNzeFY0N3A1el9VWEdzRkFqMFlMcFY0UHNRaHdDaWk2NHJPN2I3ZEI4TGxjYVdsQk9UNE1vWGVMazQ5dXE5WlZZV0NaQzhDNnFsVDIycmtGQnJpWGZQdkIzT3J1RkdJUGE4VkNpU2hCRFRaSTZ3bVZKUVo3RW5ZV1dwN09zakY5YWJlUHhsNVdLUGdqRVRQY3BZV09faUJHVTJ2WWZKYkJzY21KMV94b2tub3pNTDlvVkdaeVJwc1Z0dGdNRjRQVGdJS1J5MW1TYU5ieUg4UlZtTVBfdDduaUdIVXhwU3dmVU51S2pjQ0pZOWZ6THhBNW5jbXU3LURPSXY0YV9SblladG1FQllWcDFiaXhyNUhDMlZVNURobVRDN2ZsMEU3M0JXeVlhNUI2cnVtQUw2dy10cmVMM1hnX2Z0blZWMGdYSnpmbGhsY0RXZzJyNGVUeXg4LTBsbVpWR0kzeG42MWZDdlpfN0JpOGY?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple Pay安全漏洞实测，涉支付安全显著风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

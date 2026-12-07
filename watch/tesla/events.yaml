@@ -4174,3 +4174,124 @@
   source_type: media
   note: "LLM 预分类建议(high):马斯克披露技术进展，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-04-tesla-275
+  date: 2026-12-04
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉股东大会马斯克释放多重信号：机器人业务有望占80%，汽车将仅占5%"
+  quote: "特斯拉股东大会马斯克释放多重信号：机器人业务有望占80%，汽车将仅占5%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xcF9WZmFwSFh4UjQ0N2FLb0phaTZtaENDYXdaaWNTUDFFWU5PTWRUUWM4UmhFc0tlRDZVR1NHVFcxM2xtazlMZDlONTczSkZtSzB2eDZ6Q1BTMFVo?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):股东大会战略信号，业务结构重大表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-tesla-276
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "全球每两辆特斯拉有一辆产自上海，五百万辆见证工厂留不住|上海超级工厂|特斯拉|马斯克_新浪新闻"
+  quote: "全球每两辆特斯拉有一辆产自上海，五百万辆见证工厂留不住|上海超级工厂|特斯拉|马斯克_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1EOUFQQk9GaUxXNVhWLWJhNVRsWUNlT0dkTDY2UW5NSTZSRlNYRU9KSW84VnNsU2N1YVMwdEN6WXZmNS02Nno5T3owdGJCdUFBYUlnUHlyV0xrcy1xZWF0OFJoUQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):上海工厂里程碑量产数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-tesla-277
+  date: 2026-12-06
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "据《The Information》报道，特斯拉即将发布“飞行版”Roadster"
+  quote: "据《The Information》报道，特斯拉即将发布“飞行版”Roadster"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxNaW5JTzh5OU5pUTk0Q3ZTQ2pFVkFHNW9mSENBOV9Oc012UWItR2x1NDQ1cWF4Z2R1ZXNvTmNhWVl2ci1QMXNtVFpiQW5yQ04xandPT0Mxd3NlWi1KdzJQSUFncDVUdU5uUV9fd19qc0FUbmhoX2sta3NzRGJibVNvUFBNUnFyZWNCUUlOXzJvdFdIcHlDXzJ3WjFZOEdIQVFmX19INXlYbVVwTkFQS1pn?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新车型发布传闻，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-tesla-278
+  date: 2026-12-07
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉宣布上海超级工厂第500万辆整车下线- Tesla 特斯拉"
+  quote: "特斯拉宣布上海超级工厂第500万辆整车下线- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5ndXpmdXFmSXFFZktJZmlfank0NFZnYThvclVwMms5VTlxOENfTHZRRlFtOHdFMkY0NFNIc0tGd1ZBTXIxRTRmWFlkcFpMaGVmZzBSOXhTRTBDRFRyZ0tEMg?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰产能里程碑，重大正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-tesla-279
+  date: 2026-12-04
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD在中国大陆正式推送：首批适配10款车型"
+  quote: "特斯拉FSD在中国大陆正式推送：首批适配10款车型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxPX1EyZkx0d2hlbFY5azU1enh3VUtsMkh3cWJyZ3RHU1dVN013d0hEY0lQNzA4QzNrUHFmS1B5RTRzdGRTczBScUgtbDAtVXJWM2ZqR0twVWgxcjA1clpTakNZX0JXSGRHMEU4SEhka3RBOGIyRnlmNmZLVzdhYlhqNVdsbVEwVVRiaWJkeXJtQlc3Z1lqTEFfWGh4T1k5RVpS?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):主力产品FSD在华正式推送，重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-tesla-280
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Tesla拟推出高生产力机械人 Elon Musk：未来全民高收入"
+  quote: "Tesla拟推出高生产力机械人 Elon Musk：未来全民高收入"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi2wJBVV95cUxPb2NfdVVSRVdsU29PSUhRbW03UUNzRFc0WHBqcTNSVHBGdWdWRTA1cWEzUHgxeGdHNVg1cktOSVA3UzBDUzJiWTRPaVdLcjRRRDRJQ2JlWHFwdFp6Nmdja194WXBIZ0p5SFNiQ1kyRTZGbmU4VlE0NFNhc2h3a1c0QmRJMDVzNWdJU0VoUjUtTWNsaGZmeUdYckhQUmRvS3NYdHVUVWVQNVh0ZGxGeGVLQ2pKdU5yejE2clRsYUVxRFZJLTlqWVpWTDRINzlGMHJMWFk0ZzNZdVNPR0hyRGJzZFViOTU0bXdfUXRHYUlMcDVsb04zLWFaWFY3MDRqYjF3TUdOMkplX2VDNGVKWEhqdzVhSGtvT0YyWGVZWTFkZXVsQnR2NUpqdWp6Vjg1TVB0NDM5MEpsOFpubGdmYkxzQjg4bFgxUHNRX21CdGM1UHJEcjN6eHh5aUFnZw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):机器人产品规划，重要但未正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-tesla-281
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "车主都说踩了刹车数据里电门踩到95% NHTSA否认特斯拉单踏板是缺陷- Tesla 特斯拉"
+  quote: "车主都说踩了刹车数据里电门踩到95% NHTSA否认特斯拉单踏板是缺陷- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOcHVoVlBEejFZa0tPdVJmdUJmN2R2UXg1REVFMV9zZno1V1ZaeUxEc2dsNmkwdTJRZ2paNnhVQ2h6VTVfaWJ5X0VFR0tTVlkxMFNvRFBIU2dLWW9qSjU4YQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):监管调查结论，涉安全争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-tesla-282
+  date: 2026-12-07
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "从上海临港的西瓜地，到第500 万辆下线，这片土地发生了什么|特斯拉|陶琳|Model 3|上海超级工厂_新浪新闻"
+  quote: "从上海临港的西瓜地，到第500 万辆下线，这片土地发生了什么|特斯拉|陶琳|Model 3|上海超级工厂_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5vdU9uSHd3ODBtS2hQMUZlZk15LVRaaUl0ckFmNUFwU2IzeEZuOHE2RERwWndtTGdEUW9fQ2pWUmFtYTg2NnVVOUR2alVoc2RBQ0I1WkVoZm0zeWpJT3JqMXVpYw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):上海工厂500万辆里程碑，品牌叙事事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

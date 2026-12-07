@@ -3322,3 +3322,94 @@
   source_type: social
   note: "LLM 预分类建议(med):开源策略转向传闻，涉品牌战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-05-deepseek-218
+  date: 2026-12-05
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "deepseek撤回先前“停止开源”的公告，本次事件系乌龙，他们什么时候能提高一下自己的公关能力？"
+  quote: "deepseek撤回先前“停止开源”的公告，本次事件系乌龙，他们什么时候能提高一下自己的公关能力？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9La0ZYRFNFRVk1eEhLUV9rdmlkNmdoM3A2aFBFVmNCRkp6aV9OVEsyZy15aXBKZTdieGRjNXVJb3pNb3F4RlJxT1ZHTXR3Rkp2N3o2dXlJQW95Vlhr?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):开源乌龙事件涉公关危机。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-deepseek-219
+  date: 2026-12-07
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek的第四笔具身投资，给了谁？"
+  quote: "DeepSeek的第四笔具身投资，给了谁？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMbEZESVVxOUtVamJzOGtBQ0FhdUxOUFhtVFZmaWk1VHBIWFlLb3c4azg3Q25WN0k0QW5NOXB0aTctM2pVdEhXNFROY3ZJTm03?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):具身智能投资布局动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-deepseek-220
+  date: 2026-12-07
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek等入股温宇瓦力科技公司"
+  quote: "DeepSeek等入股温宇瓦力科技公司"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtclFsWjctaVFydTNILWFBUWItTkZuSnVSeUVzVmZLVk9tcjFsUk1iR1JWc19TWms2VUVjeHRmenc1M3FCTW9UWkdXWmFvRVhta3JqRVpsR1ZpMGEt?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):入股事件，金额未明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-deepseek-221
+  date: 2026-12-06
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "深度求索撤下DeepSeek AI风险管理文件网传是法务员工使用AI生成的- AI 人工智能"
+  quote: "深度求索撤下DeepSeek AI风险管理文件网传是法务员工使用AI生成的- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tMlFZRHJkbWw5bDdaXzJmb3l4RVlTZHFRYWxsQ0lidVlVVUpCOGpXWjQzUV9kZkd2bmt0ajJ0SHZGRXJtQnpiR3hUUUFfY3hXVmFPWVRtRy03T1BOaThwbA?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI生成文件被撤下涉信任。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-deepseek-222
+  date: 2026-12-07
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek入股瓦力科技，后者含智能机器人业务"
+  quote: "DeepSeek入股瓦力科技，后者含智能机器人业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTFBmX29oYTZVWVprNUl2Vkw2NnNRblFmR2pudDdJVnFJWVV1Z3JLcWlqTk92Rkc4ZnhMMFg0X2lTSTR0eHZQZkNsY3NNeE1tcXFqWkFRYjQzc1JtS2FPR1FoMHhjWTZzT0hWYkE?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):与i=3重复度高但可并存。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-deepseek-223
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek等入股瓦力科技，后者业务含智能机器人"
+  quote: "DeepSeek等入股瓦力科技，后者业务含智能机器人"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5pNFdXQnhHaGNkam5vb09jSUlldmp6SGhRcXROQl9JaGd1UVo4dlJPWXhLR0QtVkpXWmxfZ09vaG12QUl3U2JSX0NYWnVPRW1FOHJ3YnZrZTlqQkNxUWFXRXlRUnR4UQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek投资入股机器人公司，扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

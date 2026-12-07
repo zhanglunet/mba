@@ -3846,3 +3846,109 @@
   source_type: media
   note: "LLM 预分类建议(high):产品正式可用发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-06-amazon-253
+  date: 2026-12-06
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊发布Chronos-3：用自然语言引导预测"
+  quote: "亚马逊发布Chronos-3：用自然语言引导预测"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DMGMtZHl6NzRHYzZUbmdnd2JPQVdmdDJ4SXE5Vkc4aThQS3VCdlUyTjBYUEZ2YVpMT3NESXFUWDJpNmd1M0FGR2NZMy1Dc21id05zRE92czhDalhj?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):AI模型新发布，但非旗舰主力模型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-amazon-254
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊Leo与Space42达成协议，将在阿联酋提供卫星互联网服务"
+  quote: "亚马逊Leo与Space42达成协议，将在阿联酋提供卫星互联网服务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxQa1VSelU3WUwyOTZNaEZvTVpjenNoX0pFMjcwZFlHN3l5dExzTTEySnUzRkswQ2Rlb3BSdERySEp0SDUycVd3Ml8wTVRBZVRsOGctQTIzV3MwczdqWF8yTmdSa2QzVzF6ckdvdTI4LXRxNF9NTV9LeVg2ZlhoWmVTTFZpYUdvM1hWNEdLNHp2M2xJX0Voa2ltYlFCVVliWFotREdFaGtzYw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Leo卫星服务海外扩张协议，业务里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-amazon-255
+  date: 2026-12-05
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云"
+  quote: "20 年后，发明了云的亚马逊云科技，要开始为 Agent 重新做云"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2M3ZMcG03d29Yc0pFMWNzS0h5bkZKYzRpS1FFTGxFZGFjVnRHNVFIR3k1ODIzVmt4a2w1cWtMMjd6cFdBNW44TXota0M?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AWS面向Agent的战略性转型叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-amazon-256
+  date: 2026-12-07
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Forget Amazon vs. Nvidia: Credo Has More to Gain From Amazon’s Trainium-Only Model"
+  quote: "Forget Amazon vs. Nvidia: Credo Has More to Gain From Amazon’s Trainium-Only Model"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxPNXJPU2U0cUZWYTMtajRhZWd3ZTR3ZzhOb2FYZHhYZWhWZW1BNWltSXRDZlhLcjNoQm4zXzltUVFsR1IyS1hqR3M4cjh1dVJFN1ZaQmNiV2cwektya0c2NGh6UHNjTmlTOUx6WjRtc2dtSm04OXk5LURGTUVUOTNwb0EycXBLNnAwdnZ2cGVoTndXNEdjWGdRVTN3WHZoeTlHcE9LbmQzd3Z4Uk1V?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Trainium路线获分析师看好，利好芯片。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-amazon-257
+  date: 2026-12-05
+  dim: W2
+  severity: P0
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊：完成130亿美元可转换优先票据发行，净募约129.6亿美元"
+  quote: "亚马逊：完成130亿美元可转换优先票据发行，净募约129.6亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1MUGJnZTc5T052QWI4TUZQWWNlcWUxYlVMZ09xTFZUNGszc0RBUk1YSHgxUmlyT0lvVW10d1VTdmJjN0t3bUZ6Nks2Nm1CVEtMdkc0d1NoQTBYcVdidmYtZQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):130亿美元融资完成且金额明确，判P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-258
+  date: 2026-12-04
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊锁定120次发射：低轨星座进入“运力卡位战”"
+  quote: "亚马逊锁定120次发射：低轨星座进入“运力卡位战”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBEMWxxVldwNjF0V0NkSmhmNENnT2k1Y1FsLTVQUWw3a0x1TnNnYVcyOW1lanByUndUanpCeFh2WWttNFBKU3R0LW5GbDBSTjNJNk1seThn?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):120次发射锁定，星座运力重大布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-04-amazon-259
+  date: 2026-12-04
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊宣布计划投入20亿美元扩建Amazon Leo低轨卫星互联网项目_卡罗莱纳_新闻"
+  quote: "亚马逊宣布计划投入20亿美元扩建Amazon Leo低轨卫星互联网项目_卡罗莱纳_新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBkQlRUdzV3UEhOU21yeDljRkdDMTdxVmRUV0t5U01DNTF2TzRUMmtRSFRfdzFCNy1sUUN5ZGVVNm80MmdFUTcwdzg4b1BXQ0g5bW4zZEg2enRCb2VzSEpBRw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):20亿美元重大投资扩建，业务扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

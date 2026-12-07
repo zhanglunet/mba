@@ -5296,3 +5296,124 @@
   source_type: media
   note: "LLM 预分类建议(high):安全发现并推动密码迁移，实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-06-openai-347
+  date: 2026-12-06
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer"
+  quote: "北大校友翁荔回归OpenAI后罕见长谈：RSI炒过头了！新人还要手写Transformer"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE05WERyWk0tNVVpekdHUHp2bG1nQ2Vmd1V2UzRBWXZIYmwzNUhQSVQ0ck1BTU12bkp2anF4Wm0zd21yWDhmdzRBUk8tUnFhczhpeTZUemZFMDQ0ME0?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):高管访谈涉观点，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-348
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI研究员辞职刷屏：AI正把人类关进动物园！"
+  quote: "OpenAI研究员辞职刷屏：AI正把人类关进动物园！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE9DNXV4cjlOUTVCVU81cTBUQ2stUHV2MGxxcmQ2dnhVWjFidHdKdGprNWtCUTlEM2J2NWxPT2FYbEtZTHlYMzlEUGVsY0pRYVBrWmZMOHVISm1yUTFjZmJfbDRFTkxMcF9VLTBhT0hQekF6Zw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):员工离职言论引发舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-349
+  date: 2026-12-07
+  dim: W4
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI增长放缓，ChatGPT广告却在加速"
+  quote: "OpenAI增长放缓，ChatGPT广告却在加速"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9oTmVYY0ZmVGFoOTRYZ1N5bm1nbC1vT3NDaVlscDZxY0g4RGZTdVhra0YzV2xqeFljUDUyWEcyM0xZajFvS2RqMzU5b1VrUkxI?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):增长放缓与商业化动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-350
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI CEO：密码学是“重大国家安全议题” 美政府有权监管"
+  quote: "OpenAI CEO：密码学是“重大国家安全议题” 美政府有权监管"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBkVk9xODBGM29vTW04V0pMYUctVzVxdzMtSXBZLUFYVWtuSWFfNFNldjNIbnRodmRhUE4zQ0NnQWZnT1R2SnFZNV9ESV9QandiS3lRTmlfc0VpeXRKX0FCXzM4TQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO涉监管表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-351
+  date: 2026-12-07
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI 的收入曲线第一次向下弯：问题不在模型，在应用-人工智能"
+  quote: "OpenAI 的收入曲线第一次向下弯：问题不在模型，在应用-人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5COV9jM0lYbVVVQ3dvLWowZHlKdDBPVmxQTUliMzR2QzYxSW9TeGpPaXY2cWtJVUstaEpFdERKSmt1V3U5S2NlMDVpUVpOaXJsaTdoR0xxZ05MeFBVZUE?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):收入增长拐点分析。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-352
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明- OSCHINA - 开源 × AI · 开发者生态社区"
+  quote: "Anthropic 和 OpenAI 就密码学领域最新进展发表联合声明- OSCHINA - 开源 × AI · 开发者生态社区"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE44Z21OMV9lVjBzaGdIQlozU2pycG53SmFGZU02di1JWFpIaTVOZGZfVjgzT09kR0tDajZCc2h6Vzhjay1BUW1LNkFHdw?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):两AI公司联合声明加密研究进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-353
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI、Anthropic被秘密叫停加密研究，将实施全面限制"
+  quote: "OpenAI、Anthropic被秘密叫停加密研究，将实施全面限制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9xNTNYbXY5b0pUMjZvQ3VLYmdpXzlpSklZSzI4U3cxMGVrbjV1cWx2a29fWHNVY1BxT29FRlpEQzlkUXJjSmtLV29DVnZCVnpy?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):涉监管干预加密研究，负面影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-354
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic与OpenAI发现互联网加密弱点，收紧研究访问权限"
+  quote: "Anthropic与OpenAI发现互联网加密弱点，收紧研究访问权限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuwJBVV95cUxOVE05Tk5rbHNZUGhHdnhtMXFMT0h6dV9vaWJYTVFEcVp3dDNCRC1TeEFnYzdyZGpCbjJpV0FZNmZrRERIVHBhamxXMnJaUVNUemJmNWhDbVdwY2FGYVZaTkozczdZaVpZZ2JKSmZacXY4TFFKdnZrOURQZDZpcEFjeHNNakpadW9sNThJV0JtdkJzbVdFSHJJWmgxZmMzOXNQNG8wSlNnODBGLWpha1pfaUV2cnFsdFFmQU0yOUJLV1E1eE1kVWpWNUNmUGs1aW1LcFF6endLSzlhaVVKdVVxZ0lkM2hjZExrUVhxeVZ1SGZzUURPWjJ0NW9VOXFDNzFOS1d2S2NBY05ja1pYSnFrdUItYkM4dmFzWUNvNnh1YUFtc2h1SzBYeFlhUmF2WlpPRHp2WlBjQ3poYlU?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):发现加密弱点但收紧权限，双面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

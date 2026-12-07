@@ -1090,3 +1090,34 @@
   source_type: media
   note: "LLM 预分类建议(med):主力模型API上线，但标题偏股价猜测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-07-zhipu-069
+  date: 2026-12-07
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "中企智谱列入美国黑名单 疑仍靠辉达晶片训练AI"
+  quote: "中企智谱列入美国黑名单 疑仍靠辉达晶片训练AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE83YUpIY201eDVLZmR5dVJyb1pWc3dzMzh4YURnVmFSUmR2QmtySFIzaUd0cjBwbWpHMFFzVTRlN0txdWlEX0EySVNMWGFNLVJDTHhqNG9DZHEzcDBteUIySTFOd1dPV1NS?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [origin, identity, category]
+  source_type: media
+  note: "LLM 预分类建议(high):实体清单制裁属监管禁令。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-05-zhipu-070
+  date: 2026-12-05
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "調查：中企借雲服務用英偉達芯片訓練AI模型"
+  quote: "調查：中企借雲服務用英偉達芯片訓練AI模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBOd0ZQbng4SzRfS2JObnFrN19SM2d2R1NWR1IxVUE5U2ItQUk1QjgzbXVXaUxvQWh6ZGNJYm1EeTREcC1ib3RVYUhraDl1OEZ4eEVjSThJMk5mMG1rODdBdmZndTZMUdIBZkFVX3lxTFBOd0ZQbng4SzRfS2JObnFrN19SM2d2R1NWR1IxVUE5U2ItQUk1QjgzbXVXaUxvQWh6ZGNJYm1EeTREcC1ib3RVYUhraDl1OEZ4eEVjSThJMk5mMG1rODdBdmZndTZMUQ?oc=5
+  fetched_at: "2026-12-07T11:43:51Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):调查涉规避芯片管制，涉智谱。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
