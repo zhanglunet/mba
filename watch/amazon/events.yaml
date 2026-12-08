@@ -3952,3 +3952,94 @@
   source_type: media
   note: "LLM 预分类建议(med):20亿美元重大投资扩建，业务扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-08-amazon-260
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Same-Day grocery delivery expands to 3,000+ US cities"
+  quote: "Amazon Same-Day grocery delivery expands to 3,000+ US cities"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxQVndPdkRXZjctNkh5ZXRqNUNiNWY0Z1hPNFJnejNSV0FNV3F1UVNqWWFfeUhwWXVyYjR6blBCZVB5alNaOC1RT05VZTJZVzFPam5iUlZqV1dCWTVGU09aellFMlZpTzR2RWFySmZJcno2cFBpRDZkeVcydHBrVnlmZGZCbTUyVTJiYnc?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):当日达配送大规模扩张，业务进展显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-amazon-261
+  date: 2026-12-07
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "让模型各司其职！让预算物尽其用！Amazon Bedrock新功能让企业部署AI更安心！"
+  quote: "让模型各司其职！让预算物尽其用！Amazon Bedrock新功能让企业部署AI更安心！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vd3FSRWg1RnM0MGlacXhYM0tta1V0blc1MmxFcFBfV3ZEQWMwbXI4MkM3ZEJHMTBRM2txWlJZSjExc3RrTEJDSnFTREZmaDlxeFN6MHE2TmRmRmpH?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Bedrock新功能，产品能力更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-amazon-262
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "GLM 5.4现已在Amazon Bedrock上正式可用"
+  quote: "GLM 5.4现已在Amazon Bedrock上正式可用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8tV3hoNU1DRFh5MlpSelhGa3BOOVFTaWlyUnUtcDMtR2MxbTBTNjN4a3VmNTRGVi0zZy1yWVMxaGlCZTdrLWh6YkxkcEowSzBkX2pWZkdmc25pODVf?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):GLM 5.4上架Bedrock，模型可用性进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-amazon-263
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "re:Invent 2026精彩回顾及新品解读来了！全栈Agent构建与Agentic AI安全新范式"
+  quote: "re:Invent 2026精彩回顾及新品解读来了！全栈Agent构建与Agentic AI安全新范式"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxbEg1SFktaFZicEhnaHNmUnJPOE5DVTRzTnpCRHJ0LUJlWm5tNHRoc0kxRlphb0V2WDgzZzY0UVctMUphblFxamdxa0ZTbG5RNjk2aHJjc3FEV1Yx?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):re:Invent大会回顾，旗舰级技术发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-amazon-264
+  date: 2026-12-08
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软和亚马逊云软件业务将面临欧盟更严格审查"
+  quote: "微软和亚马逊云软件业务将面临欧盟更严格审查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxNeE5FUkQ5c3NiV3B1aWxTbEV4c0ZOTnlvRUI5Nld1M01PV3drYkRXQjdWTVZwSXphLWNDNzJQUUhUdlpTQVQ2MERvckM2amlVQW9NanFrLVJzbzRfMFB2S055VUFsMFZlVmF3N1JlSXktZkx1aHZibXZjNE5zdExUOTVsdUttOGVia21wRDNWUkVIY09Ta1dEU2VjaVk5QQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):欧盟加强监管审查，无实质处罚仅趋严。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-amazon-265
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊发布更快的AI推理芯片Trainium3SR，并公布Trainium、Graviton和Nitro 系列新进展"
+  quote: "亚马逊发布更快的AI推理芯片Trainium3SR，并公布Trainium、Graviton和Nitro 系列新进展"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE93c0hCVmFOUTVMNnJ6UkRWQUlWNS1GRFBhWXBLdzNtUXJoVmVWYm43Wl9KNFhwYzRsakY2NFRyZGlHRWRleUpqVW5jUWdxNUY3bHNsYXFfOA?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰AI芯片发布，媒体转述P1。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

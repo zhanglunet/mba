@@ -1628,3 +1628,19 @@
   source_type: media
   note: "LLM 预分类建议(high):上海橱窗艺术营销事件，品牌正面曝光。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-08-hermes-106
+  date: 2026-12-08
+  dim: W1
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "爱马仕在奢侈品行业处于什么地位？3个维度说清它为何首次超越LV+FAQ"
+  quote: "爱马仕在奢侈品行业处于什么地位？3个维度说清它为何首次超越LV+FAQ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxQNHVPMWxGdlIxOGlQQ0x3VVhzaFN0U29uWjBoMDhwdzIwNWlrRXhWSDVqTnp4RWFsd3V5Q1RNOFEzTFFHVHZlcDg5SnJRR3ZZYm02bU5LdWlhZ0g3ejUzQ0l2R1puRFIwSWxiSkV4QWFUWjQ2M2ZGOEk5bkhlSkh4WUMxTQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌市场地位分析，含超越LV事实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -5417,3 +5417,124 @@
   source_type: media
   note: "LLM 预分类建议(med):发现加密弱点但收紧权限，双面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-08-openai-355
+  date: 2026-12-08
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Millennium expands access to OpenAI models and expertise"
+  quote: "Millennium expands access to OpenAI models and expertise"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE0ySmZROU51czE2VnEtQWp4R0lZNE56bFpvQ01jY0lxellsdURGQUNVY2xVWXBPWXoxN195QlZyTjBxdHlzZ3UwQ2JTTVVSdlF0eFZZSmdTNmFreGh5VHdJZTE0Q09kQV9IMHc?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布Millennium扩大合作，企业级生态拓展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-openai-356
+  date: 2026-12-06
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AI行业动态20261206： OpenAI 与 Anthropic 的未发布模型发现互联网密码学漏洞"
+  quote: "AI行业动态20261206： OpenAI 与 Anthropic 的未发布模型发现互联网密码学漏洞"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ObFpIQm9lUVhld0ZURXhRc0ctakdRY1dSLWJ1cHJrVEgzZGROU2F0Z21neS1WNjIzdXpBRnEtT2RvYS03NjhQazhHOVlYZjlBUFpudjN3TXdxSWVL?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):未发布模型发现密码学漏洞，技术能力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-openai-357
+  date: 2026-12-07
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "速递｜OpenAI年化收入达500亿美元，但增长不及预期，广告业务成新增长点"
+  quote: "速递｜OpenAI年化收入达500亿美元，但增长不及预期，广告业务成新增长点"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1OLXg1cEswRlEtN0loRlp4d3VXMkt2RGdQV29WTmZ3UE5xV29nZnBHZ3VrNS1FS0xyak5qTFFIQmhRV0lnT3o3TlhLcnJQdGp4TGpacDdocnBNYVht?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):营收500亿关键数字公布，增长不及预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-358
+  date: 2026-12-08
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "用户连续6次对话都没被叫名字！OpenAI承认矫枉过正：ChatGPT即将修复"
+  quote: "用户连续6次对话都没被叫名字！OpenAI承认矫枉过正：ChatGPT即将修复"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFAzc1gwbHpYa3dla3VjUlZ4dkxTTWh4ZHFuS05NXzU4R3FCd3ZIODZ4dGo1VF9oY0NSaElES1pUNy1jUW9TXzBGY1lObWpVRkpfeG53WXdWQ28?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认产品缺陷，负面体验事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-359
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "涉人工智能，英伟达、OpenAI和微软正组建联盟"
+  quote: "涉人工智能，英伟达、OpenAI和微软正组建联盟"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE5sXzc4Z0dDSHpJa1pMb01RUXVoRUExNEpBalcwb29Yb1dNcGxNdXd1YWpNSUJDVkNkWTdfMzI0ckpGdlhUdEh5dHM1OThhd0RGQTk4cDZqTVdPMnFtTk15bnFoUXVSbXNt?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):头部公司组建联盟，战略层面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-360
+  date: 2026-12-08
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI下周在韩开快闪店推广AI智能体Dots"
+  quote: "OpenAI下周在韩开快闪店推广AI智能体Dots"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE9tS0lXTGlYeUlmOS1XNWhLckN3cGhFN29jWFlEdGpSSmVDQWpyQW9KYzNxdXlkMHJPV0M5ek5ESVYyTjZPVXZyYTBYMWROaW9qOGdGQXpmMTNzU1BFNEZ6U0ctdDE1REJWUXc4dVhhSEtkR213V19ad2RMbzBOQQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):海外线下推广智能体产品，品牌营销动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-361
+  date: 2026-12-08
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美媒披露2.8万条对话：OpenAI枪击案预警未报警细节- AI 人工智能"
+  quote: "美媒披露2.8万条对话：OpenAI枪击案预警未报警细节- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vSTd4elRtc0M3b0ZpS3plQ2FxaUkySkdpYnVVSk1xcU5DYkl1aG9JaVNXQVZpYUtURk1DOW1tTjh1ZjZsQnNDVVZqOHh3MDE3Mk14RzhEeDR5cExTWGIwMA?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):安全责任争议，涉产品预警失效负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-362
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI年化营收约为500亿美元，增长未达预期"
+  quote: "OpenAI年化营收约为500亿美元，增长未达预期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaQjJkUTNMMlNmX0FldXRkbGRhTGhBRlpjekhGOHdOWXdUdFFlQzdIUnJpSzVIS2h5eFJmSjUwYk45WVh5dnRfczhRbDZnX2F5U0ZaV0ZXc1RhdllpUUxqZW1hLXNKczVX?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):关键财务数字公布且不及预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

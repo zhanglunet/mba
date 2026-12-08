@@ -5064,3 +5064,94 @@
   source_type: media
   note: "LLM 预分类建议(med):Gemini成本大幅下降，具实质数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-07-google-334
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more."
+  quote: "Fitbit Edge adds smarter workout controls, automatic bedtime mode, and more."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPdzZ6bEl3bm90WWI2R3Z0NHh4Y2R3c1RJdXpOZFRPT2hIYkhZNnpRcnpuaXQtZzMtQW1PaTNMRWY1QTRHeWFVeDhreUZQeGpFQkwyR0I4OENydWtBVzZUZjZNeHE3UTZ2aXFNbGZvczg0cEFHc0dTVVp6aDBGMVJuU1hRNkxPakl5VDJaVG9xS3NUOW00NkE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方产品功能更新，中等影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-335
+  date: 2026-12-07
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Pomelli can now turn your photos and video clips into short promo videos."
+  quote: "Pomelli can now turn your photos and video clips into short promo videos."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNTVB1T1ZnZFJZZUNaOU4yNXI1UWpWRi1jWkR3cUR4NkRiWnJBV0hPMTJ4QVpKYm44bjhuYU1TSFJJT0ozOXdnTVRpbEZXZUdEZkE5Z3RRVzIyOF93QUtKcDNDZy10UkM2Z1RHa3BMRjJaNDRlZTZTX3pOWHp1OE00RVJpMzJJUEl0cXhyNFZRcE85aXR4VWY1LUlB?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方产品功能更新，非旗舰级，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-336
+  date: 2026-12-07
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Helping 1,900+ Dublin Docklands residents build everyday AI skills"
+  quote: "Helping 1,900+ Dublin Docklands residents build everyday AI skills"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxNYVVMZkNlZllFeTdnd21ST2NPS1dyVHpMdGh6TlNUSnZwZ0hITVoyUGNfREpvdFA2YU16VUVkeVRaX0F0dzRMdnQzcHd4NkdfN2x2cUJWMy1wbkJrbUMtNjRCWlNmY3B1OWEtME5DWHVvazBKTktVX3I2UXJ3N20yTl9tQ1NRVGxnX1NIcFhJMVZPQQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):社区AI技能项目，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-google-337
+  date: 2026-12-06
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "为什么 Gemini 4 Neon 的缓存问题被集体吐槽，连马斯克都嫌弃，谷歌的基础设施有什么瓶颈？"
+  quote: "为什么 Gemini 4 Neon 的缓存问题被集体吐槽，连马斯克都嫌弃，谷歌的基础设施有什么瓶颈？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFB5QmVqbm5HdW8taWx3T2NEZDd0V1UtWF94eDk3Mk8teFh6clFCM0ZtdDRueGk0S1lHUlZ2UW41OG1NbG5Demh5bWZYa09OYTRNTG0yelZfVGF6bmlfd2Zj?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Gemini 4缓存问题遭集体吐槽，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-google-338
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google Photos Recap 2026上线：利用Gemini还能生成个性化故事线"
+  quote: "Google Photos Recap 2026上线：利用Gemini还能生成个性化故事线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFB6eWRMOTZBVUMzSG9JcE1sdlFURHF2Q1lJZkhiU1Nrb245YVd0NjBCcGl3YVFtM2Q2VHREUHRFRWtHREhYY2UxUU1KcWJ4dw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini新功能上线，产品更新但非重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-google-339
+  date: 2026-12-08
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Google调整系统最低要求Chrome 160将是部分旧版Windows 10的最后受支持版本- Google Chrome 谷歌浏览器"
+  quote: "Google调整系统最低要求Chrome 160将是部分旧版Windows 10的最后受支持版本- Google Chrome 谷歌浏览器"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LTTJVemxhZHJLYnllbWx4aWpXY0lZWC05RGU0d0k0bUxablgteUgtYWc2MGgtdVViUTJndzlraTduMzlRWVpfR3ZET3lDdDB6NTFmQkNWMXkyZmVXMHFUeQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Chrome停止支持旧Windows，一般产品变更。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

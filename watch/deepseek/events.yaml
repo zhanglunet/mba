@@ -3413,3 +3413,49 @@
   source_type: media
   note: "LLM 预分类建议(med):DeepSeek投资入股机器人公司，扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-07-deepseek-224
+  date: 2026-12-07
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "深度求索参股温宇瓦力 DeepSeek投资连续指向具身"
+  quote: "深度求索参股温宇瓦力 DeepSeek投资连续指向具身"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSkFVX3lxTE1VVWM1RjBfR05EN1FWNTR2WG8xQWtaZ1lOQnB2em5mZWNXSVMxbUFNcU80ZHFpTWhERmJ3OC1mQ0kyRlVNaVhuaWRn?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):投资具身智能，战略动作但金额不明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-deepseek-225
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek，投了徐汇一家机器人初创公司"
+  quote: "DeepSeek，投了徐汇一家机器人初创公司"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxPbHlZTzd5ZzBINmwwbkFFWlpkUkMwUFZyQXduRGdkOEd2MDJKdmtud2FKYnI4U3VoZTFjdWgweU51MC1SWWdnN1RrTUdwVEZXdGxHRFhQTDhCaFBPSFB3d2Vsc0gyY3c2cXFMX3FlTXhGd2dGTnN4ZHloc0ZhWXlFV19pNjk?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek投资机器人初创,生态布局信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-deepseek-226
+  date: 2026-12-08
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "担心模型被滥用 中国AI企业收紧参数开放"
+  quote: "担心模型被滥用 中国AI企业收紧参数开放"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE82SmVVZ04zcnJsU1lBdnRIMkRSSXBhMzdITlczSTU3cGR0STA1ZlNZby1wZi0zVXFfWk1maXhGQ1VUT0htUUxuby1YZFFDd21tbUtQX2h3ZGs4MzlJem1NcDJsb3BoZ0RFQXhR?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):开放策略收紧涉品牌立场,但非单一品牌事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
