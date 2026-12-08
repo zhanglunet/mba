@@ -1456,3 +1456,64 @@
   source_type: media
   note: "LLM 预分类建议(med):旗舰产品正式发布，媒体转述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-07-dji-095
+  date: 2026-12-07
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "存储成本持续上行，大疆本月或再次涨价"
+  quote: "存储成本持续上行，大疆本月或再次涨价"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xN2F4Yk1NWGZjNmlfOEd6dS1mdHdRcEg2Z3U2Q0w1TjFCckw3cUx3OGNFcWpvTWRXNk56VU9PMC1GcTFYYllQTWRXQnBBZ193NHhwd3E0cHg?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涨价传闻，涉及产品线，但未正式确认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-dji-096
+  date: 2026-12-07
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "大疆第二波涨价传闻，运动相机和无人机可能受影响|大疆|Osmo Action6|无人机|涨价_新浪新闻"
+  quote: "大疆第二波涨价传闻，运动相机和无人机可能受影响|大疆|Osmo Action6|无人机|涨价_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1INnhXOUpGSlhUelU3TUtCTzJ4WnZDV3hGTFE3VzAyM1F6NDVaUXZWTGVWVkdNRm1TLUg3V3BWUEs0RmFkNVRoMTFEMkR5b1JRWmY3bFBjSGpKZUVGOTNqUzdPNA?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):第二波涨价传闻，与多条重复可合并。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-dji-097
+  date: 2026-12-07
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "大疆或于12月中下旬再涨价，涉及无人机和运动相机"
+  quote: "大疆或于12月中下旬再涨价，涉及无人机和运动相机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxNcGh0R19odS1WeUF2cHhSUTNwVml5bkU3ZmJRenNBbDQwSjhhYmJMV2dVMVoxRFBSZnhSeW5TRXRKYXVBZ3BUczFNVEtPRkN6bi1GTmx5QTk3MnlHaElSZF91WVRqRWFkc3dQVVU1Qi1sWHV3ZndhZTBwZ1VPZWRIQXpLSm1BVkdXN2I3SlpuTzBSbkhP?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涨价时间与品类传闻，重复性高。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-dji-098
+  date: 2026-12-07
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "曝大疆将迎第二波涨价 涉运动相机与无人机"
+  quote: "曝大疆将迎第二波涨价 涉运动相机与无人机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE9WM3REV2hudUpPWmljVnZlRDJabDBJdERmWW4ydEZIV0s2YWZ5ZUhNdUlZdU9UYnFQMHd1OWtjSExIdUNMYkI5RGV0QjFpWHVraWpZaV9SXzJwQzFZZXJoSFQ5V3Q0d2ZSd0JIVnhqQQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涨价传闻，重复报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

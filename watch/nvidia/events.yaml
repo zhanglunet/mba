@@ -4505,3 +4505,109 @@
   source_type: media
   note: "LLM 预分类建议(high):官方级平台级新品发布，重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-08-nvidia-297
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NeurIPS 2026揭榜！英伟达获最佳论文奖"
+  quote: "NeurIPS 2026揭榜！英伟达获最佳论文奖"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLMzd2UWtwdkVjb2FzZ0FlWEZleHk4SF85RkRPZ0t3U2kza293bk1BejdNX1d4MlY2cFotQ0VfTVdOcHliVWdlUWM3MWxraTFQcUJ1TkNsamlKM0Np?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):获顶级会议论文奖，正向技术声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-nvidia-298
+  date: 2026-12-06
+  dim: W6
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "黄仁勋，硅谷最后的古典CEO，站在二次出局路口"
+  quote: "黄仁勋，硅谷最后的古典CEO，站在二次出局路口"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EXzl4aEllcTVlRzdnTU1FUVJlZ2Z6R2g1M3d5Yk9GU0Y4UmM4ZGdiOURBZ2FsZjVVaEMtbkNKa1g1SEpZalZsYlh1bEwtT0doeEhXU0dGMkxqWldN?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):媒体深度评述CEO处境，涉公司战略风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-nvidia-299
+  date: 2026-12-06
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日"
+  quote: "英伟达服务器全面暂停出货：数据中心现金流危机加剧｜显卡日报12月7日"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE91V2xrVEVJOHBOOUxtX0tycnFOOHBBWGRXbUt5U2NVMTVGTnVINjBjOWxvZ3ZwdFNFTklfSThCcE84T3pvYmFrcDRtWWt3QU5SY0pKRTRQWDV0Y2dZ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):服务器暂停出货传闻，涉核心业务风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-nvidia-300
+  date: 2026-12-07
+  dim: W8
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "台湾经济部：正与美国合作调查超级智能服务器转运中国一事"
+  quote: "台湾经济部：正与美国合作调查超级智能服务器转运中国一事"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixgFBVV95cUxNV1lSQVptbHBIbUlMRDRRNUh4bl9ld3RXVWJhZ1Rfc0JrczdIYS1DaWtaS2hmUVRpVkdrd2NrTHVqSzF0UHE0Q1J0RFhqZ2tlUFY5ZlJjT2ZaUjhBTllxLVlpdE52dXpGVExFNlNYWWN1Q1pPQlNOemxiRHpNQnRPNzhOUlRJd1NDeDBPd1ZKTW56RE1uU09NMnF5SVVtZnRHa1lqRVFqVkJwZk1WdXBaai12Y3JIRzdBQl9PMnVjdHI3TWJiWGfSAcgBQVVfeXFMTjYtYzlObVZ0X210RW13ejZkX252bEcwQlZFd19vRTdYZzMzaEhpNDNVbThLYUxyaDdCSHlsMl9JZl9PWWFsSk9wRVY1OHo0OGVVNTRSd0lUUFkyVVVFeUkwRnNUNjVQaG1XOUo1SVhKOW1kb2Jzd1U0LXZ5MDE5WFg2MU1nYTJZMTRndHg3eWVzSDJuNHN5SVRCZGVvTFZHaDcwR1haY3dIZkk0NzlfWEZWZU1TNjFLTWdnZzNzemd5NnBCMF8yRkY?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉出口管制合规调查，监管风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-301
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达被指曾与中国达成秘密协议 助中企绕过美国出口管制"
+  quote: "英伟达被指曾与中国达成秘密协议 助中企绕过美国出口管制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE5oWGJ0bVdkSHprMTJZRkF6UkxyYS1STWJfNVQzdG9Hc1FBdmU1ZlRuZnpLbFkyS0RoRkVVaEFyQXpHemktbnZMa1JpWHgxTlp0ZHNmT0RjeXdJMkd5dEloQmtkN1lVM0NScE9NOHo2bUhrYzdI?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):涉出口管制合规丑闻，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-302
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia(NVDA.US)总法律顾问：因担心晶片走私问题 叫停部分与超微电脑(SMCI.US)之交易"
+  quote: "Nvidia(NVDA.US)总法律顾问：因担心晶片走私问题 叫停部分与超微电脑(SMCI.US)之交易"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcEJUMV9Xam84dy1Wa3Jhd1pCa2swTGp0dXE0UFJMaU1Ka3dfN09DWnNTanh5SFBQUzVCTW1UVFJFY2tGa3pSaEVQVXdlZVJvd1dycVNTQVVsR19ic2pEdl9oX2E2Skh1VUIyVGkwdF9XT3A4dnRFMi1BN3A1SXFKZXFiQjRrblV3eVgw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):合规风控停交易，涉走私疑虑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-nvidia-303
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达总法律顾问183页作证记录曝光，议员疑虑未消"
+  quote: "英伟达总法律顾问183页作证记录曝光，议员疑虑未消"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPVnNTNDBQLXMweXFHNW9nSGhoeTlMczlMZWNWMTRha2ZjQm1UR29ocFVRLWdtV21sOFNhaFBQWkRZREVwbTNuZmloelJvMjZYSVowNGFSQTdtWjdkc3JKYTZ1NXc0Y0N1UldZdGs3anRfMHJ5QTFuN2NXeDFsckZjOE9oM3dJeU1qOGhOTVVHdmhxWndtMXlZZFBoZG5lczBoRzR2b1ktTzZvc0YzeHdaaDI4cw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):作证记录曝光，监管疑虑延续。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

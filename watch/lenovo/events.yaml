@@ -1978,3 +1978,34 @@
   source_type: official
   note: "LLM 预分类建议(high):获行业奖项,品牌正面声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-07-lenovo-129
+  date: 2026-12-07
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "蜕变进化大升级：联想ThinkPad P16s 2026锐龙版评测"
+  quote: "蜕变进化大升级：联想ThinkPad P16s 2026锐龙版评测"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RZGxrenF1S01OaGsyVlFOVGFSbmJQNUV1cG9Fb05WRVNhR0NrQzZERGE3V0hPaEYyZmZSeU9Ic1BaSWR3SUlRRHJRcGxmc01VWUNnejJXUjd3bEQ0?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方产品评测，正向口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-lenovo-130
+  date: 2026-12-08
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "联想集团有望短期内将净利率提升至5%以上"
+  quote: "联想集团有望短期内将净利率提升至5%以上"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxOaWNwTWlCTzFMUDd5eWJVSEZrVG5XY2FheVJMbXFvM29XdDNNUjRTR3FSZFJtb1hMZlZLanhveWVzZ2l0dWJoczNHZlRVM2E0cm5LaGhYS1ZRWEs3ZTd2WUNGaXk3SGtMelNBOU11U2VBRzJzVEpDQTQtNEFRWjJvQnAwUDZEY0xYeE1fUkhzTlZwejdiVll5QU9EQQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体转述盈利预期，非官方财报。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

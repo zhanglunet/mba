@@ -2771,3 +2771,19 @@
   source_type: media
   note: "LLM 预分类建议(med):芯片管制影响投资计划，涉及公司外部环境。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-08-kimichat-181
+  date: 2026-12-08
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "整理包／17岁AI天才陈广宇是谁？从中国Kimi走向美国矽谷"
+  quote: "整理包／17岁AI天才陈广宇是谁？从中国Kimi走向美国矽谷"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE83VHR4QzQyaW1LMmEwN3BIV204Y1k2MEJVM0hLZU96UVh0V0pzNU5IdGdVSUgxM1l6S0J5VE5wSzdKZ01BdTYyelhTTTMzaFlH?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):人物故事，与品牌关系较间接。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

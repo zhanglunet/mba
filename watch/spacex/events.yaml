@@ -4787,3 +4787,94 @@
   source_type: media
   note: "LLM 预分类建议(med):SpaceX股票分配，与上条同事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-07-spacex-315
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX Discontinues Evaluation of Potential Tesla Combination"
+  quote: "SpaceX Discontinues Evaluation of Potential Tesla Combination"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxOd0RVakt6dVhER0M0blp4RDMzTnhzNDFRWW5iRFF4R0NTcEc4c01MdExETWxYMnFPNkstMUpyay04akN1T0hyNnFvSkJpeUNnMXg1ZkhBdkt5b3dpZ2VYQ0VDRFNMQjRRYWhObmNMOFpLZVcxYjN3dk1FdDB5YzNLWmNPXzFrX2I5eTB0VGJVc0ZhVWpvaXNSTEt0a25mVWNERFVwXzdZd3Z0TDN2ZVU5OUY1ZGloc1h0cjhXUWZwOTVSV1ZkSHpmOVFR?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方确认终止合并谈判，重大资本事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-spacex-316
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉与SpaceX合并谈崩，马斯克的万亿AI帝国梦受挫"
+  quote: "特斯拉与SpaceX合并谈崩，马斯克的万亿AI帝国梦受挫"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFOFdHNmNLQ2dqRXJfMUZLemRiUWFCMklMb2pZMjIzS0EzeVpiM0lEeEtadUFWaWtiZ1pOSktQdlE2eV96ek1GWl93amVvM3BIMjVNOEpvTTZMWXND?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):合并谈崩事件解读，含战略叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-spacex-317
+  date: 2026-12-08
+  dim: W2
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "SpaceX与特斯拉合并的中止并非结束！分析师强调交易并未完全被掐灭"
+  quote: "SpaceX与特斯拉合并的中止并非结束！分析师强调交易并未完全被掐灭"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9JMkxfZDI2OENaakRFVm1HSjJXclE5Vkx5ejZZcGRFTUNjcEI3S21xWWNVTFpuSmZOZTNVVnoyblBuOXR3Vm1KMA?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):分析师称交易未死，有分析增量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-spacex-318
+  date: 2026-12-08
+  dim: W3
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉与SpaceX声明：终止重磅合并谈判|马斯克|交易|条款|股东|机器人_手机新浪网"
+  quote: "特斯拉与SpaceX声明：终止重磅合并谈判|马斯克|交易|条款|股东|机器人_手机新浪网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNU2hCZWd3V0Q5ekktTmRMZEU5M3JYRnRUMkhUUUFLRHNndXNLSnpIU09CbmFtUHR1a0Q5YkhCSVVSeXZ2VlpYWkpkVDlKbFJ3ZmVTUlFtSzFtd2lqZDNvZzgxQ01Da21iNkZGTFF2V0xLd2Y3bzJpN1VCVjloV19hQUZKbGgxNXJFTEE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):重大合并谈判终止，官方声明级事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-spacex-319
+  date: 2026-12-08
+  dim: W3
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉、SpaceX终止合并 特斯拉股价大跌"
+  quote: "特斯拉、SpaceX终止合并 特斯拉股价大跌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvT2lFOGtyUmlWM1JaMEx0ektqT0xkb2FsY1RoaUxlSzZwVUpaU0hzVktSUktCMlIyRnBNNGZZUzhpMnYzLTQ0TzRyTHhobmdEMEVqNVFVVWpvM0xTTDV2TzVNMkU?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):合并终止引发股价大跌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-spacex-320
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：SpaceX有望在2028年载人登月"
+  quote: "马斯克：SpaceX有望在2028年载人登月"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxPR0t6a3haaGdaSmRSQk90Mk1Oc2JwRVV5dldrakI5dTNDNkJ6QWc4U3lWd3RwOHliQk1aV2Q3d3pNdkJicjVuNWlMUzNLeDJoNXlMMm5rbHNCLTc2V1dmOFRkTGU3VmtxUTBpU2xDdkRRTl9IRWlJSHBfNGw2LU9Tb1ZuTmxET28xN3h1RWxTcw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):登月时间表预告，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

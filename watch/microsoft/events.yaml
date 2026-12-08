@@ -4133,3 +4133,109 @@
   source_type: media
   note: "LLM 预分类建议(med):产品故障致用户受影响，服务可靠性负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-08-microsoft-272
+  date: 2026-12-08
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "General Availability of Taiwan North Cloud Region"
+  quote: "General Availability of Taiwan North Cloud Region"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxPOU14ajNTRzdvcHE1bUttb1JUOUhQQ01XU2t1NmVnODc4aDRBREFmSjlJbGp5Nkl3V2lNVG5URTQzRFVFR0xQalJTbHRHMXRMV3o5WE9rYVB6ZDVDdmt1TUNOUThIdU1KX0w1Q3ZGVUw0YmNyQ2s5VDJLdjQ5ZmpkS0N4WEtTaWRueXQ4OXVVamNFMXlxaWpHSDdmZDNCb2h5WWc?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方公告云区域正式商用，显著扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-273
+  date: 2026-12-08
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Microsoft strengthens long-term commitment to the UAE with three new Availability Zones"
+  quote: "Microsoft strengthens long-term commitment to the UAE with three new Availability Zones"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVExVd2RVRDJrOGFoa01hcnRGcTR4RkI3OFltaEhwTUFWcHBnTVZDZEZBazZRNi1uVHhEaHc2Xy16Q2EzSWN2ZmR5aERQb2RySjNaemVHeHZSVUswWmJ6bE1jODV0WWNUZnRXVHI0YURycU9Kb3hGSVhHeUZBYWFHZFdWSDRNS2cwd3RLYVBfUG5wOTNSQWRBOW0tSFd5VWdaMXluRlZ2MlptNEllYkEyQ09wblJ2SktYZm1QYkpJbS1ZRzF6WVhjbGxXYks5RVFn?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方公告新增可用区，区域基建扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-274
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "A Swiss first: Basel children’s hospital deploys Microsoft Dragon Copilot to give clinicians more ti"
+  quote: "A Swiss first: Basel children’s hospital deploys Microsoft Dragon Copilot to give clinicians more ti"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi_AFBVV95cUxNZ3VsZjRkWXVQN1pjSVlSRDlFUVdKTkY2VGNScm41NXM3dHoyeGRzeXFJSTRaT3J4V3JaeklxRGpIa3FGMExTVTY1OFpxTFdoaFN6NWpxVzIzS1pjZFZoVnBPN29rYlNxNHNnb1o0bGFMWDNhWEhjVmxGZDNZTGFON2dpRU5BQU5FSHBkQjdMM2phMF9GbllGRFR4MXJvaW1RTXhvUERLaVh4QUtIak96d1lEMlp6cUJJakRVcllnSE5zN3pvbzNHaWhaSlowVDZMNFNKcDJTMzEyUmRmZVhYandwSVRCMHU0aUJiSTdORWFYdjBwT3p4Q25TNzc?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):医疗AI客户案例，官方客户故事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-microsoft-275
+  date: 2026-12-07
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "【漏洞预警】Microsoft Exchange Server 跨站脚本漏洞已遭在野利用"
+  quote: "【漏洞预警】Microsoft Exchange Server 跨站脚本漏洞已遭在野利用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQa2xMdEdkZmp0NEZod0J3VU9jMkxXWF9vYXBkaWhRQzB4Vm5VbzVTWXd1bXFIUmlNTDZfM2ZWOWQzUTEyWjA2NUxuYzBtS0IxMm5XcER3WjRZSmt6?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):Exchange漏洞遭在野利用，安全事件显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-microsoft-276
+  date: 2026-12-07
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "哈佛「刀尖考场」放榜！中国AI力压微软、谷歌，包揽四项冠军"
+  quote: "哈佛「刀尖考场」放榜！中国AI力压微软、谷歌，包揽四项冠军"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBtMVRwRGNPeWNXRUZCaFVhTDhRUlZHSHdHYUFRWDlvTUNiWEZGZE1wNWp1Zm1sS0Y3MS1DX21QUWR1dHhDNGQxaFVmeDFWZ3gyWFZZWE5ramdCZm95?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):横向评测被压，涉及品牌竞争力口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-277
+  date: 2026-12-08
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软和亚马逊云软件业务将面临欧盟更严格审查"
+  quote: "微软和亚马逊云软件业务将面临欧盟更严格审查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxNeE5FUkQ5c3NiV3B1aWxTbEV4c0ZOTnlvRUI5Nld1M01PV3drYkRXQjdWTVZwSXphLWNDNzJQUUhUdlpTQVQ2MERvckM2amlVQW9NanFrLVJzbzRfMFB2S055VUFsMFZlVmF3N1JlSXktZkx1aHZibXZjNE5zdExUOTVsdUttOGVia21wRDNWUkVIY09Ta1dEU2VjaVk5QQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):欧盟监管审查趋严，合规风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-278
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软开放Copilot Code预览版：首批面向美加地区Insider"
+  quote: "微软开放Copilot Code预览版：首批面向美加地区Insider"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE93UEYtZnJKQktkOWxRM3Y5aGpSZE9PLUg1a21URmcyX3FlWkV6bFVZaXlzWGhDemFRWHlSZVZaWF9LNmZCVXJ4aWd5NDN1dw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Copilot新功能预览，产品进展事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

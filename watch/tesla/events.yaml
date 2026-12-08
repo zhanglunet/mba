@@ -4295,3 +4295,109 @@
   source_type: media
   note: "LLM 预分类建议(med):上海工厂500万辆里程碑，品牌叙事事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-08-tesla-283
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉、小鹏、蔚来等多家车企陆续开启智驾收费，意味着什么？你愿意为尚需持续迭代的辅助驾驶功能付费吗？"
+  quote: "特斯拉、小鹏、蔚来等多家车企陆续开启智驾收费，意味着什么？你愿意为尚需持续迭代的辅助驾驶功能付费吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE15dy1wVzhFZzhJRER5Ml8yaTFYM3FfTENyRWNZOW5Qb1pDelRuVDdscnVXbE4zNnhaU1hqTVJTSTFtSnR3VWdJN2s0ZFBXa1N6N2tvVjJwSVVpejVfY1lB?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):智驾收费行业讨论涉特斯拉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-tesla-284
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉与SpaceX终止合并谈判，双方未能就估值等条款达成一致，造成双方合并谈判黄了的最大原因是啥？"
+  quote: "特斯拉与SpaceX终止合并谈判，双方未能就估值等条款达成一致，造成双方合并谈判黄了的最大原因是啥？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5PQmp0RnphVkhIOERldVBYOTMzUFNSanpSMTB4cFpld1VvcHF5NDZ4ZXp2OFcwQVJIV096NkdaX0dYLS1kYlZjZ29sUkpIZ2xjS3FSYVh3TDB1MmNrcHJF?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):重大合并谈判终止，事件实质。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-285
+  date: 2026-12-08
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "一场“没提合并”的股东大会，反而暴露了特斯拉的真实站位"
+  quote: "一场“没提合并”的股东大会，反而暴露了特斯拉的真实站位"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE10S1YwMXFiekNYc20tRlQzY0Z4Z3Z5QUh2VUF1TlY4aDhHODRwb0MtOUJDWmw4WWc5ZnZndGxBZnBPQk9QVUZna2dfam9iejhySnBlc0pBOUk5eUxvSi1CVA?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):股东会未提合并，涉战略站位，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-286
+  date: 2026-12-08
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉电池负责人离职 4680电芯扩产仍在推进"
+  quote: "特斯拉电池负责人离职 4680电芯扩产仍在推进"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBDMVpZZ3J6eDBLSnpXa0h6OUp5emVVSi0wY0l5N0J3S1Q2YzF6ZHVSUHdOZElZZzFPZ0pKMjMyakE3YWl0UHJpeDA0QXNJc0VSYl9YLThqSUlseVk?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):核心高管离职，属核心人事变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-287
+  date: 2026-12-08
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX合并谈判受阻Tesla寻找新增长动力压力增美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote: "SpaceX合并谈判受阻Tesla寻找新增长动力压力增美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMzF2RUp0Tzd6aEx2UDFXbEZCWGhFU3lxanBCSXdIOEZNQWZGenpvQ25tUjNVY0J1clhVd3pSY1R4YjQ0MG1fQVF6b296b1k2bHY5b3R3dlNHdWhYZlBPRmxOX0NxdUlpM2FyR0xhcnh4bTZvNzR2V0ZBa3E3VHJXZjAxMk5pV0p3a1hZ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并受阻增长承压，与i5重复但角度不同。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-tesla-288
+  date: 2026-12-07
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉与SpaceX无法达成共识 终止合并谈判"
+  quote: "特斯拉与SpaceX无法达成共识 终止合并谈判"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1UWUZ5dXhaNHc0TnNKUVhkdWt1U2Z2cFdlM3otb2toZmRwOFo5eXoxSDFoNnZYZEVFSy1uN3ZyckpSTGpVcE81NzVaSWVIdWx1TmphTQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):重大并购谈判正式终止，战略事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-289
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Tesla 與 SpaceX 因估值分歧取消合併談判"
+  quote: "Tesla 與 SpaceX 因估值分歧取消合併談判"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPMzdEaVU2MVNfRFo2X0NyXzZ4clJvd3ptOGs2eUd3eXpUM3NMMWlUMVFGVmlwTEVOWE0xWUVtLTRLZmVCc3ZxX3ExTGdrUnU1S3JxTG9XMFpmcUliOWJIcE1NeUQteFFSY3JyTmNnUHdvYldiMVJPcFBfc0lOUUhrRXRTRldCeWtFRVhNbDFIZWY5VHhfcUR1OXQzOTFlMi1xUG5jdQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):重大并购谈判破裂,影响重大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

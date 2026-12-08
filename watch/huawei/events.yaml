@@ -4159,3 +4159,109 @@
   source_type: media
   note: "LLM 预分类建议(med):亿级用户生态里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-08-huawei-274
+  date: 2026-12-08
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Advancing the Agentic World: Huawei Showcases Latest Innovations at GITEX GLOBAL 2026"
+  quote: "Advancing the Agentic World: Huawei Showcases Latest Innovations at GITEX GLOBAL 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFAxS2pQbDZnM2hjaGhNZ0xwcEZYVzRjV2JHZ2tkaWl4YWppNjY4WTVaa1hCc0FDVE13TUVDOG9UMVB6WXRuWGdFSnlSQ3QzZklYcjYyYXRUTQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方重大展会创新展示，非日常公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-huawei-275
+  date: 2026-12-06
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "HarmonyOS7.0.0.130，悄悄跨版本不限量开放"
+  quote: "HarmonyOS7.0.0.130，悄悄跨版本不限量开放"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhWjJLX3ZTRTZiWnYwcnlPcUlZYVZSNTY1endsYnZvTWV4OElTZTl6MUxHZXRaQm8wbUc1QzlJSkNab0pJMTN1NU90ZTc2LXRpcHlXbUpUU3hvckFN?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):系统跨版本开放，用户侧产品进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-huawei-276
+  date: 2026-12-08
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "华为Pura X Max体验解析，阔折叠手机怎么挑"
+  quote: "华为Pura X Max体验解析，阔折叠手机怎么挑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1zdm9QUjdRdWVoMjBmTUs4MDhyMi1BeVQ5ckZkQ291djJEQjNWM3puRDZ0ZVZFM0lNRUROYjREM3U0QllGM2tKX0JEVGF2Nl9hUGFqdFFxNGVVMkRTbTZkcmJnWkZjcFFfbElvX0N4Z2o2dGJhUnlub2VXRkQ4UkE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰折叠新品评测，有产品实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-huawei-277
+  date: 2026-12-07
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "2026数智科技生态大会召开 华为全场景产品矩阵亮相广州"
+  quote: "2026数智科技生态大会召开 华为全场景产品矩阵亮相广州"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE1OclJWZmJaSkpPT0puRm5oVzFPRkRnZ3hXb05IMU5uemgzWHVJbkQzLTJQUXIzYU9tVTYyWG4wS1BTMXNUZjZTLWx3Yk9Wc1RPSzVZN0NzOVF0b0NKSV9RQk5tSFN4RDd2SHktNTlza1cxVFJ5N2hIM2hxYUE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):生态大会全场景产品矩阵，重大生态展示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-huawei-278
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为乾崑宣布HUAWEI XSCENE车载激光投影升级新增“椅背精灵”功能"
+  quote: "华为乾崑宣布HUAWEI XSCENE车载激光投影升级新增“椅背精灵”功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUU2ZhdlVqTWJreFFKTm80ZnNXR21INWd4OVoyM0xYSG5GV1gxMVlJUjRfX3lhZlBCbk0zbjVRZDR4aWt5QkJ1aGsxRmo0WDdxWWVCWjZ4RkVCYzQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):车载产品功能升级，具体功能发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-huawei-279
+  date: 2026-12-07
+  dim: W1
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "华为XSCENE车载激光投影未来将解锁歌词滚动、小艺互动等功能"
+  quote: "华为XSCENE车载激光投影未来将解锁歌词滚动、小艺互动等功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5zWUJNZGlpREFNYlM3akpSTm9iNnpCOVMzbFFIUkJFU1lDQUF4Nk5uRXhOSUJQS1poNXFROVZsNGpqT0x1X2Jvbi1jbTE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):功能预告，轻微产品信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-huawei-280
+  date: 2026-12-07
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为车载激光投影升级，问界 M9 首发椅背精灵"
+  quote: "华为车载激光投影升级，问界 M9 首发椅背精灵"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xaW1OUVIxTTFtYTZwd1AtNndhSS1YVWc4LWhyZ2daemhHeF9DSXRuemwtdDB1U0dfMHVWbHF3dWlPYlVnTU1aeGhDMFlHWDJ2MUczSHlwWVRTQjQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):华为车载投影新品首发，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

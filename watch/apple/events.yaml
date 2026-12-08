@@ -4794,3 +4794,64 @@
   source_type: media
   note: "LLM 预分类建议(med):Apple Pay安全漏洞实测，涉支付安全显著风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-07-apple-316
+  date: 2026-12-07
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "App Store变“Agent Store”？曝苹果高管拒绝为AI重做iOS"
+  quote: "App Store变“Agent Store”？曝苹果高管拒绝为AI重做iOS"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jQmN2ekstWUNJYks2M1IzeW8xNG0xS1dXaS1VclN6V1VUZzdQNkliTGlWSUU4VG81MWZnMVFLU1JVWXRSN3ZwdDROclM4MDRBNU9IbnNQdU9HeGxH?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):AI战略分歧传闻，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-317
+  date: 2026-12-07
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "持续监听引发隐私顾虑，新罕布什尔州审查苹果Apple Watch新AI功能"
+  quote: "持续监听引发隐私顾虑，新罕布什尔州审查苹果Apple Watch新AI功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RLWtsVWVvS0lhZW5BUzQ0YWlYNXdJRFJEcm5tTlByT1hDR2JZVDZ6VVViNHpHVXlNa1RIZWEwTWFIdGk2Nk9jRmtVdW8?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):监管审查AI隐私，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-318
+  date: 2026-12-07
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果iOS 27.3 RC准正式版发布！国行AI即将登场 iPhone Duo新增2D人脸解锁"
+  quote: "苹果iOS 27.3 RC准正式版发布！国行AI即将登场 iPhone Duo新增2D人脸解锁"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFB6czNxWVcwbVdRQ2U1SGVfMWJBY3Fwb1ZaZTBNN3hQR3ZrcTRRVTRRU2lsMXktNEJneGs1M3EwdjByRWhGVFZ1UzlFekc1aF92VEhwQkZWVUE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):重要系统版本更新，国行AI落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-apple-319
+  date: 2026-12-07
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果正在调查新款MacBook Pro显示屏闪烁敏感问题- Apple 苹果"
+  quote: "苹果正在调查新款MacBook Pro显示屏闪烁敏感问题- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNVDNiYllaR09HOFZWa1lMem1UcWFBUzNtaTNOS3lOS0JTckhiWHlxOF9nUGpTdTlNUGNObjhTNlBab0NVMGc2QXZQQlZ0UmN5RjVCX0lmOGoyQ28zQkRkRw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):产品缺陷调查，涉及质量问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

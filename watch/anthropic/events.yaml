@@ -5621,3 +5621,139 @@
   source_type: media
   note: "LLM 预分类建议(high):Claude服务故障及恢复，属重大服务事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-07-anthropic-370
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "被骂渲染AI危机扼杀对手，Anthropic回呛：早就不需要那么多算力了"
+  quote: "被骂渲染AI危机扼杀对手，Anthropic回呛：早就不需要那么多算力了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uamJLamlQVm92STIwbEpySTJ2NDZEczhvQktxUXdYSWlja2lrN2Ffc01oY0RyOFRjdGllemJhZEE5aXVtUzVrWURPc2FsMUYzSXpNc2x5bnBEc0pu?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):算力争议与公关回应，舆论事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-anthropic-371
+  date: 2026-12-08
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "又一道顶级数学难题被攻克？Anthropic数学家称借Claude证出ABC猜想"
+  quote: "又一道顶级数学难题被攻克？Anthropic数学家称借Claude证出ABC猜想"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE04MU1oano5eWpkcG5MOEFicEIwdS14NVZYUVE5aU9GVzBjUUN6T0tCeHJqT2o5NjN2cU5EVVRVLTU2Y2RrQXI4VDdraC1MLVV6X2tNWE9hckcyNlVzUnhRMXBienE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude参与重大数学成果，显著正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-372
+  date: 2026-12-07
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic数学家称借Claude连破abc和Vojta等数十道数论难题，暂只放41个占位文件防复现，不直接危及现行加密"
+  quote: "Anthropic数学家称借Claude连破abc和Vojta等数十道数论难题，暂只放41个占位文件防复现，不直接危及现行加密"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1pRmVEVm9tOWxELV8tRUFXLTZvaEFfeTVWcHFGYXFRbUh0dUlEZVZLNUNEYWp3WHhMeEE5Q0ZSZ0t6cTZYRkY4SWo2Q0JhTEtROWk3TTFB?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude批量攻破数论难题，技术能力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-373
+  date: 2026-12-07
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic宣布Claude多项服务故障已解决"
+  quote: "Anthropic宣布Claude多项服务故障已解决"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFA5M3A0YzkzRFVpalZEUXlXMU5yNkZFQ3RXelBXaXVWYjBPV1BzbTF3OXR4TDc4UnFqalI2MkFhbDBTejN0YV9hNDU2Y3lBRGVTTWZUblhydnNucEUxelFlSVQ5WUlNdw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):服务故障已恢复，事件收尾。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-374
+  date: 2026-12-07
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude多项服务出现重大故障，Anthropic正在调查"
+  quote: "Claude多项服务出现重大故障，Anthropic正在调查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBHMjI3T3dGaDB6am1QTS1RTmEwc1hkaHVmQWpiZUlxcjROVWpXUW1rZmM2Rk1NbTllbmZ6T0Z3cE14SXZrU28yMHZuVnMwVFAtSGZ6dUthdXppeGhJM1kzNTZUOG45UFE?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude服务重大故障进行中。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-375
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "突发，黎曼猜想后，Anthropic数学家又攻克ABC猜想？数论半壁江山倒了"
+  quote: "突发，黎曼猜想后，Anthropic数学家又攻克ABC猜想？数论半壁江山倒了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE05cWFJWmNnd3FDLVpWdzI2d1pTeEtSZE5DWWo0Q0hLaDNLLTNzNERjdjV0UHRDMUtnQktRY0s5U09uUjM5UnphcUYwdXFLZw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude助解数学难题，显著技术声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-376
+  date: 2026-12-07
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Google全新AI模型发力重新成为Anthropic、OpenAI的强劲对手- Google 谷歌"
+  quote: "Google全新AI模型发力重新成为Anthropic、OpenAI的强劲对手- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE51WXRHQzRJYm45NnU4QWczVUdiekxnNE1fWlk4VGtza2w2SXRRaVJmeFpFMllmQlpSTTRkcllvSkJ6bHFKbmdFYW1oTGdRR0N4SDVuMERiWDhzN09id3JhTg?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):竞争格局变化，涉品牌对手关系。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-anthropic-377
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "数学家宣布借助Claude证明abc猜想，尚待验证"
+  quote: "数学家宣布借助Claude证明abc猜想，尚待验证"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE5vSnJKVDFQNTgxaUNKa3MxMl9Ec2hRNkEzdWtub0FqZWtGQVVNQm8wcEViQ3Jpd0lua1B1NTVMNnVMSXNpekFLcWt2Wkx3N2g5LWZUUXQ4X3hYM2tMQ09zZjRwdVpjNGJiWTdvMFVlaks2dDktcGtGQXBR?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude助证abc猜想，重大能力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-anthropic-378
+  date: 2026-12-07
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "澳大利亚昆士兰州推迟评估1.4吉瓦Anthropic数据中心项目-智算中心"
+  quote: "澳大利亚昆士兰州推迟评估1.4吉瓦Anthropic数据中心项目-智算中心"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SWxWT0JuVVRfdTVDcHMtZXNhVjQwWDh3RVlOa09hZ2F2a04tOU40QkdTT3dXUkt0Z1RreDdrWUdBZUs1WG1NN3hwWGVZWkY0V1VHZlo0U1NzeVctSjItNQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):海外数据中心项目受阻，扩张风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

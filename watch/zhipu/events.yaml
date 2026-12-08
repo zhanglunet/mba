@@ -1121,3 +1121,34 @@
   source_type: media
   note: "LLM 预分类建议(med):调查涉规避芯片管制，涉智谱。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-07-zhipu-071
+  date: 2026-12-07
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "智谱估值中枢被机构下调，港股AI大模型“双雄”齐跌"
+  quote: "智谱估值中枢被机构下调，港股AI大模型“双雄”齐跌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOMTZoNmhKRVNQX05DMGVrSmxINVJobEdLUjhlNjlyRXJ3NENUMTNZdUVfY1hhOVJYMElEVmdVT0Jnb19MdGlTWnlSWDFyN3J1dHY4Y2hJX0dKYkF0TVdsaHZkZWFtSUpyM2p3VTRuQWk4MWRhZlhSOGpjNWZhQXZTdTZQTC0zRkhNYWJucFdmcnR0ZzJHQjhSSVhjbXotVUc5bFFnajlUcWFHUQ?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):机构下调估值，涉及资本市场负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-06-zhipu-072
+  date: 2026-12-06
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黑名单形同虚设？中国AI巨头被曝依赖辉达"
+  quote: "黑名单形同虚设？中国AI巨头被曝依赖辉达"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBNdnNYeUxlbWZQckJ6em5QSEhwMzRjUmJxZ0NNZUJjcXZGWXNRV1VkdWstWFMxTVZVTTNNc1g4Q2plYUhOaGtHZkZBY1BoMTNuQUJUbjVFRU52Z1lIODJ5UGR5U0VSdw?oc=5
+  fetched_at: "2026-12-08T13:23:49Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):涉出口管制与供应链风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
