@@ -4265,3 +4265,94 @@
   source_type: media
   note: "LLM 预分类建议(med):华为车载投影新品首发，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-09-huawei-281
+  date: 2026-12-09
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX GLOBAL 2026 | Huawei Unveils Upgraded Stellar AI Network Solution, Unlocking New Growth in the"
+  quote: "GITEX GLOBAL 2026 | Huawei Unveils Upgraded Stellar AI Network Solution, Unlocking New Growth in the"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNUTlVRDNXTkVidHZralluOTNwd0N3aUxKeWxENS1vUXpqY2lWUXgwYTJtUl9mS2hYSjRJejNRZnFKemlObnBKeFliRE9KVHBwSW1yNkVyZ3JtUDU5b1pMaWVpNnhXWDVJNmE0b25hc3dBRkx1YkNjTi1PVkdKbDluZXE4em10Ukk?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布升级AI网络方案，重大产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-huawei-282
+  date: 2026-12-08
+  dim: W6
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "降价啦！华为·星芒O1 Pro自营平台降价，你会买吗？"
+  quote: "降价啦！华为·星芒O1 Pro自营平台降价，你会买吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1mNWQ2bXZLSWdGVUpKMTJDd3JyVEtYN1NPcUFweDZUc1ZtQmk2VHVSOTFOY01YenBmSEcxbHlDRi0ycjNldm4zYjhMbzZ6QjhxYXQwSmh3R2hLemNs?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category]
+  source_type: social
+  note: "LLM 预分类建议(med):产品降价信息，轻微价格舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-huawei-283
+  date: 2026-12-08
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "智启新未来，华为亮相2026年海湾信息技术展- 华为"
+  quote: "智启新未来，华为亮相2026年海湾信息技术展- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NQkNtVkY4dWViSjhqQjRrUUNlMy1zV2pDU3NXVnlIbDJBalFZUm9na0IxM0tMSklPcjdPRVlpeGxBWGlRSHNzVmR3WGFNc2JxNExmUHEtcw?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):华为亮相海湾信息技术展，品牌国际化事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-huawei-284
+  date: 2026-12-09
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "2026华为运动健康沟通会：玄玑感知系统支持80+项指标检测 覆盖六大人体系统"
+  quote: "2026华为运动健康沟通会：玄玑感知系统支持80+项指标检测 覆盖六大人体系统"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE1pUUtOb0ZzMVg0UkxNOVJVWkNLMng4d3lYOF8xVlpJcHVRU0hhQkh2VVBUamF5eS1YeDdHR1J3Um84UnBhVXVKeGswREFJOE0?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):玄玑健康系统技术能力发布，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-huawei-285
+  date: 2026-12-09
+  dim: W3
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "华为发布AppGallery Awards 2026 年度应用与游戏- 华为官网"
+  quote: "华为发布AppGallery Awards 2026 年度应用与游戏- 华为官网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitwFBVV95cUxPUDdDeUFTYy1EaWFqa2RBQUNHY3RaeU01NHU1QlhKelRqV3FBcXE4UzhOTlhFc0N5bUEzY3VGS25BcWV5SHdManpZenY2cTJRMkdza21qT01venRBcUFOdnVoNGNzUDQwZFJrQUlUVlZwUkgxdFFQdEdjM1lKbFpyTElUM25oSnlMMlhZZHRaWW0wdFVNM3hjOXdjS0llMDA5Z3Q4VzFVcHZxcXQ0UjBtSzc4eEVqTjg?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):AppGallery年度榜单，生态常规活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-huawei-286
+  date: 2026-12-07
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为乾崑椅背精灵亮相 实现车载激光投影一机六投"
+  quote: "华为乾崑椅背精灵亮相 实现车载激光投影一机六投"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE84UkltM0ltbmNNVlN2RTJYaVdWTkxGcDJLeGdGaFVlNVNkbjFIdHlIZ2FnZGFSWDh3bXpVRVp5X0ZFb1pWNVBGN3p6UThTNU9rcXZRM1BpaUI4WDg?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):华为乾崑新品亮相，产品创新正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

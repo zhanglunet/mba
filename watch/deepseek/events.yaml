@@ -3459,3 +3459,19 @@
   source_type: media
   note: "LLM 预分类建议(med):开放策略收紧涉品牌立场,但非单一品牌事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-09-deepseek-227
+  date: 2026-12-09
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek完成第四笔机器人投资，新入股瓦力科技"
+  quote: "DeepSeek完成第四笔机器人投资，新入股瓦力科技"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZYUEwTjNNNzRnOGtiS3NpT2hZMTBqQy1PY3cydlhoY2U1aS1fZHVycEs4Wms4OGZ0bkJHSDRpbmkwM3pGbGdyeVVTNG9BSkNRcDV0WWphd0VqSFVz?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):DeepSeek对外投资事件，金额未明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

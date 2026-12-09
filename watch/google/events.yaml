@@ -5155,3 +5155,154 @@
   source_type: media
   note: "LLM 预分类建议(med):Chrome停止支持旧Windows，一般产品变更。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-07-google-340
+  date: 2026-12-07
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "怎么看Google 宣布Gemini 4引入 SSD 持久化 KV Cache，全球缓存未命中量减半？"
+  quote: "怎么看Google 宣布Gemini 4引入 SSD 持久化 KV Cache，全球缓存未命中量减半？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBseGVqV1pLQ0ZKN2pDNFBScEhwQWtSNnVpUmt6QmRtZHB2YkNWLWk4MlEtVUZ1RGhkaEhPM0dzQjZGOS1RTzBSQWUyTTYzME1zVnZaVDRCa0JxN0Vrbk0w?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):主力模型重大技术更新，社区热议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-google-341
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何看待谷歌发布的生图模型Nano Banana 3？"
+  quote: "如何看待谷歌发布的生图模型Nano Banana 3？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RazBZdGNqQjdFbmdsMHdrTDJhSE1SdF9YRnZuVFd4NjhoczNTR0V5bVJ0czh2WUdlTjk2UTZuSVUwYTJHTUozYmwwX1J2b2VaYU5OZHNsVTRVRGVlaWNJ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):新模型发布讨论，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-google-342
+  date: 2026-12-08
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌改写AI成图创作逻辑：发布第三代图像模型Nano Banana 3，实现精准编辑与多轮一致性"
+  quote: "谷歌改写AI成图创作逻辑：发布第三代图像模型Nano Banana 3，实现精准编辑与多轮一致性"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqbGswUnpIV1c1eGtrUmdCMDhWQ2JmTzZKVkhpTFdHa0xyQzRfRzZrV2RwWTI5MDVjNXcwTVE5V3NiY1NQN0EyX05tMEFsdVlreHpMMkoxVnFzQktV?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰图像模型正式发布，重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-343
+  date: 2026-12-07
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "拼 Google AI Pro 家庭组之前，先拿这份清单验一下：Antigravity 里成员可能只剩 Hydrogen"
+  quote: "拼 Google AI Pro 家庭组之前，先拿这份清单验一下：Antigravity 里成员可能只剩 Hydrogen"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE83SnZkbHpZWW9BRnFnb1ZQbklVOVYwamRKVW1iZmpnYml2YnZOZzllMmlUQVIwNDVwd0ZNcWhaOFg4WlNMQTFiVGZqSElGME1KT1QwWTZCekF0VTF4?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):家庭组权益疑缩水，产品功能舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-google-344
+  date: 2026-12-09
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌Nano Banana 3来了，主打PS级精准修图"
+  quote: "谷歌Nano Banana 3来了，主打PS级精准修图"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1uajBCbnVnODJ3bldzQkx2aThsS0xPZDJLMUNqYlcwNkVIOWxLMHpBc2F2Y3psb3BCUFp5UW51bzg4MGVfSnVsTWVTOXh1WmF4UFZWa0w0cjVyUXJ3?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Antigravity用户破500万，规模里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-345
+  date: 2026-12-07
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "科技资讯|谷歌 Antigravity 周活跃用户突破 500 万，应用接入AI成为趋势"
+  quote: "科技资讯|谷歌 Antigravity 周活跃用户突破 500 万，应用接入AI成为趋势"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zM3NYWTBUQ1lTNC1McktIX3FZYUoySVZNdENHX0V5bEw5VVQ5dnBwMmhmVk5JdFdNR1N0REdudmJkRTZzSjJROW5FbDlZdjJmS0VnNXNaX3lKNlZK?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Nano Banana 3主力模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-google-346
+  date: 2026-12-09
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "AIGC再现王炸！谷歌Nano Banana 3图层能力太惊艳，PS彻底完了？"
+  quote: "AIGC再现王炸！谷歌Nano Banana 3图层能力太惊艳，PS彻底完了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZcVBKYzhaSjRzLVJjTVpsUDh0eTFjeVZfdldXYVVNcFlCUUdWcVNnM1RpRHZlY05uTkljRE9QejloTjJ1b1V4R0dyUWQ5WWszRkNfbHo5dWxQWjlh?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Nano Banana 3重大版本，图层能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-google-347
+  date: 2026-12-07
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌悄悄开源了神级Skill，这下可以爽用Gemini了"
+  quote: "谷歌悄悄开源了神级Skill，这下可以爽用Gemini了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ha1A1T25DTzdabUpGMWNYOGlkTTNTLTFWT0VXT09QNGhIejM1a2ZmZVVfQXJ0UTJvVXdQV3BSX2g3dnZ1MVgzbW5OVHFOalFDa0VpYVJJeVFIMDVF?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):开源Skill增强Gemini生态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-google-348
+  date: 2026-12-08
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "刚刚，谷歌「大香蕉3」封神！拆图层、真透明、8K超清，全员免费"
+  quote: "刚刚，谷歌「大香蕉3」封神！拆图层、真透明、8K超清，全员免费"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YZjItWWM2ckpOSXlJTjc0SUtIaVZOT1lJTzVvUU10eExmR2I4Nm5SRzN5Ukxfc1IzdGROZFZsQndjUVBPTzVneUNUbGVKMUQ5VWdyRkhIWXFkVWRj?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Nano Banana 3发布，8K与免费。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-google-349
+  date: 2026-12-09
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "NanoBanana3来了：指哪打哪的“顶级牛马”"
+  quote: "NanoBanana3来了：指哪打哪的“顶级牛马”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yb2U2ZHFaZTNtOXQybzJhQmtaYlBCQkJKc0NyY2V0QlctZ2xxN3hIVkluUzFXcE53ZF9YWnVOUGw3bGRTaVZPN3J3aEFZS0owNmVNeTNVZXAwZk1U?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰图像模型重大版本更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

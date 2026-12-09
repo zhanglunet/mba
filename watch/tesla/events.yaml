@@ -4401,3 +4401,79 @@
   source_type: media
   note: "LLM 预分类建议(high):重大并购谈判破裂,影响重大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-09-tesla-290
+  date: 2026-12-09
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉发布2026年假日更新 推送完全自动驾驶v15并扩展Grok 支持"
+  quote: "特斯拉发布2026年假日更新 推送完全自动驾驶v15并扩展Grok 支持"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE03ZDdYR0NLVHYxcGM1akszQ29qYlNxazh5enV0cldnLUh6NkZuLWJKLVcxX2ZqOXExYmlPU0JpbnhIellmdmVxN3lNbi1UN29yV1lndWF4UkRRZWRhVldOTHRfX1JNTkE?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD v15重大版本推送，主力产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-291
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "瑞银称，特斯拉与SpaceX的合并谈判结束可能将投资者注意力转向汽车制造业务"
+  quote: "瑞银称，特斯拉与SpaceX的合并谈判结束可能将投资者注意力转向汽车制造业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxQMkFLanZXT1N4X0JtaXY4THQxblBmOTNxVGhwdTB5OUtMelhJamdXSjFZV204MmtTVUduZ1QxQzN6dFhraU9PcWk1N1ZuQjVja3BJM1ZzQXhFYXAxcVlOSDdsRHU1dFFmQWV5QkhIT2pIcHFHUzA0ZDk2UEdYLUtWQzlwUXpjM1lWcTU1TzhyVGY1YWw0UlRVd1lCVjZUSF9QZWp6VTBXRXREZUNDTmdNLQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):投行观点评论，合并谈判收场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-tesla-292
+  date: 2026-12-09
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Tesla(TSLA.US)与SpaceX(SPCX.US)合并告吹 市场料未来仍可能重启"
+  quote: "Tesla(TSLA.US)与SpaceX(SPCX.US)合并告吹 市场料未来仍可能重启"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxOYXhXeXJoUDNpRlR5YUFyUll2OGloR1ZwMFNlbmkteVF6elYyT0RNYnZaTzJ5WUJuS19FbTFyb3J3ZkdXQVFvZlFsd2paQVFTWjFRTGhsVmhHVVJYYUxiVVV6M1haMUNMRmw5MGFFNG9jZnUtcUdmdFJ6TUV2TXJFUFVNazRVYjItMVU1NTBzNlNVVlV6bU1hRUFhSVVFUFBLOS1HQWhWRWxBUWdCWUY5SDFn?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):重大合并谈判终止，属重大公司事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-tesla-293
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉FSD V15又现“幽灵刹车” 高速行驶中直接当场刹停- Tesla 特斯拉"
+  quote: "特斯拉FSD V15又现“幽灵刹车” 高速行驶中直接当场刹停- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5heEVMVERBWFc5Q2lEMERBdFd0bzlTaW1xUC1PUjBsODZXR09PZ1lNWUlhb29LWGZ4VEwxVF9GR3pOdnRHUmpyNWJBOHFaZHNVZFExaWl0Und2THFRYzVKcQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD安全事故，涉产品安全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-294
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Tesla与SpaceX终止合并，估值存在分歧"
+  quote: "Tesla与SpaceX终止合并，估值存在分歧"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxOUnZSWXoya0tsRl9pQ2pTY1QybWRyUnpiN1pfR3gzZnZXUmRNZXZjQjlpd25FUHVadVU5dzJDMFVSYUJlNW9naWJoUE9DSU9sYVZ1ckRQMS12SEd6b3BIYUZTbGNMZ1dkMERIcjloRXRoWkRFQTc1V3lWNHl0SXJCUld5cXBjZw?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):合并终止事件但与i=0重复。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
