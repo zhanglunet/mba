@@ -1644,3 +1644,19 @@
   source_type: media
   note: "LLM 预分类建议(med):品牌市场地位分析，含超越LV事实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-07-hermes-107
+  date: 2026-12-07
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "当无印良品的PE，开始碾压爱马仕"
+  quote: "当无印良品的PE，开始碾压爱马仕"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9FdlgzUmxXS056MjFwTG12dTEtRHhpcmJJa1BIUldDM2xkNnRoeUt5WWJPRWJPOG83WWh2QWo3a0U4MlVoUEFISTAxOE1yTHVfTkNKemFleUVnWjFy?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):涉爱马仕估值对比，品牌形象轻负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

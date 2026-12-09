@@ -5538,3 +5538,139 @@
   source_type: media
   note: "LLM 预分类建议(high):关键财务数字公布且不及预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-08-openai-363
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Scaling a coordinated response to critical vulnerabilities"
+  quote: "Scaling a coordinated response to critical vulnerabilities"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9vQWUwZTd2Y2s2VnB0QXRLZHRwdlpuSnozQ0QtQWpITnlEMVc5MDh5bkRnd1UxSk96Y2U4MnY4VWhjVkJtay13b19OWWx3bkl1OHRkbkduTWotOWhzMzZaTTdWZFRLVzQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方安全响应机制，非日常发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-364
+  date: 2026-12-08
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达、微软、OpenAI 宣布结盟，此举出于什么目的？对于 AI 产业将产生哪些影响？"
+  quote: "英伟达、微软、OpenAI 宣布结盟，此举出于什么目的？对于 AI 产业将产生哪些影响？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RVEtpSGRkNDJ0VDdlcnZBbXUzdGdOT1kwam0xVVhHblozSlJhT21jZ3VwNFVtdkdpVjFOMHpEdXZkN3FPSE9yNjY4bVVPV1NRMGlMN1k0WS16Tm5COXlZ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):三方战略结盟，重大合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-365
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "外网热帖：Notion 联手 OpenAI、微软和英伟达，要统一 Agent 上下文标准？"
+  quote: "外网热帖：Notion 联手 OpenAI、微软和英伟达，要统一 Agent 上下文标准？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kMUt2Qmd1c0NxaUV0SGxQczlLWU1yV3NVRUtQbmhXUzNpSmo5eHNDZDJVSXFBUUdPRDVHX3lGWEMzWlJZOE5GX242enVGdkNnc1JvcXFDcEI1Mmhx?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):联合推Agent标准，生态动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-openai-366
+  date: 2026-12-09
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Perplexity 借助 Codex 和 Daybreak 构建 AI 搜索并保障其安全"
+  quote: "Perplexity 借助 Codex 和 Daybreak 构建 AI 搜索并保障其安全"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxOUW1EY25mb0VhMEFLX1pxY0VMVXB0elFoaFN3bnFhOEhGM0J6Ui1Vc3Y5aFRodkdxOWtzdm1DMVFsRDhjRjF0UmYtRW1Nbk13LTRWSEloTVJFdG1NdDRYbXgtTjY4YV8yb1BLNEZlVW16M2hKS01taDNpbnIwaGFXYUdFZ1hmd3ViYXN5MjlMQ0JFZEZZQVNB?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Codex被采用，产品落地案例。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-openai-367
+  date: 2026-12-09
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "海外研选 | 富国银行峰会纪要：OpenAI否认增长放缓 更担忧算力投资不足"
+  quote: "海外研选 | 富国银行峰会纪要：OpenAI否认增长放缓 更担忧算力投资不足"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPT2VfdHA1QjVNdUV4VS1GRGd3YVFvcmVhRUdHUkttNEJwRmlKTFRLaUs5SkRhVU0xVVlSMGF0N0xqbUl3T2EyNlFOUTEzRk5xcVhHLTVET2g2eVBvOEVaenU4Y0pJYUlydkZpeGlvT2VzelhEUHNuUDVPM3NzVTVmUW52Tlh3TkFU?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):高管回应增长质疑，涉及基本面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-openai-368
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "谷歌Gemini智能体据悉将接入OpenAI与Anthropic模型"
+  quote: "谷歌Gemini智能体据悉将接入OpenAI与Anthropic模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5RS3ZuYmdqclNjOUhWbmNVeG1QMXBkRTVkVExubUJPT2dJRGk0V0g2akNkZ3pBMmdPeGNwd00zbGdTWlJ0MENYRnBycWFLZVRISGl3SXBrRklhWXVKZHV6b3JlZw?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):竞品接入OpenAI模型，行业动态有信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-openai-369
+  date: 2026-12-09
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI、英伟达等联手官宣：Agent共享上下文！谷歌和A社没签名"
+  quote: "OpenAI、英伟达等联手官宣：Agent共享上下文！谷歌和A社没签名"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE94VTdKbjBpdzMyQ3l6UFVWdHRCT3lNalpIbXhTeGtsSl9laXhUd3hLWjF0N2I0bm5kYTRFdzJyUURjVVVhT1hnYjAyRXU4QW1PUVExdlFqTHNPR3otVUtLcQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):OpenAI主导Agent互操作标准发布，显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-370
+  date: 2026-12-08
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机"
+  quote: "OpenAI 与微软联手出击，用最新 AI 模型成功化解 .NET 严重安全危机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxOQ3JyOXhCd3JEd2lyQmxNNENCZDNNanREcE50NEV1d09yTmFMRmN4TEU2SG1pb1pCZEUyem00VjAxWm1Ra1ZhempOY2hsZzJEVFBNaXhjcGd0R0oyOEJFMi1ObXllN3hNZTNLazR0NGZSemlaZFVGR0tXMFJBX0tmTm9yQTUwOHhzOE1IVlRqejk?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):模型安全应用正面案例。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-openai-371
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI Dots专属邮箱上线：暂时Pro及以上套餐用户可用"
+  quote: "OpenAI Dots专属邮箱上线：暂时Pro及以上套餐用户可用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9fM2NHREJFYkhMdllzenNQZXQ4TDRNXzl4Z3hjWk9NZHdOSHlrdlM5T1hGZDVCZU9DRU1tSUxHOEpqRzNCYVZHQl9tX01adw?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品功能上线，一般事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

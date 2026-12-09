@@ -4878,3 +4878,109 @@
   source_type: media
   note: "LLM 预分类建议(med):登月时间表预告，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-08-spacex-321
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "马斯克帝国拼图暂缓，特斯拉（TSLA.US）合并SpaceX告吹，大跌超10%！"
+  quote: "马斯克帝国拼图暂缓，特斯拉（TSLA.US）合并SpaceX告吹，大跌超10%！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzcXdXdmZyUVJUWGlMZ3J2RVNVXzRJRERrRjl5ZVdXYTZ3alZFVUFyZmtCT2Z3OG1jZTg5aHd0UktIY2xzb2JvNjVkNnFUMjRWbDNYY0JPbVZBU3JD?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):合并告吹重大事件，涉股价大跌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-spacex-322
+  date: 2026-12-09
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉与SpaceX宣布终止合并谈判"
+  quote: "特斯拉与SpaceX宣布终止合并谈判"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTFA0U3BuTjNfUUtxUEt0UV9oUjJhWnlvMkkwTmFoa1Fyc2xNb3I1aTdOYjJfRHBFTHpzZTg4YURwbEVWYnJoRXN3dFFNd0pUMll4Zlhnd29tQlZwWVM2X1AyWXd1bFN0VTVienc?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方合并谈判终止，重大并购失败。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-spacex-323
+  date: 2026-12-09
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "合并告吹余波未平！特斯拉(TSLA.US)所持SpaceX(SPCX.US)股份禁售期本月到期 近8亿股解禁压顶"
+  quote: "合并告吹余波未平！特斯拉(TSLA.US)所持SpaceX(SPCX.US)股份禁售期本月到期 近8亿股解禁压顶"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE95c1dxeDhpRnJBWEllNE1hYXM3VnBxRU1XSzBtTnRuMi1RbGF1YTUzTkFveVJxMmpiSWswZGsxSHNRTUtEQVhqVk9Mb0FNbWVMUXpkVGt4RUpUaFF2VF9XOQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并余波，股份解禁构成实质风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-spacex-324
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克预测SpaceX有望2028年底前载人登月"
+  quote: "马斯克预测SpaceX有望2028年底前载人登月"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNMm5sZlY3OFpDRnVETkhrM1pZdzhMUkxPT0M4b3FCQ1ZYdk1wcTJNN0VOMmJteHR4UHd1RVZHejVVenBaRDdMMEN6OTFqWjYteUl4NnU0QjhkN2U0RGtLclpjeEs5azBnR0F3ZHd0Z3A3VUVhM0tvWldnMlRLTllTVmx3?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):登月时间表预期，前瞻信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-spacex-325
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克赞中国光伏“了不起” 称特斯拉与SpaceX正各自冲刺百吉瓦光伏产能"
+  quote: "马斯克赞中国光伏“了不起” 称特斯拉与SpaceX正各自冲刺百吉瓦光伏产能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE5KTUozbGVzdVZsWHJCNThSaTVPc0oxY2lSNmpjNEZRS3BqRjZkZy1TSV9YVWhfVUtPbjlESkVpNHZKWHpVTHdmWg?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):光伏产能规划，正面愿景信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-spacex-326
+  date: 2026-12-09
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉与SpaceX终止合并谈判，马斯克当日账面浮亏约3882亿"
+  quote: "特斯拉与SpaceX终止合并谈判，马斯克当日账面浮亏约3882亿"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9FTXBZTE1idnl4eXZFMlI0SmhUU2dNRUx1MFplZkZLMFZxaEFhdUE4NWZNa05jMi1qSzQwSUxDT2ZUWExOUjhxMGUtZTU2aEE?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):合并谈判终止，重大战略事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-spacex-327
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX将于美东时间周二美股收盘后迎来最多7.976亿股股票解禁"
+  quote: "SpaceX将于美东时间周二美股收盘后迎来最多7.976亿股股票解禁"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5NM0F0UnNqX1JYMlg5LTVkUmxEeElwdXV6Y3UzUHRhdDRZemVxZER0NktqbG9TS01RT0pDanY4UmttVzdxSWpiUlNnaHVPVjV4amJTQ2hXY1ljTmlrZnA5U0Zabw?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):股票解禁，实质公司动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -4611,3 +4611,109 @@
   source_type: media
   note: "LLM 预分类建议(med):作证记录曝光，监管疑虑延续。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-08-nvidia-304
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+  quote: "Perplexity Computer Runs on NVIDIA Accelerated Computing, Speeding Productivity at NVIDIA"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxQTlc3UGpvel84aGF1VU0zS2NUVllackh4LVFmN2N2SmNxdk42NzJzQlF6cEw5N2Q3bkFUcXVnZnFXb2otQ1ZvaVpyZVM1b2w1UXVxaUQ1XzFsdU5icmQxcVUxWE81N2NLeUVPaEgzZC1kTkdVcG9MYzk2Z1hMTXJCS3dqNVpNMVU0T2ktT3J3?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方合作案例,展示算力应用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-07-nvidia-305
+  date: 2026-12-07
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+  quote: "NVIDIA Open Models Invite Researchers to Break Ground Across Fields"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTFBkMEFVNTZnS0piX0dwdnlSd1JmM2FQZUlORVU4dXBOMExjSE5zX0U4TzBnVDJnbUE5NHAxbzhSU2ZsLWdxNTdkazU0Y01lOEVZZC1NM3pLUm5JYk5vaUVoakNINDFnZjJFeWxv?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):开源模型发布,生态举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-306
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达、微软、OpenAI 宣布结盟，此举出于什么目的？对于 AI 产业将产生哪些影响？"
+  quote: "英伟达、微软、OpenAI 宣布结盟，此举出于什么目的？对于 AI 产业将产生哪些影响？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RVEtpSGRkNDJ0VDdlcnZBbXUzdGdOT1kwam0xVVhHblozSlJhT21jZ3VwNFVtdkdpVjFOMHpEdXZkN3FPSE9yNjY4bVVPV1NRMGlMN1k0WS16Tm5COXlZ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):巨头结盟事件，产业影响显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-nvidia-307
+  date: 2026-12-09
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "如何看待《富爸爸穷爸爸》作者罗伯特·清崎发出警告称「英伟达恐成首个倒下的 AI 巨头」？"
+  quote: "如何看待《富爸爸穷爸爸》作者罗伯特·清崎发出警告称「英伟达恐成首个倒下的 AI 巨头」？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBSMWdIdXl0WmFjdUNvTkF5RC1LM2lfc3VZT215QU5RdTlUU2E2Wnh3RUtjVXJ1OWJYWDkyNkRCb3lYd3hFNENTYjFEVXNJbmtoVXZoTGFNWTR2eGJPRkh3?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):知名人士负面言论，涉品牌风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-nvidia-308
+  date: 2026-12-09
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspeed 关联人士"
+  quote: "涉偷运 Nvidia 芯片到中国 美国起诉 Megaspeed 关联人士"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QaWhKWXFtWEdMM0Rtamx3SUpCaUstWTVwV09Rc2NsdHBvY1EwdTVoc29LLUUtOFd3X2c5UTBVRFVReHJoQXZHbVNnTW9RcE02U3JoaDBVU25sVjhzenA2bmtKemV4MmvSAWxBVV95cUxOQ3ZqbzhaSmhIUmF6THZiRmFLREhVdWlxMlNEMGRjV2RPZXhUeE91cmptQWtxbmIwRXNGaDJidzBJQzJOM2VSVDE3TmFoc3ZUYTJpTEZ3R0c5Z0J0dk50bXYzZll3THFCcFkxVEs?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉出口管制执法，负面风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-309
+  date: 2026-12-08
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达、AMD加强AI芯片追踪，能否堵住流向中国的漏洞？"
+  quote: "英伟达、AMD加强AI芯片追踪，能否堵住流向中国的漏洞？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiywFBVV95cUxQdTViQTA3aXZfTnRUMnVMeGsxcEZVZ2hLQjhMNnk1YTVlU3JmM0x1N0xKbEtHa3A3TDVmTlI0aE4yT0dGdHVKZ0ItbWt2c2ctWk9jMFRETmw5dEVxbkxhYTlPUnlQbEwtZjNYN2tLeS1LRUlmQWc5VjRWWkVvOWh5aHZoYW5wMUxzNFFGVGd0UGt1T2w5OG1OdzFtajFKN2VpZGtybTBsa1RZVnVsdG5sTzNKRERORGg3REY1NUNtLUprVEdVd0VIRTczNNIBzgFBVV95cUxQYWYyQkpHM05BVnlvLTBFMDUxRVdRYUxxUlNuS0hkWkFLc1AwcDNma2wtUmFHZVZkeTlEcGxLZGE5MHhhZFY1T2JIMEJ6UkRwQXQxb0Zvb3VJR3ZNTXdvdGRLanpuTnhHLVBCRXdGZmo2ZmVqTUdWRFV4LVQ5YU1jdURJUElkRWVrUTI1TnlXYy1IQzdTWVc5T2NnSDdmeW1rNzNhclV0M0VwM2pTZG1fZmFNRWhFZ0FYWUJOUFZ5R0xUWkwzY29sN1p5YldGUQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):合规追踪举措，混合信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-nvidia-310
+  date: 2026-12-09
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国起诉中国籍商人指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国– 普通话主页"
+  quote: "美国起诉中国籍商人指控其协助Megaspeed将搭载英伟达芯片的服务器转运至中国– 普通话主页"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxPX0p3N2N5aHRPYnZSeXVoVzZIQU1nbUdUa1pyR2RUV2VISjNnYmZBVXg5UWI2TTN3bFV3WWI2cDBwZEl3cWFOY09ZTlc2NGRGaWc3TzBEZnNJYXg5T3UwRUpqX3gwWURXWGZMV2t3ODl2dmk4UkE5UTNyTXdPMGV0OHg2UEtUdEhxenI5VlBuamR4M21kYjF6VmlyTjFFWW9uODJjY1hBS0FrMHNyVFNqWi1keVpqYWRWQll0NmNGN0szZFdDOEJJRDkwQ082YlF6enc?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):芯片走私被诉，涉出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

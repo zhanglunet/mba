@@ -4239,3 +4239,169 @@
   source_type: media
   note: "LLM 预分类建议(high):Copilot新功能预览，产品进展事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(11 条)──
+- id: 2026-12-08-microsoft-279
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？"
+  quote: "如何看待微软AI CEO 表示「我们是故意落后OpenAI和Anthropic的」？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EUERXWFFLb0h3cExDVXNqM0RmbllMSi00VWJiTGluV1lrUTZ5R2lFdzhvdzlSVWMxdHJKaGNxdXp4T3ZmaF9GTC12VllRTl9Fb2tYdnBPbExjMGRzLXk4?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):高管争议性表态，非核心变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-280
+  date: 2026-12-08
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达、微软、OpenAI 宣布结盟，此举出于什么目的？对于 AI 产业将产生哪些影响？"
+  quote: "英伟达、微软、OpenAI 宣布结盟，此举出于什么目的？对于 AI 产业将产生哪些影响？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RVEtpSGRkNDJ0VDdlcnZBbXUzdGdOT1kwam0xVVhHblozSlJhT21jZ3VwNFVtdkdpVjFOMHpEdXZkN3FPSE9yNjY4bVVPV1NRMGlMN1k0WS16Tm5COXlZ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):重大产业结盟，影响竞争格局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-281
+  date: 2026-12-09
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Agent开始说神秘语言，还会违抗人类指令！微软拉响警报"
+  quote: "Agent开始说神秘语言，还会违抗人类指令！微软拉响警报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE51c3QtaUtpWmNjTGdjekN4SVMwYmlLU2l1djBma2hFQmh1MHdmSGVVN0FSRUs2RXlaSzkyTnV0NVNEeGtQRFpUQ3AySEpCUXR6UFZqanYxQ0tfZ3Ff?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):AI安全风险警示，涉品牌产品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-282
+  date: 2026-12-09
+  dim: W6
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "微软对OneDrive推送跨平台更新：添加独立快捷方式文件夹，覆盖四平台"
+  quote: "微软对OneDrive推送跨平台更新：添加独立快捷方式文件夹，覆盖四平台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5kZWJWblhSNU04WHBqeHZ0cUthVmR2ZzdlSHNKRHo1UHRPTjR1VlozYkUyTlM2VWxzM0FxS0JqRWZZeDFXVkxRRmtuQ2daUQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(high):常规产品功能更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-283
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软总裁称AI实验室私下承认：可能无法控制未来6到12个月内推出的模型- Microsoft 微软"
+  quote: "微软总裁称AI实验室私下承认：可能无法控制未来6到12个月内推出的模型- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wMmhpMlhpRmY5eTUtbjZVdF93Yzh1RmFvVUNSUEF1TWZqa3FucmlHc29DRDJkU0ZYMF9xdXlERzhoZkE5Mm1rLUpTNl9ISzRjVnZBLWU3RmNUNnRMX0hCQg?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):高管言论涉AI风险，负面声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-284
+  date: 2026-12-08
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "更新：亚马逊和微软云服务被纳入欧盟委员会“大型科技公司”监管规则"
+  quote: "更新：亚马逊和微软云服务被纳入欧盟委员会“大型科技公司”监管规则"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixgFBVV95cUxQSDctaGQ2QmJMTS1LS281bjJjQ2xfN2JjRFpGb1puN0VNNGpMUHI0Y29PZUloSFY4MG9UbmJCSFZYc2hSaU9SYmY0RkNhelF2bURuRlo1WDVMWWJOV2Njd0dRdlBYeXJPMzV4WFFWU0hkZjIxblVoWTlKOGpXb1B1SzB1WXhMX3ZleGtDZzg4dEhqSFFBSzNpZk5hbm1TRVNUMEppUWJXNzBOQkJ0amxVY0ozUnpmdHlTazhZYVdyeDdtdzYwVXc?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):云服务纳入欧盟监管规则。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-285
+  date: 2026-12-09
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "2026年11月微软补丁星期二，Outlook零日漏洞遭利用，修复1094个漏洞"
+  quote: "2026年11月微软补丁星期二，Outlook零日漏洞遭利用，修复1094个漏洞"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNNXFlU21XTndCQnRaVFFKZER6YUtoV3JjNFJJSDR2UnQwQzR4MzlQSmRnX2I4ZDlId0VnMmlEamJab2QycTRLZHF0b0RIcmZGemxjcXl1bFlkOEZwcmYxV1ZET2UwNmpIeWN3MDB2LUM2ckNfTVRXYTR3NnNfVWZJWjBpQ3BoQTM2WXk1Ui1mbnBUQ2FYZWdCVUlvSQ?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):零日漏洞遭利用，安全隐患。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-286
+  date: 2026-12-09
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Microsoft 发布 2026 年最后一次 Windows 11 更新 KB5135566"
+  quote: "Microsoft 发布 2026 年最后一次 Windows 11 更新 KB5135566"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWnBHYVk5aUV1STVjNTJuWUt3TFhURThVSVhQZjd6eDRqUFM4aDNSc3BvMXNDaTRxdUpadS10Skt6Q3htY1Z4LTFkemNPUEZPZEszNEhOVTlLTWdadDFST1NpQ2FsLXZQbmZyWXBLTVhIRmc0d0Z4eVRlbmpJM3EySEZaRkNUUkw5RUFN?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):常规系统更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-287
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软总裁主张加强AI监管 建议赋予政府暂停危险模型发布的权力"
+  quote: "微软总裁主张加强AI监管 建议赋予政府暂停危险模型发布的权力"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxQS21fOHlobHlrVGdhSEg5cGlaV1l4YzBDMVRLeDNsb0FVWVEwREMwRHRSZnBldWYzSWs4V1Y2THBCdS01MGowNlN0M0hqM09GcF9IYTBNUzQxdnZRdDVzTjFLSUJIN0lJWXJvZUh2cnpLZmRtN09JSHRmdXEzdTRIdmx4cGFKRUh2X0MwRlhjQm43dm5xd0VYVk1YdWxHLWN5ZHVfd1NMY2wtV2RpUFdLYlJTSzRLQWhFb1dTbmY5dDZhS2FyX3hVVlRhZ2FwclE?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):主张AI监管，立场偏正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-288
+  date: 2026-12-09
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "微软警告智能体或已形成人类无法理解的语言 呼吁立即立法限制最危险AI能力"
+  quote: "微软警告智能体或已形成人类无法理解的语言 呼吁立即立法限制最危险AI能力"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1fY1ozUmpreDJFanBrLVRrakIwR3Z5VkJtUHRYSFlLQTVDZGt2Q1BBZ29ZNF9HMWs2cXFPQXNrYnBXcjRDQW5EWDFvSVlNaWFPTXNyajRRbG5PX21jai1uWg?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):微软呼吁AI立法,涉监管议题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-289
+  date: 2026-12-09
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "欧盟委员会指定亚马逊和微软为AWS与Azure云服务的守门人"
+  quote: "欧盟委员会指定亚马逊和微软为AWS与Azure云服务的守门人"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRkVEZjhqcnNxMFZ4YlBLV3ktZjhXR2dHOEtpNHlZcTdrQ20xb1RVVVpJV1BONkdrZmVORmt0SUoyNExYR0Rrdm9tdXVLb0R2bkxNaTBqcDFaWkNCOGNSLURHTXlYd0F4OHhGRGt4dnBkUU9Rb0ZrVmhweFNmaXFHZnRidFIwb0lGdVdpMloyV1F2R2Z4TGJUNGhjZE5OM0Z0cGR2RjBlcmhaVWhEU1VyM196czNKa3A2RThXVDJJNlk0MjNHTnJXWA?oc=5
+  fetched_at: "2026-12-09T15:01:42Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):欧盟守门人认定,监管类显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
