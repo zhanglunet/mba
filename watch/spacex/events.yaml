@@ -4984,3 +4984,139 @@
   source_type: media
   note: "LLM 预分类建议(med):股票解禁，实质公司动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-08-spacex-328
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX计划将越南打造为星链设备全球制造中心"
+  quote: "SpaceX计划将越南打造为星链设备全球制造中心"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CVjNBdUtQSnY3bFpXWnZENXRjWVNZRE1zUDZuUWFoTTBseUhRTDI1YnBNdlVJZVJRUXlDUGxWUm9uMGMtRHpzUzhEWTZ1d1VoQmptcFAxMEtnMF82?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):星链重大供应链布局计划，来源弱。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-spacex-329
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉与spaceX合并方案告吹"
+  quote: "特斯拉与spaceX合并方案告吹"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yY3BSX0dWRFlMd2d1VkZycFdmdWptNW9hUjVjdXdZX1l5OExCUHlEMS16Y1NyZ1FHNG1HWng2Q24xSHJzU1dnU3hVeGlyUGNYM09WZjNaemcwbUJi?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):重大并购方案终止传闻，社媒来源。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-spacex-330
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉与SpaceX合并告吹！马斯克AI超级帝国梦碎了"
+  quote: "特斯拉与SpaceX合并告吹！马斯克AI超级帝国梦碎了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBrczBvZXpFUGtaSkxTdExrN1dRLTNXNTVEajFuWDlFc1p1czNzYlM2MWVENDlQOUJPRVVKUkhZMGV4Zm1ZVzJ1LXd6YWo4TzRucjRSYnRLZklTbDg?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):同上事件评论，标题党情绪化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-331
+  date: 2026-12-10
+  dim: W3
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "3.5万亿美元并购告吹，特斯拉和SpaceX为何谈崩"
+  quote: "3.5万亿美元并购告吹，特斯拉和SpaceX为何谈崩"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOWGJfZ1pteHYxSDA3YTNweWczYTdCZVRaQnhsSXZmNy1hRm9iN2JTeFBEVkdEVkdfRDRCZFVnTkNRN1hwdGpTUUJGeGVqQXJNbmxpdmJEOFhMdGtRRGNPLVdVN2pHTlh5d3M1dFl1VU0wVm1neTlBWVZHQXp1alNCdl9HZG9OdkdwclMzWg?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):巨额并购告吹，重大交易事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-332
+  date: 2026-12-10
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX高管：估值分歧导致与特斯拉终止合并，当前算力需求依旧强劲"
+  quote: "SpaceX高管：估值分歧导致与特斯拉终止合并，当前算力需求依旧强劲"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5jSHFCYXRjRk1NR2dJXzhLSHRMR2ZPTlhsSkppRWR5eTJhNmRVYXp5NVNGZzZQWGp4Q1Z4dWFzT0lKY2pzcTZpYTUtcm5XX3cwZ3ZOYzhzTXBYUlJZWTBtTQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高管确认合并终止原因。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-333
+  date: 2026-12-10
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX：决定暂缓此次发射任务"
+  quote: "SpaceX：决定暂缓此次发射任务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWTUF1S2VqYkVJSlZmZHo3TlBubmJ4Q0d0MjBlbGhRYm1TamhsV2VLNjZTdUZYTEtQYk1wUHQwRndOaXI4WEtweVVwbTRLYTZNRFF4U2xKbUIyNm5mVWwwTkYtTQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):发射暂缓，运营层面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-334
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX 6吉瓦、500亿美元数据中心Colossus 3获关键许可 仍待多项审批"
+  quote: "SpaceX 6吉瓦、500亿美元数据中心Colossus 3获关键许可 仍待多项审批"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOVjlyektlbXBoYVRCZFgzSDNEYkJPSDdsUU95Z25lRUNlbkt1ejdMQVRsUTYyUGt1SnROc1dqVmp5ekoycjdBMnExenhHUlpXZnM1RTRfRFFhYUpfTWh2cnFHZHZOV0Z2TkZubFpCMGl6S1pGRU9LcTd4TGg1cUtjZkUxcGhCSzJqOEVV?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):大型数据中心获关键许可。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-335
+  date: 2026-12-10
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX首席财务官回应与特斯拉合并终止"
+  quote: "SpaceX首席财务官回应与特斯拉合并终止"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE1VT0I2aC0xa1pmYWpsSmRmVzFxSnFNRUdKV01CWHVPeGNxNzczY1lmQ0xqUGEyaDRfeDNCYWJ3N1dTMW9LbmNKanpLTmdtbnBVbktnMXFmOGJkbXlkcms1akl5R3AzOF9aT0FLT3ZSV0dMeUU5RUtxQUJtNHB5QQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [origin, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CFO回应重大合并终止。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-336
+  date: 2026-12-10
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX扫清障碍 推进500亿美元6吉瓦数据中心项目"
+  quote: "SpaceX扫清障碍 推进500亿美元6吉瓦数据中心项目"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE9qR1JMd0xQckhoRWYzQjFGbWNtckp5V01OSy1tdzdHbnptSS1YbzFib0NOOEd5ZGliVWhJYmUxb0ZTY0NvdVpCZXVjWDMxTE1qZUZndjFEQy1Uci1oSXZERVR3?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):500亿美元数据中心项目推进，重大业务事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

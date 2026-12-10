@@ -5306,3 +5306,109 @@
   source_type: social
   note: "LLM 预分类建议(med):旗舰图像模型重大版本更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-09-google-350
+  date: 2026-12-09
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Bringing the Gemini agent to businesses everywhere"
+  quote: "Bringing the Gemini agent to businesses everywhere"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxPQXlYYXpFbXhLaTVFNHczSlBocjdCdmViNkVzWU5ld0ZUcHE1UFY3V1kydFBTaFRpY1ZLODZsRV9TUHdaeDhqYkVRWWtFWS16LVQ1TmJUMjhSMEs1Y0d0eWVsMEVWNnNURm9uQ0F0Vld3aTJSVGhvU041bC1rN2Y2N0l3Tm1xaVkyclE?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Gemini企业代理正式发布，重大产品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-google-351
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Bringing a Google quantum computer to MIT’s campus"
+  quote: "Bringing a Google quantum computer to MIT’s campus"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxOeXgtazYyQkRKckVpZ0VRektWajAxMUs0akNGUEdmTjRWT2pKdWpSWTNQdVFteEJLXzF3TmVxRFN6WmI0RmpNS3d5ZURvbERoeTdKQjZreEhIdXNmUkpNOFZVblBXMG1tT2FDNEctZTRqRmNxYmNOUWhwNDQwdVVjMV9HUTM3VXN3bVN5SUUzUEFGTnJrS1Roc0ZPNy1VcEF4M2ZSMk9lcw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):量子计算落地MIT，显著合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-google-352
+  date: 2026-12-09
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Raising the bar on quality in Gemini Notebook"
+  quote: "Raising the bar on quality in Gemini Notebook"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNNFF5dXJteS13YnBhZkdoSUkwRDdCZHdsOExacTlNRVpnMVF0YmpZbzIyR282NFJtQWlnd191LXBkRks2bmhUSWdENUVtZklIUGVjWGZ5NnVjZDVjQjBGUGdIamdIQjFMVC1iMWtISFl1WFBJZ3V4M2duc09Nb3pmM1VEdmZkTHFqMjFkY19FMDNWMGhUZ0dTeEtDN3J6TkFseGc?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category]
+  source_type: official
+  note: "LLM 预分类建议(med):Gemini产品质量升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-google-353
+  date: 2026-12-08
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Nano Banana 3 brings precise creative control to your images"
+  quote: "Nano Banana 3 brings precise creative control to your images"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXZpWEZOV1B4U0txOEI0OU5venJSQXVPWG9fQ0lFNVBVYlBmOTBRd1dobm8tUy1wUERoS01wSkFKcmNJN2xVVmNYUWNOS2lXQWR5WEJhRUhFX21YR0RiN2NydXRoWE5iZW1DMmUwTVhmT2R0dmtXb2k2dmRqR1FBZFc3aHp3RGNjVTEwWkV0UQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):Nano Banana 3主力图像模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-354
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Google称13台量子计算机可在21秒内破解一个比特币密钥- Google 谷歌"
+  quote: "Google称13台量子计算机可在21秒内破解一个比特币密钥- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5LQjZhczhHUjg0MUtNS3FnMVMxRUpGVFB4cmZGTDZrRXBrcjduTE9MMUN6UzJmdXpmWEM0SW1hTi1wQnpwVHBBU3BZWS1laU1GazlwVEdxOUdJNjNiS1EwaQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):量子计算安全主张，涉重大技术宣称。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-355
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌将Gemini agent开放给更多企业：全球范围内扩展网页和移动端访问"
+  quote: "谷歌将Gemini agent开放给更多企业：全球范围内扩展网页和移动端访问"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1qc1AtQkdvTHFnelljYWlqQTAxbGFCckRjeThjVzRCTUhkVE0tVjd6ZmRmeE5paktIQzJ2ZTJ2YTBCcWp1NWdGLTdwMThCZw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Gemini企业版全球扩展，重要产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-356
+  date: 2026-12-10
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌香港年度搜寻榜出炉：Gemini排第一 打风、暴雨成热搜本地头条｜网络热话"
+  quote: "谷歌香港年度搜寻榜出炉：Gemini排第一 打风、暴雨成热搜本地头条｜网络热话"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqwNBVV95cUxPdkhNZHVPMzM4Q1VaS2JoZk40SUpTNDh5Zk5Za0dXcHEzYmhmdE5iY0tCaUxXQlZkVjkxb2wtS1dtV3NRb0RCZXI1dWJBZHBzRGZQeUVEX0dZcUFIcGpyNEpubHlZUkNxWnBpWlZ0b2JveENRSDdSUE4xd3Y1eUhHWjBTTElDd2dSUWNvc0QxZFJPVG9VMHF3anp1ZjNuemhFcFZtZTJveDdJM29mN3p5cnZXcHdIVXZnb3BzOG1YZFdvSDluUExPZk96N0lTYWROcnRaZVdBUko1cDliNGk5T2dZeGNfR1h5WjBzLV9HWnQ1cEJuQ3V2UjA1bU4xYms4alFDU0FySjNNeUtCVkNJaWlEM0cwX2ZUekhkdU10OVl2dkhxT0QwZEx0ZjRTZnc4Sk5XbU80RGNJWTJfZU81RmtxSVZqbVF2eGV0aEljRnZqNUVQZ3hldmsyakFiX2szTm4zdnkxamdQclNuR1FlT2pUTHkzWUdMdHgwLU13VEc3RWJxSloxRm5YWHBaMVZRaDR0M2dhRHp6RmdKaGVxTGV5V3JzblFpTGc0?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):搜索榜单反映品牌热度，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

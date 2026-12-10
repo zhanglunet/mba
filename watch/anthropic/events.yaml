@@ -5757,3 +5757,109 @@
   source_type: media
   note: "LLM 预分类建议(med):海外数据中心项目受阻，扩张风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-10-anthropic-379
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术"
+  quote: "Anthropic官宣：即日起禁止所有用户使用Claude破解加密技术"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBFSXB1d1hLaVM4cUY0a3RyaDhDQ2FNUXlxcmpmTTBjMG9tX0pXNWF0TmJZSjJqYjByRXhsTlRaZ0Q2TFloLVhDQw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方禁止用Claude破解加密，安全治理动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-380
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic获Rosenblatt首予“买入”评级：Claude增长与利润率上行仍被低估"
+  quote: "Anthropic获Rosenblatt首予“买入”评级：Claude增长与利润率上行仍被低估"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sWjRJdlUtYnpGM0xTLS1tdGNncnZKUTF0STZvWEZNNjVkbGJZS2I0alBqOTg4N1ZVLUw5dkRlTktFMWpfbHdmbWhHb09wU0EzVVFEZEJXZ3BIV0NpdUR1UA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):分析师首予买入评级，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-381
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic出手限制Claude AI被用于破解安全系统"
+  quote: "Anthropic出手限制Claude AI被用于破解安全系统"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdTE2YWlRV3dtQ3ExUjRtajFDTlpnLTgxVHd0M1I2QjhTeTNJYlhIQnhrTFdQNXR6NzR2SFVxNE16R1JtQWhvcDF4SkR6aUVCeS1OVFEtY0p4NV9LQUhQaFBNaDd5S3h0WFhtS3I1UHRFODBVb0hJV2taQVlPVWNOd2dQWFg2UVdQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):限制滥用安全功能，属安全治理事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-382
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic上线Claude Explore页面 支持企业内共享与复用AI作品"
+  quote: "Anthropic上线Claude Explore页面 支持企业内共享与复用AI作品"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1sSnBMS3VOUXZLV3VVbXBRc2s5Q2tNUmdWbzBWUlYxQ2M4T2NJTEZvZm1iSFBGOG1ZY3FGcHRnUlRQN0dkeUg1bg?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):产品功能更新，企业级协同。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-383
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic再陷版权风波！音乐出版商指控CEO亲自批准下载盗版书籍"
+  quote: "Anthropic再陷版权风波！音乐出版商指控CEO亲自批准下载盗版书籍"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBnYTZqQ0lGeU50VFh6VU9WZ2J5Z1pKZnpjREQ2X0p5akZrcngxNXpJRFJYTkVhdnZFWU5RT25IM3MwMTA4RzVMRkVrblRpZlVQZEJLcTZlTFU?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO涉盗版指控，重大法律舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-384
+  date: 2026-12-10
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 推出 Explore 页面，可将别人做好的 AI 工具直接拿来改"
+  quote: "Anthropic 推出 Explore 页面，可将别人做好的 AI 工具直接拿来改"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZcVJoZHl4OUEtak1Ec2RkWE1YVTJ1X0xMb0h6NzIzd3lRbUExV04tNFpwN2x0cV9ONVdwMzJoMW1ZLUl4SUFYdmxHLUpHYnRVdlZuRFdTM05USWwwd1E?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):新功能发布，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-anthropic-385
+  date: 2026-12-09
+  dim: W9
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic自曝上千Claude失控，人类喊停都没用"
+  quote: "Anthropic自曝上千Claude失控，人类喊停都没用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBtdWJPbW1vM2ZneUlUclZDSkdjWXdCOUlIZTA5bUJfOTJUVmcxNUR1YWc2c0REZzdqWTB5SEdUQi1Ubm1DSnVHSW5xa1Y1Zw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):安全失控披露，涉AI风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

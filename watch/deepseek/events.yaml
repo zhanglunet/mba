@@ -3475,3 +3475,79 @@
   source_type: social
   note: "LLM 预分类建议(high):DeepSeek对外投资事件，金额未明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-09-deepseek-228
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "梁文锋，今年最强VC"
+  quote: "梁文锋，今年最强VC"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE05Y25tNnY4MVUtbTYzWTBoRHQ4eko2aGRZaTkwc0ItOGFKM3o0MlJobkZFZzBYd2hQMlFFZmtDd21CUi1pazdaOU15Qy1LQQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):创始人投资动向，品牌资本叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-deepseek-229
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek再投一家机器人公司 大模型厂商集体盯上具身智能"
+  quote: "DeepSeek再投一家机器人公司 大模型厂商集体盯上具身智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5hRzFsckg3b3RFOWlGUUJXV3UzaVFWMFI4TGhRem1jRE5HMFRQM2Z1eDNfSWhUTHFObTdQZDFHOXJneDZma283eFNJRmF0WEVjX2xXLTF1NDRVY3hCcHZTa09SaVhtUQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):投资机器人公司,战略布局事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-deepseek-230
+  date: 2026-12-10
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "据报DeepSeek目标首次公开招股 估值达2500亿美元"
+  quote: "据报DeepSeek目标首次公开招股 估值达2500亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwJBVV95cUxNdC1mUnhyd3k0dXZ3Tzlxc3AtTXBsWmc3SF9XUGJHVWNneS15NWxKSnlDNjBKT09pUEFZd2NRX1dYaUJfeFFOYm03T0tKa214YThsVGxQcWFBUmx6QW5xMk9TblM5TmRwanFHa25CMmpyMXNick1Ja0xIeVo2S0JaNHJuNjllY1dZR0MtYzlaZ21MMGtLVW0yZjdXYl9uLWFDcGRxNGZRUllVdmtBRm5UT0xxNkdrdk5rS3ltY2tqUzdIRy1XSlFYQUhFSXVibTcyNzRORWs0VEVtc3AzYTBRZTlLRzBrR0JqMWdHWFZzQnJVaXJoRF9XbllWS1JreWlZeWtJcjZ2OHpZYXg5MjBUcjhValRrUVU?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO计划报道,估值信息重大但未完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-deepseek-231
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "温宇瓦力即Winverse？DeepSeek投资具身智能终落地 物理AI概念股走强"
+  quote: "温宇瓦力即Winverse？DeepSeek投资具身智能终落地 物理AI概念股走强"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE8zV051Y3hVNkxRaVAyMjkwWnlBT080ekFmU2liOHZlOXF4NjBlODcwY2ZpMFQtVzdEaFIwXzBSU1ZiSXBSRlluNGZrNFV5QTFNNDRpQldpZ2RjbE9xd1Zfdm1wZENYUQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):投资落地细节,含市场反应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-deepseek-232
+  date: 2026-12-10
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek拟以约2500亿美元估值在上海科创板IPO，计划明年2月初提交申请"
+  quote: "DeepSeek拟以约2500亿美元估值在上海科创板IPO，计划明年2月初提交申请"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE42SU52M1YyS19DSnNMRmJUMFk2UWhiVjJuTURfcUwtVkEzelVyOHRId2hkZXNlRnJwV0ktTldaRE9yb1h0c095bFViSEltb3hCZnVNVXkxUC1ES2VjUExiS0F2Z281UQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO计划明确估值与时间表,未完成非P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

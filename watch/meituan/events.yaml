@@ -1877,3 +1877,34 @@
   source_type: social
   note: "LLM 预分类建议(med):技术实践分享，展示AI能力进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-10-meituan-122
+  date: 2026-12-10
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践"
+  quote: "让 Agent “看懂”业务数据：本体（Ontology）在搜索运营中的探索与实践"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jWG1RUTRaVUxVQ2NRQlEzQXhsTldXV0tLMDdpMmpSUmJfcTRHcnQ0ak9PYkh0V0I1ZEVaa2hHcE9OWndDMTNQbnRWNnR6bjNyb18zOS1tVXZ2X0tP?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):技术实践分享，展示AI能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-meituan-123
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团LongCat 推出长程交互式世界模型评测WBench-Long，交互时长1 小时；语音 AI 公司 Liva AI 推出情商评测榜单EQ Arena丨日报"
+  quote: "美团LongCat 推出长程交互式世界模型评测WBench-Long，交互时长1 小时；语音 AI 公司 Liva AI 推出情商评测榜单EQ Arena丨日报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1sZ1FyME5zaHJyNlBYZTVaODNKa2RyWkFSY2V1M0VEWUNwUU5Ta1NhTDhuWDhWR21CZW16dzRrUHZvMWhIbmMxNl9sUW5ZMlR2Y3lsZFhxdkhuY21v?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):LongCat发布评测基准，技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

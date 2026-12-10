@@ -4477,3 +4477,94 @@
   source_type: media
   note: "LLM 预分类建议(high):合并终止事件但与i=0重复。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-08-tesla-295
+  date: 2026-12-08
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉4680电芯生产负责人离职"
+  quote: "特斯拉4680电芯生产负责人离职"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5fTmhHV3N5S0lHTlJtLUdiODlxTEYwMF83ZGg3NGlMckdnVHFmUFZuUWthNWpvSHZ5cDJ0d1J1SnFoaU5CVDVrdUVqYzZLcDgwMFFmbVNYZHFNc0tr?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):核心高管/技术负责人离职，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-tesla-296
+  date: 2026-12-09
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "小米任命原特斯拉高管孔艳双负责零售运营，意味着啥？加上此前加入的宋钢，小米为何持续引进特斯拉核心高管？"
+  quote: "小米任命原特斯拉高管孔艳双负责零售运营，意味着啥？加上此前加入的宋钢，小米为何持续引进特斯拉核心高管？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1ncUJMaWFlaDVMNUlGR1R6RVBucFBTR1N3aWdabkFwbWJSY05VVjNQSElUZWFjdjlMMzVtOVZETWN1OF83OUs3V1lLdFVEeDhRUDRhbmNpRnlmWGZLQWtj?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):高管流失至小米，侧面反映人才动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-tesla-297
+  date: 2026-12-10
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "谈崩了！特斯拉与SpaceX合并谈判终止，马斯克也搞不定两个董事会"
+  quote: "谈崩了！特斯拉与SpaceX合并谈判终止，马斯克也搞不定两个董事会"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE9mYmtHeXJqZWMyT01ZZlVQMlBMSzU2Zl84YkNpWnBueUsxTFF3TC1IbjZyRTVZa3BORm9McnZfdHlVNEplTW8xendOVlJUR0ZhQnlac3FUNlk5ZEd0a1VRNlJPV3JldHhCc0RQeFFjblljUGxma2ZWMF9QNUJCdw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大并购谈判终止，战略层面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-298
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "与SpaceX合并告吹后特斯拉解散4680电池团队- Tesla 特斯拉"
+  quote: "与SpaceX合并告吹后特斯拉解散4680电池团队- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ReDItUDR2RHZydWxraldzQ1BseS1UNFFraFVtaFNtN0dFbWc5OTU0dUJKZ1NZUGoxWEV6aE45QnFuZXdfMjVwWlpFendQMUthV29DWFNjSmtGRGcta20tOA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):合并破裂后解散核心电池团队。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-tesla-299
+  date: 2026-12-09
+  dim: W8
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "一博主测试特斯拉FSD时闯红灯被记6分罚200"
+  quote: "一博主测试特斯拉FSD时闯红灯被记6分罚200"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE52N1ZUSlJSa2x3c3dlQkh1Xy1icGpfNHQ5MllmUFVPQVpOMkJWamVSZmFHUGxpRHRONl92VGY5aGYxX3p3OTBvUUVDNFI2SUVJN3lvRUNhWW9UTVJjYjBpRQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD测试违规被罚，涉安全性舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-tesla-300
+  date: 2026-12-08
+  dim: W9
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Tesla Wipes Over $200 Billion in Market Cap After SpaceX Talks Break Down -- WSJ"
+  quote: "Tesla Wipes Over $200 Billion in Market Cap After SpaceX Talks Break Down -- WSJ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxPUmpSSGJZWGdvcE5lYUtRaEd0TjhOb3ByODBQU0dKWkhmUFFsUHoyZVlLRHpHZXRfcWthV3JnMUZza1dLRkNYaVRMZXJJMHJFZi1CNnFrd1daM0g4S1FuNDVBMGl5NEFMT0xJTjA4S2VPcG5tOXZnVGlZNjY5bXFSa0YzdHJ3RzUtcmhJTnZ1Uzg2YlJ5NmVRRWx5N1hrTlRSVDQ0Y1ZnWQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):市值蒸发2000亿，重大市场事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

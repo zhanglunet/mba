@@ -1660,3 +1660,34 @@
   source_type: social
   note: "LLM 预分类建议(med):涉爱马仕估值对比，品牌形象轻负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-08-hermes-108
+  date: 2026-12-08
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华丽快讯｜爱马仕在上海举办「心向辽阔」年度主题活动"
+  quote: "华丽快讯｜爱马仕在上海举办「心向辽阔」年度主题活动"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiQEFVX3lxTE56QnhvOWM1NHZYVTM0bnc1Y3N0TjVQeXpYYWZiOXJBcTBLc1gteGx1ZUpIU1FfQ1JKOXIyQjNBR2k?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):品牌年度主题活动，上海营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-hermes-109
+  date: 2026-12-09
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "杨秀惠拎30万Hermès出席VIP圣诞工作坊 离巢创跨国破亿美容王国"
+  quote: "杨秀惠拎30万Hermès出席VIP圣诞工作坊 离巢创跨国破亿美容王国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipANBVV95cUxQRW9wMUh4MENzbkIyTU5LVFFLdUhYOFVQVEZXUm5scmREVm53YW14eVV0U20ycklocXU2cEZmdjFONDFRb1hGcWFTV1F4ajM2UlJRR0p6bkNBODdZbUNvRWxpUTNzd3h6dHZZQWxxamFNWWxBel9jSm1oVVZQWFJQcWUzZlF6VWRFUExzcmZPU21PRFFDZkFzX3pnYUxDSVpWLUpRZVJSbm03Y2pCNjgxNTExXzFteER4VmJLaUNsVzZkaXpyaWgzOW82NDdDNi1jbHBzSTNJVmxsc3ZiZVp5WDZkX19UMnJIWVhGQUJ3UEpoa2dmODNrZEdQYXllQWFvUl9YLUFOU1N4MEJrd3NkdzA2Q0t5cXVCaWN2aDlNTDJxX1ZaNFRMZEY0Yk5yMHg4SkswcTFtS1hDcHpMTXBTb21YTGVENDFsVXhEZDFwSkI1LUhYendyLU12ZHR6WDc4bVE2Umd2WjZ0a2JXMm50R29JQUlTXzhBRTNsc3hVaWxzVkhPOVFPSmE0ZHVyTzZTWVZzYnRRRnp3S1I0MGFDcWxSQ2Q?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):名人携高价值包曝光，正向品牌联想。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
