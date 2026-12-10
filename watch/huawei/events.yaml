@@ -4356,3 +4356,124 @@
   source_type: media
   note: "LLM 预分类建议(high):华为乾崑新品亮相，产品创新正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-08-huawei-287
+  date: 2026-12-08
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Advancing the Agentic World: Huawei Showcases Latest Innovations at GITEX GLOBAL 2026"
+  quote: "Advancing the Agentic World: Huawei Showcases Latest Innovations at GITEX GLOBAL 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibEFVX3lxTE5HSmlTRHBPUmVRUGJDQTJGV1RKMHpONzhDSGlTRWV1T3VaVmh3QWdwV2hTMk53MnM3emc2ZXVUenEwNkpUZWNINU9WMzg3eWF4UkJRdTFRdjlrbjNyRnlpUmNwZTRJZ29QRnlseg?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方展会展示AI智能体创新，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-288
+  date: 2026-12-10
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为举行2026运动健康创新技术沟通会，推进主动健康管理落地"
+  quote: "华为举行2026运动健康创新技术沟通会，推进主动健康管理落地"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1vRGNheXltVERIY0hVbklxYUI0Yk9WM0VSeGhZeUlURWR5VVpETWNJZEpFM2lSNFgzNU1ac3pvVUlKOG1NQ3huWnlTU0stTXVCYzVRMU4zU2N1NjZz?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):健康创新技术沟通会，一般正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-289
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为折叠屏5G手机海外回归：HUAWEI Pura X Max全球版确认支持5G通信"
+  quote: "华为折叠屏5G手机海外回归：HUAWEI Pura X Max全球版确认支持5G通信"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GLUhOZVVPSmxka2FtOWdmZGo0ZFphY1EtT1AyeF9oeFhBMV9oUU1sZ3A0NjVDZnhuQlo1NzlYUHh5Zk1RcUJYTlpfNUQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [origin, leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):海外5G手机回归，突破制裁重要信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-290
+  date: 2026-12-10
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX GLOBAL 2026 | 华为面向中东中亚发布“3+1”AI数据平台解决方案，加速行业数智化跃升- 华为企业业务"
+  quote: "GITEX GLOBAL 2026 | 华为面向中东中亚发布“3+1”AI数据平台解决方案，加速行业数智化跃升- 华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTFBmek1PaGlfd0J0cXhNRHp5eERULXFhNE5RQlpUYWRRNV94TWVfUWRkMjRmaG5RLW1IWmM3dHpDSDVTTmVFTjEwS1VUOFRpa0tYRW5meDktTlZyX2xDSjFEYmtLZkYzeTVCVkdDTmVQLUd5WmxkRDBEOA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):区域解决方案发布，一般业务动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-291
+  date: 2026-12-10
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "销量暴跌后玛莎拉蒂新车押注中国技术华为或提供电动化支持- Huawei 华为"
+  quote: "销量暴跌后玛莎拉蒂新车押注中国技术华为或提供电动化支持- Huawei 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE15VTVUUXFkY2tGbkRNdUV4dG9JRWVWVnA1bnZUNUJFR3AyZFpMNWZHYkhzalNiM3dmMlRXRnZrVEFfU1lFaTZHaHlUYmQ2ZHJtUEtDRGRfdklESFgzN1dEbA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):华为技术输出海外车企，业务合作信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-292
+  date: 2026-12-10
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "市场传闻：Stellantis正与华为、江淮汽车就玛莎拉蒂车型电动化事宜进行洽谈"
+  quote: "市场传闻：Stellantis正与华为、江淮汽车就玛莎拉蒂车型电动化事宜进行洽谈"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiugFBVV95cUxQTmFFX2pmT0d6dzRIM2tPUzEzcHNHeDk5bUZVaEkyd3ZlUFo2MWRqdXowc1hPSDc1QmFRNEczdmRjLThVTFAzNVdoM2FrWWthejJtWXVIYnFGTmdITFZ0SFdfWjByemRjcFo0dU5WckxXMF9LelpXazdCSm10QXEweXBPQ1hPOHVXQXdJLWd2dHJtdVRHQlNuRUwtUUNhMXZQODUyRTRTS0x1NDRWZHk0WVlfLWRuTTJVOVE?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):洽谈阶段传闻，合作意向信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-293
+  date: 2026-12-10
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "华为推出全新大屏平板电脑，配备 144 Hz PaperMatte 显示屏和 10,100 mAh 超大容量电池"
+  quote: "华为推出全新大屏平板电脑，配备 144 Hz PaperMatte 显示屏和 10,100 mAh 超大容量电池"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDZDMTlZU3JXa19DLW5Pa3l5X3U1NW9Ub0toMHhiN2d1a1pSXy0zdF9FWkRKbUltNmMtQ3NjWjRWQ0VIZFIxaGNodVMyXzRKUVEtaG5jbUN1V0dacElhQ1h5Um1OVTloNzJBRm1WaEczcEtNQlg1LXN2X1JTVzJtM1d3?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):新品发布，产品线更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-294
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX GLOBAL 2026｜华为联合行业组织和客户发布《高品质AI万兆安全园区建网技术白皮书2.0》，构筑安全智能园区"
+  quote: "GITEX GLOBAL 2026｜华为联合行业组织和客户发布《高品质AI万兆安全园区建网技术白皮书2.0》，构筑安全智能园区"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNVWFXOXNFa2lOTzhPRFBId0pBLWlyM2JJT1h3NmdtUF9lQm1DaFJ3OWFaT1BlVlYyMmdPQ3prVDVwWkRpcndSenN6Uml3WmRkTDZkODNiUDRZcFBxUmtjaHpOMGJZVmo5cWl0dlJaRHlWMV92ZlpXOHd6VnhFTFhmNVRwRkZENW5OVk5Id0dmNi1jY0RqQnVTR3dCWGhpYWdRTWpBQWlxRQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):行业白皮书发布，生态影响力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

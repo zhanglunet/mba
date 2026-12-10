@@ -2787,3 +2787,19 @@
   source_type: media
   note: "LLM 预分类建议(med):人物故事，与品牌关系较间接。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-09-kimichat-182
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英国官方靶场实测 Kimi 追平 Claude，HN 却先吵起了测试可不可信"
+  quote: "英国官方靶场实测 Kimi 追平 Claude，HN 却先吵起了测试可不可信"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0Z2ZvaHhFS2l4S05oY2NtX09DNkhIMTBCY2dpbXZDTTIySmlVYlluMHBMNXB6WklvWmxYUHN1T2JhRkNvRmlDUks4a3lrZkZDSXNBVlA3R3ZfM0t3?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):海外权威评测追平头部模型，具影响力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

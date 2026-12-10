@@ -4717,3 +4717,109 @@
   source_type: media
   note: "LLM 预分类建议(med):芯片走私被诉，涉出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-10-nvidia-311
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "如何看待黄仁勋年薪被降至1美元，28财年结束前无奖金？为啥英伟达给4名高管发巨额奖励却给黄仁勋降薪？"
+  quote: "如何看待黄仁勋年薪被降至1美元，28财年结束前无奖金？为啥英伟达给4名高管发巨额奖励却给黄仁勋降薪？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBHVFpwazYyajN6OEpBYXNTUlNtS0E3aVRhQ0hSTzB6bngyWDN2M21Sd2xXSVZaeVdzMjNFVERZWmY3cUhTeUlBLVNPMS12ZlUySl9SV0tkUFFqbTFGUzJv?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CEO薪酬与高管奖酬对比，涉高管治理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-312
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "外网热帖：Notion 联手 OpenAI、微软和英伟达，要统一 Agent 上下文标准？"
+  quote: "外网热帖：Notion 联手 OpenAI、微软和英伟达，要统一 Agent 上下文标准？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kMUt2Qmd1c0NxaUV0SGxQczlLWU1yV3NVRUtQbmhXUzNpSmo5eHNDZDJVSXFBUUdPRDVHX3lGWEMzWlJZOE5GX242enVGdkNnc1JvcXFDcEI1Mmhx?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):参与Agent标准联合倡议，生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-313
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia 恢复黄仁勋执行长职务：年薪降至1美元、涉中国间谍丑闻恐面临巨额罚款"
+  quote: "Nvidia 恢复黄仁勋执行长职务：年薪降至1美元、涉中国间谍丑闻恐面临巨额罚款"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yeTRkam9yMjVOQ3lzNUVoT1o3a3FudzVSQk12dWJSTTl0Y1JhaDY0WmNMa0ZqZHlTd0lvUlJBR1dFTWtZSk56ZlBiLWZ1SU1kbW5ZSFdNdGVsY3hoRURLUnRFTzd2NlHSAWxBVV95cUxNMmJEbUthZy1ITUY5UnNaZTktb3F4Y2JwenJFeGZTZWloZm1LYTByMUxneGZ0N1dtWlN5RWtXaFRZNnJ6dGVNODRXLW5rVEZCYS02V3RMT09FaFNKZ2I2Wkk3eFBsMUgzRU5XYmM?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):恢复CEO职务并涉中国间谍丑闻指控。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-314
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达提交延迟的10-Q报告；CEO黄仁勋基本薪酬降至$1 提供者 Investing.com"
+  quote: "英伟达提交延迟的10-Q报告；CEO黄仁勋基本薪酬降至$1 提供者 Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE9kbC1lOURoWmNFMVJUanY4WGR1MHpmcDkzd1U2RXhqVkhxc2RiemJiOWVEdXZ6aXFRd2xtdEZmV2FaMFdUQ3NrNjFoTFVtVkN2YmhFcTdJblBfM0RnMjBHRDVFdGxxU3locXB6elRsbnk?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):财报关键数字及高管薪酬披露。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-315
+  date: 2026-12-08
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国指控三人串谋将英伟达超级智能技术非法转运中国"
+  quote: "美国指控三人串谋将英伟达超级智能技术非法转运中国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxNd2pSYVVUSk1jMkZaQWtfeDdUNnNrbkpGdlFCRXA4cjB6b0QxVUY3ajd2SVFhNHZsY05nR1ZZaWdvWFhHSmJJZ09LZXJSRmdncnVBWUlhaWhnT193RnJnaXYzT29zWUJLdU1rcEFXYTZ0NWJvaUtHUXFMUjFIc1U5NkZ1Rndyc2lEVU1lNzhNWm0wazhoaG5WaVdrZXVpdkRkT0c2MjBVeG1wQkJZdFJ5RzFNY3FrZ1Fr0gG7AUFVX3lxTFBOdk5McnJvdVVWSk56VlI4TXZfT0xHZXNVNVVRNEZ4djgxTWNYOU9zbkpqM21pRWVKc3RNN2YteGhfS1BUSEVWN1VXNXpxNnA5U1ZKbTZPaGFyNEFBeUxDTDNiQUJOcWVoSUhTaHFPU09NTVd4aU8wMmw5UE9vM2N1cjdLODFOV1M0b3VTckJxMlZYakVKekdqcnhjNlZ0dkFnZUR1dk9jaml6dmFIamlHYTdkVHBLNEhpT1E?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉技术非法转运指控，出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-316
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "极氪汽车CES 2025首发英伟达智驾平台Drive Thor"
+  quote: "极氪汽车CES 2025首发英伟达智驾平台Drive Thor"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1sYWFaOVVITjAtUWtHRUdoOTgySjNHR3AtYkhOcVdQZjVzTF95bzZKV1JzSFVfakplTUsxRi15UGxfaVBmclVTbXEzeG1uYmxtNWk4bDRxZmdhRGRhQUFJ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):合作伙伴采用其智驾平台。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-317
+  date: 2026-12-08
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "美国起诉一名中国商人 指其涉嫌向中国走私英伟达芯片"
+  quote: "美国起诉一名中国商人 指其涉嫌向中国走私英伟达芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigANBVV95cUxORjMtZXphWWZFNEJSMVRGNjNNWXJPczE0OVAwQThSNG5ac0xQVHIzekNBNWxVZW1QVHExandOZUVKd001d2E2R1MxalQ1ZlFHOEdSVWJPVW5LZmRQaGpnYk9aRVRlMGF4V196eE5pdnRYUjAzM2Fnbm9LNmtYT081ZkxoN1VpWEhVQ2tOeW9oZzl3MTVLNHVMcmpnWDFjQnNVM2NkS1haSmdLUFd2Q2huZkdNWWs0QkEtbUswekkzOUJwYks2THFPeHdkbS1qWmdMRzV2cEQ0cmNBWTZPZi02bTNrcUJZa0VRd2R4Tm5xLXhRZjBNNXlsYmlJVVFpVjI2bjFHWHRraENLRTB2cDhhN1BYaWowNGhmWjJPbEZRcUNYNzl2RFpRS2RXaGVZZlpGQ3loeElmd21vajJsRzRmM3BsNGRqYmlFQk9nRkV0alZxSW1EZHRPOFc0VXZTVTlWTDBuYk9yYmdBbVFOVDVJQ2YzRjR5aFNHRkpwUVY4dW0?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):走私芯片起诉，涉出口管制。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

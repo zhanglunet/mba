@@ -4961,3 +4961,94 @@
   source_type: media
   note: "LLM 预分类建议(med):产品功能测试消息，属一般产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-08-apple-327
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "国行Mac、iPad 迎来Apple智能！苹果RC版推送，AI差距能追上国产吗？"
+  quote: "国行Mac、iPad 迎来Apple智能！苹果RC版推送，AI差距能追上国产吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhRkhFRDVLUk01czJNN0YwZ2VqU2RUaWZfc0l6LWY5TzhkLU5IaVdQT1FHVEphcWkwRWpTQmN0S3JxQVFMZUNtR0xlNl91MGdtVDhLU0FOd0tSSE93?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Apple智能落地中国，重大但存差距质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-apple-328
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "iOS 27重新设计Apple Pay结账流程：滑动换卡、网格总览"
+  quote: "iOS 27重新设计Apple Pay结账流程：滑动换卡、网格总览"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rSzBZNUxESmVzZnllMDNwMmlLS20wSFo4TkJkVDFJazNsazUwUkl3a1VfQUZmOUo1blRIQVpEUFRmTTBkUzIxQzFvQWR3UWdKczY2YWNPS3RhNWxXWmNhWTB0NA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):iOS 27支付功能更新，一般产品新闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-329
+  date: 2026-12-09
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果印度海得拉巴首家 Apple Store 明日开业，iPhone、iPad、Mac 专属壁纸已上线"
+  quote: "苹果印度海得拉巴首家 Apple Store 明日开业，iPhone、iPad、Mac 专属壁纸已上线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBTVnpjTFpSank0bk95bzFwMkoxNWRXTGw4S2hpZF9ERjUtSC1mUk9TNUc5dkFMVzgyUWczMGRUaWliWDFtYzh6cS1vYWNwa1BWamdfbko3eUpJZVZHOU4wTHBvZ015MVRjOFJBRlh5UTRHaWI5VldJNW9WTDBFdkk?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):印度新店开业，渠道扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-330
+  date: 2026-12-09
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果报告App Store及Apple TV等四项服务中断"
+  quote: "苹果报告App Store及Apple TV等四项服务中断"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFB6Z1RNdEsxLTRsNDA0MXVRM0d6THVNdVZadDBsLTRxRGZfUEt1SGNjcTZIanRiN2U4ZDdTMXVGZEJqekVObFdCQjF2VVZMUGtpaW05YXhTNzM5bmRVNmlZeXhB?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):多服务中断事件，影响面较大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-331
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果拟就 iPhone 15/16 系列 Apple Intelligence 争议支付 2.5 亿美元和解"
+  quote: "苹果拟就 iPhone 15/16 系列 Apple Intelligence 争议支付 2.5 亿美元和解"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3Z1lSeEZIbjhkTUl6ckRINGJydkkyMVpFemlRUmVleWJkeFFqaVV4YW5wTV9oaXVfSUMtS2tqdTdKa0wtR0dZa2lyWTVoWFRNODlrb29KZExJUEs5bUxZcDUxMUM2dw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):AI功能争议拟巨额和解，涉诚信。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-apple-332
+  date: 2026-12-10
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "尽管涨价 100 美元，MacBook Neo 仍助力苹果超越戴尔和惠普"
+  quote: "尽管涨价 100 美元，MacBook Neo 仍助力苹果超越戴尔和惠普"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1wRkxkRlN2eU5WOGpqODVBLUJMaUNEUFVGa3FMLUUxZG9fRmc0cVZjRHRjZk1lYy1FZC1xQWhWdk1ndU5mNndzQ1d0UEJpaDg5VDJqVGpRSzh3UmZiQVd4Nm9kamh1dlBtdW1Bd0VILVI?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):新品助份额超戴尔惠普。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

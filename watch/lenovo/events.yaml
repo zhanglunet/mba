@@ -2009,3 +2009,49 @@
   source_type: media
   note: "LLM 预分类建议(med):媒体转述盈利预期，非官方财报。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-10-lenovo-131
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Cla"
+  quote: "Lenovo Tech World @CES 2027 Brings Yann LeCun, Lisa Su, Lip-Bu Tan, Sir David Beckham, and World-Cla"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxOLWhZcF9SRmFPbjdsUzhZYmNOeHJtaUdHckNUOFRNVDVfQmlmUHdZY09Delo1MGxERnlqNlZFczR6cHJkUzUwUkxldmN0X3Y0d3lqMXZIZWVXZU5xYzNjVzhmcmlzZ3Joem53NjRLc2VzV2hUTHlGVWh4MVcySTR0MWhKNnJ4ZlNyalZTdXpBRDdrRlNuWGx2T3NWLXBjbm00Wmx3bUZzdzdtZVZEWGhqRmlrUUZlQ2Q0RWMwNA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, leverage, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方重大活动，嘉宾阵容强。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-lenovo-132
+  date: 2026-12-09
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "联想中国营收创历史新高 三大业务板块全线增长"
+  quote: "联想中国营收创历史新高 三大业务板块全线增长"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1qMEx4Q3puSWVNU1R5NFJJMFlKb3F3UXlUQWg0Nk9RZjhuYmVydGVrOU5PcHMxck5CT191WjE2Tk82VXdINFZVZDB4OWFSS3NZQktxeWtn?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):营收创历史新高，财报关键数字。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-lenovo-133
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "レノボグループのISG事業の利益貢献度は、今後1〜2四半期でIDG事業を上回る見込みです。"
+  quote: "レノボグループのISG事業の利益貢献度は、今後1〜2四半期でIDG事業を上回る見込みです。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ISUZsc2JYaldHQWFEQjlxOWJNb18wRWEtVGt2UW91UnhtR3pLVXpPT1pvZDBtQWc1NXdkaDR3RURTMXBWb0NSLWJWRmtpVGx3ZVhVUC1KUWI0dw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):业务板块利润贡献展望，非正式财报。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

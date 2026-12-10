@@ -4405,3 +4405,124 @@
   source_type: media
   note: "LLM 预分类建议(high):欧盟守门人认定,监管类显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-09-microsoft-290
+  date: 2026-12-09
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Beyond an AI assistant: How DANA CEO Vince Iswara is rethinking work with AI"
+  quote: "Beyond an AI assistant: How DANA CEO Vince Iswara is rethinking work with AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxNZHRiSmlCNzIzVFRPRmd3Q0x6NjQ4OG9kdnFFXzViTGpUMWE2TlpoSEpVU05ISjhyUVpRZkFqVzNNNjJVSl9RVkxQdGk5RER4eWlyVVhiOHVLUUJZdzg4MDhraHRZUEFVNTFnaG9mUklFa0xSQXBXYkVXMktySWJqeXBnMUVtQ2t4eGFzTG1qRnE3OXZuUkdFZDZaUjQ0V1NwN3g4d1ZGY2xUbEJSWEYtZ3BXWDJXazhZbk9oOWxMR1R0Z3ZLMlZ3RHRZdUt4ZHM?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):客户案例故事，微软AI赋能叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-291
+  date: 2026-12-08
+  dim: W3
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "AI Is Accelerating Cyberattacks. How Can Organizations Keep Up?"
+  quote: "AI Is Accelerating Cyberattacks. How Can Organizations Keep Up?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxNejR2ZjRpdm1HclRvdzhIUml5TFgxWmMtS1RBNmtjVklKSzVzWW1YbVZ5SXl6cUdiZGJVMDQtM0xERkthMENnWGNTREhaSlNnSUdjcVZIMGxnUjZJS3RQZlhod2s3YzI4ZWFSaFRFakJyb3pSSS1LT3YyQ0RGUmJtZ1g0X0hmR0xQN1dNbDdHUWFWMElvQ0dJblA4R0Y?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):AI加速网络攻击话题，涉安全立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-292
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "2026-12微软漏洞通告"
+  quote: "2026-12微软漏洞通告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2RGRZZVplck9ELUJPUktHTDRUMUVvY3RRQ2prWUZEcnE4aHRkczNta2ZCRzE0NUFFSTJGWklLU21LM1dvdXVmbC1mVTQ5ZnNSX2FFMEt4aHlscmVW?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):官方例行漏洞通告，常规安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-microsoft-293
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "如何看待Windows将预装PowerShell 7并把Windows PowerShell列为弃用？"
+  quote: "如何看待Windows将预装PowerShell 7并把Windows PowerShell列为弃用？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBXUllzMHB1VDE1ZjBmWlR3Z2d6OXc4UjdJczJWSE83eUNLQ1ctN0FkZm1LTjV4RVZSWlhrMFRJYlEwT2UyWHQ2Zi1rdkpveU91aXp6WXhaUzdWaTdZRXpj?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Windows预装PowerShell 7，产品策略调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-294
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "【已复现】Microsoft ASP.NET 未授权远程代码执行漏洞（CVE-2026-142748）"
+  quote: "【已复现】Microsoft ASP.NET 未授权远程代码执行漏洞（CVE-2026-142748）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE90WHNmNklhXzBLcGg1RzZBTTBqOTk4c3padDl3WFhDZktBODdnRjR2bzNhNnIxRFlkY1pSMTNIVzhiMnZZR01zcHRHaGlycmdZSldQLTU5SElLQWRr?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):已复现未授权RCE漏洞，安全风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-microsoft-295
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "把 AI 管控类比核材料，微软这份倡议为何力度空前|Microsoft|微软|AI|监管倡议|人工智能_新浪新闻"
+  quote: "把 AI 管控类比核材料，微软这份倡议为何力度空前|Microsoft|微软|AI|监管倡议|人工智能_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vTTBwVGluSUVrVmk5Ukpia1AxSTNmaVlkd2pERThGeER1eVp4TDdqYjFDTmhkT256M21SWERYNzE1T3RUYzB4T2RyR2U3OHR4OTU2amstRWcxSU50OU44ZUY2TQ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):微软AI监管重大倡议，战略表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-296
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "CVE-2026-142748：NemesIIS 关键RCE漏洞"
+  quote: "CVE-2026-142748：NemesIIS 关键RCE漏洞"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPSjVCdE52Y0FXQ2VEWFhDNl9Jbzd2OHU5WWs2UGNsTFlRWDJRa1QzVHMxOHgybXN6TzV6WTNQRnplZnFZSzZtb1VvNHZpWjBmcWNNMktnWktkNTVjUWVRRTdSTU0wX3hQMl9qT19KeFhSY29tcEJaYXRqZWJYLVBmNlBlVmhzM1JackowdjhCYzFEbmQ3azFEZjdTUFY2cXdMbno2NERNai1vUmdLN3dHeFd5blZUMTVtSFQ3TA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):关键RCE漏洞报道，与i=2同类但独立媒体源。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-297
+  date: 2026-12-09
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "机构称微软Microsoft 365及Copilot需求承压"
+  quote: "机构称微软Microsoft 365及Copilot需求承压"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5jV05IMUp4dWlKTmt6NGZwdndqWHNpMjlETUJMd0pFZUprTUVqQUIwWVV1UEtJcUNZNXJPNkRIeElTZFdJTDQyekY0YllWNW8wS0pHLVVwd2dBWVNESWdfWVFWU2FvM0tDbERn?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):机构称M365与Copilot需求承压，业务隐忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

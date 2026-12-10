@@ -4134,3 +4134,79 @@
   source_type: media
   note: "LLM 预分类建议(med):重大数据中心建设权传闻，投资层面利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-10-amazon-272
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches"
+  quote: "Amazon Leo adds Relativity Space to its launch lineup with 70+ Terran R launches"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxNcV96eHVLTWJaUVlRZ1M3UG1FLXNEV2JzekR6bFdDMkVPYzhIQjRqOGw2SW45YzNmR3pFb0RZMXlKSVpwZUZCUVd1RHlZMXR6RDlaRm83NWZCTE1LVUZYb3RmdFB1VHBLODk0V0szRDM5bjZwQjhwaFg2X3ZqbUx1b0Z3VjlUd2xFdHhKRDNabVduNm8?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Project Leo重大商业合作，卫星星座扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-amazon-273
+  date: 2026-12-08
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "蓝色起源融资超百亿美元，贝索斯连续输血26年，终有机会挑战SpaceX"
+  quote: "蓝色起源融资超百亿美元，贝索斯连续输血26年，终有机会挑战SpaceX"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rMDQ4QjducXR3eWNUanJjYXYxbHJhck1heWdiekZPUk1OQUVRXzVFamUwZDFWR1BxRUhYTlVoYXQzeS1DVmYxd1ljR2Nfbzh0azVQODRmekZaNkNr?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [origin, leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):融资超百亿美元已完成，金额明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-amazon-274
+  date: 2026-12-10
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊将于2027年推出专门的葡萄牙语商店"
+  quote: "亚马逊将于2027年推出专门的葡萄牙语商店"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNcm13OXRPZ3J1UUUzQmJTWEYtWk5zZFNOM1RPSlNqMlVSVW5taS0zc3BhSmwwaEJiLXZzbjdpc3N1REszLUlNeHo2UExRZElyRTdBNG5XVWI2NVZlMEZTMHhKME9aZnRDZGRaODNSdFd4UUtGVWZ0aVZtTDdCSHh2SmR2dThweHhkUEtHbVJDNklwVnY2ejVHMGhCNDZEYk9SUkE?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):亚马逊拓展葡语市场，扩张动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-amazon-275
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊加码AI硬件！计划2027年起推出一系列移动设备，将Alexa带出家庭"
+  quote: "亚马逊加码AI硬件！计划2027年起推出一系列移动设备，将Alexa带出家庭"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxOQ3R5M3Fzd1ZrX2NyTDN6ZGRaYzQ2aWM5ZWloYWlBU29wOXJSX0VWblZ0WlFVa0VBZUpkMS1rWjdCZUVORlUyVzItT1d6QUdzNTZyTVp1alpSTlRScGUxaFFNV1NJMXB3UUJobmF5LWNNQlFESlFITUpzTENvaWo1WXVhQ2RfbWQyWklYMVA4RzRLOWxoeWJEdw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):AI硬件产品线规划，重大战略动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-amazon-276
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技发布Amazon Connect Customer全新Agentic功能"
+  quote: "亚马逊云科技发布Amazon Connect Customer全新Agentic功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE5PRTFmbTVTa2lFUExOSFhCYk1lYU5qS2tGTlk4dlRzVVRmNVZLZmhQSnVObmhfa29ESHptRFo3Vzlpbi1RbTBERDZrbVlYdXE0eDl6ZUY3TXhaUFBER3dCQ3B0U2hBeW5zMkRPMWkycw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AWS发布Connect新Agentic功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

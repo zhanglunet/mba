@@ -1517,3 +1517,49 @@
   source_type: media
   note: "LLM 预分类建议(med):涨价传闻，重复报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-09-dji-099
+  date: 2026-12-09
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "大疆正式发布 Osmo Pocket 4P 增距镜，远处精彩，近在眼前 | 精彩演出，拉近看更尽兴。Osmo Pocket 4P 搭…"
+  quote: "大疆正式发布 Osmo Pocket 4P 增距镜，远处精彩，近在眼前 | 精彩演出，拉近看更尽兴。Osmo Pocket 4P 搭…"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OMG9ZRUlQUUlZTHNvRTc5QS1CeGRUblB3T2NDYlhSMnVoMU1SdlItcHF3NGtFQnlEWW90bHQwWl9FOE1MemtnZUhoUlJJcHprNkVXcTlHNkg?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):配件新品发布，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-dji-100
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DJI大疆发布Osmo Pocket 4P增距镜，拉近远处精彩"
+  quote: "DJI大疆发布Osmo Pocket 4P增距镜，拉近远处精彩"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTFA4YTB0WjFybmZZckRUV2thLW1EVzBSbmprM3J2cGhWclZKSXJLWFNxdUhyQTBBSVVPYnFjQ2R3ZE1haUdQZnEwaFFhZEROY0JCNXFmczNJRzJSVUhrTTFmWHZKLU9KNDNNUEFyWGkwZDR4VzFqTW9B?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方配件新品发布，属一般产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-dji-101
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "大疆新品官宣12月17日发布"
+  quote: "大疆新品官宣12月17日发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE12ZHdXcko0RDJXbm5YUlVaWUFkam84SThTZEhyNmN1SmtCVW9DYUxLSjlvMkhPZXBzSF9DTEt3UlpabGhJNUdGeHN1RzA?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新品预告，有事件信息但细节不足。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

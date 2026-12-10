@@ -5674,3 +5674,154 @@
   source_type: media
   note: "LLM 预分类建议(high):产品功能上线，一般事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-09-openai-372
+  date: 2026-12-09
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "How much water and electricity does AI use?"
+  quote: "How much water and electricity does AI use?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTE9YVjZXZ3pBaEJVMTR2ODBSN0hnRnVZNzJjQ01oSnU2R1l1cEc3WjM2QzN3QlhTc0tyMlFxRlFzREI0VndlRjFUQlU1eDhqVzRCdjBlclZpaUU0VFpTUnBKdXY2MVRiUTIyZkNvQzBYb1o2bjZ3TlBn?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方披露AI能耗数据，治理相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-openai-373
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+  quote: "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE1lU1pxWHRaUmJRRXFqOHVpa0V2X1piOW1WaWJGakNvRlctN2JIdE5zeTA1ZVVpc2VZR1ptTFZOS1NsbmhYRUtvSVBqNXdxN1JveFB3elpsV0hLSEFYNG9rTnlXWUNzZ1VYNW93?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方宣布安全合作，正向治理事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-374
+  date: 2026-12-10
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Investing in San Francisco"
+  quote: "Investing in San Francisco"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibEFVX3lxTFBIb1ZvODllWHoxVmpXOGxMWTdEMWgwNkR2VEpnaEFZdkdQd1ZjUjlScGQ5Ui1BdnktWXYxMGZIci00S2Flb014Mm0tNDB3ZWJWcWRSMEQwNktoUkJSVTA0dHhuSkNEZUsxX20zTg?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, origin]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布投资旧金山，城市与承诺信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-375
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Honoring human rights defenders"
+  quote: "Honoring human rights defenders"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE1ZWjNyTXlmbEhteXoza3FUa0J3b0xWR2toQnlOZGtIcm9xZTFyb1Zld05BVzFLVTBFQ1RxMEdkUDFiZzk0V1pxVndzSElIUDZMZGhlbWFrcTdLYnVuXzlZQWdMV0Nod1k4?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方人权议题表态，品牌价值观信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-openai-376
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "如何看待微软 AI CEO 称自研模型「故意落后」OpenAI 和 Anthropic 两三个月？"
+  quote: "如何看待微软 AI CEO 称自研模型「故意落后」OpenAI 和 Anthropic 两三个月？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JWkJIdDhDMjV4RUhNN2pfYVBIU3ZnbHF1dGxMek1VNmRrQWNSanF2TVFNLVl6V3FQNWVWV0FZeEU5aXhVLXdIQ3pETFh4OTVibzlQTFN5U2JUZWdq?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):竞品公开比较，涉OpenAI领先地位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-377
+  date: 2026-12-10
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "AI越用越难换？上下文亟待开放共享，Notion、OpenAI们出招了"
+  quote: "AI越用越难换？上下文亟待开放共享，Notion、OpenAI们出招了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE15bzM5Y1lzQTloNjhET2J4cHE2VmpUa3lxcVVSSzFaYzdIREZZYktBbFNickpYaEZ1Tk5sSFQxeHNpSjJGMWozOTZDTGxsekVvMFR5RElVMlVQZUI0?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, category]
+  source_type: social
+  note: "LLM 预分类建议(med):上下文开放共享议题，涉生态锁定。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-openai-378
+  date: 2026-12-08
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI 和 Anthropic 摸到加密软肋，换锁时间表被迫提前"
+  quote: "OpenAI 和 Anthropic 摸到加密软肋，换锁时间表被迫提前"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GTFlPTEVKQ2p0YzhpYWItdUpDX01xdHVUUU1hWVptZ1p6VHlvQU1hdUpIUVpOdDdPY3M0MVZ0REdreTNFQ1RIMndPcDdnZXJURkROMW5VYU5RZ2lJ?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AI破解加密，安全外部性受关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-379
+  date: 2026-12-10
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI发布首份AI能耗报告：ChatGPT提问一次耗电0.33瓦时"
+  quote: "OpenAI发布首份AI能耗报告：ChatGPT提问一次耗电0.33瓦时"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJcHY3WElyS09MVDI3OHlsYVE0My0td0p4eThpaW10Ync2TTVLZi16Nlpab0xsN09KejR5bjh6RjdldmhDV0tvTUVPZjJPdFpHTW9tdUdUVXo?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方首份能耗报告，透明度里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-380
+  date: 2026-12-10
+  dim: W5
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "曝OpenAI高层出现信任危机，投资人：奥尔特曼已不再被支持"
+  quote: "曝OpenAI高层出现信任危机，投资人：奥尔特曼已不再被支持"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQUFhVdElSMTV5U2hua2pEUlJCR0JhN2hBSTNRSTViMThzZjBoTUlEbVhZcGR6ajFIVHZiQV9BQVBkN3JySkZ6cS10MGVYZ0x3MDM5anV5M1haN2M2QktpbWh3TnNkb0dhc0gwMzdlZGFrT1NnS25GT04zZWRZZkFkekhoX3BrS2lyODNyZw?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):核心高管信任危机，重大内部动荡。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-381
+  date: 2026-12-10
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件"
+  quote: "谷歌全面放开企业级 Agent，把 OpenAI 和 Claude 变成自家插件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9hM0xyQUZ1eEJ0dTFmV0FMZ1lqVkRJVHBOM0Y5WDlBdTFBNDB2ZzB2aU1rOHdtUmV1c2Y0WllyQUYxUm5STWxNUVZnZWtxYUo5OV9NMkN1cV9HWGxZcUE?oc=5
+  fetched_at: "2026-12-10T16:58:06Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):竞争格局变化，涉及品牌定位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
