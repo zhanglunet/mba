@@ -4526,3 +4526,79 @@
   source_type: media
   note: "LLM 预分类建议(med):机构称M365与Copilot需求承压，业务隐忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-08-microsoft-298
+  date: 2026-12-08
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "外网热帖：Notion 联手 OpenAI、微软和英伟达，要统一 Agent 上下文标准？"
+  quote: "外网热帖：Notion 联手 OpenAI、微软和英伟达，要统一 Agent 上下文标准？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kMUt2Qmd1c0NxaUV0SGxQczlLWU1yV3NVRUtQbmhXUzNpSmo5eHNDZDJVSXFBUUdPRDVHX3lGWEMzWlJZOE5GX242enVGdkNnc1JvcXFDcEI1Mmhx?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):行业标准合作热帖，涉微软Agent布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-299
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "POC已公开：CVE-2026-142748 IIS & Framework RCE"
+  quote: "POC已公开：CVE-2026-142748 IIS & Framework RCE"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HWG9Jbk9VMy0yU1p1T0I4VTJ6WUZFUlUtTVdJZGFLUl9BRzRQRFFmMGhQV3h6aThyeVA4aUJ1Qm5zbHVuY1A5TTJfa1hUcVFnUmg0Skt0YUxYNk9p?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):IIS RCE漏洞POC公开，安全风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-microsoft-300
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "（IIS2Bleed）Windows HTTP.sys 未授权信息泄露漏洞，可导致远程代码执行"
+  quote: "（IIS2Bleed）Windows HTTP.sys 未授权信息泄露漏洞，可导致远程代码执行"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1aVHNmQkNPZ3k2S0dheGUyaHFEWnJxNVB2RWwwamdhNHB4MGE1UnhtcGNCclZiZlBCQ3phRGphUkUteXdmM3FyQnNROHVlMENRaWo1bjlOamFyMEZ3?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):HTTP.sys漏洞可致RCE，安全隐患。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-microsoft-301
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软 MAI Code 2.1 独立评测得53 分追平GPT-6.2 Astra，促销价每任务0.52 美元，微软称将很快通过GitHub Copilot 与 Microsoft Foundry 提供"
+  quote: "微软 MAI Code 2.1 独立评测得53 分追平GPT-6.2 Astra，促销价每任务0.52 美元，微软称将很快通过GitHub Copilot 与 Microsoft Foundry 提供"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9fcE90eUdQeTJ1VVhIajNFdWJVSGJZaUFmRndsZThUYXZUSDc5NDlweWVta3hGSTRpQ0E1YkpSU2VzdlhTRzhESg?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):MAI模型评测追平竞品，非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-microsoft-302
+  date: 2026-12-10
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软罕见发布紧急补丁！高危IIS漏洞已遭黑客利用，无需登录即可绕过访问限制"
+  quote: "微软罕见发布紧急补丁！高危IIS漏洞已遭黑客利用，无需登录即可绕过访问限制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxPTmhkZzZiOXg4RGhwbEhELXotMGg3NERxSzZLdkZTNi04U010ZktxcFZiam02QmJ5RVVEY1ZvaXo3YnBlS2NtUUw1dFdUWWcyRGhZX3hRbEFVZll1b18yeE5aV0xEWGJlWGJMSXd4aWhMVW1vVlc5MXI1T2lELUNiVDQ3WktZNHpKX0FmYkZOYnNqdWF3dEUzdDluSE9JNmhLYTNZNlVKMUlkQVdfbHllcGhPZ2hqV0RVcldza21Zbw?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高危漏洞被利用，紧急补丁属安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

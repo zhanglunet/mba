@@ -5052,3 +5052,64 @@
   source_type: media
   note: "LLM 预分类建议(med):新品助份额超戴尔惠普。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-08-apple-333
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "iOS / iPadOS 27.3 RC 推送｜Safari、Siri AI、健康应用迎来重磅更新"
+  quote: "iOS / iPadOS 27.3 RC 推送｜Safari、Siri AI、健康应用迎来重磅更新"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE44dXBNVFlqaGFYazI2VFkzQThESEoxZW5uUkROM1VpeWZfN0haNXlBUTB1aTZRUmNHQVBSbXlCSENaRG1ldnJTbGJlbGxpdXJNa2s0UVVWbnpVRTNy?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):系统版本重要更新，含AI功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-334
+  date: 2026-12-09
+  dim: W7
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "苹果多项数字服务出现故障，App Store、Apple Music及Apple TV均受到影响"
+  quote: "苹果多项数字服务出现故障，App Store、Apple Music及Apple TV均受到影响"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzUVRwZkZJQlJYem0xcmk2djNOWEVfSnNTd3JsWlZqRGdWZEtkU19handwSVFlS1J0d20zcmJITGdWUl9wcFVkZDNiWXRYY2QtTFlJb3hUUG1WNE11?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):大规模服务中断波及多项核心服务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-apple-335
+  date: 2026-12-10
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果公布2026年美国iPhone应用下载榜：ChatGPT蝉联第一- Apple 苹果"
+  quote: "苹果公布2026年美国iPhone应用下载榜：ChatGPT蝉联第一- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVU2E0c0ZLVDlNQ1JvMDcwWjhlenhLMWpLUjVhSzJ4ZzRoU0JVVGZlVXNlZGt2MUEzWWRqM0VyUjNNVWRoOTFPQ3JZZXFzRUpzMkgydDJ6Wkt1SkMyRUJZUA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):官方发布榜单数据，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-336
+  date: 2026-12-09
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果App Store、Apple Music、 Apple TV、iTunes Store，线上服务中断"
+  quote: "苹果App Store、Apple Music、 Apple TV、iTunes Store，线上服务中断"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5xOXFyNHc1aTVMSVlpZG0zTjBZVjN3VXJGWFRENVZ3OGxrWEdBQ2N6QkY5bllQZ29KZlgwOFFsbDd3MkFXUEZMYkpUYTJ6LU5PczRwOTNB?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):多核心服务中断，属服务事故。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

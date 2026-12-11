@@ -3551,3 +3551,79 @@
   source_type: media
   note: "LLM 预分类建议(med):IPO计划明确估值与时间表,未完成非P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-10-deepseek-233
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "深度求索发布DeepSeek V4.1 Flash 的中间版本内测，该模型体验如何? - 孙竟的回答"
+  quote: "深度求索发布DeepSeek V4.1 Flash 的中间版本内测，该模型体验如何? - 孙竟的回答"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPdzBsMEdBcUhkLTI4VFBKa2NlSm92SW9QRTVJbDFsTkVoT0w5cUlSRDZWbFBzQ2QwNFNrTHQ4aVVWakt4WXJFWmtPMXJ2clJreEVHQW9Tb2hQa01ZRDJ1QjdsbUZTUVJQUFJfU1pJODJRbFNaQWpnV0pMbXNaSDlMamtKaw?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):新模型内测口碑讨论，涉产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-deepseek-234
+  date: 2026-12-08
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何看待DeepSeek出手机器人公司？"
+  quote: "如何看待DeepSeek出手机器人公司？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HRXBhb21ObllxcXc4OVRrTjBYa2VxcHktOVR6Z2dXWXRYdFBYRlNDT0FveThjUGJhMzh2UWxXZ0RDLUVld1h1ZnAyTXgyeDkyUzBjaXlFdm5DYXRWaDNv?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):跨界机器人公司传闻，业务扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-deepseek-235
+  date: 2026-12-11
+  dim: W6
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "深度求索或明年2月初申请上市 考虑2500亿美元IPO估值"
+  quote: "深度求索或明年2月初申请上市 考虑2500亿美元IPO估值"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE9MWERaZUM2T3dfaU1adzlESnVsTkoybFQ5ajRXMW1sX09XYThIbnZWUHJRd2JzYTdsUFRMUjVLbHpZSU1HaGpGb0ZaOUxhY3FYcGx4ZTJxTXNwVngwa0NmVUU5cGJyR2Fac2Q4?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO计划及估值明确，重大资本事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-deepseek-236
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek多起机器人布局曝光"
+  quote: "DeepSeek多起机器人布局曝光"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5JbVgtb2dvSV8wa1RnaGtjLVZsdjhWWDlOcUltMXJkZEpRdnVnUDhyZ1hlTHc1djlFQ0R1M19QVlp3bUg1eS1tczBnRzhEdzZFeEE?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek机器人投资布局，战略信号显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-deepseek-237
+  date: 2026-12-08
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek连投三家机器人公司，大模型争夺的物理战场- 科技商业"
+  quote: "DeepSeek连投三家机器人公司，大模型争夺的物理战场- 科技商业"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE54c2VHbmlISHJhY3pzTWl5c09ESkdHNnUyVEV1cUlUZ1dHdWNnaDZ4WFhFWk4zenFGSUljbVpuX0N3dkF5TFl3YWxYYW1vTk9tTTlrRWZOZS1XZDRO?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):连续投资三家机器人公司，具名具体事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

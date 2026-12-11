@@ -1908,3 +1908,19 @@
   source_type: social
   note: "LLM 预分类建议(med):LongCat发布评测基准，技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-09-meituan-124
+  date: 2026-12-09
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "零售行业都在造品牌开新店，美团也越变越重"
+  quote: "零售行业都在造品牌开新店，美团也越变越重"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TaU44cDlLM1YxaGhNNXBxTzJsZG1seVM0NjBMRThLZk9Ha0thaklEV1BjV2VqQm14RWFkMUN1a251Ykh1TEFMNWx1TDYzX3FMN3Z4Wlg2Y2ZveS1I?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):业务战略分析，涉品牌定位但信息泛。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
