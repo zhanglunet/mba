@@ -5412,3 +5412,124 @@
   source_type: media
   note: "LLM 预分类建议(high):搜索榜单反映品牌热度，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-08-google-357
+  date: 2026-12-08
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing Nano Banana 3 and a fresh new image experience in Gemini"
+  quote: "Introducing Nano Banana 3 and a fresh new image experience in Gemini"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOSzBUWnZQV0JzZW8xT3l0MTVaNW9jU2pRU09oZWxVLTBoLTJobEVTZW5jXzRabHQwWmZ5WUJHWUFoU2NfcEY2QjZkb1VWZ0tvRk5IcHhacUdJS2tBbmJHMkg5S0RqOE5heGxTXy04a3RDRmJRT0Rlb2VocGVGWnVKX0l0S1lmR1JHOHhj?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布旗舰图像大模型重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-358
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "New updates to SynthID Detector"
+  quote: "New updates to SynthID Detector"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPVDVDU1pQM0ZyRFpYUWVwSTFob0ZQTGRyTmZzLUNES1Vka1J3Mjk3b2JyenduVXY4OHp3MzZnemlVTFVWdXlOZEJMNE9PSUZGZllIRC13YkF2cXUyRDU1SEZtZnBNdnRhX0dsWE9jOW4yMXllRDdCNnhqc1M2WER6VzNDZGhncW1jMFh5Qw?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方SynthID检测器更新，产品进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-359
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Get more done in Chrome with 3 updates to skills"
+  quote: "Get more done in Chrome with 3 updates to skills"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxPU1NrLVdpUktJVTVjUzFTNW9KSWNjYjhaMTFxcUxwYUpfS2NNOXlyejdRdUk4dlRwd1JFVUlWdTA0YnFiZVVBMm40ejYxR3RsUWVEMVRfc09odWpWaW5Cc3UteDNvNnVLVzdqd09ZRG1NVEVRNjFSQjFidEJjeW4za2gzcUowNXB5MW90Mnh3Uno?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Chrome功能常规更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-google-360
+  date: 2026-12-09
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌 Nano Banana 3 来了！AI不仅能生成图片，还能直接拆图层、改文字、调细节，最后连光影都能跟着变！"
+  quote: "谷歌 Nano Banana 3 来了！AI不仅能生成图片，还能直接拆图层、改文字、调细节，最后连光影都能跟着变！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9rRFBhWlRjaHZwWjBSY2YyUTlIeU1VTXhTaU5sNE5lSFB3MDh5cEgtSi11dHJRYjNCSkg4NzBKVmhfWWZOUlhIRVhQOXpxNXV1c20xcEl0RDdleVlj?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Nano Banana 3旗舰图像模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-361
+  date: 2026-12-10
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌全球开放企业版 Gemini 智能体：今天可接入 Anthropic 模型，OpenAI 下周预览"
+  quote: "谷歌全球开放企业版 Gemini 智能体：今天可接入 Anthropic 模型，OpenAI 下周预览"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE41bUxQMWhBLWQ0Z2FBSzZPVDRTSEtlVmU3WUNkUlVJOURnQlJ0dHZzbnNRVEcyeG53bGZoTWJGOWc4VzloU2xDOTM2OHhmdkZWNFhHaEszM3JjUGFq?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):企业版Gemini智能体重大开放。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-362
+  date: 2026-12-10
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Google发布两款Gemini语音转录模型：最长支持8小时录音 转录速度提升30%"
+  quote: "Google发布两款Gemini语音转录模型：最长支持8小时录音 转录速度提升30%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE90dFhDajFtSlBxZXdlQXR4SWFudWk2eUI1RDRhbk1kWFpNdTYtcXZ1NXgtWUdwemtyQk1obGZJWnhIZlR0YkRpaHE1OWV6TlhfMzl6d1pZN1dnT2tPaHhmYw?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini主力模型新版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-363
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌加码 AI Agent 布局：企业端推出 Gemini minis，消费者个人 Agent 即将到来"
+  quote: "谷歌加码 AI Agent 布局：企业端推出 Gemini minis，消费者个人 Agent 即将到来"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GRmJnWlg3cndIX3RXcURXT3NLZTRKMExub0dUMUhSVzVYQVZKQWl6eVo3V2VxamZFd2V6bUhlblkxT2RCOUFJNnBQeTA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini Agent 布局进展，产品更新属显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-364
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌试点开放Gemini 4第三方调用：Ultra订阅用户可在OpenClaw等工具直接用，额度独立不额外收费"
+  quote: "谷歌试点开放Gemini 4第三方调用：Ultra订阅用户可在OpenClaw等工具直接用，额度独立不额外收费"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBxV3d0SjZWM010WTVUbmhmc0IybVJzdHR3cGRHcjVCTnAzR0huVHF6c1hYTU9ENU9sM3RzRW80NksxdDFDQS1RNg?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini 4 开放第三方调用，生态扩展显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

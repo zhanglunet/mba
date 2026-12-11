@@ -5120,3 +5120,139 @@
   source_type: media
   note: "LLM 预分类建议(high):500亿美元数据中心项目推进，重大业务事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-10-spacex-337
+  date: 2026-12-10
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "“世纪联姻”搁浅：特斯拉与SpaceX合并谈判终止"
+  quote: "“世纪联姻”搁浅：特斯拉与SpaceX合并谈判终止"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aWFVCc25mWEV4UC1wX1NUT3QyVmNkZ2JzZXJjc3djRkt1T3dHN1R4VEdTUlVwUlRMRmFzaHR0UkphV2JKdlAzZldGUGt2LTlxRlN0WUNhdFNnN1Mt?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):重大合并谈判终止，非已完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-338
+  date: 2026-12-10
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX称三大运营商阻击星链"
+  quote: "SpaceX称三大运营商阻击星链"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GRUM5NWlvTFBGU1ZaZnhQckpXNXQ3NUQtU2gtbWhPakhGMGNPeVRSV0s4NEtoT2J6U1BHRzJ6SXJ2MGg4Qm40elpLbWpxVlN1WXpWSTZKcXRfTVhY?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [origin, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):星链遭运营商阻击，竞争争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-spacex-339
+  date: 2026-12-08
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "火箭也开始“抢”LNG：SpaceX、蓝色起源催生新供应链"
+  quote: "火箭也开始“抢”LNG：SpaceX、蓝色起源催生新供应链"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBvMkRRU09SR01UMVl1ZXhFbllrc2RzLVZldFIzWFhYWG5SaVV1RkhWYXpDOFJBWDFRbHhuQUlweE9fNU0yR25GR3pWb19vX1FoYm1kRWdTenpxUjhN?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):供应链扩张信号，一般正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-spacex-340
+  date: 2026-12-11
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX称合并未成不影响与特斯拉合作"
+  quote: "SpaceX称合并未成不影响与特斯拉合作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxPQko5eFg4bWt4RFoxeVIwbEpMME5rcy01dE1MRUFGSU9keHVQY3RELWJncEVEMy1seDhLYnJISHAtVUZxVEdzcm5MMjVsSktnY08yNVpTLUx5NHVKRVlnd3NUQnZlUWpvNjhSMnZacXJtLVFTcFFDY1NPRnJQVG5QTE93?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):回应合并传闻，澄清业务关系，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-spacex-341
+  date: 2026-12-11
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX夜盘跌超3%，德州电网运营商推迟18个AI相关开发项目"
+  quote: "SpaceX夜盘跌超3%，德州电网运营商推迟18个AI相关开发项目"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQY1lkU1BYZHNCcTh6QWxLWU1wQ3pGdGNuVE1yVlM3Y2pYQms4NzdRTmc0TktWa2V5Z01qb0pkVW56R2FCeW5JZnpZMFFKdlpWNXFvTlhwWlozN0dvcDRlTFlqWFNOeUhwaVZab0c0Y01MRDdoc3JPeXlaVEx6aFUwakRCXy1qbXJHRFkwRA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):股价波动叠加AI项目推迟，含事件信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-342
+  date: 2026-12-10
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX亚利桑那州500亿美元算力园区获批，拟创造6500个岗位"
+  quote: "SpaceX亚利桑那州500亿美元算力园区获批，拟创造6500个岗位"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE85MmN0Sk9GaERLWkJlMklxa21tR3EtbXlFMGtZTmF5RlVYUGswQkh1c1QxVEY3eDJUZU42ck4tOHRmbzlfTm00bFV0d04?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):500亿算力园区获批，重大扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-343
+  date: 2026-12-10
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "ASI, SpaceX Collaborate on System to Coordinate Rocket Launches, Airline Flights"
+  quote: "ASI, SpaceX Collaborate on System to Coordinate Rocket Launches, Airline Flights"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxPV0pmekRXMmd5bk1TWE5EdlFTQklPQWR4b2U1aEU3ZHlEdWlJc3JQRTlQWGxaR2JvMVlSSHRxQ2tsdGdJcVJteWJ1SXVJWlNxV0lVUXhoVHR1LVBoWlkxeXZ3ZFdueTNoNHJISmZ6YzB4cXB3dVhoRG83RlJYNDVxS3RveWlQS1Q3aGlrS2dCVWRpRTA0Y05qM2l0UWowcmpxa2xvT0dCaUxZb0E3MUow?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):合作项目，实质进展但非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-344
+  date: 2026-12-10
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX被纽约时报起诉 纽约时报指控AI冲击原创新闻"
+  quote: "SpaceX被纽约时报起诉 纽约时报指控AI冲击原创新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBqSWtIOGNvRkVTMEhKVkhLdVZHUDFVV3NTZFYtS0Q5bzdLRDQwRXNsUWhFN0diMGtTc3NrYXphSTVSYWVxY21ISTJCZVc5RndQRFpCejViUE93R2VHMDRqbjdhYw?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):被起诉属重大法律纠纷，负面显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-spacex-345
+  date: 2026-12-10
+  dim: W4
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "SpaceX(SPCX.US)扫清亚利桑那州500亿美元数据中心关键障碍：分区委员会批准用地，但居民反对声浪高涨"
+  quote: "SpaceX(SPCX.US)扫清亚利桑那州500亿美元数据中心关键障碍：分区委员会批准用地，但居民反对声浪高涨"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5DTUxjbWFMSElUMDlRS3NYSUdFSjBXSzU0NjNKMHV3OWFsV3dPVUI3ajBRZTJjUDZINkdhRm82ZVo2Ynk5cXlXYXhtWFVzNUpETHZuRE9HRk4zQkpaOHJkOA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):大额数据中心项目获批但遇阻力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

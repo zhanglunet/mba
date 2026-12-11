@@ -5863,3 +5863,154 @@
   source_type: media
   note: "LLM 预分类建议(med):安全失控披露，涉AI风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-11-anthropic-386
+  date: 2026-12-11
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+  quote: "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOdEdsZW1BSXl4bmx1UDQzN3NLUzJMNDN0TElXdkIxUXRIczFSM1daSmhKOGw5U2JxZEZJNW0tM2Vxb2xNd0hPbXAxWTdZLUYzS0VON1p3aUpVUWRHWE0w?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方风险报告更新，涉安全治理立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-anthropic-387
+  date: 2026-12-09
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "怎么看 Anthropic 正式禁止 Claude 研究破解主流密码学的方法，部分数学研究也可能受限？"
+  quote: "怎么看 Anthropic 正式禁止 Claude 研究破解主流密码学的方法，部分数学研究也可能受限？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBpMFVCcm5leWFwbExOUVlvNHBCQk1fUlljWHhaWmh2Wnd1NGZaWnJqLVg2Mmt6bG9iTUt4c3F1VF8zeUhCQVRmdlMxaTBNS25SQVNSbWdENGJMRGxrb0ZJ?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Claude密码学禁令引发争议讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-anthropic-388
+  date: 2026-12-09
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic突然禁止Claude帮人破解加密算法：新规管到什么程度，争议在哪里"
+  quote: "Anthropic突然禁止Claude帮人破解加密算法：新规管到什么程度，争议在哪里"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lTDVQYW1EblJkRHozdWFuNE9aZU5qREJCWXpYODVCVG5TZy1LSW4yd0dfT28wbWo0RWhfeFlXUmtmWUNHQW9BeTc5dXR0UVV0SkpqN3FUR2p0TGc0?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):媒体详述禁令范围与争议，信息量足。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-389
+  date: 2026-12-10
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic个人工作智能体Claude Duet取消候补，覆盖150多个国家和地区"
+  quote: "Anthropic个人工作智能体Claude Duet取消候补，覆盖150多个国家和地区"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE90XzBLQTJSa0FYWUVyZ0F0SXBjZzJTQ2twZTI2MGZyaDNXVUZ3ak8yWDhjT0xVamlLcVVCWnZYdklwejZhcGt1ZzJGOFo?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):主力产品Claude Duet大规模开放，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-390
+  date: 2026-12-10
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic放大招！Claude Duet接入Stripe，AI能开户、管钱、注册公司"
+  quote: "Anthropic放大招！Claude Duet接入Stripe，AI能开户、管钱、注册公司"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSkFVX3lxTE50SlgzOEhRbmdZRXpjS3l1R1ZJUS1PT0VOSFBJWlZ0SHBDQ3gwVVFkX2U0amJIR0M0bHh3LVdiX1pyQ0lod0tjMWx3?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude接入Stripe重大能力扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-anthropic-391
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "AI数学能力太强！Anthropic全面封禁Claude破解主流密码"
+  quote: "AI数学能力太强！Anthropic全面封禁Claude破解主流密码"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBWR21ZOHoxSHJnV3JFUC03QUVyUnN3ZUlrOFVSZE0zNzRScENKV3UwbGZIOG8xVGpzcEZwSXVpdXlleUMxU2I3bU8wQU5ZMXQtU2EzRjUtMzg?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):安全政策收紧，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-anthropic-392
+  date: 2026-12-08
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic加强AI安全防护 禁止利用Claude破解加密技术"
+  quote: "Anthropic加强AI安全防护 禁止利用Claude破解加密技术"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNMjNmbnpITEhNRTRfRngyMTZqZWVZaGdBQ2FYVUlmbTFHd0szei1aaVVoRW51TXZvcEhTZW1oSjkwVnA4b1h6amNZR2Jvc25GZWlsQ3NUTnVXNHhwLTF6ZFVPV3hsd1dBdktPTVJkb21lTGZEWFFyNGtXRUVIZ2FYWExuYXBfdzA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):安全防护强化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-anthropic-393
+  date: 2026-12-09
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic禁止用户利用Claude开发密码破解方法，微软副总裁呼吁对AI安全立法"
+  quote: "Anthropic禁止用户利用Claude开发密码破解方法，微软副总裁呼吁对AI安全立法"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9feEUzMVN4THZYV2N3MFlYSl9tYWlabWpqc1VXd2EyV0U4d20zUE95RmlaV01URWFmdHNMeW4zeHB3VDUyNW1JV1p3azBfWVlKeTNhS2Ffd0JKLTd4eEVXYw?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):禁令叠加立法呼吁，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-anthropic-394
+  date: 2026-12-09
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic推出Explore功能支持团队共享Claude工具_CNMO"
+  quote: "Anthropic推出Explore功能支持团队共享Claude工具_CNMO"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSkFVX3lxTE1JYU1DTVFqeGdyeG9ISzBaeGllNk1HN3VCS1ppMVNHVTZiUUdLRlBBM0FXTHEyZ0lvMG9DMnJDOU13cDFSOXZMNVRR?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(high):常规小功能更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-anthropic-395
+  date: 2026-12-09
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic阻止研究人员利用Claude寻找破解密码体系的新方法"
+  quote: "Anthropic阻止研究人员利用Claude寻找破解密码体系的新方法"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JZlZZSXM0UWRIeDFGbVFOTy0wMy1va2NlWXN2d3JRTFpzVGl1RjlBTG1xQ1JOVG1DS1lkYlNXTXY1Ym5NUXR1QTBmUGZfM1Jtcmc?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [identity, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):安全治理举措，展示负责任立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

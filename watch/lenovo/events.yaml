@@ -2055,3 +2055,19 @@
   source_type: media
   note: "LLM 预分类建议(med):业务板块利润贡献展望，非正式财报。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-10-lenovo-134
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "S&P Global Ratings Revises Lenovo Outlook to Positive on Strong Server Business Prospects, Affirms ‘"
+  quote: "S&P Global Ratings Revises Lenovo Outlook to Positive on Strong Server Business Prospects, Affirms ‘"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxOOTdSNlIwQjRfRjZEXzVBRUdxdXlSdTNVc1NES2tscDlYQ1kxcGlnR2tGVERHV2xnS3g5cEZuaFQ2cS1SMjRtak9ZV3djeUkxem54MW1UZTZHN3kzbVJNN2tCYXcySXF6ZDByM2NEcWw0SW9nb2xzM2FlM0VoeFdXY1N3cnNpTzJzR0RWZXRQTlFDT0liN0I0bUtJMA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):评级展望上调，显著利好信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

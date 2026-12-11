@@ -2803,3 +2803,49 @@
   source_type: social
   note: "LLM 预分类建议(med):海外权威评测追平头部模型，具影响力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-10-kimichat-183
+  date: 2026-12-10
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英國示警：中國AI網攻能力逼近美先進模型"
+  quote: "英國示警：中國AI網攻能力逼近美先進模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBDVmNWbHRFU1BJRHRuYWpfLUg5UmhKZjBNQnRLaTI3MU5mSUo2UzRYcVktYTZDT1M4N1VWNVNDakpiLXpRdTA0eUloTG5zbHRwc0lQRWwzNjhBQXZMUWVTdGlB0gFnQVVfeXFMT2hZZDVmOTJETFR2UndLcjdUNnlvSkgteWhndU5KdlVhUzVqRS0xS2JoZXN3WVNXb3prZFM5MGVkdUNtTHpXNGhob0ZUaGZkZGlmYVVQbnp2S1BzMzF6NWRtRDVhRGtxOA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉中国AI网攻警示，波及品牌声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-kimichat-184
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英国AI安全研究所：Kimi K3.1 Pro在新网络安全靶场中的表现与Claude Mythos 5相当"
+  quote: "英国AI安全研究所：Kimi K3.1 Pro在新网络安全靶场中的表现与Claude Mythos 5相当"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE05OEY2bnhqS1BIb0F0N092dWNQQ2lseHVqWmYtWmNFaENaeGhuZ2h3WWVzb1RZV3dOblMzWHZUdzdwUlRtNVBPUkc5bG5nUQ?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):第三方评测肯定模型能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-kimichat-185
+  date: 2026-12-09
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面计划8月起启动Pre-IPO轮融资洽谈，目标估值高达500亿美元并拟在香港上市"
+  quote: "月之暗面计划8月起启动Pre-IPO轮融资洽谈，目标估值高达500亿美元并拟在香港上市"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBjdGd0RTlqak1oVC10SHo3a0hTcmxMbTVQWVN1OVBiRVVBYWljSmR2b0NHWEVONWNHMVZSQzJpc2JTdTA1YU1zcHlTOHFwb3NQVDJ3R0lJU1ZBeHpGcm85ZnRaaW9Jdw?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):融资计划传闻，金额估值明确但尚未完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

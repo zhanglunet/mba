@@ -4823,3 +4823,94 @@
   source_type: media
   note: "LLM 预分类建议(med):走私芯片起诉，涉出口管制。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-10-nvidia-318
+  date: 2026-12-10
+  dim: W7
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "黄仁勋：NVIDIA将保留AI云系统所有权以遏制芯片走私"
+  quote: "黄仁勋：NVIDIA将保留AI云系统所有权以遏制芯片走私"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBFSEFHVk9iWlZaRXFaT2R5X3FfTUsxWEljYzJSalVqQ090X1pteU1xVnlYZDVhYk1uRHdWeVJDNHdIakY5eTAzU1J2SFg5OGJqOGVhV1lYQVBaMi1RekRMUA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO表态云系统所有权，涉监管合规议题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-319
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "民调：近半美国民众认为黄仁勋不应重掌英伟达"
+  quote: "民调：近半美国民众认为黄仁勋不应重掌英伟达"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi0AJBVV95cUxPVW5ER1RHR3pYQVQ5T1VDU2RMbGlTWU9mTE5oOGxnVWJPODZKN0lDX1FvcnJTY0tCRGg4YWJMd3BZXzBwMGtVbWROaTdfRV83NGhtek1jaVhUTy1MZ05xSllDZjJzblM3b1ltR1ZBYXZIeVBPTDlkd3pMZE1uXzBubG15ZGV0eW42dTJJWFlib3FuMndRWTN5MWZuaTlZdjV6OFd6WkY3bmJpLWo3aVExTjVBeEdPbnZVZXZXVXlfdTFaNmYzWTVJd1VkNTZlbENHYmUzeVMtMFRCeFVqT2ZkeFcyNG9BczhtNTNSbi1vWUJmSXFzSlZfRVZLOTZtRlJDbjdkNkNONHF6QWkxWXRDc2lPWVVDNnR2dnJ4Y2JuakZzZDNDOWJDcTk3NnpfX01ma2I3Sm1tZWE2UjdQREFxaGpVMUNOWnFUTEcwX2RpLWQ?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉高管声誉民调，品牌身份层面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-nvidia-320
+  date: 2026-12-09
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达提交延期的10-Q季度报告"
+  quote: "英伟达提交延期的10-Q季度报告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilgFBVV95cUxQSGlKM1VfYkN4TjItV2toS2pxR1JuM0llemw2THVZNmxYMTYxOEJ0eE4zRG1FaFZLOGhOaWk5SDV1MW9sdnNzQV9CbFNQbFdCei0tcmJhaG1jRlIzLUV3SWxIRmJjM2dHdmtEV3BsNDVlcUxCUGdXWWw3QVlMTVhvWmNWZm4ySnRzUEN1bDNINElaYzJPVnc?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):财报合规类事件，延期提交有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-nvidia-321
+  date: 2026-12-09
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国指控中国高管协助Megaspeed转运英伟达芯片"
+  quote: "美国指控中国高管协助Megaspeed转运英伟达芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxQU1dzYjlXY0wtUXU3XzI4cEpGbGZxQ2Y2NHllQ0NLR1lEZnh4cTJXS0NaekExYm15Y1UwWkhYQzRsLXNTeGpqWG1vVVpQWTVocHV5VjRycmVvNm0wa19hUFdrRjNfU0hlNlZPVTBmVi1MbW1KWmhVUUZDX1ByWXdqQkpVQm9fTDhHbnh0Qi0wdU5zS3ZQMmNpM3hvTVJfN21PanJaYTg5eDdjbmc?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉芯片出口管制转运指控，监管相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-nvidia-322
+  date: 2026-12-09
+  dim: W4
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "更新：英伟达提交延迟发布的10-Q季度报告"
+  quote: "更新：英伟达提交延迟发布的10-Q季度报告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPX29qR3pKV2s5UGVLdHQ4TkJIcWhVMFh6dFl4SXJqUWo2UlR1OUdUaWt5SnJQZjduS0VTVVNDYWpsZkRSVDBsWElfS3IxUDZRbElSSFVjZlR3TFRrVGgzSUZIVXZpakpVc3FmN29jVVBhcG90QXZ0VDllSVl1RkhiUlpMS0NlLVZwOF9nT3JnY0NBVy1WUTd1R01QUk1ZeEk?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):财报关键数字披露，延迟提交涉合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-08-nvidia-323
+  date: 2026-12-08
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia黄仁勋国会听证：律师详述得悉“间谍婚外情”经过"
+  quote: "Nvidia黄仁勋国会听证：律师详述得悉“间谍婚外情”经过"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83M3YzbVM5MmVvd2pPZzdJaHlWVjBDeWhSX0NCeTFlZU1SZk5vNlJlMEI3ZjJBaTkwNVd0SEU4Qnl3OVpxeFU2dXdjb1hrMnpfOWpDeVNKR3c1NHJNaW4zVG1TTnBYTG_SAWxBVV95cUxOaU5XdWFwNzl0WlNoOTVzanVkYzlCZmFtX2J3WWdub2lGMkU5Qlh1ckxtZkhseDJoRmxRNkJObWdyX3hpOU5HV1JUaVE0N3lYSXZMSXhVbXU1NzZPZG02Rzk1eWJVd3BpaHJ4UFc?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO涉隐私丑闻听证，公司治理风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

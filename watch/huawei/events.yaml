@@ -4477,3 +4477,79 @@
   source_type: media
   note: "LLM 预分类建议(med):行业白皮书发布，生态影响力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-09-huawei-295
+  date: 2026-12-09
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "打破慢病监测数据孤岛，华为穿戴构建多维主动健康闭环"
+  quote: "打破慢病监测数据孤岛，华为穿戴构建多维主动健康闭环"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE96N3FJaE5SNDUzSXZqVGRyRVp1YmxwSVI5dmhoTjJOZ0hITmRPV2ZVOFMwNHJLMzJRWW1yTUJueS1rWnlCRlhwem9hRGlMY05NWjVPYWxoUFBSRTN5?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):健康生态正向宣传。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-huawei-296
+  date: 2026-12-11
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Widen the Wow：华为举办全球创新产品发布会，全场景体验再跃升"
+  quote: "Widen the Wow：华为举办全球创新产品发布会，全场景体验再跃升"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBXTWhnTHlNMXFjUGJURGt4MktSVlBWZWRQQXNHT2MwWmlfVnRXWFF0b1BaVFdDYzBFUm5rTzJFMmxmbndzQzFPQXh4cmZKcmI2eS1JNkNhMA?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):全球创新产品发布会，旗舰发布事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-297
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "时隔多年，华为折叠屏5G 手机终于回归海外市场|HUAWEI Pura X Max|华为|5G_新浪新闻"
+  quote: "时隔多年，华为折叠屏5G 手机终于回归海外市场|HUAWEI Pura X Max|华为|5G_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFAzQ0VOTTF0WmIta2Mwb2RaM2FndjIyeXFDNzBESnBkQkt6bDR6c29MR1lhMC1JTThsbEVSVUpRSlVSM0R5OHJ3anc5dTBXUHFrQ1lJYXZBdVBZTVpEU2tBLUhLRQ?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [identity, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):折叠屏5G手机重返海外，重要里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-huawei-298
+  date: 2026-12-10
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX GLOBAL 2026 | 华为发布面向通算智算场景的星河AI数据中心网络方案，构筑新一代算力网络底座- 华为企业业务"
+  quote: "GITEX GLOBAL 2026 | 华为发布面向通算智算场景的星河AI数据中心网络方案，构筑新一代算力网络底座- 华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPakpQZjNNMGtFaU1JNnRfSXcxR0RUSjJOZXJXVzdDREVjVkNYVXdmREtHTzZFZ1hIRHVNSTFCdlJ0cmg5MWx3OXJlYnZJT0pUOEVzQUFkeVJZSXA1cW1oVE1JekNUWFJCcklIdU45WmZBRUZ3MkVZWmhOYm1NeUZYZEo2WDgyZ0htemtSeEROeFVyR01rY1E?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):重大展会发布数据中心网络方案。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-huawei-299
+  date: 2026-12-09
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX GLOBAL 2026 | 华为星河AI网络全面升级，以安全智联共赢Agentic AI时代新增长- 华为企业业务"
+  quote: "GITEX GLOBAL 2026 | 华为星河AI网络全面升级，以安全智联共赢Agentic AI时代新增长- 华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQcFZNaXE5cTVNbjlnRnVPOXVCM3ZZX2I1cEUxbEtoQ3JrTEFpWTRtQWdLVjIxa0hpbHBlR3BsaWhxZHgxN1REVm1oc0p3VGpMVkZoU19xZ2FGT2c5NHF3NDFoTG1xb0R3MEFwZHZkeEVWeFNtSEdHNHF3dURyZjI0eFZvekN0VE0?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):星河AI网络全面升级，企业级发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

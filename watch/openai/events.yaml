@@ -5825,3 +5825,139 @@
   source_type: media
   note: "LLM 预分类建议(med):竞争格局变化，涉及品牌定位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-09-openai-382
+  date: 2026-12-09
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "How Mazda and OpenAI are rethinking automotive design with Astra"
+  quote: "How Mazda and OpenAI are rethinking automotive design with Astra"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE9BVVN5MFNJMHVscndtV1JyYXVXZDZvdHZGczFoRmNMSGV3UzhwbEk2Z2hCeUlPOTZGMFZiV3FxOWlsMGZqMzlGaU1HTmVTcnI0SlVSbVltWU1UUG0zVlZkYUNMUzZpWGRtNG1OMnRQTQ?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):与车企合作案例，非旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-383
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "如何看待 OpenAI被曝解散数学团队？若消息为真，为什么在这个节点踩刹车？"
+  quote: "如何看待 OpenAI被曝解散数学团队？若消息为真，为什么在这个节点踩刹车？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qVmZoVE1mM1VxSFZVaGFobDZkLXVjQklGWllEZGpzNG9aQzhXMmVYc1dBQm5acUQ4TzR4blc5UUJnZXQwVDBBbmxlUjdDa2xRWnJhc244YlpqcFdDV1ZV?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):核心团队解散传闻，涉组织动荡。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-384
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "谷歌全球开放企业版 Gemini 智能体：今天可接入 Anthropic 模型，OpenAI 下周预览"
+  quote: "谷歌全球开放企业版 Gemini 智能体：今天可接入 Anthropic 模型，OpenAI 下周预览"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE41bUxQMWhBLWQ0Z2FBSzZPVDRTSEtlVmU3WUNkUlVJOURnQlJ0dHZzbnNRVEcyeG53bGZoTWJGOWc4VzloU2xDOTM2OHhmdkZWNFhHaEszM3JjUGFq?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):竞品动态涉OpenAI接入，竞争信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-385
+  date: 2026-12-11
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "设计测试都交给AI完成 马自达与OpenAI探索汽车研发新模式"
+  quote: "设计测试都交给AI完成 马自达与OpenAI探索汽车研发新模式"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9JNXhtRW1EVEljbDhQZ1JUVHp4MU9jdFpZbWdnT3p1bzM2WnFreE93ZEtFZzhYMGtaUkQ2S1BQWjRrbmhFVHY0VEtsc3BkQkM2eHo2UEZQV3U?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):车企合作探索研发新模式。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-386
+  date: 2026-12-10
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI在ChatGPT中上线新的干预机制，可自动发出警告并终止有害对话"
+  quote: "OpenAI在ChatGPT中上线新的干预机制，可自动发出警告并终止有害对话"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFByMHNxZElDSkRlalJHVWtqVG43M25mbWo0STJpYTdid0ZXU0w4ZVJXUFFWMEFJMzZKczlWcV9GZlhDNHVkVV95UkRMbWxlMGhpanJTTVMxRXY1NnptZWRuYm56ejhwUHpuR0xqNkFldW5KZ2llS0o2NlNyaTdMNkU?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):安全机制上线，涉产品能力与合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-387
+  date: 2026-12-11
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI首席科学家称必须为AI划定上限 警告递归自我改进风险"
+  quote: "OpenAI首席科学家称必须为AI划定上限 警告递归自我改进风险"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBDQTh6SUEwSVhTRWdJU1hjY0hqWHVsUVMxNUZ4TllOWkZyUXVnaDVYU0pKejZibk5MQ3NZeHU3SDRTaTU4bElldDdpY1pmakcxSVd5dUxFMWs0WkZIdWtDanFKcDRHd294N1ZFeWw4Mjk?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):首席科学家安全表态，观点性较强。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-388
+  date: 2026-12-11
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI推出“代打电话”ChatGPT点功能，解放怕打电话的用户"
+  quote: "OpenAI推出“代打电话”ChatGPT点功能，解放怕打电话的用户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPak5jNzNSMUtZLXlEX3M1andvWk82RF9ldWxLamZEV1R6T3pGZl9KaV9XVnFrNVF1S0VBVnFneTN4NHkxc1gxZTdCT3dCNk1vTGRKUktPOXZGT3hUakpITVBESTNxTTlQZ1VtTEZ4a1VCcVNDdWxBSFktcnNnNGltd0o3OWFxbXpN?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):ChatGPT新功能上线。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-389
+  date: 2026-12-10
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "轰轰烈烈闹了一番后 OpenAI传解散了数学团队…"
+  quote: "轰轰烈烈闹了一番后 OpenAI传解散了数学团队…"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Tclh5Mnd1ekZCX2xuTm83LXA0UGhTdzBwT3VpeVBmcUdaWnhFcFkzSE80b0QtWHBxR0VEU2ZtbHNUSVpCS2FGXzRBelVTdG5rQktmUEJ3VEtqMkU0XzFhXzlkVFFLV2dZ?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):核心团队解散传闻，涉组织动荡。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-390
+  date: 2026-12-11
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软支持的OpenAI查明ChatGPT网页错误原因并部署修复方案"
+  quote: "微软支持的OpenAI查明ChatGPT网页错误原因并部署修复方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxNMnZXOC14YUtkcGNITG92V0haelZKVmVud1lyTVFUYmUyRGx6U3dkVHdGOWxyOXVyUnE0UXJ1a2dzTFVXekNUMko3U1lsZ1R4eWxoTGtkbDBhRHM3Z1ZSTUo2S1lER0FQZmZHcGZCdDdteTN6QTU2bkc5YnhSQTk0MV9oOWhzWjVSeHc1TGZkalJvMHhNSWxwSXRpQW4ta3Nzd3Rqd21ZS3VCU3FncURQdkkzUVJUYmhicUpn?oc=5
+  fetched_at: "2026-12-11T02:32:51Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):服务故障已查明修复，属事故应对。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
