@@ -5256,3 +5256,94 @@
   source_type: media
   note: "LLM 预分类建议(high):大额数据中心项目获批但遇阻力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-12-spacex-346
+  date: 2026-12-12
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克给美国孩子送SpaceX股票：这张“太空大饼”有多大？"
+  quote: "马斯克给美国孩子送SpaceX股票：这张“太空大饼”有多大？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxd05iaHlLOHJrSllGOFV5U1pjQjd0UmxCdEVwSHdMZFBrSXdqeDRyM1pVVWRKRmw2UWhFOGs5ZHBwazBVVE9YUnRXc1ZOYmhXVVlqZDBGQWRmMjJTS2hYcA?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克营销行为，涉品牌间接。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-spacex-347
+  date: 2026-12-11
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX太空数据中心获批！可发射至多100万颗卫星把算力搬上太空"
+  quote: "SpaceX太空数据中心获批！可发射至多100万颗卫星把算力搬上太空"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE03SGYtV2F2d01MbmNiMFM2cTRibFFvLXFDT092cVp2TkZZdElid2dhRVg2Q2xBUmVsU21FVmUwZzRqZ2VqNm8yaw?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):太空数据中心获批，重大业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-spacex-348
+  date: 2026-12-12
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "马斯克否认SpaceX与特斯拉合并估值谈判内幕"
+  quote: "马斯克否认SpaceX与特斯拉合并估值谈判内幕"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IWDFVZnE4cFNpaGVpdjRJQndIMGZGU3VZVXFLNnpXQW16UGhLakF6UVVyTTlQYXA5NlBnT0tOQlloSWJYYjNmYlAxV1J1azZhcTdJOEh3?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):涉及合并估值传闻澄清，高管层争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-spacex-349
+  date: 2026-12-11
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "IATA警告发射干扰航班,SpaceX向航空公司提供免费发射规划工具“Cleared”"
+  quote: "IATA警告发射干扰航班,SpaceX向航空公司提供免费发射规划工具“Cleared”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTFBnUWYwZmlHcmIyaGFfU1lxV3NOTVJFU0MtcjdqUDRsOTlrdEtlazBma19ISDJpQjkzckZJZE04TzVqV0tBWVR6aGQ5aVNRMkZDVUVvQ3ViTEx0cnJDcFA5ZmotODA3SjJ6WW1ZZWdGbVAxOThGZ1NOTS1fUDNqZw?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):应对IATA警告推出工具，主动化解干扰争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-spacex-350
+  date: 2026-12-11
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX，被纽约时报起诉！"
+  quote: "SpaceX，被纽约时报起诉！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE94bFYtcG9HU0hkWENZSVZuam8xZ3l6NkphNHhyYUs0ZHdrOXFfR3FPZi1KeXRPek9YamtzeWEwMDlWeHo1NjRLWnRHZ3JYSFdXMnBYQzZWZWlicjRZSjZuUjhDVQ?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):被起诉属重大法律风险事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-spacex-351
+  date: 2026-12-11
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克透露SpaceX时间表，2028年载人登月，5到6年星舰着陆火星"
+  quote: "马斯克透露SpaceX时间表，2028年载人登月，5到6年星舰着陆火星"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE5zM2F2TGhZUGY5eEVDTThwN2tSbFVUS2lPbXZzbTRBZno1TkcxbklQV09KQ0JGeF9iX0dxbTVFUHpHaHlTMXRiNWRGamJCbHZlVXl3WW05cEMtdlB6MHpIT3JtQThqWG9kanVFN2E3TkhJeFk?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克披露长期路线图，非落地事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

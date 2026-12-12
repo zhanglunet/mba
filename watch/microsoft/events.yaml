@@ -4602,3 +4602,64 @@
   source_type: media
   note: "LLM 预分类建议(high):高危漏洞被利用，紧急补丁属安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-11-microsoft-303
+  date: 2026-12-11
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "CVE-2026-105519：Microsoft IIS 零日 RCE 漏洞"
+  quote: "CVE-2026-105519：Microsoft IIS 零日 RCE 漏洞"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiywFBVV95cUxOM3ZtREVleDBUaDY3MS1yNGJUNGNOUlg2TjF3cF9RbHdSQkpjT21zdWtSdVF2a1kySDFPSnRlZ3BGY0VZZnFkS3BsUFdKNlFzdHJFZGt5VWJRYmw2YUdFamZXX2N3QjdmUk8ya3p6VUNQUHFjbWNuUi1KUjZlTXRuRTdRT1RodXpMejJsTjF6cUVEVmJtQ2ctVkIzNWxRblU3X2lwMXlHWWstRDJNalhLakxneTJmT2o4bk90aWk2V0x6QWxPWjNBdVhnVQ?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):IIS零日RCE漏洞属重大安全风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-microsoft-304
+  date: 2026-12-11
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "微软Ignite 2026：让每一家企业拥有自己的智能"
+  quote: "微软Ignite 2026：让每一家企业拥有自己的智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE1UT3U1b2hnUk95T29WZVBEYTBpd2drU2ZrRWJESnMxLVAtTk1PVElPdVhBMk13UUpPUDRXYnh5Z29BZmd1RGlhTGk3R0htWEM4elpDd1FKbU95bWM4dWd1eWxsVks4cUFtM0tldWFFVWh1RkVxTDRIZ29RU3Y0QQ?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Ignite大会重大发布，旗舰级AI战略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-microsoft-305
+  date: 2026-12-11
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "打工人又多了个工位！奥迪车机接入微软办公软件：车里直接办公"
+  quote: "打工人又多了个工位！奥迪车机接入微软办公软件：车里直接办公"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9oVXN4a0pwZm9qQmtjRzNOVnBlaU40OVVCQmNXMmlnN1M5WTVfZUZlTTFrYnJuR0hDUzN6Sm4wWER6cU9kN3pJYkh0bFV5SThBUThfNHZGQ2E?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):微软办公软件接入奥迪车机，生态扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-microsoft-306
+  date: 2026-12-09
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席"
+  quote: "英伟达、微软、OpenAI 结盟打通 Agent 上下文！Anthropic 缺席"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE11ZmhzbzR2S1VJZWVNRlROLWZ3SzlSVVpsek9tSVFZbDNDY0JQdWh6NEo0eVg2a2poNmRDVTVrc0pWOHFPODlXVnVfWEJUTUljUVdxWUoyWnB2OE1wWEE?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):三大巨头Agent联盟，重大行业格局信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

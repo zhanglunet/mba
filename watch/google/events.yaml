@@ -5533,3 +5533,79 @@
   source_type: media
   note: "LLM 预分类建议(med):Gemini 4 开放第三方调用，生态扩展显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-10-google-365
+  date: 2026-12-10
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Hand off more to-dos with new connected apps in Gemini."
+  quote: "Hand off more to-dos with new connected apps in Gemini."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE5IdGh6V244NmI1MkpfdEk1c2FJR2tJd3RRM0hQang5VkpLeV9WSGJnTi0ybjhEdWZlRlRKZTRZelg2VHJDWmlKNmpjOE5ibVhtRjRyd0M2akVZZFk3cllEYXQ3dDc3WkxXcFFRWVc3Z0d4YjdXYWNDMEstZV9XQQ?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Gemini新功能扩展，官方产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-366
+  date: 2026-12-10
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Our latest fraud and scams advisory"
+  quote: "Our latest fraud and scams advisory"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNY292aXBnUXRRTFoyRTB5c25SQmEwMHdpWUtWY054NGc5S1NFaWRwdzhHNVhubnhRNWw3QVA3Qjlqd2lWeDJPLWNzZkZ0d1Fucmp4Wi1Hb0pKRkNfQWIycnV5VjlrSjY1TUJVY0lCaklMbDYya0JmSUhUZXVHTndFSW00LVVYejlXRm52SDJNbWJYRlFFMU1GcUJhS1BZR2dTSWc?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方安全提示，涉平台信任。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-367
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌，签下首个量子计算机商业现场部署订单"
+  quote: "谷歌，签下首个量子计算机商业现场部署订单"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1keDU5T0tlU2tzVkRLcWNObU1tZUpadVlrdUxNaC0xa2w3RS13enBOU3RrZ3hsYTZvSFVlTFZiQnFUXzVpbWJmUm5WbmdtOE9GNVAxSVpUbWF5VlpV?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):量子计算商业订单，里程碑但非旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-google-368
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Search Live adds new visual responses for your voice conversations."
+  quote: "Search Live adds new visual responses for your voice conversations."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxNVVJkQzNlNkpPQjl5Zi12d0VEWG9fd1M5N1ZzRmFSd3JmUjV0NVBVckhSNlR5Rm9HcVhrZUNNNXBVcnZlSUIzYVBFbmVhNFBUelpNeVpwM2JVbVhSVWk5OHBkeTFFa3dFSlJRaUJHRnJLUjBlajRaU3NvM0N0enJvd3RURGg2cGdDeUNuOWc4QksxenMzVk9GSEVOMGNtQWdoSEUxOA?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方产品功能更新，常规迭代。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-google-369
+  date: 2026-12-11
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Post-quantum security on Android: From hardware to applications"
+  quote: "Post-quantum security on Android: From hardware to applications"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTFBBRUVpNkpxT01xX0VUaEFqbGVabENHOHE4TzgzbDViWXhiWllJdHVoU2NhdUxmbkZfZEp4VERzRVVCVnFrOVpUbHIxVENGUWFzTDBpeHNwZFhob2U4cWdLQmVBNVRuNG51S3FjRW9ucw?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方技术安全进展，中等信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

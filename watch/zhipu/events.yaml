@@ -1168,3 +1168,19 @@
   source_type: media
   note: "LLM 预分类建议(med):战略布局报道，含股价但非纯行情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-11-zhipu-074
+  date: 2026-12-11
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "实测智谱 GLM 5.2 探索：真超长上下文与 Agent 能力的实践分享"
+  quote: "实测智谱 GLM 5.2 探索：真超长上下文与 Agent 能力的实践分享"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SblFUcU1HdGdMVUpQT1BHZlU0SHJOREFTek43YUlHSHVBUXcySlk4NE4tSmhmTTgtM2NJOTUwR0hINnctUmdRbjBfcTB0QTQzSGpud29xZEhKaHNr?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):实测分享GLM新版本能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
