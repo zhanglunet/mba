@@ -4914,3 +4914,94 @@
   source_type: media
   note: "LLM 预分类建议(med):CEO涉隐私丑闻听证，公司治理风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-10-nvidia-324
+  date: 2026-12-10
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达（Nvidia）退出科学碳目标倡议（SBTi）"
+  quote: "英伟达（Nvidia）退出科学碳目标倡议（SBTi）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTSnZXM1l1VGVtMjBidjJvaGt2R0M3Z201M3I1eDhKZkR3TVBMY3lZc3NUb2x0MWdJLU9JM2pPazV0YVExcW91OW01Q3RFVEFULUlQUWx3OW04Rjcz?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity]
+  source_type: social
+  note: "LLM 预分类建议(med):退出SBTi涉ESG立场争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-325
+  date: 2026-12-10
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "从特朗普态度转变、撤销安全许可再到年薪砍至1 美元，客观来看，黄仁勋是不是就不应该回英伟达？"
+  quote: "从特朗普态度转变、撤销安全许可再到年薪砍至1 美元，客观来看，黄仁勋是不是就不应该回英伟达？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE94QjlNR3pEWEVkdFVEc0psVFdKaFE0TkV3ZHZaWjM2RzJXanVpWjVmWVlWQ296eFBBUTFXSGJUV3VENVFESW1fVFdqc1VqTktzWU1SaXc3QU9KM3pyNEFF?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):黄仁勋回归争议，涉高管与政治风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-326
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "网传踹倒英伟达护城河的 KUDA，到底KU在哪里？"
+  quote: "网传踹倒英伟达护城河的 KUDA，到底KU在哪里？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE11dklJSUdPR3NvSlQwWFRPV2NkUURFcFRhRFV4aXV5VU5yMjJveFVfblJaTGdfWG1kSGJyRWluX0I0Zmo4elBzQ0Q3T05SOHQ5YjVPNGViMThfVU9y?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):KUDA挑战CUDA护城河传言，竞品冲击。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-327
+  date: 2026-12-10
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事"
+  quote: "卡特彼勒重挫7.8%！Nscale停工事件动摇AI基建叙事"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1HNldVa3AyWURYYjBLU3FBRjZkbjVfOVpxNWJyenk5QjVHR3dFNmVENXNvaG1FUWFxZk9EdjdybW13VlR4SUU1N1VzbUE3czkzX1F5dFBUVW9hcG5u?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AI基建停工动摇算力叙事，间接受损。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-328
+  date: 2026-12-10
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了"
+  quote: "突发：黄仁勋年薪被降至1美元，奖金停发，新股票激励也没了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yM3RjTDZpbEQxa3RZc3lfZWhvaUhWTFBKZXVZU1otRVdQc21QZms0QTlMdTh3bmFlT0w0Tm9wbFEzR0NXUDZuWWgxYmU2eFV2a3o0OWdRTWdzb3lL?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CEO薪酬重大变动，涉治理与高管议题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-nvidia-329
+  date: 2026-12-11
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real"
+  quote: "Agent能在自己搭建的仿真世界里，练出真机可用的策略吗？伯克利、英伟达等提出Real2Worlds2Real"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pUC1TN0wxeE9yd2h5WkEyS1Y4SllvdDk3ZjBhbGpQYnBwZFpwMlh4ZmJWLTdhUDBkSWE3UzVFMDA2aTRtQmdfYVpUOExOcDB6MFBVUnppMnVCTExt?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):英伟达参与的研究成果，技术能力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -2071,3 +2071,34 @@
   source_type: official
   note: "LLM 预分类建议(high):评级展望上调，显著利好信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-11-lenovo-135
+  date: 2026-12-11
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Referee View, powered by Lenovo AI, became one of the defining broadcast innovations of FIFA World C"
+  quote: "Referee View, powered by Lenovo AI, became one of the defining broadcast innovations of FIFA World C"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxOeXNBVlVaNmNlTzROcy1BYVNBb09TckpaZ0F1OG9XLTZiNGN6RWRkNE1BU3hHU1d0QTFSZnp0MHd0OFVOWXV5TlZnLW5ReDFCZDl1V1RRM3c2Tno3TDllUm5mUkI5Q0dDczJmLTZ4ejRldTctcHJRSFRIcjAwQTc0WmlVS0Y0WE12VThqZjZPWFlQSGlYUDc0VW9RQjdUY29q?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布AI技术成世界杯转播创新亮点。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-lenovo-136
+  date: 2026-12-11
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Lenovo Shares Slide Amid AI Demand Concerns"
+  quote: "Lenovo Shares Slide Amid AI Demand Concerns"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxQNWNRTWhTRm1tWTRZekZEcmNpMkNYMlJFOFhacHhrOXZ3VzJ6UEF2U2ZXTS1SM1p4bEMteU1nb1NVV3loZDRvTF94WTh5ZmdrSmFKU041SFo1VmlLT0MtdVAxcmZVeWZQakNhY1A5SzgtblV5ZXNqUGlBLTlzMXYyb1JPMnNOZ2Y0cTlnUkVldDI1aThyMlY0?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):股价因AI需求担忧下滑，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

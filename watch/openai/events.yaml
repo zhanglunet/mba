@@ -5961,3 +5961,169 @@
   source_type: media
   note: "LLM 预分类建议(high):服务故障已查明修复，属事故应对。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(11 条)──
+- id: 2026-12-11-openai-391
+  date: 2026-12-11
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing GPT‑6.3 Astra"
+  quote: "Introducing GPT‑6.3 Astra"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1uV25STVpBRlIzQW9qQzg0MGhuVUxhZ3pGQjJJS05UMHFxYWVZMWdWcW5tZ19yejBMLTc1dXdtcUR6dy1FWElWTXJBVjJ5TTBSOG5PZ25hbVdOSW5hVk1kMQ?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal, category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布主力大模型重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-openai-392
+  date: 2026-12-10
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Reconstructing molecular structures with AI"
+  quote: "Reconstructing molecular structures with AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTFB5YmVKS01iUlNfRFU4OFAzM1U2aVB1OVJTNTJuejZvdnR6ak1Hdm5pbjBvb2Fja29mbnN0eUlPbmJOOWs5ejBiWGx3QWJpbm9FUzFtQW9CV0x2V2ZTZjl5MTV1UTNoZ1lkYmJtMm9Mc1c2aUtHTjBRRg?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方技术博客展示研究能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-393
+  date: 2026-12-11
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "如何评价OpenAI 发布的 GPT-6.3 Astra？"
+  quote: "如何评价OpenAI 发布的 GPT-6.3 Astra？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE16QkJFSzVtS0hHZEw2Rnk4eFZUZzczeDlKVDhrNnBjZmJzY29DbTYtaWVqekhtdVlfWk9ucldEVVV5ZnRQSWNmX2JxclkxbkJDNGhkTWcwOVlTYk5TempJ?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):社区对重大发布的讨论，舆情信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-394
+  date: 2026-12-11
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "刚刚，OpenAI被曝解散了数学团队"
+  quote: "刚刚，OpenAI被曝解散了数学团队"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA3dTE5NWxKR3ZlSVFndzR5eTF3VU1nZThIQU80b3RLU3JybmRoTnEzUTAwRWFVbl96Tl9ka21ZTkExQ3ZNcWxtUHc3TmVhdHBoN0tMaVFnRlo3OXdj?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):团队解散传闻，涉核心组织变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-395
+  date: 2026-12-11
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI 实时 AI 负责人Justin 公开在VapiCon 2026 的 GPT-Live 架构演讲；Google 发布 Gemini 语音识别双模型，声网等平台已接入丨日报"
+  quote: "OpenAI 实时 AI 负责人Justin 公开在VapiCon 2026 的 GPT-Live 架构演讲；Google 发布 Gemini 语音识别双模型，声网等平台已接入丨日报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4LVVFWlZEZDlEWnNfTWwxSTVoUnNfR01Rcll3ekZjVlZOX2Npb0d3YW1rRHdhcTF1X0tQWnlvOXI5dFlmb3ZGdWJpYnowMFlXVGZwLUhXdUJVdzRm?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):日报汇总多事件，与品牌关联较弱。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-396
+  date: 2026-12-11
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "推出 GPT‑6.3 Astra"
+  quote: "推出 GPT‑6.3 Astra"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE5JN2NfRk5feTZJZm1BWF9WUEVkRWl2VG13TDBiamhXV0tZQS1uWTNJRnVRVV90V0dTMnd4dGlmWFJlX2NMTFYtNjA3TEdjdm4tYlVpZkxLRW9wTDhlSzladUJvajlJM2NtbVIwSmhBOA?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力大模型重大版本发布，判P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-397
+  date: 2026-12-11
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI在中国大陆设立首家子公司"
+  quote: "OpenAI在中国大陆设立首家子公司"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE1ZTEY4Z1ZYMlJPN3JYNTNHMUhaNGpjOGl2bUkxcHhpODZUTEY0TDlTX0ktME1ybXM4d2pPMXV5eWRITWpxZVJodUtJUm94SnI5dGkyLUcwY0JvOGFpNUNkYm41V2NtcW1QcXdR?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):在华设子公司属重大市场布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-398
+  date: 2026-12-12
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "继Anthropic后，OpenAI冲刺2027年上半年IPO"
+  quote: "继Anthropic后，OpenAI冲刺2027年上半年IPO"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1fUWNvMGEzbWs3NkFSSTJlRmI2dmVFNUtyQVliVDdIRzZDeld1NDRrM2tBSThoclZKZHdXRWhlc1o3X3FtZ3ZleG9vN2JOTjA1T3VMcExCckQ0NG5jaFQ3VzhKU2Jkdw?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO计划传闻，未完成不算P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-399
+  date: 2026-12-12
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI据悉计划最早于2027年初IPO"
+  quote: "OpenAI据悉计划最早于2027年初IPO"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ic1hmci1kdXhjVUNkYkc0UVFCdU1EbXNpdnJ0dVg3X01VWUNSUDJDbENvNmo0cUhTT3hmWV9qMUFrZU12UUtPaG5QVjYyTHhSWFZiSGVZSFY?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO传闻，与i=3重复但可留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-openai-400
+  date: 2026-12-11
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI扩招IPO团队 计划2027年上市"
+  quote: "OpenAI扩招IPO团队 计划2027年上市"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxONjF6ZjNYbTNncm9uLVZMNXo0SkUxZFF6aUtIemgxN2FaQXNmSE5HalIyZ1JYRUVORWZWWnZRT1VYVWcwQmxIdUR1R28yaXAxd1FaUksxLXNZMDRnb2NBZHloSS1VMzlTSC1PYjhwZ1dRX2FOS09ma1hka1JhNFN5eDdn?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO团队扩招，属筹备动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-401
+  date: 2026-12-12
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI第四季度营收几乎全不达标，GPT-6.2 Astra表现乏力冲击增长"
+  quote: "OpenAI第四季度营收几乎全不达标，GPT-6.2 Astra表现乏力冲击增长"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE12anFDOGJTbHhKM0xoWGJ2LWxZYnU3ZjkwQ3JlZzJSWHVwRDR1TV8wZWl2b3VCekZzWjlEMENkY05SZmlWbmRrODlvNVE?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):营收与旗舰模型表现不及预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

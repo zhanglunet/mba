@@ -2849,3 +2849,19 @@
   source_type: media
   note: "LLM 预分类建议(med):融资计划传闻，金额估值明确但尚未完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-11-kimichat-186
+  date: 2026-12-11
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面推出 Kimi 轻量化模型，大模型“瘦身”潮或成行业共识 ｜#AI资讯# #Kimi# #大模型轻量化#"
+  quote: "月之暗面推出 Kimi 轻量化模型，大模型“瘦身”潮或成行业共识 ｜#AI资讯# #Kimi# #大模型轻量化#"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNR2x4Wi0xWS1EalZNZnBVeXRRVllBQTVoT2FFMTNEUWliQmtMcTdlZXhtY2tJX1U3WWx0bW45NTVReVRzdVoyWlZJOEZ5N0RqdWVxQ3VoallDODJic2hyb25DWDEzVndxZlNjQVVKbHU0SnZ2YW0tVHB6Q0dEZ0l0ZW9JOHkyQ1ltSm44Qg?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

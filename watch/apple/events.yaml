@@ -5113,3 +5113,109 @@
   source_type: media
   note: "LLM 预分类建议(high):多核心服务中断，属服务事故。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-12-apple-337
+  date: 2026-12-12
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "奥斯卡导演操刀：“贾老板”汀布莱克纪录片在苹果Apple TV开播"
+  quote: "奥斯卡导演操刀：“贾老板”汀布莱克纪录片在苹果Apple TV开播"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFB5SjRhcENJN2tCM1pMLWJiZ2JnbUdSS2Y2bVFwMEU1dm10VFgxTU4wQVIzWjlFSUFKSDRhX0hSX2lJcFVjVWI3VE5rWTc?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple TV内容上线，常规娱乐业务动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-338
+  date: 2026-12-09
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果官方系统页面显示 Apple Music和App商店仍处于故障状态"
+  quote: "苹果官方系统页面显示 Apple Music和App商店仍处于故障状态"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE5wSGdMLTViVllNMmJsNWJVVzhPLW5JdTk4QmdxVEZ4SDZabXE5UkZlaHczTlhhdjJ4VUxERXJrMXktZWxUa3l0N0steDZYRllzdGZOUlRlN1VwRTJLSk10UWRmRzhYLTc0WWc?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方服务故障，服务中断事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-339
+  date: 2026-12-09
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Apple发布 iPhone 17e 起售价599美元 存储容量翻倍升级"
+  quote: "Apple发布 iPhone 17e 起售价599美元 存储容量翻倍升级"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNY2c4TTBCcGJiRTY5a29NUTlKc1FtV1Zzb0ZSRWVwd3VNeEMyS3ZIUUFGV1BiclBWY0ZUYVhnYkpYYkRZMVU3TjFob1MxSEdxem1sTk1zQnRRMkQwcm9IVVpzSWZIQmlCRHAyWWNNTi1EbGZyeFI1RzlrRElFdm5qaHNPa3V0akhsbFE?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新品正式发布，关键事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-apple-340
+  date: 2026-12-11
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果跟随Google脚步 将从2027年3月15日屏蔽ECDSA P-256证书"
+  quote: "苹果跟随Google脚步 将从2027年3月15日屏蔽ECDSA P-256证书"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE00REZGLVJKOWhoUnphYnlUdm9fbTkwYTZiN0t2Mk9ObTRYSDlwUnhQS1ZYTG5yR1d4bXVNbF9KejVTNE5LMGI0aHJudzRMSGE3UUtmeXhaMHk3Y3h1Z3FlOQ?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):证书政策变更，影响开发者生态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-apple-341
+  date: 2026-12-11
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "苹果因账单未付而封锁 iPhone 应用"
+  quote: "苹果因账单未付而封锁 iPhone 应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9OYnVmUDZQc0k4Q19CaXRWVXpobFlGcERwc2Y2eEZfQk9PdDloNmVGM2pBM2FhSkhVMDRkOUJWT2pGMkpPUmZyQWRmNzlrbTFTM2Fkc2dYUEx6aTFNWXVmcUZOOTA?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):未付账单封锁应用，或引用户不满。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-apple-342
+  date: 2026-12-10
+  dim: W6
+  severity: P3
+  direction: mixed
+  direction_by: model-judged
+  title: "iPhone 17换苹果麻烦不？换购新规+迁移实测，3类人答案很明确+FAQ"
+  quote: "iPhone 17换苹果麻烦不？换购新规+迁移实测，3类人答案很明确+FAQ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE9MUTlQaFRaalhiSnVsX0JRY3B6Q3pnbFNmTnEzX0FKd0NsZ0lOWEdYbkR2MkRDWTRMdU1RNE9KMWVVOG13X2lHSlotd2Y3cndrcTh1bUtHRS1LbU1IQXlnVDNSQ0stakNWUUE?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):换机迁移体验实测，服务类内容。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-09-apple-343
+  date: 2026-12-09
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果CEO约翰·特努斯日前到访法国开启首次欧洲之行- Apple 苹果"
+  quote: "苹果CEO约翰·特努斯日前到访法国开启首次欧洲之行- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZNTdOemdUX003QlN3ZG5JWU5wMkNPeTVSVGdyU1hCZGZBWms3X3BaT0dQbU9ZM19wQkVzNmlRcmVfNUlaZ0plTGthaklBdEhuZV8zTzhiWmtkNUFTdUZjOA?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新CEO首次欧洲行，高管动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

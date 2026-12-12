@@ -4553,3 +4553,19 @@
   source_type: media
   note: "LLM 预分类建议(med):星河AI网络全面升级，企业级发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-09-huawei-300
+  date: 2026-12-09
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX GLOBAL 2026 | Huawei Unveils Upgraded Stellar AI WAN Solution to Build a Secure and Lossless I"
+  quote: "GITEX GLOBAL 2026 | Huawei Unveils Upgraded Stellar AI WAN Solution to Build a Secure and Lossless I"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNVWhsUmw0U2ppTnhhZkFsbE83b0RBYU56ZjZ6ZnFhdFVYekRmR2p5ajZZNFc1SHZ6VldCanZTUDItenpsODZiQ3N3Unhuc3Y1RnpNZUNtVko2Vnl2cVpXTzZRWWNoMVBGSmprT3V5MVB2VF83cnZOTF9ESHVYLXlLbENBN2J2MlFCTVV3dnB5ZDJleGQ2VnI3cTdn?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [leverage, signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方展会发布网络方案升级，非旗舰主线，P1。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -1924,3 +1924,19 @@
   source_type: social
   note: "LLM 预分类建议(med):业务战略分析，涉品牌定位但信息泛。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-10-meituan-125
+  date: 2026-12-10
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "【券商聚焦】湘财证券维持美团增持评级 指核心本地商业盈利显著修复"
+  quote: "【券商聚焦】湘财证券维持美团增持评级 指核心本地商业盈利显著修复"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixAFBVV95cUxQSGM4cUk4UXIyc19JM3NFcXZlMG9qVnh2RVlRSkpESmVCZXpTYVh1QWt3XzlSSDdnQVREcXJDbnNUNllvUzNNbm9EUWxXXzdmSzJFWTgweHlnMXBualVoc2JVZ0pjYkRlYW5WXzRnOWYwNVA4R25IZ25MQmdFNnZaWDRiZlFlRWRVQlFoZnVobkNLcnJOOU5GN3hDZVZTek45RWFXNDJlSzRzX2hvZkZRZDg4UXNKbVRyaHZWSFIwZE9IYjRl?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):券商评级含基本面判断，可作信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -1563,3 +1563,34 @@
   source_type: media
   note: "LLM 预分类建议(med):新品预告，有事件信息但细节不足。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-11-dji-102
+  date: 2026-12-11
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机"
+  quote: "独家丨大疆、影石背景团队成立织境创新，布局消费级纺织机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE5WUUJUakR6d1VKU25hc3BqWDlrWnMyYXBocGxOLWxBRkw3OFJvaElZcGM0RkRhR2h4cC0zWlVLdUtkWUFDVVRLSkVfZEptWDY0dmNrNVdtM3IzR29YbjNEMkgtR2hnQlVyaGNZVG1R?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):前员工创业动态，与品牌间接相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-dji-103
+  date: 2026-12-11
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "大疆农业首次推出智能补给站和灌溉系统"
+  quote: "大疆农业首次推出智能补给站和灌溉系统"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE9DdWxKLVZKdE5LdzVXS1c4N1hla1MxWW1CbnhtRE5ZTWRNSExmXzM5UUk3dElwbzZXSE4wT0dBbVpRYk54RVF6RHlaaUhPVFRzUDhFTXZWa0FXQ0w4SkNCb1dzbEZaeGlsbFZqb0ZzT3JYc1lVaWp2QU5ybFA?oc=5
+  fetched_at: "2026-12-12T02:30:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):农业新品线发布，官方产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
