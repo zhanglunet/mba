@@ -5347,3 +5347,109 @@
   source_type: media
   note: "LLM 预分类建议(med):马斯克披露长期路线图，非落地事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-12-spacex-352
+  date: 2026-12-12
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉与SpaceX放弃合并"
+  quote: "特斯拉与SpaceX放弃合并"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE92SnFaWThfNFpnTjE5aEdZUkhDMDk0VDBud21WQTEwN1NkcDRUcWUwbE84TFlPVDdGWExBa0JhVk1SdTFIRXZtdHhuVnljQVh2bWNXTjEzcDVveG91dk1YRQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大合并终止，重大公司动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-spacex-353
+  date: 2026-12-13
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克驳斥特斯拉与SpaceX合并谈判溢价传闻：假新闻"
+  quote: "马斯克驳斥特斯拉与SpaceX合并谈判溢价传闻：假新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFB3Uk1XcWJsTGFWUkl0T0ZZck50UnFnWnloMEVqQ1FBOERTLTRWTmxhaHAzZm9mc2hxZ0Z0TUF6SWg3QnZtUFRuN0lzTWtrU1o3a1FlSVBfMUo2YWVrUmRhcDE4dVd2aGxqSXUtTUtNNXp1aGJqOGpyZUNfSXg1Wjg?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克辟谣合并传闻，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-spacex-354
+  date: 2026-12-12
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "3.5万亿美元合并案为何告吹？美媒：马斯克或许并不需要这场交易"
+  quote: "3.5万亿美元合并案为何告吹？美媒：马斯克或许并不需要这场交易"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9GckFVdkR1YUY0OUdDVlJYZFRFWEhxcUgwOWJtM2ljaFNnV3NvNFU2UDU4Q2ZIa1JuSWpCQ0N0Snh6a0p4MHljaXRVb20?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并告吹实质事件，观点分析成分重。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-spacex-355
+  date: 2026-12-12
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉与SpaceX合并谈判正式终止摘要"
+  quote: "特斯拉与SpaceX合并谈判正式终止摘要"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPNl9zTXYwdTI2R2ZRMG4wN1ZKYXlsWnlWdjVuMEJLN3RieWdibzhfSXdfcENMQXhpaGQ4MVp2S1ZYR2U4OFYxcHJQZmFsODNDc3JsQzZyME1kT2JucjlvcE1aTGk5YWVCYW91NjFHWENpY2ZvbktkbEd5Qy1FYkotdkZwdw?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):合并谈判终止，重大交易事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-spacex-356
+  date: 2026-12-12
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克刷新世界纪录,SpaceX IPO估值1.77万亿美元"
+  quote: "马斯克刷新世界纪录,SpaceX IPO估值1.77万亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQQnk2bUNGaENwZ25KZm9pM0djOG1XcmRoRl9UbWExM01Yd2RVV2RzeVR1SzZKd0RZaS1HN0VuV0lJa25lQzBaREhCVGUwUGdzaXJzTlgwUjJJaGtkTjRHZWVTZ0syRkR1LXU5cWxfeG5oTHgzcHpabnBpanplTGRWQW9CRDNBalZY?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO估值重大数字公布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-spacex-357
+  date: 2026-12-12
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX Is the Real Loser in Nvidia’s Rent-Not-Sell Plan. Here’s the $40 Billion Problem"
+  quote: "SpaceX Is the Real Loser in Nvidia’s Rent-Not-Sell Plan. Here’s the $40 Billion Problem"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQQTZjSmxFNzZMb0RFR25nRVExcl9lZUNXMElQMTJCUThMN0tZQ2xWbjVTeGRORUZGZ0c2R21GS3VGbThzTDdNWjYzNUtGS2s1Ni1Qd1J0MEc3MVZMS2hzcThOa1JOb1d4WlM2LVllblNXSDdRcS1hM0VaSF9BMjVjMVZHVEpwaE5hNjA2LVBHRFp5SlE4bXBxT2hFWWM1dmNxNGx5Vm9hR3dmSjBKbDBrLWVB?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及400亿美元算力成本问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-spacex-358
+  date: 2026-12-12
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead"
+  quote: "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFFDR0lrWngwU2hISEdXYTZYZ2xfUE8yTjhZcU1JM2Ytc2RsT1cxMXhwMU5VS0ZoNnE1RFVPNklDY1kwNnRFTXJYbkVHTTA5S2RDcExXUF82ZTlORjJUMTFQdDJwWmFkSXZuT29wR0tzRHFBbk05SFRDUDVIdm5RZTI5MU9oRkg3TldkTGtQLXdsQ3ZTMEVBUHByVTZDck45ak1UODZhdzY?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):SpaceX交易告吹引发投行下调预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

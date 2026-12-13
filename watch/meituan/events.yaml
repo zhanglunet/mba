@@ -1940,3 +1940,19 @@
   source_type: media
   note: "LLM 预分类建议(med):券商评级含基本面判断，可作信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-11-meituan-126
+  date: 2026-12-11
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "WBench-Long 发布：测出了世界模型的“一小时”边界"
+  quote: "WBench-Long 发布：测出了世界模型的“一小时”边界"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtYzk4V1Y5cWVHbVBhb3Q0MmxnYUlHb0NNX2t0U2lKbi1lc0I1MnpiTUJjWTllN1VaOTRBSXZ5VUdVaGFkelUwcGxHeENUSExBZzc4T3NEZFRDMjBN?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):美团相关世界模型评测发布，技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

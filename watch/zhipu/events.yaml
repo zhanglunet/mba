@@ -1184,3 +1184,19 @@
   source_type: social
   note: "LLM 预分类建议(med):实测分享GLM新版本能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-12-zhipu-075
+  date: 2026-12-12
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "研究：中共AI模型抹黑法輪功 延伸到海外"
+  quote: "研究：中共AI模型抹黑法輪功 延伸到海外"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SQXRoRUsxallDMnh2eW96OUFicHdxV1lJdVRZcC1EWFN2TXZUVE5tSG94X2lFWHZKZFhzaUk2UjU0Sk9lNDBPSUlGcUJFdmFoSkY4dHpCa2tWaW1BY293T3Z30gFnQVVfeXFMUFM0RzR5LXpMRlVJeWVocE40S1VGYkNqaEFxZGZwT0ZfMVlNNXpKODBzcHd5ZC1aclJzaFJwTUVXZjVONlZEWHlwQ2JyMXNncV9wR3RBZzFVZ3ZnU19KaUtpWEo5Z2ptMA?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(med):涉价值观输出争议，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

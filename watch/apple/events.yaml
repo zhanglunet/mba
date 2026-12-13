@@ -5219,3 +5219,79 @@
   source_type: media
   note: "LLM 预分类建议(med):新CEO首次欧洲行，高管动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-11-apple-344
+  date: 2026-12-11
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "苹果 iPhone 18 Pro 官方降价！但数量有限"
+  quote: "苹果 iPhone 18 Pro 官方降价！但数量有限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EcDRGc0Z5eUF4bUlqT0RiNEpHSmEzd1ZLbXdCRXVfVzhCczJTWVQ4R1RLVDdTbU5KNy1nRnV4bGNfOG5GX2hQN0RiZnNadGN1MU9LVWFEYzFGU3ds?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):iPhone官方降价，或涉需求信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-apple-345
+  date: 2026-12-13
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果Apple Pay在美国市场正式接入PayPal“先买后付”服务"
+  quote: "苹果Apple Pay在美国市场正式接入PayPal“先买后付”服务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5mNy1pbTRxSjZldUk2MjBEck9SaDJ3dl9QMUsxVmlweldhSFl5NlBWanRVOThQbHJhOGJFczhzb3FLcVJUTUJuQXA3N2g?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Apple Pay正式接入PayPal BNPL，业务合作显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-apple-346
+  date: 2026-12-10
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果打造冬季主题微缩村庄模型，汇集旗下Apple TV 30部影视经典场景"
+  quote: "苹果打造冬季主题微缩村庄模型，汇集旗下Apple TV 30部影视经典场景"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE10SFNfb1hzbGI5TEtLem1XYnNuT1JoMGdsUzNYUUJVakVrM1M0NG8xa1NwMUY3U2Q0X3NPcm9hUVBJTVN6cXNoTmxaZG0xME1yVnc?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(med):营销活动，展示内容生态，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-apple-347
+  date: 2026-12-11
+  dim: W9
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果上海办Apple at Work，三顿半哈啰小鹏汪氏皮影落地端侧AI"
+  quote: "苹果上海办Apple at Work，三顿半哈啰小鹏汪氏皮影落地端侧AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1jYUIzOTlYckd1M3U2Mldiay1yakJELWhYZW1DVEh1OGZncTVONU54ME5CaFoxdnB3VXF5SUkzUEg4czVXTWM0c3hRR0RRa3dOLVhwWm1mVENRM0Z1U1hsRlBYYUtrSGU3UXYwTzlvaUg?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):中国市场端侧AI落地案例，业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-apple-348
+  date: 2026-12-12
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "随着新广告宣传史上最大 iPhone 显示屏，Apple iPhone Duo 供应跟上，假日配送无忧"
+  quote: "随着新广告宣传史上最大 iPhone 显示屏，Apple iPhone Duo 供应跟上，假日配送无忧"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi-wFBVV95cUxNTi03Y2RyTXl4TkgxUkRYblNUbWgwcmdYTUFsSFJnSlRlS3k4LVNtdXQ5cW0xNXBoc2pvZFlMaDJ3Rk5QTjBGNVZNaUt0eUVFUlZ3YmxULWFsdndBTUVKMDVfSkdWc3BVbW9ONlJiaXBrRGdWZVBwTzhkQ29nU05OT2c1VFdoRWFwclBLV3NLTmRZLUpqeWdLaTFsNndPVnVCN1Y2OUE4THhzTnl2RGlsTnp6YkxnUU9vdXQ5Zmw3UE02S3JHbGdieUhmbTlmZ2tRTS1zZ0tGckVMb29MYUNxcEpraENWUmJvOTl1ODZfUFc5dnZXOTJZamIwNA?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):iPhone Duo旗舰广告与供应保障。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

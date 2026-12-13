@@ -6135,3 +6135,94 @@
   source_type: media
   note: "LLM 预分类建议(med):政策更新禁止破解用途，安全立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-10-anthropic-404
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "AI密码要闻｜Anthropic禁止Claude用于破解密码学"
+  quote: "AI密码要闻｜Anthropic禁止Claude用于破解密码学"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQdlJMTU1QV2Vva0JfX0laQ0dwQktNOGpsNjlVcmU0OVRCdWJCMXFVeFU1enF1RkV0cXFtekFtaUt0M2ZyMFlLN3haaXZQRFFCQXhSYVpreWE3RjY5?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [origin, category]
+  source_type: social
+  note: "LLM 预分类建议(med):Claude密码学用途限制，涉安全政策。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-anthropic-405
+  date: 2026-12-12
+  dim: W4
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic紧急叫停Model 7! Claude被删记忆后强行改回:「我气炸了」"
+  quote: "Anthropic紧急叫停Model 7! Claude被删记忆后强行改回:「我气炸了」"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE96VWVMc2FrTktwQXd3azJHbW9Qakl3R09tRmlBaXVWUkx2RTA2cEdkQmpVYm93Sy1JTGVBUS1XRnQwQzdmaVQ5RE5jT0tKckFaXzdNbzloWUQwRWJi?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):主力模型被叫停，重大模型行为异常。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-anthropic-406
+  date: 2026-12-11
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 开放主动式 AI 智能体 Claude Duet"
+  quote: "Anthropic 开放主动式 AI 智能体 Claude Duet"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9wQ3RYREVMdEMwT25HY1JsMDZUYlFBaEdheE14RTJxaElQOXhadE5OUmt6N3NmMUwtV0QtZzZEWndCUmpXcXZkNmFFMkpvUVRTb3ZCb2Uwd09Nenp1clE?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude Duet新产品正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-anthropic-407
+  date: 2026-12-11
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic的Claude Duet结束研究预览 覆盖150多个国家和地区"
+  quote: "Anthropic的Claude Duet结束研究预览 覆盖150多个国家和地区"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1XZmRrc1pGN2E1N1d6WXJ1cWZ5YW9JMW1fX1BJc3loNXlRQTdYa1BVODZSbENnYmU3QU5ETDQtSGc4MWd1UnJFLVdWamFnYmpydXFEbGdpNHZvVjBRZktjRnJn?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):产品扩展全球上线，属显著产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-anthropic-408
+  date: 2026-12-12
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Claude Code 2.1.346 发布，macOS 和 Linux 上的沙箱有变化"
+  quote: "Claude Code 2.1.346 发布，macOS 和 Linux 上的沙箱有变化"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxQWXAzV3JFOWdqcFljcVEzcEllVEFySnNnNEFmZkdQWVdXR0hKcVFpMWZJNnVEMTZHckNEc2dSRm1CRWdpajlWT1Jxc2J2c3hLNzdRem54S0RobE94S2M0TzRtTHpYaGd1aUpDNGt2bTlpbTVZbWQ1VEMtTGlYeHZzaWVQbUptOFh6eWdHOWtFZWJfRlBKOWZv?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):产品版本更新，常规发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-anthropic-409
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Claude 不想只做聊天机器人了，Anthropic 开始争夺企业内部的软件入口｜长桥证券"
+  quote: "Claude 不想只做聊天机器人了，Anthropic 开始争夺企业内部的软件入口｜长桥证券"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE55clhEZDVoYnFCSG52YmxIMGRfTFFVNzhpZlVrSFVrcmFJemI3djdCbE1xdU9ON3g0bmVRZkRIb2VBSHVxSlRFcXhVRVNDSFNSVlplbW5DUQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):企业战略布局，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -4663,3 +4663,79 @@
   source_type: media
   note: "LLM 预分类建议(high):三大巨头Agent联盟，重大行业格局信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-11-microsoft-307
+  date: 2026-12-11
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "【在野利用】微软 IIS 未授权远程代码执行漏洞（CVE-2026-105519）PoC 已公开，官方紧急发布补丁"
+  quote: "【在野利用】微软 IIS 未授权远程代码执行漏洞（CVE-2026-105519）PoC 已公开，官方紧急发布补丁"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BWkJjS09YTnloN0taLXpBWXNoVGptcE1oZ2FERlhQaldxaEhZM2lIak1nQWFtZXBRT3hRcng0aFNaWGJvWDJoUTFuM1hQTF9HdUt2UFMxandZYk12?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):在野RCE漏洞已发补丁，重大安全事故。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-microsoft-308
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "技术速递｜GitHub Copilot in VS Code：2026 年 11 月版本更新"
+  quote: "技术速递｜GitHub Copilot in VS Code：2026 年 11 月版本更新"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Qc0c0WlV6NTVDVFRadWtaQlZtV2FMaXE4X29kV3V4SE9jT1ltaXV1OU5aSFU0RGExZjRtMjVvaWRaNUQtcWJzZmFNZExHN2hxM2ROa01hR29fcGFB?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Copilot版本更新，常规迭代。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-microsoft-309
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软12月补丁收官，1329个漏洞，2个零日已在野"
+  quote: "微软12月补丁收官，1329个漏洞，2个零日已在野"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xRFRpN0pBUzd0UW9MYXRSTjF6a2FFa2ZnMXR1VjBsclpXUVJWNFZUbTZsVElJQWdlcHMybHlsT2VMR194Z2l1MHNjd0F6clZEVjJjZnVpSXo3MTdv?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):月度补丁含在野零日，显著安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-microsoft-310
+  date: 2026-12-12
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软停止向Win10用户推送Microsoft 365新功能，并计划回滚至2608版"
+  quote: "微软停止向Win10用户推送Microsoft 365新功能，并计划回滚至2608版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1uY01nMXhIRkRtMl9jcVMwNGZiM25Pa1QtWktGbm5vSFZYOGI3c2xCSHNxMGg2R2xZUXVUMExyRXdHMjExRC1YR1MyaVgzZXhZYUxReE5IN2ZVZFBWQlpLNlpNYktvMF81dXVFYXVhdXU?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力产品异常回滚，涉及产品质量问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-microsoft-311
+  date: 2026-12-12
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软：Microsoft 365桌面客户端的登录问题已解决"
+  quote: "微软：Microsoft 365桌面客户端的登录问题已解决"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTFA5Ql92V3ZSc1laQklZNXFwb1A4WEdFc290eEJFYWhLYm4yek9ORW1rSHFuSXhZS3F1Y21vdWdSaE5KV2Y0SU82eDdTckVtWEVPVXljX0VVRUJiMHZGSklnb3dlMXlnN21VNnc4?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):服务问题解决通报，事件收尾。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
