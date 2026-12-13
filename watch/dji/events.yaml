@@ -1594,3 +1594,19 @@
   source_type: media
   note: "LLM 预分类建议(med):农业新品线发布，官方产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-10-dji-104
+  date: 2026-12-10
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DJI大疆发布Osmo Pocket 4P增距镜：1.7倍光学增距实现5倍光变，售价299元"
+  quote: "DJI大疆发布Osmo Pocket 4P增距镜：1.7倍光学增距实现5倍光变，售价299元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE5UOHNaZk9nWHJGMGU4WkZiRTVUekNnM3FqaVc2M3ZHUHF0QTd3X2RybTVWbkNNNFdIdUZ4ejJCeXRCd1pEVUdVcg?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):大疆配件新品发布，定价信息明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -5005,3 +5005,124 @@
   source_type: social
   note: "LLM 预分类建议(med):英伟达参与的研究成果，技术能力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-11-nvidia-330
+  date: 2026-12-11
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看英伟达新规：海外客户只能租 GPU，不能买，租算力要实名和监控？"
+  quote: "怎么看英伟达新规：海外客户只能租 GPU，不能买，租算力要实名和监控？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tRmNoSmhwRFlGU1R6cUpnU01HUEppRENubHJzakVmdnljOEhsb3ZiSExwanE2S1BsUXFIYVFHNHB2OWs0c2dVTGV5Z1ZXZHR6dWxPREE4cm9lUHV0Y2ln?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):涉监管管控与品牌政策，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-nvidia-331
+  date: 2026-12-11
+  dim: W5
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋第三次接受国会问询，就个人行为及安全判断失误道歉，宣布英伟达将对经营方式作出重大调整，怎样解读？"
+  quote: "黄仁勋第三次接受国会问询，就个人行为及安全判断失误道歉，宣布英伟达将对经营方式作出重大调整，怎样解读？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBZM0RUY2pfLUp5dzMzMVdibXBUcVp1QTEwVHlETHNGeGFYRm5aRm8xaXZQeGlNeUJKanN6NUFTMnV6aHctTndlT0FYVUlzQmlDcXE0VDJFUi0xMTl4dEV3?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CEO国会问询道歉并重大调整经营。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-nvidia-332
+  date: 2026-12-11
+  dim: W4
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国"
+  quote: "英伟达CEO黄仁勋就安全疏漏致歉，承诺遏制超级智能芯片违规流向中国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxQcmg4aDdxem5IMXgtSlJNZmxEb2ZmeUd0NWF4bG00M1lQek8tZFFONHFoTW9KdFZHQTU3cFFUdjl2X2FzUmZhTWV0aGNfYXRTVHBUUWpuZUM5QW1YeUZWclRaZEExYXVmQVQ3SDRkNWFKU2JibHdtSGZsQ0x4LUdtM1Z4M09OYTFSREJlYV9STGZaOEo0TmJRcnFXMWhTbXVNbTNWU2RzOE5iQm8tTWlIRE5Fa1pNSzY0QW13T0tNS2t1b1dBT0x4QnkxanXSAc8BQVVfeXFMT3g5dFJNRy1naUdaaVpTejU0VVlrY3pydDAzc2plZ3pXOGtQaXI0YUVUY2hjQjNUOHh6ZWtCSlZKT21nX1ZsLW9CNC0xRHEwX0NGU3VqbzV0UDF0T1RhNHRmUG95U2hLbEhwajctOHVaX0I2dDQ4RnNfLXJxVDNTSkFGeTh3dEtsZlp5NjllVnFMVG1OeDlQQkJ2cG9KWnVBV0gwbjRzS25hNG56bW1lYm9wbW40TUh1WVh1eU45Y0YyZjlfYnEyQWk5bUhzdVNJ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO就出口管制违规致歉，重大合规事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-nvidia-333
+  date: 2026-12-12
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "PyTorch 与英伟达联合优化 TorchTitan，在 NVIDIA Vera Rubin NVL72 上实现 4 倍训练加速"
+  quote: "PyTorch 与英伟达联合优化 TorchTitan，在 NVIDIA Vera Rubin NVL72 上实现 4 倍训练加速"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE95QzdjUGRMczZlNTMxdlJvLTBHc0lzOGFtV0ZXaWhUNTZhNW5zbzU0QkRLejlOV01wdWI2ZnNXVXk0TXpYeG8zVnlCUkpOc1RfMVU2cVhkN1RPYnNYenc?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):官方技术合作发布，旗舰平台训练加速。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-334
+  date: 2026-12-10
+  dim: W9
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达支持的数据中心建设商Nscale因融资受阻暂停Anthropic项目"
+  quote: "英伟达支持的数据中心建设商Nscale因融资受阻暂停Anthropic项目"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxNa0VyODNjNVpqTVBMdGpvenYySEdfUkVKb1I0UEF3ZUJ4bVFqN1dhc1FodXN5SW9oRWxmOVBjaFN3Tl9fMUtGYUxxdWhUeHNsM1d4NFA3R0VzVXd4aTBQVnFrX2xjdE1BdlEtYndUSU9tMzJ0enA2dGFuM0V0Q3I4OTJsak8zWFlpUzE4Wl8tUkFQYlJ1djZocHVWTHBMUUt1YjhUR0VZREc4N3hib0hRcTNfbw?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):供应链生态项目停建，涉供应模式调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-nvidia-335
+  date: 2026-12-11
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "戴尔大跌！英伟达调整AI硬件供应模式，Nscale数据中心停建影响订单"
+  quote: "戴尔大跌！英伟达调整AI硬件供应模式，Nscale数据中心停建影响订单"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxNWmtVLXpLNWhmYzNSU1F2X1JqcU9saVZxbllhSF9wMUZUYlczLW1TcW1Ya3d3MUVtQ19BLWlDRExDQlpzVDI3aHp4OFBUVzBpUVRqOXRPc2Q5LVhPVTFKQjhlZVl6bGJOeDZhdlV6SDFSdGczTnVwdjhXeDRVSHM0Qm55cllfd1gxMkNYQUVhTExERXlZS1RXeGNYWVdzMEM4Mnc?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):供应模式调整冲击伙伴订单，实质商业事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-nvidia-336
+  date: 2026-12-12
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "“It’s Crazy Important That Nvidia Works,” Says Palantir’s Alex Karp. Nvidia’s Open Models Are a Big "
+  quote: "“It’s Crazy Important That Nvidia Works,” Says Palantir’s Alex Karp. Nvidia’s Open Models Are a Big "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxPa09jZEtYWXhfQkUwRzdiTzZ3eGZvd05OemE0aTR1TmdfMjRfQzYzZ1cyNVp2Xy1RU0loV3VrcGdadTlMVURXN0J4bm1uLXN4NVJ0Und5MUZaX081Uk55R3A1aHZMeXpINVJiQzdsZFVsdUFCVjlUMmpsS0EtbDBlYi1WcmRWTG8wT3VVdzBpS2oweVZqcFZlWi1EVjdkY0dvS0pxUGpVYkNiRHRfV3hOSGZobGRzYVl3RVAybXZkVmU1dGpJOEt3XzdHUGs?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Karp力挺英伟达，行业领袖背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-10-nvidia-337
+  date: 2026-12-10
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋三赴国会接受质询 承诺加强英伟达芯片流向管控"
+  quote: "黄仁勋三赴国会接受质询 承诺加强英伟达芯片流向管控"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigANBVV95cUxONUEtUzlXdnJjcjU3ZWhKdUhYdlhYVk04b0hndzVYalhCdWhqNzQtUHd1dHloV1NHZmp3S0hvQUY4RXhqYVhSN0RxdW51dDAyMnlSb1BSY2xDTTVMaWpVTzlsdnM0cjRRNm1NRnp4OWZ5T0J6T05IdDA5VHczdlQzTHA2Q19ZWVdxMHRaNWsxc1hhMWRjV2xoM1dSckFGS1JjVDBlU1pXbjVzYTFpU0JqWmNaLTB2bHVDRkdrWDhGbHZwMzFTRWdybF9OZHB2MFV4b0QzQWU4d2pXQldReDM1R1dubFByLTg1VVFhUDBIUGZqYi1ra2JWeGZPSldwYmt1SWl3VzczbjZLeEF6QTVSVm53dld0QVdvSXNIeFgyTUZNdW1UYmpCSUJNMWhzdWt0bUdocFFNcU1PejZvaVpUY1J0aWNYWnJEQktDUlJISmlNS3pRNEU0UE13WGVJT3M1VlBTUmlJYUhZbldmd2hkbjhPclBMSXlxWXR1Z2RWMkI?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity, origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):国会质询+出口管制，监管风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

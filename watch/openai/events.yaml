@@ -6127,3 +6127,154 @@
   source_type: media
   note: "LLM 预分类建议(med):营收与旗舰模型表现不及预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-11-openai-402
+  date: 2026-12-11
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Breaking world records with ChatGPT"
+  quote: "Breaking world records with ChatGPT"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iZlItNWR2U0pWOUhDTzRvTUtvWFA1Vzg2SGdtdy0wQl82c2p4clBXZ2wzcmJ0ejk2VHU3c0F6clV6Y1JFRlFpYkUxU1J0Y0N5UDNQZlBRRlNUTlduV1pVaHBSbTM5dw?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方公布ChatGPT创纪录，里程碑事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-403
+  date: 2026-12-12
+  dim: W9
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？"
+  quote: "如何评价OpenAI刚刚发布证明拓展黎曼、ABC、Schanuel 猜想，以及算术张量几何新分支？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1IQnFtb1AwcFBRWXJCUmJBSFJ3ZkZVcHpWdVpDc0xETllKTHh2Q2RpRktsNVFOTk5nX01PTmVPc1hBZXNEaV9GcU13RUZSWDZhOFVZX2FNdXZJRHFZUXNN?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):OpenAI重大数学成果发布引发讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-404
+  date: 2026-12-12
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数"
+  quote: "OpenAI首款消费硬件亮相推迟至2027年，IPO前景添变数"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6bGxwbHA1eC05M24taUR2U3paeml6RmNxQUVtRFVWRkdKSm5kM3pQT3Z1ZjJTNGpLWjJoYmFneG8yQldHS3Yyb2Qydm8xSHA5c2RtOUI3VDcwdTFx?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):硬件推迟与IPO变数，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-openai-405
+  date: 2026-12-13
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI新模型失利 三家客户支出降95%"
+  quote: "OpenAI新模型失利 三家客户支出降95%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yM0NGS0VGWURZX1JwdHpTbjdfMkVpVHFkcXU5LU9Sb2Uwd3pQYTFEem1xMzhQR21pWkVhX19fYVJLQ2NYVUtvR3duMWdJZ1cxUjBJTjNqUnZZZlZsQXZCdQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):模型失利致客户支出大降。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-openai-406
+  date: 2026-12-13
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI内部数据揭示，上代模型有多失败"
+  quote: "OpenAI内部数据揭示，上代模型有多失败"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOenZTRDdwUFpjTV9ISlJYWVhxdlZncE1FYng1aWVnMlR1Ui1UNURhRmM4b1hSckoyYk56Sy0xV2pLQTVERm5UZUw4alZYN3o0anhSZVp1c3pJZ0lWMzJUd0t6Rk42Q1VCZ3hiRy1yRnlHemdmTmRYTERxaWlIME5MTDVmeWxMM3F0OW9acg?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):内部数据曝光模型表现差。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-openai-407
+  date: 2026-12-13
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "营收不及预期后 OpenAI CEO用新模型“求原谅”"
+  quote: "营收不及预期后 OpenAI CEO用新模型“求原谅”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE5iRTBnVW91T2c2aU01Ym40UmpRRjhzeUJfR0RMbzYwT1BGeUlBakRaR21kZFNTcDVFbDRGZDNrS1U2a25LWFZCQkpxV2JfVFZYdjJWNEZSZ25RcWptNTc4ZEdRT0tEV3paSmxqYmR5Y3d5OUhEdFk0dQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):营收不佳叠加新模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-openai-408
+  date: 2026-12-13
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI透露2027年初IPO目标"
+  quote: "OpenAI透露2027年初IPO目标"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxQd0xzYlVYOHZpZXRYYnZ1TGl6NUk5a24ya0NTekh0MGtDcVZqZVJCaGhwZmN4bFRBeUNwZkR0a0w4amxOZW9FZmx1ZlB3eHZ5eVM2ZnliX3RIaFBZbzh4MF9sRjVYVmNyLWdMZlpXMW11T0JVSEgtY0pObnNZUG9LM2Zn?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):明确IPO时间目标，显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-409
+  date: 2026-12-12
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI单次查询耗电数据遭质疑：美媒称未反映AI整体环境成本"
+  quote: "OpenAI单次查询耗电数据遭质疑：美媒称未反映AI整体环境成本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1uUk8ybE9seGsyaEFWWjVONzZZQXBzb0dtaWlFbXh5ek5wQ0JDVkh3WjZ3Y0dVR0pUSm5PQkl5R1JhQU9qY0Q1c0s0aEI?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):能耗数据遭质疑，涉ESG舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-410
+  date: 2026-12-12
+  dim: W5
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI发布GPT-6.3！奥特曼致歉"
+  quote: "OpenAI发布GPT-6.3！奥特曼致歉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE15d0VwQURzeGZVd2xUMUxwVGJRX1BiVVBDTHRJUWxLcjYzQTZ6Mno4eG5jZ2FiT3NrU3NLOHl2anFTVWU5bkVXNFlMb0NvMDRpaDE1SFAtbzg?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型发布重大版本，含致歉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-openai-411
+  date: 2026-12-12
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI的硬件野心先在上海落子 布局供应链运营"
+  quote: "OpenAI的硬件野心先在上海落子 布局供应链运营"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE83UklRRGZMTjYwSmE0ZjlxZ242OFBiSWZFdjZTRUV4aUFwTWx1WndJUWFBMnE4Tmpsd3VGaWxmUlc1S0VMWWIyUVU2MHVlSnEwZmtvSFpobWNGYklEdjhDbmxGaDhaSlpVQkszSTlObWQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):供应链布局，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

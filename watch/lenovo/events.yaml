@@ -2102,3 +2102,19 @@
   source_type: media
   note: "LLM 预分类建议(high):股价因AI需求担忧下滑，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-11-lenovo-137
+  date: 2026-12-11
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Lenovo Group Stock Slips 8.2% in Hong Kong"
+  quote: "Lenovo Group Stock Slips 8.2% in Hong Kong"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeXVCRDBndWtDbk9rT0J6QlZHMzhfMUFvTmZMUGdOTDZiM1RZYnU2dzl6aDRUTGZXOWdWdk1UbVhtNktQZ3g4WW9hc0ZwUFI3UDA4c0FVbEZLYjdsYkkxRk93MmM5eUFQTkhSLWNNZHZHWW9aQXBZVWQyZzZaYm5DaWxGMEtfVHVUTms0NExxSlliRFpiUjNNalZlRElvaDFzd001LWJnOHdQZHRBX25lN0xrZV9lcVpkcGdhV0tRd3IwNFk?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):股价大跌8.2%，显著负面市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

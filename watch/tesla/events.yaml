@@ -4659,3 +4659,109 @@
   source_type: media
   note: "LLM 预分类建议(med):马斯克披露产品路线图，产品规划事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-10-tesla-307
+  date: 2026-12-10
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "6万台纯电动车真实数据：特斯拉是冬季续航衰减率最低的车"
+  quote: "6万台纯电动车真实数据：特斯拉是冬季续航衰减率最低的车"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5odDRLaG1VNEhOTGlYdTNHTndyR0NpbndTdnVwd2JXQVBwbFpPaTd5UENFc2sxbXNtZDdIdkFYdEFhQ1BmbU41WEl3SzdBTkFWRzdCamsxaXlNaTZl?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方数据佐证产品力，传播价值一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-tesla-308
+  date: 2026-12-12
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "5美元一次！特斯拉Cybercab无人驾驶出租车登陆迈阿密"
+  quote: "5美元一次！特斯拉Cybercab无人驾驶出租车登陆迈阿密"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZE5GelhnSUFIY2VmQnNNTjFpMTV5SGNYR2xYUWtWNGk5WjJTVEszekNodlVzNEhtb3JxYjJSb1JyckJPY0ExZS1qRUpQdjN5YmYxakFMUGdQbHBI?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):Cybercab新城市落地，业务进展显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-tesla-309
+  date: 2026-12-12
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates?"
+  quote: "Tesla Was “Going to Make $8” in 2025, per George Noble, and Made $1.66. Why Trust Today’s Estimates?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxPUFB0VVkzVFMwYllhSzRwcGhEWmdTenZWVHhtMUVFNDM5T3ktWnNVZ2o1aGdpSk1uZ0ZTYVFlVFpROUVDZFp4OEtEZldmWmJjSFVEQS1KS0dJamRpYWJGdm5ocVB5OG9Vdzl4Tkw5RTB3M0RwZW42OF9XU1J1OWJYUkJFd3NUQVNCZDNmTXlCbVdZOTBYdEJjQkg1NTY5LWtxSzF0UkY0Z19BbWdDX3VTVHItemJpZk5Id1lGdw?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):质疑盈利预期可信度，涉财报实际数字。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-tesla-310
+  date: 2026-12-13
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX会与特斯拉合并吗？巴克莱称年内或有进展，AI整合成关键"
+  quote: "SpaceX会与特斯拉合并吗？巴克莱称年内或有进展，AI整合成关键"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixwFBVV95cUxOTnM3QWl2SFpTSzd6bE1aRFo2RFpEVEdqb1dMcnAza3ZkVU5KV0tkemtkV09Sd1Z3NFpRSWdXcUI4V3hEWnhzMUpFNXhBbHRpMW01UHppUEhlQ2JCRHF2eE1pNVVwRXZyOUp1M3FhQnREU1dQVy1MTzh3Sko5blVDci01R0FycnR1ZkxxTWZGMzk2OG1FTkwwWVRITEFIMVNBVFFvNTNYTHRPRFZ3SnEzMWJoN3Z4U2QybHZqckxGMGx5cG5haE9N?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):潜在合并传闻，尚未落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-tesla-311
+  date: 2026-12-11
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "欧盟关键投票临近民众对特斯拉自动驾驶技术分歧明显- Tesla 特斯拉"
+  quote: "欧盟关键投票临近民众对特斯拉自动驾驶技术分歧明显- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tb24zaTJqWktGQ01RbU50bzBzakdTY2dnbmV6dHBXSHAzSGR2dE0xTU85UFFVakVsVlozM1VWUmN3V19BVVZCQVlpY1BXR0tTV1IyRlBUZ3lURFUtUUx2SQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):欧盟监管投票与FSD技术争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-tesla-312
+  date: 2026-12-12
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead"
+  quote: "BNP Paribas Exane Sees 23% Downside in Tesla Now That the SpaceX Deal Is Dead"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZFFDR0lrWngwU2hISEdXYTZYZ2xfUE8yTjhZcU1JM2Ytc2RsT1cxMXhwMU5VS0ZoNnE1RFVPNklDY1kwNnRFTXJYbkVHTTA5S2RDcExXUF82ZTlORjJUMTFQdDJwWmFkSXZuT29wR0tzRHFBbk05SFRDUDVIdm5RZTI5MU9oRkg3TldkTGtQLXdsQ3ZTMEVBUHByVTZDck45ak1UODZhdzY?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):大行看空与交易告吹，属显著负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-tesla-313
+  date: 2026-12-11
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order"
+  quote: "Forget SpaceX: Tesla Energy Wins From Colossus 3’s Potential $4 Billion Megapack Order"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxQc2VYeXZrVnJtZTFsaTJ5ZWtkOTNXSmNHS2tHa3RtLTZ2N1lFUUlLYUVvMGN1UFV1SU9TVk9peERPR0xtYUI1V09uUHlvNXdTVXhXRFA3aDlMUk54MnM3a0NSYmVzMEY4QkZLRWxCdGtyUE9yd1ktbVhobEJSelMyTi1MQk5FdGhWVHVVYjJxR1NLQS1IbExza2Q3WHdJWFE3RnQ1RU95cEVzWWw4QS16Z1hB?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):潜在40亿美元订单利好能源业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

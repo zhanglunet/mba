@@ -4569,3 +4569,94 @@
   source_type: official
   note: "LLM 预分类建议(med):官方展会发布网络方案升级，非旗舰主线，P1。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-11-huawei-301
+  date: 2026-12-11
+  dim: W8
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX 2026 | Huawei, Royal Gas and Hanwei Sign a Strategic Tripartite MOU to Explore a New Paradigm "
+  quote: "GITEX 2026 | Huawei, Royal Gas and Hanwei Sign a Strategic Tripartite MOU to Explore a New Paradigm "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOdjBpRE1fX2VVa1FUa29maGRtb2g2QjVDVEFTek9QalFUU3pGOUFnWmk5YWlEU0Z6NjZxT0FGSUJNZTU4Rkp3U3dWeE1sVnZMcWtOMUs4MGFVTUFqQW9SY0QwdE9ZQlcybXl5c21Md0NDUmhIUGFpS0wwZUF6aTBsWUdwUQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方战略合作签约,海外拓展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-huawei-302
+  date: 2026-12-11
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何评价华为Mate X8首销三天激活破10万？"
+  quote: "如何评价华为Mate X8首销三天激活破10万？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iT2t6Mlk4S3pULXVXWjF3bjBaWDE2NGlxUnhrTHBmNUlDUncyb0FUUmNQWjNLejlwdE04dUw2cTRvd0RKTEZYaWpPOEthWGdTRkJfbFZKb2JTVmxXWVBn?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰首销数据亮眼。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-huawei-303
+  date: 2026-12-12
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "售64.8万起 尊界MPV上市 华为最强科技加持 埃尔法还敢加价吗？"
+  quote: "售64.8万起 尊界MPV上市 华为最强科技加持 埃尔法还敢加价吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1yRjlZdnRYYlBvRWE1RGZXUi16OEljMW1wSlozbzBPcG43WHlhMnNYUzFwVUx6ZnpnOGJTM21aWXE3cjJxZUtPTldRUDlDM1NDU25OLWRXamoyZWg2?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):尊界MPV上市，重要旗舰车型定价发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-huawei-304
+  date: 2026-12-11
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "GITEX GLOBAL 2026 | 华为、Royal Gas 与汉威签署三方合作备忘录，共探智慧燃气新范式- 华为企业业务"
+  quote: "GITEX GLOBAL 2026 | 华为、Royal Gas 与汉威签署三方合作备忘录，共探智慧燃气新范式- 华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxObGpmcWxIa1dHY25QZnMyWmlYYk00ZHA1WHlRMmpkUC1sNzRSNENWdnBFLUg4Y09fUUUwZFVNV1V5MFc1RVFGX3lGMEVWNEpBLVZMVEE1UVNtaUNheU44RUJXSlpETE1rbEpQakN0NG1fOWxxd3h2VnBMOTZ5VC1XT0hxcw?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):海外三方合作备忘录，业务拓展信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-huawei-305
+  date: 2026-12-12
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "徐直军：2026年华为营收有望超万亿昇腾发货量突破百万- Huawei 华为"
+  quote: "徐直军：2026年华为营收有望超万亿昇腾发货量突破百万- Huawei 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBVRzcxT0dXaXd2ejRWcFA3YUp5ejhCVnZyOXE2WDgtM1o1andGR3N0Z0NMZWVOUXMwRndNYVRhYnZsdFVhV29NSExQX0JmUUp2VFF2Ukw5bHFIUDNwdnNLWQ?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [identity, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高管披露营收与昇腾关键数字。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-huawei-306
+  date: 2026-12-12
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "华为超薄钛金属 Watch Air 公布全球售价和发售日期"
+  quote: "华为超薄钛金属 Watch Air 公布全球售价和发售日期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HOWdFdkpwNWVfMmhJR0lQbndpZVVNN2lnU1JZVGFqdUlCYi1UWVpkVjdjTmlrU2dLWnpzd3l4VmNPMVdreWRfdjVNeXJ3U2JaeTM0Ny1jaHM4NGZpV0I1aFdTb0lhVXVq?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新品价格与发售日期公布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

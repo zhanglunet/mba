@@ -3627,3 +3627,34 @@
   source_type: media
   note: "LLM 预分类建议(med):连续投资三家机器人公司，具名具体事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-10-deepseek-238
+  date: 2026-12-10
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Token价格暴跌，终于可以爽玩 MiniMax M4、GLM-5.4、DeepSeek-V4.1-Flash 了！"
+  quote: "Token价格暴跌，终于可以爽玩 MiniMax M4、GLM-5.4、DeepSeek-V4.1-Flash 了！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPekp3THNNY3hxZmVESmxmMW9FNTMydkJ2QlNGOHI0RGRURER3QzE3VzZuZThsWjRmeU5keVNHaXB6d19IMFVjdktVQV9GdURWN0ZnNFZmRS1aaTRa?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):产品降价口碑，涉品牌但非官方发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-deepseek-239
+  date: 2026-12-11
+  dim: W4
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "如何评价DeepSeek Harness支持对话导入与聊天模式？"
+  quote: "如何评价DeepSeek Harness支持对话导入与聊天模式？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPRkdTYXZwaDMwUmhiYTZfY0J3WUJNTll1TjI3c2pYSzRHdWRNTUp1Q2w5LTlUb1hBbGE5WG5aZXdZQ2NXeklBYkpxVDF3X3k5T3V1bFhRQ3lOUXFnUTd5azc3UFBmQmtIdklTaVJVU2NuajdGMDlpZTJfdjE1akYxaUxzNA?oc=5
+  fetched_at: "2026-12-13T02:31:30Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):社区产品功能讨论，轻微舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
