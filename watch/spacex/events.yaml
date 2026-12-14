@@ -5453,3 +5453,124 @@
   source_type: media
   note: "LLM 预分类建议(med):SpaceX交易告吹引发投行下调预期。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-13-spacex-359
+  date: 2026-12-13
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉或将出售中国业务 为与SpaceX合并铺路 马斯克回应"
+  quote: "特斯拉或将出售中国业务 为与SpaceX合并铺路 马斯克回应"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9BVUVvdUZ3aDg1SjUtWVJmX3lxUGo1WlhOTWhtR2todmVGVmJ1aFE0UE1RZFhfb0RRYmN0MGVTbkJWb05CLUs5QXBGRVkxWEtTODI5V0NfQVBaa3Vk?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):重大合并传闻涉及品牌战略走向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-spacex-360
+  date: 2026-12-11
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "史上最大合并为什么谈崩？34000亿美元，卡在两件事"
+  quote: "史上最大合并为什么谈崩？34000亿美元，卡在两件事"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1jMW9vWkRoX0VQeTFMczFuLVU5NUszMDBjenJZdktxZWZYamNhc1ptN0lJYm8yblRRR3d5VVdNMmVKanFYZThSZlJNMjNZSlhTcGZqVFhsWUJnWXdF?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):超大合并谈判破裂，实质商业事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-spacex-361
+  date: 2026-12-14
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX与特斯拉合并告吹，马斯克铁杆粉丝深感背叛"
+  quote: "SpaceX与特斯拉合并告吹，马斯克铁杆粉丝深感背叛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTBwbjRSellPVEQtcGxXYlZVTVRyVGVzYlkwd19EZ19ySHJYZWNNMmdoVmU0c0VtNWtRVUlnaHNXdEFJV0g3ajN2blFQV3pFazBmd3ViOWRxcmxGRUV5eFVVTmdQdmxkVkRjdTV6eTlQU2RvZHN4dVk0TUlFQ0hTdHp3?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):粉丝群体情绪转向，社区舆情信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-spacex-362
+  date: 2026-12-13
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克驳斥特斯拉SpaceX合并溢价传闻为假新闻"
+  quote: "马斯克驳斥特斯拉SpaceX合并溢价传闻为假新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOWDFmeS11bXM1ZGZHLVNsSEpVazRTOWlxNXZRUTUyTmN2MzlPUDljSXJqaE5rZHRpYlBqcVRCVVdDNUZ0UHV5bUJLTTg2emtxOEdfSEJNRkFDZm5EeEhfajNaMFJibVFCNTJZY3ZweDU0MTNhV2hZQ29ZcHZGSGlGcFBn?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):高管澄清传闻，消除不实信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-spacex-363
+  date: 2026-12-14
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "与SpaceX合并告吹，华尔街集体看空特斯拉！法巴暗示股价将再跌26%"
+  quote: "与SpaceX合并告吹，华尔街集体看空特斯拉！法巴暗示股价将再跌26%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNODlKMDlyWlhFa1JiWGp2Nk9yaXBWQlgyUDBfcTBUZTJTSmFhTVFXYllJQXN6WTRYZGd4ZWdnajRVdEFHTllKSS1oUzlCbVI4NmhhRmJqOHVXaXFib2lKLWJBeURUc1RuRlpkS0pHMmctdXIxalBYSjc4Wl9YTGVMdE14cWd3UHZRaFBCQWFPbklOQVNsOWdPYUZR?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):合并告吹引发华尔街看空，实质负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-spacex-364
+  date: 2026-12-13
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "白线观察｜特斯拉与 SpaceX 终止合并谈判，估值分歧阻碍 3.5 万亿美元整合"
+  quote: "白线观察｜特斯拉与 SpaceX 终止合并谈判，估值分歧阻碍 3.5 万亿美元整合"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiugFBVV95cUxNUEJITmYwNGtDRDdJYmc1WVRBNFJodU5iV1hITlVPdExFUWFDbl9KcldaRUV3eGN3b1BTOS1FOEVBZTlZaTZzaUJtTF82dWhqRzdXS0Z2X3lVRzNPbVJyWkRocUduZGhHb2ljZVZ0SmlMMGpQZFJ1MC1TeWw3S0VKdHRVNkdXT2p0cFBKZjVuSmZsOVJld2tuNFBaUlY0b05wM1Y2dVNRM19tOEdBQnBkcExKQkV2bTZ3Unc?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):终止3.5万亿合并谈判，重大战略事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-spacex-365
+  date: 2026-12-13
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克一句\"假新闻\"，否认特斯拉与SpaceX合并谈判溢价传闻- 今日焦点"
+  quote: "马斯克一句\"假新闻\"，否认特斯拉与SpaceX合并谈判溢价传闻- 今日焦点"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5KUmFOX2F3a3JqNmJpMmYtNlZEOTR0QjF2LVQzSHZhbFUwSEM4clNvM2pIOVI0NVl2SHZ6RzJVYjhOWjlKdkdPRWhtUGNNa0lmbjdxRjM2azI?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方否认合并溢价传闻，澄清类事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-spacex-366
+  date: 2026-12-13
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX：超重型助推器已抵达美国国家航空航天局肯尼迪航天中心。"
+  quote: "SpaceX：超重型助推器已抵达美国国家航空航天局肯尼迪航天中心。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE0yQjBaRVk3Rk5BTG5JMHhhY0U1ZHlHYnFvMUlBTzUtRTVfMmpTZjRUeFhkSjBnaHBjRXI0VXZwSEpWa29BN1pKWTlUTQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):超重型助推器运抵发射场，技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

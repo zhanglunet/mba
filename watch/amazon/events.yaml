@@ -4332,3 +4332,124 @@
   source_type: media
   note: "LLM 预分类建议(med):AI功能正式发布,产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-12-amazon-285
+  date: 2026-12-12
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊AI选品工具怎么选? 119 项数据实测记录"
+  quote: "亚马逊AI选品工具怎么选? 119 项数据实测记录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFV0xQZHk0UTRYMk1DbzAtYTlOVzFHRjJPQ3laenY1RWQ0bU9NZ1ZnQWxieTByb0ZmazFWdVp3MGE2d2Fmb2JFaWhyM014d2YzZGpLblVmWnhpZzkz?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):实测工具表现，有一定信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-amazon-286
+  date: 2026-12-12
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "贝索斯，又收获一个万亿独角兽"
+  quote: "贝索斯，又收获一个万亿独角兽"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBic1RWYUFza200TDN2V1ZKWTc4WFdjUEZ6VjR2MVBMbGJQdzM2c0VjZWpKY3ozYmNnQXh1cWRwSWVxRzgtdlZtUUlla1VpMU9xTVNjS1NaT05OYmZB?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):贝索斯投资获重大估值，品牌关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-amazon-287
+  date: 2026-12-13
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Ama"
+  quote: "“The Most Important Number” in AI Is Now Anthropic’s Revenue, per a Top VC. That’s Good News for Ama"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixAFBVV95cUxQRHc5LVJ1dmdBUGFwNi1FT0VsZEhYUzQ5TFpxakxlTjVDY2RyRDlzSWVPdEkwR1dkLTJQWFVHNHFvUGlVWnRKUVg0MjFDUXVvemxNZV9zbDR1a1V0dDV5S2ZteWt1NGZxeU00NmZtV2MtZy1fMDd6blRzNUt5OVdMM1phTThqLUd4aWVETTF3NGhNMEdkRDBVV1NrTm1hQlVBdW5PaUgyZnd2ZmVKYmFsNjdySktRM25LWERHTW5CRTZSWmRh?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Anthropic营收利好亚马逊AI布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-amazon-288
+  date: 2026-12-11
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AWS AgentCore Payments支持智能体商务，Stripe、PayPal与Amazon Pay首批接入"
+  quote: "AWS AgentCore Payments支持智能体商务，Stripe、PayPal与Amazon Pay首批接入"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9rcEcyUjFvQnNhWFpxSkpEb3libUttajBhcEh3ZTVKTTZ3ZnM3VERKVXNpbTI4MGd5Z3lleVZobUktLTRSX3NtYjBhWkt4Zy0xOUtkUVUzYzFTZm94ajhCaEo5aw?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):AWS新品发布，支付生态扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-amazon-289
+  date: 2026-12-11
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "《无敌少侠》第五季首批剧照曝光，将于二月在亚马逊Prime首播。"
+  quote: "《无敌少侠》第五季首批剧照曝光，将于二月在亚马逊Prime首播。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxQeHZmRVlwaHAzNUs3N0pXQjlPT0FTamJ1aUpDb3hOdWNEZ1ZiYktsRlhoQlplNTczY3J6VFk5X0JFQ2pTWFBPX1BMdjAtV2NDQW9TS2J4MXpudGxqYVUtWmo0anZ5OWc2VWRiMVVrMDF0Y1VTRGpBOTdKT3VpWjNack12UFFWSk10clg3ZjJhOWRMSlIwWFhFQTZXWDVtSlBjRDA4N0JyaUpRODdTdW1iZkJvN2hFZkppaXBPRA?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):Prime内容排期，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-amazon-290
+  date: 2026-12-12
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "紐約市擬出新規 亞馬遜不得直接指揮外包配送員 下週表決"
+  quote: "紐約市擬出新規 亞馬遜不得直接指揮外包配送員 下週表決"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5lUlB3ZVN2dHNQeTdiOU1LNjJuQ1dVLUVEMEd4UFRuUndJTkxiaUJCd1lnV25lRGtWS2xQbkFiQlAtLVN5RmJaQzhKNjRrQ25TSHVDV3RrbHdscGFYMUVNYXJB0gFnQVVfeXFMTkU3N0oxQXFjMVowLTM4Tnd3NTJsdXhncFpnTHhQakRFVWRSTEhHME1kdWptNE9BZDRVN3BnMVBkUFhRZi1ibUZ6VWNjNWRWaUx4Q0QzS0VoYjJfSnJxSy15d3ByT05hVQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):监管新规涉用工模式，或被迫改变配送。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-amazon-291
+  date: 2026-12-11
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊将于2027年推出葡萄牙站"
+  quote: "亚马逊将于2027年推出葡萄牙站"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFA4UHJZVmlBOEUwYW1jSW9Vbzg1NmtXODVWN0tENlpibWtOM2VIQ2RFR0MwZjFwTkRUUHhuMHBWZXo4cngtOW5oM0xhdTFyejlTTkpBOEFPOE5qQ01IVnlyTQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):扩张葡萄牙市场，业务进展事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-amazon-292
+  date: 2026-12-11
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊公布$30亿俄亥俄州数据中心园区的空气质量控制措施"
+  quote: "亚马逊公布$30亿俄亥俄州数据中心园区的空气质量控制措施"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPQVE1RGpKWnd3MDVjcnpKeHBobkRaWUhCRVpFeDlCTXNZc0VkdmZGSXVQaWpVUHRpbzQ3cHhTWVlRcGdkOHV6eEtFNm1UcTNoMjBsQ05PX0psVkJISDhNV1FFVHViaHVTNXFuRzNEN2lMZkk5SldiOHVGNTVROVdIejkyeUxKdEU2aU9CaVZlYlZTUmpHbWVNVDJaREpXMEQ2a3FyUDhpbEtoMGlRenZISQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):数据中心环境措施回应公共关切。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

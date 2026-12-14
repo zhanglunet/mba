@@ -5295,3 +5295,79 @@
   source_type: media
   note: "LLM 预分类建议(med):iPhone Duo旗舰广告与供应保障。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-11-apple-349
+  date: 2026-12-11
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "因为收到表是坏的所以退货，苹果因为表是坏的所以拒退"
+  quote: "因为收到表是坏的所以退货，苹果因为表是坏的所以拒退"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1ER1psTFEyR1NrQ0ZGUHFlUGRjVkFEemlFUlJMdzdxT1F0TndQeGo4VS1fMWJTaHM0YmZfYnJIdUxpQ1F5QzVieXpCZVhYLWphM2Fyb3VHUkJXaG0z?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):售后纠纷个案负面口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-apple-350
+  date: 2026-12-13
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视"
+  quote: "古尔曼：苹果计划 2027 年全面重新设计 Apple Watch 三大产品线，watchOS 迎来重新审视"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFB3WV9FNHdQbU1pZTRoTWg4NlIxa2paOEFDUk9yUWJsMVhTNWxnZ0ZQNXlSNXlOakR1VTdFeVVUU0xHWS1EckVYdWpvczRxaFdHWWo2eVFDY2c3dG9LN1ViX2RTUklFblVRLXBVU2xLODJybkhRQzk2d1Zzc19NRkU?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):产品线规划传闻，属前瞻信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-apple-351
+  date: 2026-12-13
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "iPhone 18 QLC混用与Apple Intelligence缺失：技术真相与用户选择"
+  quote: "iPhone 18 QLC混用与Apple Intelligence缺失：技术真相与用户选择"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iV01DRGFCYXdnREpuY1dhQjdkWmtpZWZEU21TbXN3MVJFR0hmUkxiUnZxZjFOekVfclFlM0dSTU9SbEJ4Sk9yaEFtNHV4cU5ZdDlYMXcxTFBLLUJfcTFwOA?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):iPhone 18技术争议与AI缺失讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-apple-352
+  date: 2026-12-13
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果2027年初新品前瞻：iPhone 18、MacBook Neo与入门iPad齐登场- Apple 苹果"
+  quote: "苹果2027年初新品前瞻：iPhone 18、MacBook Neo与入门iPad齐登场- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE0wbXc1T2RJbkV0dVRYWnhoYVJWZVMwUWIwOUtrUTJpUGVsaDlwSU5UaEdLODJ1Vzd1c3VEaGdxdHF4LXFwWG93QjJJR1o4aUdzblpjdTVjX01RTnM3enFzdA?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):2027新品传闻前瞻，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-apple-353
+  date: 2026-12-13
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果计划2027年全面重新设计Apple Watch三大产品线"
+  quote: "苹果计划2027年全面重新设计Apple Watch三大产品线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBxQ1B3QVV1aW5qTjR2UFhzVS04QUZQamxBa0o4MTV1YWQ0LVRIVjFneHR2RlRFQzlxRWpXZUVoTlF2azVnbzZFNE90WUFuMTVGcDRnY05La3Y0YzQ5M09PeHJEbFdyTzh1VVJRckIzT08?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple Watch重设计计划传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

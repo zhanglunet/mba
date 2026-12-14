@@ -5700,3 +5700,94 @@
   source_type: media
   note: "LLM 预分类建议(med):技术复盘博客，工程能力展示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-11-google-376
+  date: 2026-12-11
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "14 of the top Nano Banana trends of 2026"
+  quote: "14 of the top Nano Banana trends of 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOS1JWM0M3R3dudUp0VFVabFoxa0Ezem9pWTU5TTlSN0otbklrMy1XcVd3TW44eTFBNTF2RzFIdXR6bGo0bTY5djVxdlFWTlU3TVFOSzVzMDgwZnFmaHQ1QXFxQnNRdVJ4ZE5MYnFZWlVTczhxQjBFV1c3eVVHYXc2QmFFdFZxalBvcldF?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方Nano Banana趋势盘点，日常内容。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-google-377
+  date: 2026-12-12
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "如何看待谷歌宣布停止投入TensorFlow新功能开发？"
+  quote: "如何看待谷歌宣布停止投入TensorFlow新功能开发？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5uZlRBbDd5VFQzanUxZFpOQ2pmbnZLZS16V3F1aUFWbjJoa1Nobm5EOEQxdE1UOHJvangyUENPc1cwcHdOSTdQQXRGVTF2Y08yNmRBYTJYNzNsdlJRVEY0?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):停止TensorFlow开发涉生态口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-google-378
+  date: 2026-12-12
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功）"
+  quote: "谷歌Gemini网页打开不了提示Can't use Gemini with this account |解决Gemini显示出了点问题稍后再试（亲测成功）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9LX243QVdoM0hCY1lsWEZuRUFEMC1zUFhlR1RJNXJMMnUyTXZWaXd4TXVQYlY1Qm1DcmZGZzdVaThRQ1E1MThWVE9waUN5NFNLZWNrV3VlOTlTbV9j?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Gemini可用性问题，用户求助。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-google-379
+  date: 2026-12-13
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Google Antigravity编程工具被指过度写入 SSD数月健康值损耗高达20%"
+  quote: "Google Antigravity编程工具被指过度写入 SSD数月健康值损耗高达20%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jem9LOFlkZW9FMVMxbGxBamZJZnVZMzZucjg5VFY5NHJOYTJ4RUJhR2VXRTFPUGRKaGl0VHBfamhfVU4wUW9QQ3JGbTliWk9qVEtDa2dPZmxndmtEVVNlZw?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品被指损害硬件，负面质量事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-google-380
+  date: 2026-12-11
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音"
+  quote: "谷歌发布 2 款 Gemini AI 转录模型：可处理 8 小时录音"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE14SkdHc0t3MDhCX3hMeE9sQ09hN1N1ckZwTGpJTHhLNzZlRDhxajBRWjRzLVdIdXRsODJKbDZJNUhHcGFhYnl3NENBei1fdHVmSHRHTTlaZmQyNUFHeFE?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Gemini模型正式发布，AI产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-google-381
+  date: 2026-12-13
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet"
+  quote: "Anthropic Has Committed at Least $121.3 Billion to Google Cloud. That’s Great News for Alphabet"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxPZHE2bmJiTUV1TTVmRjY3ZFpyYnlTYkZBM0sxSEUwVDZYc1ZxdE1EZGtEeUcyQWRPN0luVFJkZmpxNTFfTU9WdDRuSDlnZHhELW5nUVh2d0xRZC1xd1Y0SGtrTHdhdHk3NW8wS0NEb2lRdDM2MUZhd1dYWDdhbm5yWGhmejIzWE1Hb3pad2pGRVJvazZ2ZmJsTTI3T1dza1dTQnhtdjJuc1R4bzdrUWNBNGdUUVY5UXdHWEdHZ3ln?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):大额云业务承诺，利好Alphabet。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

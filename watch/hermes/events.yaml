@@ -1799,3 +1799,19 @@
   source_type: media
   note: "LLM 预分类建议(med):业绩黯淡致股价下跌，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-11-hermes-117
+  date: 2026-12-11
+  dim: W6
+  severity: P0
+  direction: neutral
+  direction_by: model-judged
+  title: "Financial publications"
+  quote: "Financial publications"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBLanYzN25vaFRBX283eGdYTjFfblAzVjVXR0MweXBPdWJQcE1BTkFyTXNRUzJrU2Jra0w5NHhvN0RNNWExMk1SeDBjLXJDak1VWDlsVEswTXhaX3JxYVFEVV9SeDFxQQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方财报发布栏目,财务关键数字类。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
