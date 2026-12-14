@@ -4765,3 +4765,94 @@
   source_type: media
   note: "LLM 预分类建议(med):潜在40亿美元订单利好能源业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-14-tesla-314
+  date: 2026-12-14
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "SpaceX与特斯拉合并告吹，马斯克铁杆粉丝深感背叛"
+  quote: "SpaceX与特斯拉合并告吹，马斯克铁杆粉丝深感背叛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxNdTBwbjRSellPVEQtcGxXYlZVTVRyVGVzYlkwd19EZ19ySHJYZWNNMmdoVmU0c0VtNWtRVUlnaHNXdEFJV0g3ajN2blFQV3pFazBmd3ViOWRxcmxGRUV5eFVVTmdQdmxkVkRjdTV6eTlQU2RvZHN4dVk0TUlFQ0hTdHp3?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):重大合并未成，粉丝舆论负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-tesla-315
+  date: 2026-12-13
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉与SpaceX合并案为何告吹？美媒：马斯克或许并不需要这场交易- Tesla 特斯拉"
+  quote: "特斯拉与SpaceX合并案为何告吹？美媒：马斯克或许并不需要这场交易- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJdTByWnhpWkJSOF9jT2JoVzVPWGJIMzNJYk04dWtBWGdBUVBGcFA2WVVvTXlqQWoyT0RQZHRuR29ZRTFqXzFvR3pPbjNiejlvd1M3LWwwRjlpTVk0Yk9uRg?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):合并案告吹分析，显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-tesla-316
+  date: 2026-12-13
+  dim: W7
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉FSD迎来欧盟12月15日表决，需15国支持"
+  quote: "特斯拉FSD迎来欧盟12月15日表决，需15国支持"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE0waGpZcUpiUWtKRE5jd2NUcmhPaFZab29QYmwyWi0yVUxRN0RjYl8yY1c4ejlDaEQ4SlhobE5jTFM4aEdRQTJYOV9rMkZ6d3VpbkUxMzRJYl9oT2NBVnRPTkF6YWNCbnVuRVdzX0ZIR1FlZw?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD欧盟监管表决，关键进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-tesla-317
+  date: 2026-12-14
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉FSD欧盟技术委员会表决在即：已落地国家支持率反而更低"
+  quote: "特斯拉FSD欧盟技术委员会表决在即：已落地国家支持率反而更低"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNNVdFdmRCdHBtU25qRWtrVUYtWmxEUVZnTV9qX2MwT1BhN184aVYtTURGeURXc1pXV1diTGstcm5IT0oxb05uZmhqdThmQkI0OTdiZVZfY1ozUjFwMkpEUVdpMFFBdmN5WXhqbWtaZ2lPSFh1aGxsQXlOVW92WWxwV0pscV9PZ2tOcDdz?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD表决前景不利信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-tesla-318
+  date: 2026-12-13
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "俄罗斯车主越狱FSD V15 无地图没适配也开得顺- Tesla 特斯拉"
+  quote: "俄罗斯车主越狱FSD V15 无地图没适配也开得顺- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9UWW5ZN3JvQWpWWlpGcjIzMW9yQi1kUGxpUUNsYmpFQklYX1hLelBlRHlYY2ZsRlVLUnlncUtqYTlqdjV4aTZDTXVnNm9BX3lXaFloZnJPb2E3VnJYdzRydA?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD V15海外实际表现，产品口碑信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-tesla-319
+  date: 2026-12-13
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "1 Million Tesla Robotaxis “by End of 2027 Is Absurd,” Says Gary Black. Regulators Are Why"
+  quote: "1 Million Tesla Robotaxis “by End of 2027 Is Absurd,” Says Gary Black. Regulators Are Why"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxNTzFDNkVickdyNENVUFZ1bjdpUTRMaTlwemVOZVZ2eHl0ajhrUnNleFN1TFEyVVdzUG56SGVZSTl6MWRWZmF2ZEdwcTdrekliM0ktQmNhMWJDUHRRMDNtZWd1dFNCRUVCckEtdEFEMlYzYnVJbmJoR0xTRjF4T0VCSTFxVVlGTDRxVE1JT21tZkVqQml2emZBUjg4MHpUSDFTSmJ4NFk0NUdjLTFRVjdlRHU5ZGQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):分析师质疑Robotaxi目标，涉监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

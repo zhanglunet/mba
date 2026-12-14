@@ -4660,3 +4660,94 @@
   source_type: media
   note: "LLM 预分类建议(high):新品价格与发售日期公布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-12-huawei-307
+  date: 2026-12-12
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何看待华为今年营收有望首次突破万亿元，为何这几年华为发展如此迅速?"
+  quote: "如何看待华为今年营收有望首次突破万亿元，为何这几年华为发展如此迅速?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9tZDhaRDJfSmdNSjVNckhjd29ZOWNUQ0FSV0d6SVQxT0NiSDQycERXQmFSbGswRW9XTnV5cjFvSjgzVjhwc2lzOVh3TXJlSTJkaUJjdGhOektWNUEtVGRJ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):营收有望破万亿，重大财务里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-huawei-308
+  date: 2026-12-13
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？"
+  quote: "徐直军表示华为终端明后年可能遇到困难，背后的原因是什么？将如何应对？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0MzlYX0dNdVZkV2lYSl9lYTdZTTdYU21DNDNYZ0gxZ1B4WEZSMmZ5UGtYM3ZoN0ZFSnRWX21PS3kwZGI4Yl8yUnd4Q3kwOFVudjdnbVpJb2RlNm4wb2dN?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):高管预警终端业务困难，涉战略判断。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-huawei-309
+  date: 2026-12-13
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "一次性补齐多项能力：华为WATCH 5推HarmonyOS 7.0.0.112升级"
+  quote: "一次性补齐多项能力：华为WATCH 5推HarmonyOS 7.0.0.112升级"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1jWkxzU2RBc2I0YWNyRjd0MjhHay1vNFpOMXR4cDlDZWJrVUNNSmRDM2thN1dSMnA2ZTJON2UtX0FpYjhjQjM5TEVBSDQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):手表系统功能更新，一般事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-huawei-310
+  date: 2026-12-12
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为全面推进800V直流供电方案 数据中心电力设备迎增量机遇"
+  quote: "华为全面推进800V直流供电方案 数据中心电力设备迎增量机遇"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi5AFBVV95cUxQSk5TMVJRSDlCNzdINlFmTFlUTWZFbXdWVG1YVmRXbUoyQWFVMERxMU5QeGFUWlI1R29lOTlueEl5S1ZOeWFaMWRGSGk3bW04MDBBYUxpdkVEcGF6Uk9oTHE4U0ZsXzNnZ0pkdFVxYnRHUkhmQ2JVUy1CaWtoOFFlZjRwU0kxeEZrekgtWS1SX0MybmVNQTQ5OHZWUFA4S2FrZW4xRmY3MmZ2d1p6VElWdkFoTXRuYmZuNlZ2U3NQemRPZFJwejdSWXBxWWpXazFjd01fSUZaOEtOT0QwREl2eHMzTHI?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):数据中心供电方案推进，业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-huawei-311
+  date: 2026-12-11
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "阔折叠海外首发，华为拿起面向全球市场的“传声筒”"
+  quote: "阔折叠海外首发，华为拿起面向全球市场的“传声筒”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1SSDVvZHdhdllhTWk2TTd4MmV2MWItQk1sdC11T1I1WlQ2NjRDS21Zc2lVQnE4UVJxekNzcVVlMXZQbzZGYWl6a3d5NHNUY1kyQlV3M1pn?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):阔折叠海外首发，品牌出海里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-huawei-312
+  date: 2026-12-13
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为平板电脑现可使用近600款PC应用"
+  quote: "华为平板电脑现可使用近600款PC应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aNVl1UlhPbkxuTFZHWVRrX2toQjE2Y3JNLW5QTXN4WENSRnNyRmtablFPOHRVdVltZXFXTXQ5ZHBUSFY0R1FQLUg3T3B0YkowRHVGWnkwQmt3Z1BzVzVUVExuclA?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):平板生态扩展，PC应用能力提升。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

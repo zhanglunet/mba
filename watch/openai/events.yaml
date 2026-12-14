@@ -6278,3 +6278,109 @@
   source_type: media
   note: "LLM 预分类建议(med):供应链布局，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-12-openai-412
+  date: 2026-12-12
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？"
+  quote: "OpenAI连发12篇重大数学猜想研究手稿，涉及Claude未公开证明的ABC猜想，怎样看待双方竞争？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFA0MlBVYV9WV3lpVU5JaHlTSll1N0xnQ2pzRGRmc0xzdHNkME95QW5IakNsN0hXTXU5Slg0RzF1TXBYTy1qLTFiLVBhSW9SOHowclF4b3RkaTc5UEM3dTc4?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):重大数学研究成果发布，涉及竞品对比。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-413
+  date: 2026-12-14
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI 发布 GPT-6.3 Astra；OpenAI 再出黎曼猜想与abc 猜想新证明；国家电网通报招考撞题：已报案并将重新组织电工类招考｜早报 20261214"
+  quote: "OpenAI 发布 GPT-6.3 Astra；OpenAI 再出黎曼猜想与abc 猜想新证明；国家电网通报招考撞题：已报案并将重新组织电工类招考｜早报 20261214"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE40bTFrMHpPZ0p3Z3otV2RjdEdyNW5DNERMWnFSaEN2MmdvaUNWRXVyQXhFaTdaeFF2SmNZSzVHZ0M3NzhTM0FISGNNVkI5MER2ZVROamFFcTFmbjg5?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰模型GPT-6.3正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-414
+  date: 2026-12-14
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "震撼，OpenAI扩展黎曼猜想验证全通过！Claude 23分钟验完_手机新浪网"
+  quote: "震撼，OpenAI扩展黎曼猜想验证全通过！Claude 23分钟验完_手机新浪网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxORGJGX2JhRWR4MXBfSnZEelpHREY4MnFLYnBQcVhXOFBBQTNVRWJwNklBTTdJX0trSnJ5ZFdOYWJiSzhXVlFfaV9xckdub19uaGc5am9nWUI3WXVuMTBRVjkzOHVyX25QeHNRVFM0ZEcycUVzakxNbmRQdDhGSFJheVY1Mzd4VUdJR2dR?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):黎曼猜想验证进展，标题党但含实质成果。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-openai-415
+  date: 2026-12-13
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI称用内部模型解决了多个数学难题，含广义黎曼猜想新证明"
+  quote: "OpenAI称用内部模型解决了多个数学难题，含广义黎曼猜想新证明"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5JOFRVN3o3UjFBLVdBMDdlSzE5ODA4dEtoTWIzNlVSRFRpNnZTdGJnNkxSbEdHeVU5NjNETVpPTVNSSnY2SmhSWWpLeUN0V1BiVG1mN2Z0RkRkWDVNcmNjMHBITXhJcV9qajhGR29WNFBabHRKX2dqYzU4OGtiZFE?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):官方宣称解决数学难题，含重大证明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-416
+  date: 2026-12-14
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI在华子公司落户上海自贸区_公司新闻_财经"
+  quote: "OpenAI在华子公司落户上海自贸区_公司新闻_财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBCWWlWaTdfcUM3dUhOSDJNM2JNa0oxdkcxSHNyYnVkbFhRTDBXRHlBUnF0MFpfSlJoaWI2WEVsQnlLV3kwTjB5NnV3djhMUUtTQjdEXzlFMV9KM3d1ZGh4OQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):在华子公司落户，重大市场布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-417
+  date: 2026-12-14
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "T早报｜OpenAI发布GPT‑6.3 Astra；黄峥拟减持拼多多；B站被上海市通信管理局约谈"
+  quote: "T早报｜OpenAI发布GPT‑6.3 Astra；黄峥拟减持拼多多；B站被上海市通信管理局约谈"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5ySHhtMnh1VXRuajVuSGlWU2V6d1JLQVZpcXMtMnRqVDZvakZ0bkNDQlBIOTRxWWttWkc3bzVzaFdUNk5wbGo5RTFHZ2IyNWJDSm5CblNwNE5RNUlxMlBfN2hQS3Q?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型正式发布，P0事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-418
+  date: 2026-12-14
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI连发12篇手稿涉及黎曼猜想 AI挑战数学难题"
+  quote: "OpenAI连发12篇手稿涉及黎曼猜想 AI挑战数学难题"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5uYTJWTklkWEpjZ1VtSFgtUHhOcmJMWTRQbUE4bmNkMHV2WWVmdm9ONzc3WVB4aWR1OXpHcldta1pJX3h1cXBsMno4SnRXQlpFM255dHZ3cGJkUU40RC1Ic2Vjd2VYdnNJVFhFZUNoLVA?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):模型挑战数学难题，显著技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

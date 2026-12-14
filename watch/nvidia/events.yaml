@@ -5126,3 +5126,79 @@
   source_type: media
   note: "LLM 预分类建议(high):国会质询+出口管制，监管风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-11-nvidia-338
+  date: 2026-12-11
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "黄仁勋放弃1.89亿美元股票奖励，年薪降至1美元！"
+  quote: "黄仁勋放弃1.89亿美元股票奖励，年薪降至1美元！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QRmxYWG5Yc21XaHo4MmpPR1VNLWRnRm01VUJWcURFU2hqQTNHbGNOUmxYdml5M2VUZGNBX0Vyb3pVUE9Gd3VERXU0RUNsX0xhMmZNOHZHRHgtZXpD?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CEO薪酬重大调整，高管事项。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-nvidia-339
+  date: 2026-12-11
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达憋了2年的Reflex 2！大神不到1天搬进《2077》：还能开6倍帧生成"
+  quote: "英伟达憋了2年的Reflex 2！大神不到1天搬进《2077》：还能开6倍帧生成"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBuZ2tQTGdKZTZHMGhZSnpwUG9LVVlCelg3RW95T0x0TUVDdVRxaEh5SzNGTExLYTlONjJrQkIyOWN0RmxiMHdlYkZjVW5NQWt0ZGwzQS1JZ24?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Reflex 2技术获社区快速采用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-nvidia-340
+  date: 2026-12-11
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "文件显示，英伟达不寻求未来芯片的中国许可证"
+  quote: "文件显示，英伟达不寻求未来芯片的中国许可证"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPYnpvUG1TWlBVVngxQ0s1WmpFdXF1RzRXQlNEalpXVWgtTlhyYjlLV1lsclF1Y3haUXB0c0trRVJwMmM1LXF1emRHbXJjU0xCMExRZE1rUDdqdENhZnM5NThRTzNYMWpZTml4bkQ2M1d1aHJDX2VNRmJNQWpuZ2ozdGpPM3NXdGk0T3YyenNEX2lqOHAyOEV6SU1nZF9DUzd3RlRJVWZEMU1pc2ltVkZrVA?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):涉中国出口管制的重大战略动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-nvidia-341
+  date: 2026-12-13
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Reflex 2帧扭曲技术通过开源ReShade模组登陆《赛博朋克 2077》"
+  quote: "NVIDIA Reflex 2帧扭曲技术通过开源ReShade模组登陆《赛博朋克 2077》"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFB6Z3pCUU55YTFUZ2hDZ0dFWTBVSThfYzZ5ekw3aWVySC1sb2lnWjdUYm00WTBIaFFaQVhfMW5lLWRNbkdDUlBMVzBjZThCc0E4cEpuT193SQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Reflex 2落地主流游戏，生态利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-11-nvidia-342
+  date: 2026-12-11
+  dim: W7
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达宣布推出新措施 防止先进AI晶片流入中国"
+  quote: "英伟达宣布推出新措施 防止先进AI晶片流入中国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxQSTB5MlZmMlZQZjRYenlWS29tRE1KLU5VbHp6N0k5VEFVQzFkRUkwOGNFelVoVU9vRnVqaExVYUp0clVMV29XLUNhSVdXdVFTYnptWnYtb3RXWkxWX05Nb0lGZ1dGaFhGNVcwVGlZOUZHOUROOUVLX3c4RVRIT0p4ZG9iMDBKc2xFRk8yTFZrUjNxWFVGeGdnVzRfYmZ6dGN5V1A1WQ?oc=5
+  fetched_at: "2026-12-14T02:32:45Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):出口管制相关重大合规措施。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
