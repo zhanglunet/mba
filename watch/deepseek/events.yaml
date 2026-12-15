@@ -3704,3 +3704,109 @@
   source_type: media
   note: "LLM 预分类建议(med):微软转投传闻，商业关系重大信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-deepseek-243
+  date: 2026-12-14
+  dim: W4
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+  quote: "DeepSeek-V4.1-Flash-1214: More Autonomy, Less Effort"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE1PUWpEM1lEVHBaTWFtcm0yeUxESTUxUjR0VHltMWlVeWRlTTVaT2N3YkRkbDM4YWRSY3R6THdVT0k5d0s0eFlFTkJKVDRISmtLOUM3SHlpd3ZDdw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方主力模型重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-deepseek-244
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Computer Use"
+  quote: "Computer Use"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFB0VDloNW9Vbk8wTV94UmxmTkpCWWlyZzhUYUh2SjlCYlJraGFMcDFiUFlzZmx5NVI4dTRfaXF3eWdGNnVEeGU2MGJEQURtMkNMTk85aWlEcVlkMlNKNzU4?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方新功能发布，Computer Use能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-deepseek-245
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位"
+  quote: "DeepSeek V4.1 Flash 进阶更新：自主执行，一步到位"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BSnJXREFhVlVSa3ZBQlpGQ0UyX2VTdUVySWF6Y1FpckpDMWtSQnBrUlllODBkcU5ST1Y3eGF2aWx1a1FPd0xzZmxHT2x6cE5vMjZiRlZJUU1NelVzWWNYaUFB?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方正式版本更新，旗舰产品重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-deepseek-246
+  date: 2026-12-14
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "如何评价DeepSeek发布新版模型DeepSeek-V4.1-Flash-1214？"
+  quote: "如何评价DeepSeek发布新版模型DeepSeek-V4.1-Flash-1214？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2pMcTdZLVpSdVlGZ3VoM1c0YWJZZnZEUXJRbXd6bEJ0Vk5rSlZxTE1RQmszeGRpMEREdV82NDRSeF9saWRmWUF5WTgtcjBad1Z6eDk1VG1QRXg5QlhOVF9Gam1mNVg1UGlaY0JuV2JOSXZkc28yeENWSmh3QndRS2ZtMA?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(high):社区对新版模型的讨论，属次级反应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-deepseek-247
+  date: 2026-12-14
+  dim: W8
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "DeepSeek概念火热需辨真伪：有的间接参股 有的已公开辟谣划清界限"
+  quote: "DeepSeek概念火热需辨真伪：有的间接参股 有的已公开辟谣划清界限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBIQVFhU1BiQkgwWkZhbWR0UVZQWWdONnBhMjJFZHlDc3JSTHV6TkRUajNYaC1NTlEyeUJ4Q3QyX0h5RU9ZMndJZ2dUbmFBYTY0QUZYSEtoOFNGQk8tejBJR1BR?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):概念股蹭名现象，涉品牌声誉澄清。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-deepseek-248
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "深度求索新模型聯手華為芯片 安全評估遭質疑"
+  quote: "深度求索新模型聯手華為芯片 安全評估遭質疑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE40U2JJeS1na2xGdnd0TFBvN19qejdlZENhNmc5TElXQUNxUzdvVS1YMFlTWk8zM1lJTDF2NEc3Q29XTld3Tmo0YTEtU2FGYlNHUGp0Zk1pVlYxZWo1d3ByT9IBZkFVX3lxTE5GaVM3X01sRW00Y25acmFRclYwQzd1WnFPWjBfZjh6VEJhOWZ6LUQ1WGlPYTRrZ1NJNzZPMlduTlRLQXRmbVlTM0hneUI0a0tBMEtjemhYQnl3eTM1VTZmVzkwaUgtdw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新模型联合华为芯片被质疑，涉安全评估争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-deepseek-249
+  date: 2026-12-12
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "牛！这家西部国资，参投了DeepSeek"
+  quote: "牛！这家西部国资，参投了DeepSeek"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9ycjc1elQ5OFVpRU1QVFhQRVUwSGhFeHQydnBsM09NTUtoSWhWMkpnOGVtd2tsUktIaUY2azVOOEpLTWdPMXR4WWRULWJIV3Nf?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):国资参投DeepSeek，资本关系事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

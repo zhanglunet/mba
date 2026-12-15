@@ -5371,3 +5371,109 @@
   source_type: media
   note: "LLM 预分类建议(med):Apple Watch重设计计划传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-apple-354
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "The redesigned Apple Health app is now available"
+  quote: "The redesigned Apple Health app is now available"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxPREhJWVdicWQ2Mms2WXhFaHR1RFlwdTdWUEdzSVZUaERURDlQNm1FUDRtYkQxc09XZjhUeU8zd2J4U1BRMDdKQlRDYlpFbGlZSXZHNF9sV2Vib2xsQ2kyek5qRDJiSFZ6VGNjaFFmWjBCa3JLWWhVM0huQWI0LV9DM3h3bHVDWGdRdC1MNkdaLUJKdw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方正式发布健康App重大改版。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-apple-355
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Apple expands Siri AI to be even more helpful with 27.3 software updates"
+  quote: "Apple expands Siri AI to be even more helpful with 27.3 software updates"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxPREstMDgwVU1kTVFXbmMwNF9GZmRVQnJkLTM4eG5NT2IwNUtvN2tfSjNzX0w3b2djNmtZU3RsUUNvYXVDRUZzRnJoc1hZUnB2VTNXdDRiZXFheFgxaVZIVzhaZEZQTWd2MVVaZEJYWnBkTDJsMTlZTDJRMGI1dHpOaUktZmhPQ0pUVnZqZ1JfX25WYWI4YUVqQVpNWE0xT0d2ckJpYVBPZFRncTktVTlURFNn?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布Siri AI重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-apple-356
+  date: 2026-12-13
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "国行 Apple 智能随 27.3 落地：七项功能，三个门槛"
+  quote: "国行 Apple 智能随 27.3 落地：七项功能，三个门槛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5paVUzd1JvN0k1NEdwbHRGMnNfLWZIU1JoTzZ4cWUxcTdhdC1DcEJ0QmRWNDFXejBHWm5UTVEtNFdQeXJKVnlob3FjOEI4akd0UFpITld5dVh2cUFS?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(high):国行AI落地且有门槛限制。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-357
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果Apple国行AI上线|苹果 AI(Apple Intelligence)|Siri AI|iPhone|iPad|ipad3_手机新浪网"
+  quote: "苹果Apple国行AI上线|苹果 AI(Apple Intelligence)|Siri AI|iPhone|iPad|ipad3_手机新浪网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE9hYU15N25wY2Uza1pEOG9nSXZXLS1uZExrcVlkVGd0WWFWdk1aeVdKeld3RkZKZEFnWWFyV0JRZjhEUWtMaUpDUkowcEVrRGNveWFNdGp1X0RBVXQxeWM4Q2t5OVFLMEJwNjhITGxMSWNudw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):国行苹果AI上线报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-358
+  date: 2026-12-15
+  dim: W2
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "苹果血氧专利上诉未获受理：Apple Watch进口禁令维持_热点资讯"
+  quote: "苹果血氧专利上诉未获受理：Apple Watch进口禁令维持_热点资讯"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1LWXZLSmJCQXM3Q0d5ckJEN2hDUDBHalBMNnFaMWZMQlZLTDJjaGZ2cl84dlE3R05PaVBhY1JDTWluUnRLQlR0NA?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):禁令维持，监管判决已下达。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-apple-359
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "苹果iOS27.3正式发布，中国用户迎来Apple智能首秀"
+  quote: "苹果iOS27.3正式发布，中国用户迎来Apple智能首秀"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFA5S2o2WDV2VXBDSTJ2TGJrVmN5N0dtdFVnV2c5Qkpjb3RCZEtaVDdiWDRob19weDA0SGZ5Qi1JWHRJMVFEMThUcjl2V1Q?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):主力系统重大更新，AI功能入华。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-apple-360
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "隐私争议难平息！苹果无限期推迟Apple Watch AI监听功能"
+  quote: "隐私争议难平息！苹果无限期推迟Apple Watch AI监听功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE93SnFHTkR4Rm1zeU15QV9UcGJnSmZFbFR6ZGQ0UElRVkNPWkw3WkJGeFNBYTBRbzQ1ZWU3dHNDNDljbTVGX1FqNncyU0lyR3dVNklkZTB2Mm0?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):隐私争议致功能推迟。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

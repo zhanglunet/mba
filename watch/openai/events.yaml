@@ -6384,3 +6384,109 @@
   source_type: media
   note: "LLM 预分类建议(med):模型挑战数学难题，显著技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-12-openai-419
+  date: 2026-12-12
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI翁荔：RSI真正目标是加速整个研发循环，而非改权重"
+  quote: "OpenAI翁荔：RSI真正目标是加速整个研发循环，而非改权重"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmdU5KWFUtRmlYdXFBUHVYazdKM0Nsc2FiSi1IRFIzNER3YUtTZW9jTFVXR2FOT3A2SGw0eHBDTng4SHFZbjhjSzBseDFlSjRWNmxfUEFadnk4dnlD?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):员工技术观点，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-420
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "ChatGPT又进化了！OpenAI推出语音操控电脑功能：速度提升17倍"
+  quote: "ChatGPT又进化了！OpenAI推出语音操控电脑功能：速度提升17倍"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1fRzZqek11UnJPVTBhRWdOUHlVeGczU1VUdDdfWHZ5V0w3VHo5LWxDWW1aNU4wdUFIeVQxSndSTXYyVl9IT3UtTzg1Rld0V2lUSWFzMlR3ejk?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新语音操控功能发布，显著产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-421
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频"
+  quote: "OpenAI 发布全新旗舰模型 GPT‑6.3 Astra，支持原生理解音视频"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiWUxXUDl3cHM3QmxuSDgwT29lejI2Q2toNE4yNnZBQ01mTkJsVzRZZmdvRzFVMGFTVUxjQkNod1lSRnJXaEVvTm5PVHJYMklUUHQ2ZmZ4SFYtdHZpVkltcUlrcGlpUlE?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型正式发布，符合P0判则。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-422
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "ChatGPT迎来重磅升级！OpenAI推出语音控制电脑工具Skydive 操作速度可媲美人类_滚动新闻"
+  quote: "ChatGPT迎来重磅升级！OpenAI推出语音控制电脑工具Skydive 操作速度可媲美人类_滚动新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1UeUw1a3p4SGJfNHF6MWdsUTJEUDV6LVFnME1TcFRSS1JFYmlLMUptZW5GUFMwcW44eTdmS1JQbXZzbjFLUmZCc1RKeUIyUXJBeTV1QlpYWlE0UWt6bFo1azNkcHo?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):产品功能更新，与i=3疑似重复。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-423
+  date: 2026-12-14
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI发文警告超级智能风险：宁愿不造出超级智能也不牺牲人类控制权"
+  quote: "OpenAI发文警告超级智能风险：宁愿不造出超级智能也不牺牲人类控制权"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE45cmEtQThJY3NyOTBrc1ctMUZ1MmZWQkNzVlZ1Y2k5ZVFlZnI1RVJsenZJc1NYX09ONFlEYmNXR0dwN0tveXdiMHB1VW8?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):OpenAI公开超级智能安全立场，品牌态度事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-424
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI再推重磅新功能：用户开口就能让ChatGPT操控电脑"
+  quote: "OpenAI再推重磅新功能：用户开口就能让ChatGPT操控电脑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1zVkdiZjA2Y3hPQ09BVmhwYVhCLVZTVnU3QlRjSnlFYlhtOEVXOW85ekZJbFdWb2JoYWhlQm44S0U3Q2x3VmRqT0ViZGZ3UHNFY2czNklac1U3Q2RiNWx0bE5MdmxqODFvQ3NKejVVei15RmFYN2c?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):ChatGPT电脑操控功能发布，重大产品能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-openai-425
+  date: 2026-12-15
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？"
+  quote: "OpenAI凌晨炸场推出Skydive：AI以26倍人类手速接管电脑！键鼠时代要终结了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVJiLWQ0MThWUldMVGJVd3dFLUQ1RDRsSV94VFF2LUNMYXFieFFPREhGM2VLVDhyRURhOUJzMWFiUzVWa01fdUJGWk8tc1Bja3N5bEtfSHVuaTAwT2JmMEJKS3FFRmxzcExIT21SUUFiODZyOG8zMEVpMVotazRjX3FoRkJoNlB3WTZmZg?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Skydive新模型发布，但标题党成分需留意。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

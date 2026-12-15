@@ -5574,3 +5574,124 @@
   source_type: media
   note: "LLM 预分类建议(high):超重型助推器运抵发射场，技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-15-spacex-367
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克又要挑战新纪录！SpaceX星舰将首次尝试助推器与飞船双回收"
+  quote: "马斯克又要挑战新纪录！SpaceX星舰将首次尝试助推器与飞船双回收"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9xRVV6MDJlZWo4N09UN0FMaEcyYmp0TVBjS29vdVNIcERlaUtweTFRNzMwTjBkemQ4SkVvWC1BSUtPUkU0clJDdTJBdExKLVJWbFFoRzdZeXM?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰双回收重大技术尝试。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-spacex-368
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX 星舰第 16 次试飞定档 12 月 20 日，将尝试同时回收助推器和飞船"
+  quote: "SpaceX 星舰第 16 次试飞定档 12 月 20 日，将尝试同时回收助推器和飞船"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBjS3BzLVNWYXJWaW1tMzRzR25iTk41WlFDVEpFMWo4Z0JtOTg4UWg2WF9raXllRkhUQVAyX3c1VVBRemI4VUNfQ01tanZsLXc5WjVEMGZxaEVNX01hRVVzYUdYQ0xmWlRQMUkwUEVJX0JkVUJHUXcyYzUxZFFxdzA?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):第16次试飞定档，重大里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-spacex-369
+  date: 2026-12-14
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "国际航空运输协会警告：SpaceX发射次数增加，可能引发全球机场大混乱"
+  quote: "国际航空运输协会警告：SpaceX发射次数增加，可能引发全球机场大混乱"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5kNHlxSGZZSlo2QWlRMmpDWVdocHEwcVhzRWNVT0VkOVpqQnZXT0RWNkV6TlkxdHBBLW44Ulh4LVlnR3RmLWd5SGFUVUFCMGZtOXZvYlh0OHo1WE5MaS1RYUI1NXJja1ZJM2puS3N5cDc?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):行业协会对发射频率的外部警示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-spacex-370
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "马斯克向特斯拉股东承诺AWS，结果在SpaceX实现"
+  quote: "马斯克向特斯拉股东承诺AWS，结果在SpaceX实现"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeFh4cDdaWUowRWs0OGtqQU9vTm9STzdjX2tQV1pxb3dvMU1uTHV1MExEVVJlYURMWUpobkRWVHIxdWFFMVF1UEYzNk1NaU1rdS12dDBQUXpvTXZBT1VsVHJMZGd0a04yck1wa3E4RmtLSnppS0dkZHlESTZacHhJOFBjdGpGc01Z?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌间业务联动叙事，信息有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-spacex-371
+  date: 2026-12-14
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国财政部：特朗普账户收到首批SpaceX股票-36氪"
+  quote: "美国财政部：特朗普账户收到首批SpaceX股票-36氪"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1mbmxWOC1nVGp1Q0Q1UFNzcjNhSHBEUXliUTZVazMtZDBfQXY1cDE4aUM1NnNteGdaYnVzekZERHkzNWgwZkM4WDU5Umo0dV8xZ2hQbUUzV1I?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及政治关联，潜在声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-spacex-372
+  date: 2026-12-14
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "特朗普账户首批SpaceX股份到账，覆盖约200万低收入地区儿童"
+  quote: "特朗普账户首批SpaceX股份到账，覆盖约200万低收入地区儿童"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFB3QTM4OWVJRW5XS2xOX1BtdXp3UTJabk1icF9FTmhNU0dGTFNzT2FPd19vVkpKMWNDY213aWc3UGF1TTdVaDRuWmFZbUdpWURka3p3S0pB?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉SpaceX股权分配，影响有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-spacex-373
+  date: 2026-12-14
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克盖资料中心被嫌吵 SpaceX盖6楼高隔音墙"
+  quote: "马斯克盖资料中心被嫌吵 SpaceX盖6楼高隔音墙"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9OS0kxR3Y5QVFwN184TEFvWFgwZXVJWEU3cmktNnpJQmtLMXRhR3MwMXhTb2pLeEkxcWFOa1U5TVk1NDB2cmo2WkkzQ3ZyUVNzb3Y2M2w3azdPRFhyMmZHeWNpV2VabmVR?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(high):数据中心噪音治理，轻微事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-spacex-374
+  date: 2026-12-14
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX宣布Starbase超算园区场地清理完成，自建燃气发电、不依赖公共电网"
+  quote: "SpaceX宣布Starbase超算园区场地清理完成，自建燃气发电、不依赖公共电网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9vQk04dFhoWVBIUUUwZ1QwX1hBdFhKOEl3R2JMOGJvaHBGZFFkZTA4eW1waW9DbjY1RVpNYzd4eXAzRXl1SnpxWkFlbWo?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):超算园区建设进展，业务信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -4856,3 +4856,109 @@
   source_type: media
   note: "LLM 预分类建议(med):分析师质疑Robotaxi目标，涉监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-tesla-320
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "名单里多了个中国！特斯拉FSD订阅化，6.4万买断恐成历史"
+  quote: "名单里多了个中国！特斯拉FSD订阅化，6.4万买断恐成历史"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSQVhJcWRSQUl0cHBQaUV5M0R5VnV4bndaY194cnJmcUtQdnVCdTVKVVY4VlEtRXB2YjlQWDN1MUVjNjhnWFRuVmwzbFFNVVpwMUJXMlBjS2MtTk1Z?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):FSD订阅化涉中国市场，商业策略变化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-tesla-321
+  date: 2026-12-14
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the "
+  quote: "Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixgFBVV95cUxNZDFHMlRMLXVlWWl4UWI0UVZRV200aWFYTndaVV96dXFkUnI2bHAxMXZ6ZnYzMk0wMzR6U0xnY0dQRjJKWHIwdWRkSmxoOTNQdnkxYXNMdkNlLW8zc3hOT2p5S0ltMHczNE1tU2JuUU45MEUxb2Z4ajZkQmc2Z2xBczh2WVFtNWFvRXlXRTd2a0t4WE5QbFFvNHBfb3dndndFNHAxZy1xTXFxTlVaVGhmWklBOTgwS1lsTDl5V2lGMzY3V1BrdWc?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉JPMorgan巨额诉讼与robotaxi所有权问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-tesla-322
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD订阅地区名单新增“中国” 客服回应：暂未收到相关通知- Tesla 特斯拉"
+  quote: "特斯拉FSD订阅地区名单新增“中国” 客服回应：暂未收到相关通知- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE81YmUwUENWUjAtX3ppZ0NEYldiTG5URHBZaHhjTHdaRlB0MDVrVE0tM3c0NVE2Nlo2MFVwRjVPRjdMRk5zUWl4bnItQTVzWkJzX2ZhOEdwaFhTYUc3d1pWQQ?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD订阅或入华，重要市场进展信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-tesla-323
+  date: 2026-12-14
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?"
+  quote: "Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUlM2ZGdUYzI4aDZWWW1TczVhUk1wbEUwdUNSQXZ3RWQxdDg3bmZJS0pVRmM4cU1CZUxTOTBRNWlzYllRQVVPS1V1Si04a0NweGl6U3dud2d2Y1VSazQ5aXYtY2tmY2ZmMlN1aXNUanhhcEtiaWgzR2lidThFUXhVczFXRXJVTW9YT2hLQlVwek1qZVdYdVlkOE1uMnRnS1Y4dXc1Zm83UXZ2TENTOEtQczdGYW5FdEFoWS1TdXprRlg?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):xAI合作终止后特斯拉获Grok接入。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-324
+  date: 2026-12-15
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "德克萨斯州政府换届后重审对马斯克企业支持政策，涉Tesla和SpaceX约19亿美元减税和补贴"
+  quote: "德克萨斯州政府换届后重审对马斯克企业支持政策，涉Tesla和SpaceX约19亿美元减税和补贴"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiygFBVV95cUxPbmxERUw1b2RiUjMzYzc0ekpMc3JKU0tJeDJ6OWJnTFlZX3FNNTcxSG82ZFJjc1ZnWS0takJhMXE3aThLMkkyOXlQbzNBS3RJQ0phZVFYamRyTGZFRXk1VXJ4aDV1V0NZbUh4NVZYcVBBcEFYeld0anQ5bEw3QTNaSGNlbHVkMHF2ekNuVlE3cGNlMjBiRFBNc2lvWlNuaFVNM2FmNlV1dG9IcWE3eGFCX21VZXdSQnVaWXBxdXNLM3Z3ejhHV3VTUWdB?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):政府重审19亿美元补贴，政策风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-tesla-325
+  date: 2026-12-14
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：所有搭载AI4硬件的特斯拉车型均具备成为Robotaxi的能力- Tesla 特斯拉"
+  quote: "马斯克：所有搭载AI4硬件的特斯拉车型均具备成为Robotaxi的能力- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxZk1CMDFwSHM2R0xZZUV1T0JLdk5MbWRRdkU1SklhRl90NzF1OUkwN1R3b1QzdXVfbVJYc2RXaFl5eGZBYXRfODJYaTNMaThfZkJSRlN1OTJENGNmMFl3Uw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克宣称Robotaxi能力，产品信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-tesla-326
+  date: 2026-12-13
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "为何中国FSD订阅对特斯拉至关重要？"
+  quote: "为何中国FSD订阅对特斯拉至关重要？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxPQ29XbGo5dGZSV291WVBKUmhmM0FFTi1rOHFNNzkwa1hQRjdsM0lBMHc1MkVUaVFOZ2FjcllEaU1xWnhfcHAxcVZkaERYTlo5d0dTYTBEeDZJNmNYall3LUxTdjhTenFwblhnUFllV1JNTTlxZDJYMmJrUnJ5SDAxNGFkREtseERLLVFxbV9xeUtmU1pFQ3dmRE1fQlYxVUZJUHNOSFNKNGJ1OVZTUTYw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD中国订阅战略分析，有一定信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

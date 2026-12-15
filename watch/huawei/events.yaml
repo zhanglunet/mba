@@ -4751,3 +4751,79 @@
   source_type: media
   note: "LLM 预分类建议(med):平板生态扩展，PC应用能力提升。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-14-huawei-313
+  date: 2026-12-14
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "鸿蒙操作系统 7 正式商用、终端规模破亿：深度进化的游戏生态再上新台阶"
+  quote: "鸿蒙操作系统 7 正式商用、终端规模破亿：深度进化的游戏生态再上新台阶"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oLUJOdV9LNTluZjIzS0ZtaEJJV3RveGlPcGVhU3NBeEpDeHNoWWVKcV95TU5zQ3dRNGN5aTFZVnY2ZThxanpaWVhFOVFpenB4NmQ0TzlzaXMxWnFF?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, category]
+  source_type: social
+  note: "LLM 预分类建议(med):鸿蒙7正式商用，重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-huawei-314
+  date: 2026-12-13
+  dim: W3
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "售38.98万起 二排旋转座椅/后轮转向 智界V9累计交付突破10000台"
+  quote: "售38.98万起 二排旋转座椅/后轮转向 智界V9累计交付突破10000台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SVUJ1bERkTWVoOF8tMGpoRUp3QURmcU02SUY1Z2ZNQjd6VEhfSmRKX0tsNS14bmRBSDdocjlvX2djQVVVUC15Vl9RNW9IVEtfc3NSa3E4dXoxeXFT?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):智界V9交付破万，销量里程碑但非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-huawei-315
+  date: 2026-12-12
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "22.99万起配华为乾崑全家桶，启境GX7正式上市"
+  quote: "22.99万起配华为乾崑全家桶，启境GX7正式上市"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFB4UE9HNTJFYThkellYcVVROGFSUTI2Si1ySURwNWY0V2ZuYUQ5aW5STS1YTU5SQ3k0U3hCOS04WjkwZGtXcEx2ZlFibDFFZ3FROUZmWl9tcnNVOFU?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):华为乾崑合作车型上市，生态扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-huawei-316
+  date: 2026-12-14
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "7000mAh 电池配上2 亿像素，换机前建议先看看这台nova16|nova16 系列|华为|麒麟芯片|鸿蒙_新浪新闻"
+  quote: "7000mAh 电池配上2 亿像素，换机前建议先看看这台nova16|nova16 系列|华为|麒麟芯片|鸿蒙_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE0xc2JKRm5fMjZOajIxYl96MC1ScE93VW8tTzBYZUZ2bzh0cnZHMEdOZkVzSkxVWS1pczU3Q094b1NvSHZmUWMxeExidXNDdmd2dE9aWHdROXJUNlhtQWJwY3p5SQ?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):nova16新机参数曝光，产品线动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-huawei-317
+  date: 2026-12-13
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为WATCH 5推送鸿蒙112升级 支持微信来电与家庭空间"
+  quote: "华为WATCH 5推送鸿蒙112升级 支持微信来电与家庭空间"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5fajNPaTJkUnk5V0FKRFVGcFEyZm9YV0llRHRxRnVaNkxOMEMyVlNFNmhJZ1h1U1BTbnJ1ekJoUFpVdHUydnhLd2VOQ2JyYmJQQm5RTUNR?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):鸿蒙系统迭代推送，生态进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

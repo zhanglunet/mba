@@ -5202,3 +5202,109 @@
   source_type: media
   note: "LLM 预分类建议(high):出口管制相关重大合规措施。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-nvidia-343
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达发布！AI通感算法能否替代毫米波雷达硬件"
+  quote: "英伟达发布！AI通感算法能否替代毫米波雷达硬件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwVkNDblNpbU1nYWNzVjVqSktmdkw0LURVNzJyaHFLUlBmMGpMZDFFTllDckJGMk5IMnNLRzgzZTIyMlVjY0djekYwUXJEVlQ4dDJoUDdmN3hleG53?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):AI通感算法发布，技术事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-nvidia-344
+  date: 2026-12-14
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达转向海外GPU只租不卖模式 下财年营收预计减少约246亿美元"
+  quote: "英伟达转向海外GPU只租不卖模式 下财年营收预计减少约246亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxOeS1neUZIY3VqcENldXQ4WF95al9jVjNrekVCYWVIc29jU3BCZGJoV3JTTy1TZWh3azh0d1E5THpOZU03bElMMDEwR3EzZE5KUDNWVEp6NlVycTBQc1EzU2stam9UcVJBOXY5cXVUakE3S3h2WXVSQ29kclcwckx4MktpbWs2cXBMdlQxbXlZN18?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):重大商业模式转向，营收指引明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-nvidia-345
+  date: 2026-12-14
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Harsh: “Nvidia Is a Heart Attack,” per Josh Brown. Is the Damage Priced In?"
+  quote: "Harsh: “Nvidia Is a Heart Attack,” per Josh Brown. Is the Damage Priced In?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxQQW5pUkM1dFlva0NTMzlXZHI0MS15N0F5QWkyc0dIajVqQ040aDRwWkd0ckxaNWtnTzBfa1Vid3JuTWYwTDNlMndNTTlRa3JCM0I4a1NsdC1EZ2lnVDNnMDQ2SU9OeWVmRWRmY3B2LW5FSkJWdWhSbGJZY3REWWJKWA?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):市场观点评论，关注股价风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-nvidia-346
+  date: 2026-12-13
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Reflex 2帧扭曲技术通过开源ReShade模组登陆《赛博朋克 2077》 - nVIDIA"
+  quote: "NVIDIA Reflex 2帧扭曲技术通过开源ReShade模组登陆《赛博朋克 2077》 - nVIDIA"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zcExSdTk0OTJHY2FaanhLNDNMbC12UmhJd3RYczhTajZOU09TNkd0V1puNkF6X2E3RWhhSFJ1OG8yalVxWlBXRTVGazdNYjktSzFjNlFEZk5SSlc1T3NKbg?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):技术落地具体游戏，产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-nvidia-347
+  date: 2026-12-13
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达（NVIDIA）退场……将颠覆AI格局的推理五巨头来了"
+  quote: "英伟达（NVIDIA）退场……将颠覆AI格局的推理五巨头来了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTFA0TlR5MnIzYTgwb1ZFWmtwZ1dyLUdYSm14aWplZWIxTERHSkoxRld5Tm4xR3lqNEZDc3R0a0JvSlpsczBhSHVNenZZZw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):竞争叙事涉英伟达地位,信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-nvidia-348
+  date: 2026-12-14
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "被删除的错误报告曝光，百度或有6144块被禁的英伟达B300"
+  quote: "被删除的错误报告曝光，百度或有6144块被禁的英伟达B300"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxObVVxUnQyZEtVbldBdjl6c0IxM3NESjVCYUlLcVlwRFh0c3lUSGZycEQ2MUozbG1qM3g5bnR2MUsySzV6NWZuTmExbmk2TVJTaU5rWjdfdF9hOEk3VUJkeDV5S2FENEZFRDFVa2h1ZHhWZklnc2xZdnNSNWdNMmNTUGoyczd0dXhMY0E?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉禁令相关库存传闻,合规风险信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-nvidia-349
+  date: 2026-12-13
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达与昇腾950DT GPU联合训练，DeepSeek V4.1 Flash迭代至最新版本"
+  quote: "英伟达与昇腾950DT GPU联合训练，DeepSeek V4.1 Flash迭代至最新版本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxNUjdSUldndldzeGZBLUlZeVNkbk5lVGxIS2JjdndBZUF1OEdpWC15NFVycDFudk9WZnlXLURFek5FUG5tekstYkdsM2lERkctSm92NEpITEJoSkYwTGJZQW9BNHRMa2FKSTFJSTFwTzRQU3E0amVWa01tNTUxRGdpNl9LbzMtcDZ1ZVRRSWRmVTlVOHp5OHpHVXdjTTRpbVhhWkdpUmxn?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品在第三方训练中被采用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
