@@ -4830,3 +4830,79 @@
   source_type: media
   note: "LLM 预分类建议(med):Ignite 2026企业AI战略相关内容。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-14-microsoft-318
+  date: 2026-12-14
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Microsoft responds to Azure storage outage"
+  quote: "Microsoft responds to Azure storage outage"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTFBiandHbmRuTWdvWUJpUXk3LVJrRkJ2aDhvbnRuT24ydFJYblVjbHdoNDRtYUNWb2ZRcjZvQklGb3dCa3hsTzI4UjJyV056Vy1iS0VKVUFqakwzclZsQTkyTFppU0lITnFNMko0anR3UXZ5SzBiTkRF?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [origin, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Azure服务中断官方回应，属重大事故。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-microsoft-319
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材"
+  quote: "仅2.4B参数，也能练出强大的VLA：微软亚研推出CogACT2，让静态图像成为机器人训练教材"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NV284eFNNWGVIMl9EUElEU3ctREUxMHFTQmYtbEdvVnJJN181ODB1QXVqY2VCalFoZmpfU1FOMThfNzlSRFpkQ2pMTzZ6MXQwbUVOWW1SZkVDRXMt?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):微软亚研发布机器人VLA模型，技术进展显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-microsoft-320
+  date: 2026-12-14
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Azure刚恢复，微软多个Microsoft 365服务又崩了"
+  quote: "Azure刚恢复，微软多个Microsoft 365服务又崩了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE81YktkQTJNaFgtVzA1M3JfdGZUWGVnd3JGYS10Z21sUjlsZ2Nfay1NckVvbFRMV3NNakp2VnpUdEM1UlNUWlpqTm16SUM?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):多次服务中断事件，影响面大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-microsoft-321
+  date: 2026-12-14
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软通报西欧网络层级问题：多项Microsoft 365服务或无法访问-36氪"
+  quote: "微软通报西欧网络层级问题：多项Microsoft 365服务或无法访问-36氪"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MVmpJQmtwbF9sT01rak1LeVJuN1ZBdGZZSEI5aUVvVm1uZmx3VGFEWVJlZnVFbDE2OHFLMUhpZmJqTXNPVkZFbFU2TGFyU2prN2t0T1BFdTJpWjhIZUlncw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):365服务访问故障，官方通报。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-microsoft-322
+  date: 2026-12-14
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软表示：正在调查一起影响Microsoft 365服务的网络层面问题"
+  quote: "微软表示：正在调查一起影响Microsoft 365服务的网络层面问题"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1WRmhRUHdWT0lYOWV0MThqY2VDcUI0d3dsSnFPNkhkXzVZNk9HREJNSkRpQWxheDlxQWw5dXdXUzJhNjZVN2xiTmg1SlNtb1V6VWc2VGlSVDVyN19yYlF3MVpRNA?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(high):服务网络故障调查，负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -4453,3 +4453,109 @@
   source_type: media
   note: "LLM 预分类建议(med):数据中心环境措施回应公共关切。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-amazon-293
+  date: 2026-12-14
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "更智能、更快速！GPT-6.3 Astra现已在Amazon Bedrock上正式可用"
+  quote: "更智能、更快速！GPT-6.3 Astra现已在Amazon Bedrock上正式可用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MSXhhbTFEUk0yazZ4R2VnN3dzREFFb3RBS015UlQ1eks2eWZtUVVJV2xCUVlBNFpUT1pkS1Z5WFI2X0d6amFTZU5VajRjYVZ6aGxwS0dES0xJency?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Bedrock上线大模型新版本，重大产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-amazon-294
+  date: 2026-12-14
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "买火箭买到停不下来，亚马逊再签尚未首飞的新型号"
+  quote: "买火箭买到停不下来，亚马逊再签尚未首飞的新型号"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQeHZkV2FWbmdGQUR0WWgzVGYwZkxMb0dXQUlzTDNOYXFtUTI4b19DYThyVzdMdnl4XzdqdGlrWTBiRWxNbldGTVJnYUhJb2RzbVQ2LUxfaVZOTXpMdzZCS3VSMG5VLW9sUGhQVHlIOGhYT3pjMWMxX0oxeHNVbjVNY0xSN1NqcHZ4dVYwSQ?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):采购未首飞火箭型号，业务扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-amazon-295
+  date: 2026-12-14
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技推动AI智能体赋能关键业务"
+  quote: "亚马逊云科技推动AI智能体赋能关键业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9XcTZtVGVQeFZPbTgtNnFRSVNVcXB6eWhkbXBkaDFweVpCcUtyYUQtenVadUNrbjNRVWk2MmRJWE51a0VIZF9LMjcxQkxxd3Y1dnFvQjBHV3QzSTdHTDdReWhkUQ?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AWS推动AI智能体业务，正面报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-amazon-296
+  date: 2026-12-14
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "搶攻生鮮雜貨市場 亞馬遜在全美逾3000城市可當日送達"
+  quote: "搶攻生鮮雜貨市場 亞馬遜在全美逾3000城市可當日送達"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE9ESTQtNUpPVzVwQjlyUE1nZGF6VzEzc1p0RHFhVkpxc3cwQU5TU3o4by1IM0FTY0huY0l1ek5qRV9WanhNNDhhRl9jandiZkNVNVlZWXl2OXBfX1hSSjJ1RE83VVlENnQ4RGfSAWdBVV95cUxNZ1VGSlRnR1ZKYlEwWFBKMUpETnVNMHFGM2swTV9mclQ3ODFfQURpME42TXlVR1VIbTVwR3FaaFRLTWIxd0t6MjNfVTczQ2sxRU9FbXdhY2Q4Q0s2dzZ0cFNYNjlQNUxN?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):生鲜当日达扩展，业务能力升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-amazon-297
+  date: 2026-12-14
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Cloud Capex Was “a Fraction” of Cash Flow. AI’s Isn’t, per Jim Chanos. Amazon Has the Most to Lose"
+  quote: "Cloud Capex Was “a Fraction” of Cash Flow. AI’s Isn’t, per Jim Chanos. Amazon Has the Most to Lose"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxNQ3N1aVhFemxtcDJYbTFSVTVSOFpDT0VpVDJGQlA2MG56SmFnUGYtX0ZIVkZ5YWlXQUtSVjJSb2JnMHNIRkFCYjdQWW81Sk0ydUNhb2Jzelk2SWd3bFFsd0p5SUV4OVFDN3lFUl8yZm1UaUdyMkdfcWtFR1NweGMxNnRtTEtYWEZlRXgzNkNfaXNoNlhaYmxDWjV0UFpJQmhDWjhJM3B4ZV9qYnMwVnBrNWtvV1EtbTVxREo5RQ?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):知名空头质疑AI资本开支风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-amazon-298
+  date: 2026-12-14
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "哈萨克斯坦与亚马逊就发展混合云基础设施达成共识"
+  quote: "哈萨克斯坦与亚马逊就发展混合云基础设施达成共识"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kNlpyaUhpcTNmQUlEY0ZMcXdqQTBkZ3N1eV85NFhxM1M1UWZ5ZjJIcnZnVUZaY3FRZFNKcUNJbHlkbllDdFlfNFE0S2lEbUdkUGJxX3JSbGk4WTJk0gFbQVVfeXFMTVBPSk1FaWtrMVByZ01KNmplVG9Yck1OWUVxQTlCckxNRHMxQWkzS2FMMHpaYVg0MEhyN2pjTmYyWTNpQk5GTE5HV2pKSV93U3IyUlVXeTdPSWVVbw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):与哈萨克斯坦政府合作基础设施。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-amazon-299
+  date: 2026-12-14
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证"
+  quote: "亚马逊云科技推出 Greenlight，用于为 AI 智能体生成策略并完成形式化验证"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rbXp3SVpmcFhJMlMzaFZvbk9WQzZXLVN1bWYtT1Y4cEVORFJidm9ISEowM2J0dDBtQ1VKclo1eUQtSVYwd1RaX21sS2o1N09FRzdLV1RSR1M2TlNkTkE?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AWS推出AI智能体验证新产品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

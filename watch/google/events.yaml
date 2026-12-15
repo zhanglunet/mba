@@ -5791,3 +5791,109 @@
   source_type: media
   note: "LLM 预分类建议(high):大额云业务承诺，利好Alphabet。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-google-382
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Meet the new Gemini agent, built to stay steps ahead"
+  quote: "Meet the new Gemini agent, built to stay steps ahead"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布主力模型重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-google-383
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "The biggest upgrade to Gemini Live yet"
+  quote: "The biggest upgrade to Gemini Live yet"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方旗舰产品重大升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-google-384
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "The new Gemini agent is now rolling out in Australia"
+  quote: "The new Gemini agent is now rolling out in Australia"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilgFBVV95cUxPZFFaS0ltVzZyS1RpTXNEeUdlVGVybkQ4UFNqMy1yQVhYNGdNMWUyNmx3X3dUQ3JrZm5iOXU3YnVLYU1uX2pMdEhoNTRVZE1zLUtxS0xnWEV0UHhOZzFaaExsVTlfMlhXNjRzZ3V5Y3BtRHJ2TFEzcUswdDVSUVk5ekxycGx6cVYzVU1VYVdIWUx6ZTdLU3c?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):Gemini主力产品官方发布，重大版本推进。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-google-385
+  date: 2026-12-12
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "谷歌 AI 眼镜实测一周：Gemini 更聪明，但隐私灯与实时翻译仍有短板"
+  quote: "谷歌 AI 眼镜实测一周：Gemini 更聪明，但隐私灯与实时翻译仍有短板"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5IU1hOa2pKZU1ySzcyWkJEaFJudVBMTFB3WnVOaDE3OWIxbWtyanB3aG9mQ3ZTZHB4elBHc2VPd3VucGtlYk1RTEJUamFjYzl5VGVFUWxMZHktSEcx?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):AI眼镜实测，产品优劣并存。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-12-google-386
+  date: 2026-12-12
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Android 17 QPR2 解读，看下谷歌还有什么花活"
+  quote: "Android 17 QPR2 解读，看下谷歌还有什么花活"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kLVlRUEtEMnUzV2xoY3NoaXlqR1dReWFUbjBxZ0ozTHBaa3VfSU1sbndMYXUzRWRPUlJyUHFmYjgzSVpyQ1RhR0FIa0FzYlhqanY1cE9JSnM5X1Nu?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):产品解读类，非正式发布事件，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-google-387
+  date: 2026-12-14
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI"
+  quote: "谷歌推出Gemini AI智能体，正面迎战Meta与OpenAI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE9xQ1pVVzZsM3FyZUxsa2ZTNjlJazRyYjFpN251SWFtOWxUa1czaW1kS0tVSkxPNkV0SkRJRWxYdVc0ZlpUdkFMblh1NWRCMWNlQ01mc3Y0a1NUN19kdmtETDFuRUxfdEtGdUtGRDZGM3VDQ0JKNE1jLW5tMU8?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):Gemini智能体发布，AI主力产品重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-google-388
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单"
+  quote: "谷歌出手争夺AI智能体市场 能帮用户打电话、比价格、下订单"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxORGUwaVBWUUwtRVdHWmdiUDFLbXgtTjJLRzBvMFdHMjhxSUFDam9ub2FuUkFUYkJrOUJZamg0ejVnbjlvMHBXS2ZacVFqczVhcXVaMzlZSF9GQndxN3c0WVRnS0Vta2poNWpCdFE3Mm1FZGhOc3Z5c2EzT2puVzJPZ0JBc0d3Z3ZTWTl2OGt4cDZpVElOYWRaakdkb3VVZw?oc=5
+  fetched_at: "2026-12-15T02:31:45Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AI智能体能力落地，同事件媒体报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
