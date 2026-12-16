@@ -4559,3 +4559,109 @@
   source_type: media
   note: "LLM 预分类建议(med):AWS推出AI智能体验证新产品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-15-amazon-300
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Now expands 30-minute delivery to 300+ cities"
+  quote: "Amazon Now expands 30-minute delivery to 300+ cities"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxOQjNyWlozdzZVcUpSVnF2a1lGaGVYM3dDSWJ6bXdfRFpCR1lIUEk5Qlhvb01ORzhEVVFaQjRWNWxGOXRmY0gxdFVKelc5MUhCN25mVWhzdGlMc0NBLVAwbVFNclBpdlU3T3hLRVVSaENXUTN0N1M1RGJncTM3N19LY0YyNXg0blN6UUFzUmx2UmhYZEdj?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布快速配送大幅扩张，业务里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-amazon-301
+  date: 2026-12-15
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "New York City and the Delivery Protection Act"
+  quote: "New York City and the Delivery Protection Act"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxQc2U4NkFYcjRqVHFqSmJROGRwel9OTlBsd0VDNEFxUmZWQzlmblNOeHp4QWtYYl9UQmZYS0dtNUdzZ3BQLUVhRENScl90QXNDZDhDY2ttNHZLOHdyczdJT2tKMEpGOHZLUGtNMFhUbE42bnFlNkhlVEtCaE9NaFduME51aVZkMUNmVW5HdHJB?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):纽约配送保护法案涉监管政策，影响配送业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-amazon-302
+  date: 2026-12-14
+  dim: W9
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Best of re:Invent 2026：11大分论坛精华抢先看，Agent落地与AI安全一次讲透！"
+  quote: "Best of re:Invent 2026：11大分论坛精华抢先看，Agent落地与AI安全一次讲透！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nZG9vSGdSRldheXlzSGxvNHpiSDczdURmb1FTZWJuNkZkUkdOWThGQkNvQXVncjdKa0hXRFBIUEdSeEg3UlhoclZ0WmRTanU5NXFVTUR4Mnp2TEN1?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):re:Invent大会AI议题汇总，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-amazon-303
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点"
+  quote: "亚马逊云科技 re:Invent 2026 回顾：AI 智能体、基础设施和数据库成为焦点"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tM3FqSDM4RlZYU0lSejkzdUFmQ3RhVHpQOUtKSEdkdGtQeERqcmR1UXlmMEVMNmZTaEhaWFI4TU5EMnhrUHdJWkFhaFZIbmUzcXdnNmpxenhhTzdURlE?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):re:Invent大会回顾，AWS战略焦点。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-amazon-304
+  date: 2026-12-15
+  dim: W8
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊争夺下一批中国卖家：试水托管式履约，加码供应链与AI"
+  quote: "亚马逊争夺下一批中国卖家：试水托管式履约，加码供应链与AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxPcW94NWJ6U1BSdU5MdlppMF9TR1hrdEt5TnFqRVBVQUFwSG12R0RfaUxZNmdvSW1hNnhRMGxDTF80cXkwNXVKaC1EZjNxMGh0S1VzV3hsSnl6WnhheU1hc1U3TWxXdzhrZHFZVlpDWFhnMzVyYnNQRGh6ejRZQi1LREhFSjNfXy1DZUVmcUZrUnktREFPNFdxdFZwMlE3QQ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):电商业务扩张战略，加码中国卖家。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-amazon-305
+  date: 2026-12-15
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "3M深化与亚马逊云科技合作，推动企业级AI规模化应用"
+  quote: "3M深化与亚马逊云科技合作，推动企业级AI规模化应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5iN1k5UklLQndTakxXNkU3alQ4REFoa29URjBtNzFsSTFZSGNSU1NhdFdFZW4wNFVTWW4yWkVsTUtqNVo2UE15NFNUd2d1aGNJV0lpTFRYUGpkclFSU09iLUlqcw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):企业客户深化合作，利好AWS。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-amazon-306
+  date: 2026-12-15
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊计划2027年上线葡萄牙站点Amazon.pt"
+  quote: "亚马逊计划2027年上线葡萄牙站点Amazon.pt"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5lS1IzNmpHSnBKajVwX05xZFBMOTJ4bVNzbUdycjZSLXd6WEtoV2k5bWJsTWRwVmJNTXdxZGpsWVhNMmtpcW8yb1JkTTIzR1k?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):新市场扩张计划。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -5477,3 +5477,139 @@
   source_type: media
   note: "LLM 预分类建议(high):隐私争议致功能推迟。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-15-apple-361
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple Music introduces Selfie Sing"
+  quote: "Apple Music introduces Selfie Sing"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1jMGIxLUN4ZE1GUkdGeTlYOEE0cFpXcmlmTzh0amwxR3hpOGFIdTF5WFA2b3RjR0VtMEJhamQ4ZEpwanh4VzNSN244QkRnRzBvcVRHWGNBMElwejFTRFUyc1dKLWhIOEVoTjhTQ1dVZHdxaTM4cUE4azhjOUdqbVU?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方产品功能更新，日常小功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-362
+  date: 2026-12-15
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Apple begins Mac mini final assembly in Houston"
+  quote: "Apple begins Mac mini final assembly in Houston"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxPV2l4NEtSWHE1NEpjQ2M0Y3dJSGdkeVpsS1k1V0JLcHRDdTBWZFFGc0d2Z1ktNVN5a1VDY3ZEOXNyNkhSWVdnaXdrbmVyTUdrQVd2NWZfTjJzZXdaSkRUUWtzYTNaYTdSMGhZRHBWaEFUc1pBTklVRHI0TTIwTTFwbUQ2RmZsVjBDUXlOU0Jzakw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方宣布Mac mini美国组装，制造布局事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-363
+  date: 2026-12-15
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "苹果 iOS 27.3 正式推送，国行版AI上线，如何评价最新版本 iOS ？你的使用感受如何？"
+  quote: "苹果 iOS 27.3 正式推送，国行版AI上线，如何评价最新版本 iOS ？你的使用感受如何？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE02ZjZTOE96RC1pbDhWSkxMOUpucEk3UTJhNllUM1RZZ1VybnZXc09iaEZQNHMtenFCSVBXRnE5dU5zaGkyV2xPZUdLQ0szU1BqektwN3o1MnNYSFlsSlBn?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):iOS重大版本推送且国行AI上线。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-apple-364
+  date: 2026-12-14
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI造硬件，先撞上了苹果的墙"
+  quote: "OpenAI造硬件，先撞上了苹果的墙"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VRWNuNjN2WDZBMjFCOXVxYmsteUJqalB1NFltMzZhdlVnZEhqS3JCQTd1SS1JRDh6UWgxNlF2VWw4ME1DalFadlNxMHFJcXVNaS0ycXpCSE5tRjJS?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):生态壁垒话题，涉苹果竞争优势。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-365
+  date: 2026-12-15
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果Apple Music新玩法上线！自拍自唱 iPhone秒变K歌房"
+  quote: "苹果Apple Music新玩法上线！自拍自唱 iPhone秒变K歌房"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFB1RG16bE1KNk1Lb3NwNEN6UWJ5LWdkSktCRzlqSWgtU3JOQ3ZDcjVkMVhhSmkyOVd6WFR6dWxiS0w2Z3RZSURVclZ0Qko1amJpVHFFOGF5cGM?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple Music新功能上线，常规产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-apple-366
+  date: 2026-12-16
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "AI早报 | 苹果：Apple智能现已面向中国用户推出；OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑"
+  quote: "AI早报 | 苹果：Apple智能现已面向中国用户推出；OpenAI推出电脑交互界面Skydive，支持语音实时操控电脑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pRXE4S3YxUmF5UEhVZTZkUkh3S205b0xkckdTTkRjc0ZiQmFqdzRXODNaQmN4SldSb1N1OWx5OE5sNWRQZkdxM2k4OVd4WVZFdU1DVXZCd1o?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):苹果AI面向中国用户正式推出，重大版本事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-367
+  date: 2026-12-15
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "国行“Apple 智能”正式上线"
+  quote: "国行“Apple 智能”正式上线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxPNDIybHpaa1dJQ1BrUFBUMEMxTmdWMGYtZC1jSzZUeFRjdGpYRktoeUI3bVY1elRqQnBWbi1mSmRIMDQ0c05faG5hS3gzM1BleHc3TXlWZFYzNVozaUZrcUFjWU5EeENHY2hXUkYtWnkxNllFbm1UaWlpTVd2eUVGaHk1NGRNVHluTHc?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):国行Apple智能正式上线，重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-368
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Apple Watch，苹果第一个被抵制的 AI 硬件"
+  quote: "Apple Watch，苹果第一个被抵制的 AI 硬件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9Vc0Z0NTFLQVF2aE5UbVR3b1p5eDBDYUotbjA4TUVQeXZaNzhKbkFRQnhXLXRaQTB0bFl5SHFCVXVhZTA?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体批评Apple Watch AI产品，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-369
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "千问做苹果AI外援，AI手机下一步拼什么？"
+  quote: "千问做苹果AI外援，AI手机下一步拼什么？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1CWUl6a3IxZVJtUjg3UHVhZktjNllTQk9xbWgwQkJOVl9kOWxsN2l3V1lOR1hPU3JvU2lTNjh6R29zajJkSlRrdg?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):千问合作传闻分析，涉AI战略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

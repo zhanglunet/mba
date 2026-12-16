@@ -5695,3 +5695,79 @@
   source_type: media
   note: "LLM 预分类建议(med):超算园区建设进展，业务信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-16-spacex-375
+  date: 2026-12-16
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "富国银行下调SpaceX(SPCX.US)目标价却仍看涨！火箭发射护城河与现金收入引擎成关键支撑"
+  quote: "富国银行下调SpaceX(SPCX.US)目标价却仍看涨！火箭发射护城河与现金收入引擎成关键支撑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1STlRvVm5CYjI0OVVUUTRTcWhQMzNQaFhXcWJyVWhtblI3YkRkeUhWYVRUV1NvS3FIaXlqa1c5TGlWZlhwQVJYMlZFRnI5NXFQaHNTSi0xNENrWHFJQWdmYg?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):投行评级调整，含基本面判断。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-spacex-376
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "随着SpaceX在中东扩张，叙利亚批准星链在全国范围内提供服务。"
+  quote: "随着SpaceX在中东扩张，叙利亚批准星链在全国范围内提供服务。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxOcmtPb0lZdFFGWkZua0g2MTFmbnF6eGpFT3FUTEk0dm9FT0lnVlNZOUZJbVZrcnotT0VGaEh2cEQ1NjBJNEdBNWpVNmhHa1B0bmJsVHNwOHdOOUY2RmZwelpIX010cGVSM1RRaTRUdFhJLVExbzBHM2ZrcW1KNjBIRXp4OHA2V25QeWxId0hON18yc2tHTFlKY3JzY0k0cTc0TG9JRkRXZktZVWhnREVZbFppRTIwaDRkZUNnblZOQmJNMGpRWmpFcTVNR1FFWk0?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):星链全国准入，业务扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-spacex-377
+  date: 2026-12-15
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：希望本周开始向美国儿童分发 SpaceX 股份"
+  quote: "马斯克：希望本周开始向美国儿童分发 SpaceX 股份"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQTDR6aFFkTVJQekpCNG1hc2U2azItYnkxMUMzVkpXVS03OHhIa015YkFzajJXWmN3QWdWMmdacVhSR1h3Uk9wMWRhcmFNd2lBR2hxTXZTRU92T3ppZU1uRGdCUmRGTFUwcTRTWGtVODFfN1RxZmstdEI2YW1Tc1Judnc5N3lCMDMwcm9jSQ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):股权分配计划，马斯克表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-spacex-378
+  date: 2026-12-15
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX星舰将首次尝试助推器与飞船双回收"
+  quote: "SpaceX星舰将首次尝试助推器与飞船双回收"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ZRmd4YngzTDVIMFJyTndHbHZhOUZvM1lxVXdjYW12bTBVUU9TQkg2c1Mwb19tV1RiM2lyeWFGYzRQbWdkck1HZ0pBWkpEdmQ5QmtVN21JV3dUYVRWQlhhTA?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰重大技术里程碑尝试。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-spacex-379
+  date: 2026-12-15
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX计划2027年发射AI卫星，但N道难题还没解决-市场参考"
+  quote: "SpaceX计划2027年发射AI卫星，但N道难题还没解决-市场参考"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBDYmVrZFByRDE3REZyQlFFdGhYYTVacVU1U2I1R0JwZXhFZS1pYmJ5LUF2eFZsVy1LLXljQmhwT0lJMFFleHQtX3dVODg5elE?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI卫星计划报道，属产品规划信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

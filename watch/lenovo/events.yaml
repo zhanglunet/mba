@@ -2149,3 +2149,19 @@
   source_type: social
   note: "LLM 预分类建议(med):媒体沟通会前瞻，涉及联想。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-14-lenovo-140
+  date: 2026-12-14
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "AI越用越省，服务器却越卖越多？杨元庆谈“智能效率”"
+  quote: "AI越用越省，服务器却越卖越多？杨元庆谈“智能效率”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0Y0tqNmpOUGJOZ3hTX3lzNEF0U1c5aXdLcmhYd3NheDBETXFUVDh4SUV6XzVZRHVtbVV5QXdLUlUwakNqX0dmdjlidWtuSzJvZW5IUzdvbGFTY2Fw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):杨元庆谈AI效率观点，涉品牌战略言论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

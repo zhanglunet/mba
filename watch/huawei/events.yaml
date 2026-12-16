@@ -4827,3 +4827,94 @@
   source_type: media
   note: "LLM 预分类建议(high):鸿蒙系统迭代推送，生态进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-15-huawei-318
+  date: 2026-12-15
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "广州车展华为乾崑展台体验HUAWEI XMC数字底盘引擎"
+  quote: "广州车展华为乾崑展台体验HUAWEI XMC数字底盘引擎"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE5BNTZmSWRaOU8yNHZCWDVLbHhMNHI1OEVZemQ0N015U21QcDRzOUt1cExETXhtbklMSk13XzJsVURDTmxQRGplWEU5bXBxWUZUczNrbWxZNC1oRjZFbDBOOEJRUzN1UXBXellqNEhqSlQxWWM?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):车展技术体验，产品展示事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-huawei-319
+  date: 2026-12-14
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "基于电鸿+SPLC高频采集，华为助力白云供电局迎峰度夏保供- 华为企业业务"
+  quote: "基于电鸿+SPLC高频采集，华为助力白云供电局迎峰度夏保供- 华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxNNDZLZ2NUX1B4b0dSRUduR1BEMDBaSmtqMExpUzFYVkpLWUx0N3pFUFliMS1HbXhXMjBTOFo1d3FxNVNfdFVXcENocGlOUG5OUE1KZDB0Q1ZTUjU1UGZmRzJuMjF3QTE5M0wzNEZvc2x4UWd2bFVpc19lekF3WmVaa2xWaTdkX0puZUJKRUFUOA?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):华为企业业务落地案例，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-huawei-320
+  date: 2026-12-15
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek升级AI模型，同时采用英伟达与华为芯片训练"
+  quote: "DeepSeek升级AI模型，同时采用英伟达与华为芯片训练"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAJBVV95cUxOSE84UHpyZlVybGtmaDByRXlybHJjaUdmMW5nRlZ6X2t6akJ1V0FiQW9ZQ2J0Y09LQ3dLSjlBY0plYklKMm9yLTN0cFNBakRnbDNTV3JDalh3X3pjTHo3UXJvWUtaQkRIUkZkZW96cEYxZ2h4N3JrODkxZGdTMmQ4M3d1YlV1OS1XYUttNXVlN3JfOEVXMmhGYjZQazRjOUJEaFdzenRrOTJNZWZZeDdTMzItLW9QWXhwUWNaWW5kaE5qSzhOWFRFci0zRHFtaF9rMnFtbk1ic1BCdXpHb3J1TVo4MWFKYWs0NWU3eGJPdXRoZG1vUDlsZEx1eW5BNXpCV1FqNmd6NXB5ZklFaGVwM0F3blJoaXMzUXFRNkJpT2NHNXhaYUc3MGU1d0pOWGc2ZjFFQQ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):华为芯片被DeepSeek采用，生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-huawei-321
+  date: 2026-12-15
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为第三台阔直屏，下月就来"
+  quote: "华为第三台阔直屏，下月就来"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBFSnJTSkhGYjVQMlFEMlJEZ2tsWVkxSVpsSlVhY01UOWZpakk1aWhpQkxRcWswUnZXVjFLS2U2QVFiRFVkQWNnVDFSQmRudW5CVVlwdTc0b0tMaHNEQUNWRHJPdV9fQ2M3ZUNxZEdnYjd4ZGdIREttSS1IbzNmWEk?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰手机预热，非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-huawei-322
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "问界 新M7价格来了 #问界新M7正式价格今日揭晓# http://t.cn/R0Rv4nf ​"
+  quote: "问界 新M7价格来了 #问界新M7正式价格今日揭晓# http://t.cn/R0Rv4nf ​"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9xcDloRHBSR2R1bHBFUlE5TkRKNEw2X2IyX0QyakNiN2VscHJvX1pJR1BlN0piNTlyTmIyeENnR0pRWjRrcnpQZGZ2MGVURkNPOENMSGZhYzZoZ3J2ZlFWUUpMdw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):问界新M7定价发布，主力产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-huawei-323
+  date: 2026-12-15
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "随着中国减少对英伟达的依赖，DeepSeek AI首次使用华为昇腾芯片进行训练"
+  quote: "随着中国减少对英伟达的依赖，DeepSeek AI首次使用华为昇腾芯片进行训练"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5nRzVkc21jd295Tnh6SlNGMXR3d2JTSWZlNXB0OUJqV0t3dUNwQ2dFeU5ZUXk0aUFxRF9mQVlpZnFNaFJEbktSZlB0S2ZFZjBqSDZOMnctNURhZDFXOVhkZXN2dmFmZWVwSHZn?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):昇腾被DeepSeek采用训练，重大生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
