@@ -298,3 +298,19 @@
   source_type: media
   note: "LLM 预分类建议(high):亚信授出购股权，股权激励事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-13-asiainfo-019
+  date: 2026-12-13
+  dim: W3
+  severity: P0
+  direction: neutral
+  direction_by: model-judged
+  title: "AsiaInfo Technologies: Peng Xiaomin Appointed as New CFO"
+  quote: "AsiaInfo Technologies: Peng Xiaomin Appointed as New CFO"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxQQzR5SGVqMmdDc0RSSG5QMjJJazNlYk4wenRmbE5kUmtpZVVha2ZUWno4ZVZrNHBYY005ZEFlNnBqM1p2M1VxVUVmQjk0SHBUbE05NnZMRXduaFN4Ti1xenpSeDNFNDliT2RURkkxT1F3OExDQUpkU1pwVlN0RVprakRWMDlndlF2bXdqUkNsV19WMUxaTUc3WTFuZw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新任CFO属核心高管变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

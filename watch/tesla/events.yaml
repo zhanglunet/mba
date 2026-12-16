@@ -4962,3 +4962,109 @@
   source_type: media
   note: "LLM 预分类建议(med):FSD中国订阅战略分析，有一定信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-tesla-327
+  date: 2026-12-14
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉FSD V15被俄罗斯车主破解：绕过区域限制，就代表技术真正成熟了吗？"
+  quote: "特斯拉FSD V15被俄罗斯车主破解：绕过区域限制，就代表技术真正成熟了吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4cTJMVFoxMUNSTWRFQUFFNmhoRWJlQTRDbjkxeGVmWXI2YmdlcGxaYVluUkZDbnNuVFJvTERUWGF1OURLRV9tcjcyTHFWRnh1aTVVTWRmN3p1dktI?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):FSD被破解绕过区域限制，涉安全合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-328
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "贾跃亭12年造车梦碎，法拉第未来将出售整车业务；安踏天猫官方旗舰店下架谷爱凌相关物料；特斯拉FSD订阅地区名单新增“中国”丨邦早报"
+  quote: "贾跃亭12年造车梦碎，法拉第未来将出售整车业务；安踏天猫官方旗舰店下架谷爱凌相关物料；特斯拉FSD订阅地区名单新增“中国”丨邦早报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zN3lOdTlkOXFfRUQzX3dvdXFCdmxnUHJidWIxZFZtaWRDalFnejI4elhtMHpNNGxvMHFRcWZVamgtRUl6M3FjaU1NbDlDN0lUUjVrb25tVjcwdHg5?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):FSD订阅新增中国，重大市场进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-329
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "欧盟投票通过特斯拉辅助驾驶"
+  quote: "欧盟投票通过特斯拉辅助驾驶"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9vUXlGT1hTWHpZRWVkQ2FrVE9DYU1KWElQQlNCZk9UUXBUcTZHblBOengyMFNhWGlBNlhZZzhEME1Hbmh1QXROZ0FHclhXU1pIa2lHY3VMT25KZjVsM2pOOTZqaGVac0RLQm5lVEF0VE9YaC1jaEYyT0NTMy05alU?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):监管获批，辅助驾驶欧盟准入。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-tesla-330
+  date: 2026-12-16
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Tesla(TSLA.US)辅助驾驶系统获准在全欧盟内使用"
+  quote: "Tesla(TSLA.US)辅助驾驶系统获准在全欧盟内使用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5SRjhlbDMzY0xidk1lZHlWd04xRlNCUm5fR1BHYV9zRVpfRXNKTmp5aFdETUIxYjdCVUFycjB3aXJLVlY2d3lfNHliOExKYzBKbUo1bW50LUEwOEND?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):获准全欧盟使用，监管里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-331
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉辅助驾驶获欧盟放行FSD即将登陆欧洲- Tesla 特斯拉"
+  quote: "特斯拉辅助驾驶获欧盟放行FSD即将登陆欧洲- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zdENPcFcwOHk1OWZyQUQ3bmZYd1JkRDlmSFliRGlod2k4VnhSanZXa21fMkNHVTh0NXVMZjRRX24tTFhjbGVYd2NfT2VUenB4SnZhVXl2WDhDOTh5Y2J1Tg?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD获欧盟放行,重大监管利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-332
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Eas"
+  quote: "Musk: Tesla Maintenance Costs Are “Already Much Lower.” That Makes Cybercab’s Cost-per-Mile Math Eas"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixgFBVV95cUxQcmxOWnE5dmFHazJBVFd1QmZkdk1xNXd2Y0lfU0stQVFyTXFucXlHMEhRWVNnX2F1eEx2VUcyenkwMmxEUVdQOHhlay1zLXpVS1ZYU2V4dThiTWt6OEdXT2ZuMDk0NGxLZ3RDLXRyUzZQdG5VMTVNZzgtaFI0Vk5MQXJNeF9Ub1dRdmtHRWN3ZkpsRGhSVG5kNC1oNjhsYmRjMnF6T2RUZXgzcm12Y3o1Y2FEdFVDRm5KTHpmUWJwaDJYNHJqOWc?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Musk谈维护成本,观点性但有实质。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-333
+  date: 2026-12-15
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "How Tesla's Self-Driving Win in Europe Can Boost Earnings"
+  quote: "How Tesla's Self-Driving Win in Europe Can Boost Earnings"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxPMWNyTnhsdUpyMnRDWnhzSFRCcGRhUTZpSEkzTTVka1Jab3J2TzkwZW1tTUw2X0FLaDU2OFFMQkx6ZEN5XzFLdTlxb2V0Ymt1MzdlbHpEd2hjOGFmVlQtb01DYzNUbGZDci1iTWdCT2FNV0E3NjhEUTNfU1MzdFhtT2Yxa3JQZklSU1p2S25MMHRaS3BCNEJOTjFpRThGUQ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):欧洲自动驾驶对盈利影响分析。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

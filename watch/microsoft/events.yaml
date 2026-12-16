@@ -4906,3 +4906,79 @@
   source_type: media
   note: "LLM 预分类建议(high):服务网络故障调查，负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-14-microsoft-323
+  date: 2026-12-14
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "The new meaning of digital sovereignty in Africa"
+  quote: "The new meaning of digital sovereignty in Africa"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxPRW5ZR19VR2ZuWUYxWkRhYkN2RUwwR3ZaVlotUTRLc2pla3dES1lxRFNqdHVjUVJRbFg5dEhacG9mSTREUXE3NmU2ZkxYcUxTSHNsRDByam5kNGQwb0EwYllCejc0OXdaRzgzeXZhYkZjWjQzWXFUZmg5VE1iVEsySDJzQ3M4OGZJRnJlU2lRRlBqRmVOV0JhT2J1MGx5dw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方内容，涉数字主权议题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-microsoft-324
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "微软：影响多项365服务的问题已解决"
+  quote: "微软：影响多项365服务的问题已解决"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpcWhCa2pOZVdsZS1wTl9YSmdDMHhWSlBERDRwX05oNV9pUDVLMDlvRWQ4cExlR09wMEF4TG53LTNyRVBPV3M4ZHVhM1pHUTIxQjV4WHJoSDMwd1hv?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):多服务故障恢复事件，属服务可靠性舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-microsoft-325
+  date: 2026-12-14
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "微软云端服务全球多地故障逾八小时 印度靛蓝航空取消逾260趟航班"
+  quote: "微软云端服务全球多地故障逾八小时 印度靛蓝航空取消逾260趟航班"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTE05M3pHd05tbmhhcGRVSDNmOTFSeW00Nk1pWDhJLWhZbkNaWmJPaFZsX0c4TkRELXVBb2lfN0VwQWNxMEpiWUpvUWJIUklHa0hmLTdXV29DOTdkcTBqNlhkb1dYQnRIYjM3eGNvczJmY2FVYXZIRlRJ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):大规模服务中断超八小时并致航班取消。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-microsoft-326
+  date: 2026-12-15
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "Microsoft Azure 12月13日宕机11小时，Microsoft 365再出故障"
+  quote: "Microsoft Azure 12月13日宕机11小时，Microsoft 365再出故障"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxQMGtONXlpOGpVQUhqeDZHZzVXd3VwVjBfYnhoZDNmZFdRcmhTcGlsZGtTN1NHcF9fcF9QYko3YXdldGgwdmlMaUNUSktxZkhVZXZ5MkRiMnZuUVB0LS14Q1l0ZUdTaDBhMWRFdXVXTmt3UVpzMWFmRXVtdnZtdkdCb2lsTHpmNnBOV0E?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):Azure宕机11小时，重大服务中断。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-microsoft-327
+  date: 2026-12-15
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Microsoft 365 的 SoftSeal 漏洞被用来伪造逾 100 个品牌的钓鱼邮件"
+  quote: "Microsoft 365 的 SoftSeal 漏洞被用来伪造逾 100 个品牌的钓鱼邮件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUUzV2pBd1QyVmJMdm9QazJvbFVNRWxkTFFPc1MxWm1leUlsd3puQ28tR1JaclhLd1ExUGs4a2ZyVUZNQjljN0VLdmFnNm9GUG4xQ3VoQjljRHRkMFhPTG5wUVk4YkxyOWdtRzJ4QkhHbHBwcmxyeVQyVDNMdzhXOEw2SVZtbzZmS2JXcnNaSXBZMTBRaEYw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):安全漏洞被大规模利用于钓鱼攻击。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

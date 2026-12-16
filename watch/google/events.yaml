@@ -5897,3 +5897,124 @@
   source_type: media
   note: "LLM 预分类建议(high):AI智能体能力落地，同事件媒体报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-15-google-389
+  date: 2026-12-15
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Gemini Decision 2: A frontier decision model"
+  quote: "Gemini Decision 2: A frontier decision model"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxQYkdEWEtyQzVGLTFKMHkwZTlMWk1IZDRSUzlEMUtzaG10eXFFazd5VVNEd3pZbVR0VmI3QTRCVlNUQWxaemZvemQ5MXk3bDJaNDNNOUdTNjhvS0ZtaFdMd3lQNWFHWWllcWpxd3FpNmdzeXZkTGtvNWxvbXNNcXUzVWpEWkFyalRRcklSYXJjME40bjUt?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布前沿模型，旗舰模型发布判P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-google-390
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Lyria 4: Evolving music generation into co-production"
+  quote: "Lyria 4: Evolving music generation into co-production"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxPd193Zm5ERmxUYTFibkVSamZUOGZMT2hpbXVFTEJFWWJ5Z1JiQmNlcGtiMGpfcTJxRGs1V0FkUXpZa1hPT3lFelZCVU9HdEppM0ZDTDJQbjZoXzFYLU04NkFLTW4yR0ZEdkVqZkxFTzlLMDB0Si0yRWdoUmw1NV9LRVJ4czZFNmkzVHc?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方正式发布音乐生成大模型新版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-google-391
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "How Gemini 4 is helping scientists accelerate their research"
+  quote: "How Gemini 4 is helping scientists accelerate their research"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):主力模型在科研场景应用介绍。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-google-392
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "A more helpful creative agent in Google Flow"
+  quote: "A more helpful creative agent in Google Flow"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxPajNQMUV2VDlXNkxMMnhsMm5LQ3ZFSGxiRlNTeTlDQ2tpSE50Y1BoRGZDMzkzSUdzaG9XbHB1UWdXeURfeHVtMFhUMkF1bWZoTlhBZkk2VVpyalVMMVdYY2NGdGdaMGhoc3RUeE5BbkdtajRtNXVYNFZEZkpSMV9NOUVFV0RaYkd6aTZKaWMxTXkyYWhLUE43OUdDM2Q?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):Flow创意助手功能更新，属产品迭代。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-google-393
+  date: 2026-12-13
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看谷歌 Antigravity 出现疯狂写入 SSD 的 Bug，用户发现累计写入 210 TB？"
+  quote: "怎么看谷歌 Antigravity 出现疯狂写入 SSD 的 Bug，用户发现累计写入 210 TB？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5oRzA5blB0Q1Ffb3FNcnBWSWNuaTNIZjZTMzJnQkFiLUlwWFhSWFY0d3ZFUDJfVmN6T3FWYjk1S3lCUmh5aWZRWU93WU1ROVg1ck1udlFSejM1blZOVml3?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):产品严重Bug致SSD损耗，舆情负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-394
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌在Google Flow推出重新设计智能体 可制作长达60秒多步骤视频"
+  quote: "谷歌在Google Flow推出重新设计智能体 可制作长达60秒多步骤视频"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1udllyUFIwOXR5NzdSUTJVdEF4RThpODlqSEFSTVBqSk54Y19HM3FwWmhyQS1VY2xsbWJsaEUzYjlhM2kzcTFjaldWaHpiU0dzUVNQSHVYQ21RZ0VCREVWWU9R?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Flow智能体重设计并扩功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-google-395
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌：计划在2027年初更广泛地推出Google Flow智能体"
+  quote: "谷歌：计划在2027年初更广泛地推出Google Flow智能体"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE41bkdZVWROU2RXRkJPNlZ0UHItVHB1VnEtbmFmMVZFTTl6Yzh2UGE1QVZGWDFBcDNFdlFCTTl3SlhERmQ5SnkxT2VSREtCbU1lYndn?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品推广计划，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-396
+  date: 2026-12-16
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布新一代AI决策模型Gemini Decision 2 单次最多可处理1000个问题- Google 谷歌"
+  quote: "谷歌发布新一代AI决策模型Gemini Decision 2 单次最多可处理1000个问题- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1scWhYOGtPMDB1a1ZZOTVycmxNRFJkbU5Uejk3Vm03U0lvLUdWc0dXN05FdUpxZC1PRnVrZGI0bFd0VHNPbU0tNDZ2MmJDZnFxUnAwMTcyQS1zZmh2QWpCbg?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

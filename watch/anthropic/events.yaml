@@ -6528,3 +6528,109 @@
   source_type: media
   note: "LLM 预分类建议(high):三星SDS转售Claude，扩展韩国企业市场，实质性商业合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-15-anthropic-430
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Policy principles for embedding independent evaluators in frontier AI companies"
+  quote: "Policy principles for embedding independent evaluators in frontier AI companies"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTE9OUVhEeENQSkExVFVNajBZVGFBSHNEbEZwMzFpZ2trSVRrOTkzTG5hbFFyVFBLcFY3UEVGWDZ4RGVoMXpBNXktQmlqelVPVzJnQ0pTbGo5SzJlWVpwTWI1eEdZektMam8wLTJKeDZCSk1OMXdaQ2k4?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方政策原则发布，涉治理立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-anthropic-431
+  date: 2026-12-14
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic首席科学家：从没打算“解决”数学，生物医学才是最高优先级"
+  quote: "Anthropic首席科学家：从没打算“解决”数学，生物医学才是最高优先级"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Pbkg1bmZudUpUT0JRekRUUG9XV2Q3d05TQ09ab2FLWkxtWGJBTDhQWjBZUVdPNDFQVlBtczh2MXU1bGpHczdYOW9QZ1RTMGd1MlRxb290TkVhekZ1?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):首席科学家战略观点，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-anthropic-432
+  date: 2026-12-14
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "ChatGPT负责人离职OpenAI，被曝转投Anthropic"
+  quote: "ChatGPT负责人离职OpenAI，被曝转投Anthropic"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kc1VmZkNkcFpyejd1Z3dLNUVtV3puUEFJRE40SVhqYTJqeVVySl81X3hLX3EtWDY4SzRDSXIzc3JzMldKLWdqZ05OcUFQY2hqZ0lYWVg2eGFEZm1Z?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):核心人才流入，非本品牌高管变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-433
+  date: 2026-12-16
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic为Claude Code新增语音对话功能"
+  quote: "Anthropic为Claude Code新增语音对话功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5QM2dNdGh4NUQwMDI2cmFDdDVlNWduNVltcFFDMmRqMzVWT0RnSTRPSUIyYlVGdk1seFJfamozRU8xRWhXdXhmSmNaeGxybjUzajR5eDRkeTFoMlpOeEE?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude Code新功能发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-anthropic-434
+  date: 2026-12-15
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic在日韩推出Claude转售计划"
+  quote: "Anthropic在日韩推出Claude转售计划"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5CUTNFX2NiVEFxNGZETHJZMnVWSExtajZWV0M5SnFPdTNGdko5NlJWdU42eGptTFZVNm1xaEY1aGt4WnN5MlBQcmVNb1E4ZUJ1eUFFUVBTd2Q?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):日韩市场扩张举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-anthropic-435
+  date: 2026-12-15
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic为Claude推出Salesforce插件。"
+  quote: "Anthropic为Claude推出Salesforce插件。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTFBOb3pZSEt0aGpFMTVpMjA5a0xkdTJxQml4b0tyZXU4SENHRWd2bXA5ak1BRmN3WWVWcjNjT0RsSDQyX3NpbnVGNzBSRQ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品功能更新，正向但非重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-anthropic-436
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic发现：Claude智能体团队规模越大，研究速度越快"
+  quote: "Anthropic发现：Claude智能体团队规模越大，研究速度越快"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxNRWN6dTQzM0lwbjc2NUd1SmpFRkNjODF5c0hyS24td3JYVkY4M2Npd1g5TE4yOWsyQTlnclplX1REZzdtU0Q4TG42VzhnblRhOTd1MmJGNk9ySE9TUjlNd21ZaDBlZ3lldFpwWEU0NUxiQU8wSGphUHVYSVRJaVE2RHRYYUlHcm01UXlhMUNBX08?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):研究能力宣传，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

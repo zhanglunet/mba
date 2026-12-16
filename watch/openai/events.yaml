@@ -6490,3 +6490,109 @@
   source_type: media
   note: "LLM 预分类建议(med):Skydive新模型发布，但标题党成分需留意。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-15-openai-426
+  date: 2026-12-15
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "AI use is accelerating. So is the gap between companies."
+  quote: "AI use is accelerating. So is the gap between companies."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFByZUF2bUktTmlZREZqRzVObzZaME9NNDlNMXk3RWw2bUNqeFZ6SlhmTExFaUlPMFJRVndfTDRIVUYxQTVtTHZxOGVPeUxpdFpDN1ZfSlNYeGlfRFE?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方谈AI采用差距，有观点信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-427
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Meet Skydive"
+  quote: "Meet Skydive"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5FUDhpTUxfekhMVVBXLVc4cUVRRUF3TEdMNVZHYmpaWUZIeWp2WGw1YWN1YWhsUi1TWi1uNmpyLXY1MENWOWp5WG5TZXg2SFU?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方正式发布新模型产品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-openai-428
+  date: 2026-12-15
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？"
+  quote: "如何看 OpenAI 宣布不追求完全 RSI，同一天 DeepSeek 高调宣布迈向国产 RSI？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxTlNuNTltVE1ITy12WE5GS2E5d1NWeDdrQ2I5aHFMaF9SdjJzZW9IWmlsTjQxWHc5dTl3dGFKUzdQMkdSUUpmT3F2SXRuNmRrVm1LOUNoLTBHZ0hOcUtv?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):战略动向讨论,含竞争对比。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-openai-429
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？"
+  quote: "如何看待 OpenAI 发布 Skydive，AI 操作电脑速度提升 26 倍，试图取代鼠标和键盘？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XWjNsNi1JMFE0ZVJsQ2JncmgxUDFQOWtDY3dYYm9veFpYTk5VdnBTcTJ3ZUh5NUt2bVBSQ2NJeEJYd2VGRmRSQ1BHU1ZKVGVFTkkzQVJjSFhfVEtuRXJV?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):重大产品性能传播,社媒讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-430
+  date: 2026-12-14
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "要干掉鼠标、键盘！OpenAI 发布 Skydive"
+  quote: "要干掉鼠标、键盘！OpenAI 发布 Skydive"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIZjRvSmFVNUwwZUc5STRWTGVoZHhmWnRILTZPcHJnY2w5UDhnZFE2MWRKbHVpdldmMkJ0Z1liUm15T0pPLU5Tc3M5RkNLZW1UREhGbGNuSW1FRlFC?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):OpenAI 正式发布新产品 Skydive。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-openai-431
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "刚刚，OpenAI自研芯片推理性能超过英伟达，GPT参与研发"
+  quote: "刚刚，OpenAI自研芯片推理性能超过英伟达，GPT参与研发"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wVTNudTJKeVBmMC1DVl9OYUF5RUxSbFRMUVRmMDk0d1dJVlFuR2p0MXM2RlFYb1BKSmpvd3ppTGlJTE1PVkxIWnhlRHhqdw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):自研芯片进展，性能对比含夸大嫌疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-openai-432
+  date: 2026-12-15
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "日本政府与OpenAI签署网络安全对策备忘录"
+  quote: "日本政府与OpenAI签署网络安全对策备忘录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBfVGc0YnZfWUxsT3ZTTndhdFBUc3NyV3g5VTJpZi1aU3NhelNNRlRDSEc0ZS1URHpNa00xMW1QVFBqb1NwNHY0UDMxcVVjZWF6ZDd0bGF2RQ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):与日本政府签署官方合作备忘录。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

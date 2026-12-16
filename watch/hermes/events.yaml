@@ -1815,3 +1815,19 @@
   source_type: official
   note: "LLM 预分类建议(med):官方财报发布栏目,财务关键数字类。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-15-hermes-118
+  date: 2026-12-15
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SUV撞破Hermès店面 目击者称数名男子入店抢掠"
+  quote: "SUV撞破Hermès店面 目击者称数名男子入店抢掠"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi7AJBVV95cUxPRGI0ODNidk5zaUczdkptZ0VkLUpnTFRRMVB5WUtwcEpMSjV2cWcydWxVR01QQzI1NWhOVF9fYlJGR0h4ZDR0ajhhSU85NG14MnRxZWFCN0tDUDFVWHI4TDR5Y0JSQVdxaWRfaFMxaU04RGVOODJjMm9JaXlRaEI4SnFSQ3RMT0UxSTBjY2M3ZUNPLTFONTk4ZkRzRzItdEtnMmZQVEtuYll3eFFmRWpqRUpHdUhiMXVsb1FUY3JLUTYtQjMxcy1RZ29uYzhpTjdpdGxGcVRXbW9DSy03ckVaZDhzMWJhTU9qeDgxMDBvc25VcnRoOU5scnZ0V0ZGY2JQM0hKTHRIM3JsYTFYNGdWVXFPS2xFdF9oUnlNbUpGTjh6Q2tYYXljRWx5OFR6eVVRZUNzeWwwWGVJWTFXekc5QS1KSHFBWGNmeEpPTUdSdlpPMVhwb201czV4aUUzT3JwamVqRFcyZHlScEZw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):门店遭撞店抢劫，安全事件显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

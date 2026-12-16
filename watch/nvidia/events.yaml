@@ -5308,3 +5308,109 @@
   source_type: media
   note: "LLM 预分类建议(med):产品在第三方训练中被采用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-14-nvidia-350
+  date: 2026-12-14
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "介于英伟达重启特贡3070ti，3070M或将迎来小涨价"
+  quote: "介于英伟达重启特贡3070ti，3070M或将迎来小涨价"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lWlZDZkt4UlBKRXhJWEM0S2lMeGplaGFlSVRqd19Gb191cFB6VF83Nk53R192NHpHS1d6aG03VTYwNHUwaXI1RC0xblh4eFdrazU0VklwQ0FjVHBy?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):产品供应与价格变动，有一定舆情价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-nvidia-351
+  date: 2026-12-14
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达股东把董事会告上特拉华州法院，指控他们没等查完就请回黄仁勋，但就算告赢了赔的钱也归英伟达公司。"
+  quote: "英伟达股东把董事会告上特拉华州法院，指控他们没等查完就请回黄仁勋，但就算告赢了赔的钱也归英伟达公司。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQSmc1RjVwRXZQUE5XaTJyY0dVY1k3OTVRa1BVRnF6YmU2QW50WHBiRlhPZUdETzZNLTZlcFUzd2Y2UE93ano0R19DQ1kyWENpVE9zVVZlLXZGM0lH?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):股东诉讼涉及治理与创始人风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-nvidia-352
+  date: 2026-12-15
+  dim: W6
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达暂停向中国客户供应多款符合美国出口管制规定的AI芯片"
+  quote: "英伟达暂停向中国客户供应多款符合美国出口管制规定的AI芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiygNBVV95cUxQYXpPOFh3T3psN0dHRkV0akU4TDRtT1BvdzFYV2ViclVmVlU0UVpYM2UydlNHYUdJYmp0SmRhM1VrTjRTcGdNSS1uZ211QU5NWFoxcjZETHYzN25aUGJJMkVUbUM3dDFEaUVPbUQ2OHEyTHBSNGhoSkpVWmtnRFl6YnlpdHdyRlhRb0JSOUtrY1hXUS12aFVfTDVPV2J0bjN0TjlucE85MWowY2xZQlI3d09xandtTE8zRFRQWERRQ2hRM0QyeFNOejNLVjlValY5b29QdGFmTmdtSjZQTHZKUVFwUnhka0p0cjRMOTZienc2WmNnMURHaUlXM0lmQWE2Q2dadXFPNU9LaTZaLXNUNmZva05vR3hPMVNHZTNWaU9BZWd5SXU2VVJLbmx1TE5ZUVVIUV9fYUVfUkpkZFJnTUp3UXk4SGxtcmRET0U0M2F4SHpMaFRJNmwxLUh5cWxQX1JabnFuSzZ1YzlyYWNkeF9DSEtWWFpKbXVROEh0aUlieFVRM2JPbzVWU0tNTlVQWDJnc1VnclZab1NlX1NmbkNfWWlLYU01UmRNMXVBWWZ2NVpuUWFIS29mTFpPV2kyYjhNYW5TWWV5Zw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):暂停供货涉出口管制重大影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-nvidia-353
+  date: 2026-12-15
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia市值较历史高点下跌50%，蒸发约29万亿美元 提供者 Investing.com"
+  quote: "Nvidia市值较历史高点下跌50%，蒸发约29万亿美元 提供者 Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE9sNTJ5MEIydGx6WDEzT0hSY0o3YmNFczhqeDZYT2R5ZjN6aEhDdTlsTmZybWtueUNtNWZhR0tQQVhKX2lYRTA4NmNLdVRpZWl5c2RvNDFMbE5pUEMwZ3p4dE4zQnZQY1lyLUVQMy1URS0?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):市值大跌属重大财务信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-nvidia-354
+  date: 2026-12-15
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达（NVDA）允许亚马逊（AMZN）在364天内支付AI芯片货款"
+  quote: "英伟达（NVDA）允许亚马逊（AMZN）在364天内支付AI芯片货款"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWjZpUXBHVlFIMGxrT0doSXd4UElVMk5sMHRna3U2VVpadmZLVlB3akIyT0ZmY1dRV1N6WmdyRXR6Z1RDaGwxVF9yVVUzR2Z2ckw0cm1DZnRoU2xGVkEwUlJLU0lxV0lqZHZsQ19sci15cWVwZTFKNWoycnFEcnAyWkpnRTYzRzlvdlVpcWxOaUpsWDJXeC1WN3V0NHUwN2NaeW96YllORTg4RERtN2ZvQ0R0Wm53UDhVeHdkMzNlWFA?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):对大客户放宽账期，涉商业策略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-nvidia-355
+  date: 2026-12-15
+  dim: W7
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "调查：解放军持续采购英伟达晶片 涉核武与AI军事项目"
+  quote: "调查：解放军持续采购英伟达晶片 涉核武与AI军事项目"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi7AJBVV95cUxPVmRITTdyWkNFWnhxWGhsNm5sN3RodHgtY0xCY2VaUDJfZWpaM3JSTklfUGxWX3dRVW5GM01GWVNKU3pNX3J1SEM3NlRGRkZaT2xHOU9Gb0hwVERleTFXUEd4RjFDQ3NiQzBrLVd2a3FaQ0V0cTAwMXBEVDJKYlQ0VlRjVktYcDNyNmxIdEdCOFpYYk5tZmdDdFZLa1Q0Z21HTGloSkYtYnVnaUJXUnVUaUN6anVQTnc1aEJkcjZqay0yY1B3MWdLcllKSjhhblJjaWlsWjRtd3pOOU5lQ3VmS0VQLS04MlR0dUktNWFQNUhpWU5yZmRjaXZfMG1YZHNIVDBIRDk1Rk1ncDhmS09zdlVBaTV5TU9MUXVSck1wVHVsSmEtZHNqTHd2c3hRVDlSNmh3Nl9nV0c0Vnl0MmpIS1hJOGZaeHBfN2dzMEJKaWk0cGZHazhaWm5jdnl3UkNna2M3Y09wWEFBNFJh?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):涉出口管制与军事采购，监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-nvidia-356
+  date: 2026-12-15
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？"
+  quote: "英伟达延长账期、恢复担保，Anthropic补贴利息…AI央行开始“降准降息”？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMjVCRTZ5aExsNlBHUFFMR05weEVjai0zZlpQYmlSZVhZeFhGU0tMUlg4WUNjcXBpbmJVc2tNUF8wVm1BOUkwT1RSVnhMRGF1YUhvZzJCb1kyekM3X0dkR014bDRZNlcyNThCRWxHX01vMk5UNjRETXFyd2E2eTZqOTcwUmNGNTZUN2d4aDg1c2IxbU5IT1ZJZC1tVnVwV0s4eHRWR1FMeUxCNzdnQTdNWlJTQ256YVpWWG9FZVBkR0xMdw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI供应链金融动作，观点性较强。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

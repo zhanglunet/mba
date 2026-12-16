@@ -3810,3 +3810,79 @@
   source_type: media
   note: "LLM 预分类建议(med):国资参投DeepSeek，资本关系事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-14-deepseek-250
+  date: 2026-12-14
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）"
+  quote: "DeepSeek 网页 部分中断（DeepSeek Web Partially Unavailable）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5SWWZudk85NHlkc3ZtZzZnejFaVWhhdUViVVF0OFN6VkpIOElqX19yOXlNVHJiSnotVWRUYXdiV19yajZQclNaSmsteDh6ZlZWZmJUNHQ2azZNenBaQlBVVQ?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方确认服务部分中断，负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-13-deepseek-251
+  date: 2026-12-13
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "梁文锋冲击万亿富豪！时代造富逻辑变了"
+  quote: "梁文锋冲击万亿富豪！时代造富逻辑变了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBOa0lSUkhTN1Z1aHNxZmltQTh3RHN0bkpUUUtjVHBzdWE3STFnMGpVMHB5NXNnTmhsQ2V0My1SQlMxSDlQd1VON0FLaU5yQUVlZGRETUlDcWZUdmV1?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):创始人财富话题，品牌相关舆论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-deepseek-252
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "国产AI算力新引擎：DeepSeek携手华为开发评测集，昇腾暴涨3.57倍"
+  quote: "国产AI算力新引擎：DeepSeek携手华为开发评测集，昇腾暴涨3.57倍"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE01MVFIVnhGVTE5SkpNNjB4d2JhU0syb2xwdko3X3J1amh4N3RwOTBJN1lYZm5vYXlWeGZKRUREV0gwM01DOUpiaVRCVjBWZUJjR01ZOTNTdDBFcVdhTHRfMlNrMm9SVmwtTmEwWGdpUi10MElWZEQ2SmV0bmhQdw?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):与华为合作评测集，生态联合事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-deepseek-253
+  date: 2026-12-15
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "深度求索通过英伟达和华为晶片为最先进模型进阶更新"
+  quote: "深度求索通过英伟达和华为晶片为最先进模型进阶更新"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTFBXckQ4TWtjekFxelR5dUZnYV9oVnluMnVlOUl2ZGpwYnJCZVliUDFXQlhESXRYTVpoMXNwcl9jcV9UYmZsVUMtN3F3RmJqem1idUpodFdzUDhoUEEzN3lRWVkwZXRwZGRpX0tV?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型重大版本更新,媒体转述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-deepseek-254
+  date: 2026-12-15
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek公布分布式缓存无状态路由专利，涉及KV Cache复用"
+  quote: "DeepSeek公布分布式缓存无状态路由专利，涉及KV Cache复用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8tOWZTdWJtMFRrQUN1U2RadFktaG1OZU4tN19VaWVDUkd3UVRPdVJQdHVPZTBVNURkaUdpOENZbHAwcWRVUHVsTmp4clBzRWE2RUlLVXIzVWpoUUFOdE90QW1mT3daUzA?oc=5
+  fetched_at: "2026-12-16T02:23:48Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):技术专利公布,实体技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
