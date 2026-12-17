@@ -1831,3 +1831,19 @@
   source_type: media
   note: "LLM 预分类建议(high):门店遭撞店抢劫，安全事件显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-16-hermes-119
+  date: 2026-12-16
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "多伦多爱马仕店遭驾车闯入疑匪徒持枪逃窜业内关注"
+  quote: "多伦多爱马仕店遭驾车闯入疑匪徒持枪逃窜业内关注"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fNFNiZFFjQVdjd2ZVUWg1NHZncnNFOURhSmhhMHpveTR4aDJDRHRpUlkwUzNENE9VcERLTlZVN2RFV0E2ZURyeUo3TlJtaU11?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):门店遭暴力闯入，涉品牌安全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

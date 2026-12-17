@@ -3886,3 +3886,64 @@
   source_type: media
   note: "LLM 预分类建议(med):技术专利公布,实体技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-15-deepseek-255
+  date: 2026-12-15
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "DeepSeek API 部分中断（DeepSeek API Partially Unavailable）"
+  quote: "DeepSeek API 部分中断（DeepSeek API Partially Unavailable）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1zbVhnTDk2S09aVEFoRUIxS2g4QWt2by1fSEF2bGdyX00zSDZqQnJfZUZHSjhIMDlkaC1QVjN4NkU0MnFjZERDLU9OY3pORUZXeXktWjZzMFdXNGs5S2FDeQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方公告API部分中断，服务可用性事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-deepseek-256
+  date: 2026-12-16
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美4州起訴AI巨頭 阿里巴巴和深度求索在列"
+  quote: "美4州起訴AI巨頭 阿里巴巴和深度求索在列"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9OTHFJN1dUbm00LXJFcHFBQVZXbklXcC0zbFRiLUdQUWNwblYxVDNHM2dyUFJrTUtHNGxjekpoVm9rc2tCeUdsRFowckhJbHhuT2NsSGxzaUNyRUpfczA1Q9IBZkFVX3lxTE96bE84Nlp4bXJnSGJOV0pKdHMxeDVhSzBnYkQwVnhaZUNlXy1YRWZrU1Q2WGxMeXpnOG5oSXVBTFNxTkdvN1ZlcFUxWXJLdHJQdEpscndYUlhuSzJFNkM0V2lwdFJudw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):多州起诉含深度求索，监管风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-deepseek-257
+  date: 2026-12-15
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek V4.1 Flash 1214上线 电脑操作与平行工具调用到位"
+  quote: "DeepSeek V4.1 Flash 1214上线 电脑操作与平行工具调用到位"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9NNk5WVTl3REZndjV6a2trMk5MMVZiVVRsRmNRZnJRUGhIU2FxUnF5SnRldmNGSElkR0Q5SUdUN2xpa2RiRDlwOWhUVThpOGF1YUlwM3laU2dnRHc3Njd6TE9KWjlQQVNfeGlXX2t2U3dMOTJndE5wY3dHLVdabFk?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型重大版本更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-deepseek-258
+  date: 2026-12-14
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek新模型采用英伟达华为芯片联合训练"
+  quote: "DeepSeek新模型采用英伟达华为芯片联合训练"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9KZFBEVUNUZUVUclhxWHpBS0wxcldTeFdFZWpFYTUtTjJIVkdrR0NGZ18zVFFYVkdpd1JXc1hZVDlvSURQbVVBQ2JqaGQ2SmFNSklQeTVKT2lSaXZ4YUdPa1ZWbXJPUTdOenkwUEQtTERuZ3ZfSFhra0s5SUlTckk?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):芯片联合训练体现供应链与地缘策略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

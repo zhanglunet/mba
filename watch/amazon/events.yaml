@@ -4665,3 +4665,79 @@
   source_type: media
   note: "LLM 预分类建议(high):新市场扩张计划。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-16-amazon-307
+  date: 2026-12-16
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Echo Show 16 starts shipping today. Here’s how to make it yours."
+  quote: "Echo Show 16 starts shipping today. Here’s how to make it yours."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTE9iVHJBdjVDV1RDQ0RQQWhLemVtMlVKdXdUcU9fZ2VUQUFKdlZHVFo4eHp3c0g2bjA1SXRZV2lJMG5qOUhKQnFTdnlkRy1BVkRraDV5OUVtYVRXc0oyelRaa0VzcE5IRDJPLS1Ba2tKYVI1ZnZ0VWJJ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):旗舰硬件新品正式发货，官方公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-amazon-308
+  date: 2026-12-16
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "更新：市场动态：英伟达允许亚马逊和Meta推迟支付AI芯片款项"
+  quote: "更新：市场动态：英伟达允许亚马逊和Meta推迟支付AI芯片款项"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxNVi1mRnpPLWVTUnZmNzh2RlJ0eFRVVGl0RWNiMTlsUkdOMFFUdzFta2ZrUG16YTczOUI0NW1xX2dtOEVUY0RPenROTTRlWElVbHg0eWctQmo0aEU4emhyM1N4N1dYRndtWFF0a0d3WXdFQWxLVDZuRTg2ZHlubHpXMDMxRHZ4R0JmTW1ubjI5cl9QSFVhRzlubVNyQ0pITmJESHRUejBoaTgyeEpvZWpmb1JwSks?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):英伟达延后亚马逊AI芯片付款，涉资本开支。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-amazon-309
+  date: 2026-12-16
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "意法半导体与亚马逊再签数十亿美元协议 为AI数据中心供应激光器"
+  quote: "意法半导体与亚马逊再签数十亿美元协议 为AI数据中心供应激光器"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitgFBVV95cUxOdzM2aTEtZFYyZkExc01QOVNiOF80dEgxS3FuTmdQV2Mxal8tNFF2M1F4RHF1VDNYcU1Kc29NWG5vT3NQOEpkY05qemVXb04xNFBwcWhlako5Y2FNWjdvVkh4UE8zMHVyTm1KWl9jYnJuZlNBWXlDdjFOc2haMGVlcjQwWk5fRG1HYzBpVDNDTDRnTm5aSUhtdlBidHY2OURIdkVwX21uajJtd3ZTRVlWbENabHNjUQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):数十亿美元供应协议，AI数据中心布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-amazon-310
+  date: 2026-12-15
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊官宣葡萄牙新站，2027年上线！"
+  quote: "亚马逊官宣葡萄牙新站，2027年上线！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9MVW90NU9BSDRTOTBWeDFSU083MXhVVlJkZGFvY3pRTy15OGZFaWlCVGxIM1l6NjhwdzhUT3BvUmNJWUZVemJSSThiNmc?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):官宣葡萄牙新站，市场扩张事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-amazon-311
+  date: 2026-12-16
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊Amazon Now配送服务扩至美国18州"
+  quote: "亚马逊Amazon Now配送服务扩至美国18州"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UQXYySkN0aFcwOHEyQ1hiRDBFWHE0RUlNX2ZIN0J1WTZ0VkZDRG9DaWhkYlZtcXBCbTlFQTg3VEVvemFURmRxQ09TaG80QURRQ3VHWDJNZGduRm5URWpKVA?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):配送服务扩张，业务动态一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

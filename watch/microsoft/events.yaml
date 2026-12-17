@@ -4982,3 +4982,64 @@
   source_type: media
   note: "LLM 预分类建议(high):安全漏洞被大规模利用于钓鱼攻击。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-15-microsoft-328
+  date: 2026-12-15
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "技术速递｜让 AI 智能体在生产环境中「断点续跑」：Agent Framework Durable 扩展 GA 背后的五个设计决策"
+  quote: "技术速递｜让 AI 智能体在生产环境中「断点续跑」：Agent Framework Durable 扩展 GA 背后的五个设计决策"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUb2l5RG9mMGV3SExMaWZBc1FkeHlmV1NLUXFzZUdUS0tBdm5QVmlINHU5QkVvdVBsT3lnMTZIV2xITS1JU0VnTnZjWml5VFRqUzZaNHBhaDNyZUpl?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Agent Framework 正式 GA，产品能力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-microsoft-329
+  date: 2026-12-16
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软加码Copilot“工作OS”战略：无须逐一登录ERP、CRM系统"
+  quote: "微软加码Copilot“工作OS”战略：无须逐一登录ERP、CRM系统"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQTmwyb0hoLVNmUUQtYmRiMUt1S05ILU5qM0JkTWkzbTc4d3VfLXZOTnlhTURVM0hEbGVPTXBVc1lBcDRURnZxNFgtc0xYZ1AtTmdVY01NQTZmR2ZIRVZoMmJCZkx5ZHFZdHY5VWowaENCc3BZZnZhU0hVSVBIZUFjQVgxR0JvdTNXYTBaZS1KSlNMb0RHZGVFd3g1aXZxZHloRjBNVnJ5ZkJwam9K?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Copilot 战略升级，产品动态显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-microsoft-330
+  date: 2026-12-17
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?"
+  quote: "Microsoft Sinks 11% in a Week on Copilot Doubts and Another Azure Outage. Time to Buy?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxOVHJXcmhlYVNtMFFDdEhyNTlyUktkMzRzM3pUVGgtQkhBV0F1cTJUQlVmbk9BT25sUlJPQjdHUkZibHFpVHBHbW9tcTdIajV0N3AyZlktUlNYeHU4TXBfNm5jLTVtQ0pnLW5ZU1l3RldpVl9TQ1duejJ1SHhBNU9RZWF3V3M5bGMwdHRCZ2lKUVNXRUhLVGp0WFBqMTRzU3c2dXZ2eWUyaEI3LUJnSjZSNTNB?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):股价跌+宕机+Copilot质疑，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-microsoft-331
+  date: 2026-12-14
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软称365宕机遭利用，钓鱼邮件窃取凭证"
+  quote: "微软称365宕机遭利用，钓鱼邮件窃取凭证"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTFBfU09lcl8tU2lWYmNWZ0pibmlLVERXVlVESHR0UmRoSDNZazdDeFJNb3NBeC1zUUtqZjMtMjBUb1liZ3BxZ3JqZDZSTXcxSW1ITGc?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):宕机遭钓鱼利用，安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

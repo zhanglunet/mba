@@ -314,3 +314,19 @@
   source_type: media
   note: "LLM 预分类建议(high):新任CFO属核心高管变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-16-asiainfo-020
+  date: 2026-12-16
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "亚信安全：关于完成董事会换届选举暨聘任高级管理人员及证券事务代表的公告"
+  quote: "亚信安全：关于完成董事会换届选举暨聘任高级管理人员及证券事务代表的公告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVUk5U3dWQ25uYW44Zng5cUUwa21SazBSb1ZvdURjZkZmWjBhOHdXOFc5M2g0S0hSSmhWSlA1TnY2cjlhdGRtTmppRlkxX2pqcC1jYTMzNHNZVzVselMzTVl1X3RFamV5a3ItX2daNU5sRWlwcDN6a29yc1F4ZGw2VVZrVnVHaUlBWjdYQVNBVXFHTmZDcGhEcVlkUUpXVGdJUjgyd3BRSGdkZw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):董事会换届与高管聘任，属治理变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

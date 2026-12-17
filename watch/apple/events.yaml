@@ -5613,3 +5613,109 @@
   source_type: media
   note: "LLM 预分类建议(med):千问合作传闻分析，涉AI战略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-16-apple-370
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Micron and Apple expand partnership with American-made memory"
+  quote: "Micron and Apple expand partnership with American-made memory"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxOekZzMXhXQ1V5ZnlWakdROVY1MF9XLVBpcDlnQXhDdV9jREdtRjZDbDlnbFR2WWtFOE1ndmZ6d0xYbzlsSldQRDIyb3ZTeFJxN2ttV1hCLWpNUUpoVm94YkxLVTNYNU5qMVZ2ZkVMU1RYejk5VjFIYUdmOThaZ0wwUjAxQTIzUTVWbEt0dFVmZkR6WkJKcUxwcGIwcGp2blBoUVUw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布供应链合作扩展，属显著商业事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-371
+  date: 2026-12-15
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "苹果 iOS 27.3 正式版推送：Apple 智能 AI 国行上线，iPhone Duo 升级"
+  quote: "苹果 iOS 27.3 正式版推送：Apple 智能 AI 国行上线，iPhone Duo 升级"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1GTkYzQkdlTm1WaFA5V184NkpvUVJfSXAweEZYOUVuTEpWTy1WRklTTzNNdlZGR1E0eHQ0clotV0VIYTJMM0hqd0ptLTJoRFFHOU9CSlJEVWppeXB5?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):主力AI功能国行正式上线，重大版本更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-372
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Apple 智能今天在国内正式上线，Siri 接了千问：先过这张 5 步检查清单，再决定升不升"
+  quote: "Apple 智能今天在国内正式上线，Siri 接了千问：先过这张 5 步检查清单，再决定升不升"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1MTlc4UVp6ZXBEUXdkN2gzQTNESTVMSXBiSU82dkthaVY2dWRXWW1PLWRhRWRSWHJmazU5bV9SZ3lXVzQzb2ExOTRobk9ZS0E2QlE0eE9WTUttQnJj?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AI上线并接入千问，含审慎评估视角。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-apple-373
+  date: 2026-12-16
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "苹果：Apple 智能现已面向中国用户推出"
+  quote: "苹果：Apple 智能现已面向中国用户推出"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE51d3o1YUU2X2tmaFVwTkJvSVJuUVh4dXRUTnBJVWRhVU5hdTdoOHB6UHg1UXFtYjQ5TF9ESThYVGwyUWh4NC1taDVQSHBubkxYSll6ckttUjVmZTFHZGZHbnBMRkRxOHIzTkE?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):主力AI正式在华发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-apple-374
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "苹果CEO回应Apple智能在中国上线：很高兴把首批核心功能带给中国用户！但新版Siri AI暂未同步推出"
+  quote: "苹果CEO回应Apple智能在中国上线：很高兴把首批核心功能带给中国用户！但新版Siri AI暂未同步推出"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBsNktibzY0dTdjSUcydFNzZTdqUkREY1dSV1VHOWRVdVBoZ0Foek1nSXU1TUNJdkcta3NSVW9HSVFDN3oxVXNGM1o5eXNWdXF3NjM4NTBlOVFlbUZfUVRRYTFVQnljdw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO回应AI入华，Siri缺位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-apple-375
+  date: 2026-12-16
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Apple国行AI上线首日，“256G慎开”登上热搜，苹果客服回应"
+  quote: "Apple国行AI上线首日，“256G慎开”登上热搜，苹果客服回应"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxPcTRDQk1NeW5RQmRMbWtOMmpJMHgtenQ0V3VseTFaYzYtSG80TWRaVEpZaWpNc05iMzZoem1rNXdObjBLX0R1LS05NHd6LUR6c05xYi1QbEZEVVN4ckNuSExSeTN3SlVsZFRjWTJlTUx0OW9ZQmtqUXNFc0hyNlNJZjQtMUR5US1GSEE3MEpVY1k5QQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(high):上线首日负面热搜。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-apple-376
+  date: 2026-12-15
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "国行Apple智能上线，有用户称“数据包太大”“卡顿”，苹果客服回应"
+  quote: "国行Apple智能上线，有用户称“数据包太大”“卡顿”，苹果客服回应"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTFBBa0xtVjBjcjdMZ21qTmIxNVBVVUlVcmlqLVBiYTJkSndIbXNQZEY1RnE0cEZoNWxjaHdObW5iR01TQnVnMV9RYTExTFpaTjVTYVpfeWhGbjFhZjY1OEFfaHBjb3QxdG9Wcm5BRXIxaDVsZw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(high):用户反馈体验问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
