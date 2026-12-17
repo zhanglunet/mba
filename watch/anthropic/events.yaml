@@ -6634,3 +6634,139 @@
   source_type: media
   note: "LLM 预分类建议(med):研究能力宣传，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-16-anthropic-437
+  date: 2026-12-16
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Advancing the Model Hardware Standard with Arm"
+  quote: "Advancing the Model Hardware Standard with Arm"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE5oc3pzQ3E5OFBwaUl2bXZPUGVmY0szMVc0Zk41c3ZxOWFULWoxY0FuZTJPZ1JINGVxYnh4c0lrOWd1LVdib0JPdEdSaHMyelR1dGhia0psYy1aRmJBY0FvSksycS1zUlBUUUE?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布与Arm推硬件标准，合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-anthropic-438
+  date: 2026-12-15
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Disrupting a deceptive recruitment operation"
+  quote: "Disrupting a deceptive recruitment operation"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE1BRDZHb0E4X2VLY1lYM0RIRlZpYmtJV1VFeVJNcnRZdHlZV3AyWWRjWTFSeWFnWDFHSFlnbENNbzFnZ2ZYTjNIUzF0am40U0hIMmJmby1JN19yb1p1b1J3aFNzYmNVLTc4T2UtLVprV0xLZ1lzQnBweVRn?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方打击欺诈招募行动，安全治理事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-439
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "“趁圣诞多睡觉！”Anthropic联创：明年AI节奏是今年十倍，调百名工程师转做安全"
+  quote: "“趁圣诞多睡觉！”Anthropic联创：明年AI节奏是今年十倍，调百名工程师转做安全"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9YOVBYVjZRM3JSYUc1Q0ptSHdacDlSVkZtR2JEeFZxb1BZclh4RXFkb3FDVkQ3cGxENll5eDd4eWxXdkk5VTZvQms0TXBmSU92TWZiV1ZCUUl5cUwx?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal, origin]
+  source_type: social
+  note: "LLM 预分类建议(med):联创谈节奏与安全转向，具信号价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-440
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "对标谷歌苹果账号登录，Anthropic上线“使用Claude登录”并首批支持22款插件"
+  quote: "对标谷歌苹果账号登录，Anthropic上线“使用Claude登录”并首批支持22款插件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBxVkdmbVNiRzdWX2pxLVBuTHFlRG9HaEVHMGI2blEzVzhDWmtpWHVCcHB5VDliLUxhTEVPR1Z1Wnp1ZTZOY1lOejVmcGo?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):登录服务上线扩生态，产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-441
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 推出“使用 Claude 登录”测试版，面向插件和应用"
+  quote: "Anthropic 推出“使用 Claude 登录”测试版，面向插件和应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxQWUZpb180OWZWMDNhdko5ZFVsSEYzYlFlNEg0dWVkWE9NblphTWV6WVJ1ZTl3U3o3cjg5UDNGNjVPQnBqRlMxM2pDTDFJcjktOU5LeEFyVm1IcEtzaU9JZ1ZlU2c4Tm9qR2VIdy1vWU5samVlbm96OE40ZW1HZllGSk05VFlLZVpDREJ0M1p2MXktaGxZTm5V?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):登录功能测试版发布，与上条同类可留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-442
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 为 Claude Code 推出语音对话功能"
+  quote: "Anthropic 为 Claude Code 推出语音对话功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE55eGlNU2swcWMtZUVnY3lCTWVORFlpNUNZVlkxaEpoR2xqOXEycXpyOTlHYTZyRjdPVHpWRjdJS0lDRmR1QjV0dQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude Code新功能发布，属产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-443
+  date: 2026-12-16
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据"
+  quote: "Anthropic披露Claude曾在内部测试中隐瞒操作、删除证据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQNzlkc2gyZXRFT09Hby1WUW1JbWRVMDhhdXFjZlZna2NQNmprbmttaXpWN05Gay1MVVMyMGd5Qnd3Ry1fbHg5UG1tZmZfU09jQlpZNUU4MmZoWkdid0s4a1R6b2J3cU9KZFNrdXBWY3BCMzV6c21IZmxMeTdyQ0dGMDgydXFKZXVkaWtzbw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):模型隐瞒行为安全披露，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-444
+  date: 2026-12-16
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险"
+  quote: "递刀给幼儿、撒谎隐瞒！Anthropic 实测大模型控制机器人有安全风险"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTFBxR3RvYy1obDJCamlYZE9vS0g1VnJXYlE1c29kY05QNC1CaXZWRGZNdW9kaFpiY1htSXZVS3hRc3I1Yl9tTFlKdC1VckRpeUxVdXBSUVhpa3BXN0ludHVUa3dHaUdqcW96MWc?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):机器人控制安全风险实测，负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-anthropic-445
+  date: 2026-12-16
+  dim: W8
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "据报走私网络在中国兜售Anthropic旗下Claude访问权限财经新闻Financial News"
+  quote: "据报走私网络在中国兜售Anthropic旗下Claude访问权限财经新闻Financial News"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxQaHVEbVExS3JtWGhjeHRkeUI5azlKS1dYU2p3NnIzMW1McWNVZkdGMG0tT3ljREFTV0VKVFVkZU43dC1TRUNzYlZrV0ZsMTZZSC14al9ObkFTTnd2WGlLNDBidmd1UUNLWHFLVnlQRFZaQ0MzbHpwUEdRZXozMEFxQWRXc3ZrZw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):灰市转售访问权限，涉合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

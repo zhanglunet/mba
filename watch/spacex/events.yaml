@@ -5771,3 +5771,49 @@
   source_type: media
   note: "LLM 预分类建议(med):AI卫星计划报道，属产品规划信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-17-spacex-380
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "曝马斯克SpaceX携博通自研AI芯片：拟交台积电代工 最快2028年投产"
+  quote: "曝马斯克SpaceX携博通自研AI芯片：拟交台积电代工 最快2028年投产"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE81czQxXzZObGlvY1ZvVi1tQ0JoYWI3RlBWTDFudDh4WWdJTlR0YmxqWHQ2QTQ0N28yZEl2ekhVWndqczJMR1RxTHZfQjF0RndIQWhodXF4bVo?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):自研AI芯片重大战略，非官方传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-spacex-381
+  date: 2026-12-16
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "民主党法案：完成乌克兰星链相关调查前，暂停SpaceX联邦政府资金"
+  quote: "民主党法案：完成乌克兰星链相关调查前，暂停SpaceX联邦政府资金"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxPaUNmM24zYk9aa19SbU9uZFkwR25HYjBxbk1VVDIxVTVSeFl6NU5PNzJITlZ5azhXcUQzeVk5el9oWGZEaE9mMFRtM3BoLXZPa2xmb2U1TlNoaWM2dkZiLXNFZ0xWOW5tRFBqYVhzOGtwcDB6UjE2LXFHVUdCSFByNU43NUd4VXc?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):联邦资金暂停法案涉及监管压力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-spacex-382
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工"
+  quote: "报道：SpaceX联手博通研发AI芯片，目标2028年完成设计，台积电或负责代工"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUEZMYnJVZkJVTWlfNDVKMHN5N0k4MUpFSVVvYnpjNWVoa0xoYVREbmM4NXc1OXExWkFPcEtmcUJ3TUtxMm1SRVNfNVZCeXRVN1JHVDQxUFlRTjlZMnQ3T3k5N05ncWhwVXZ0NkJfWmpSTlJVbExKQU0wdUJLQ3RmczBlUXJJTjdrdEo0NWgyOEh0QmVwcmhJMkFrTnpzdWhRbUFhMHBHWXBkQQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):联手博通自研AI芯片为重大布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

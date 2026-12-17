@@ -6018,3 +6018,139 @@
   source_type: media
   note: "LLM 预分类建议(high):主力模型重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-16-google-397
+  date: 2026-12-16
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  quote: "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPNlhSYlVuZERJTWlOOXJFMjhHTzRGVGJBcDAtQ25nWDFMdVdiVmhhRUtvRnhXT0NtTzBXNFJVZTNubUt0RnFRZ1g3MXhRbkpDYTA5NjVoVnE5d0RDRWxLR1cxbjNPUk1YVlBGZjdmdHJjNEZUVVBJUm5lRlpyZm1UdGxoMkV5SWhYLWl0bF83cWdFaHBId3k1VA?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):旗舰模型Gemini Live正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-398
+  date: 2026-12-16
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Providing schools and parents controls for AI products"
+  quote: "Providing schools and parents controls for AI products"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUnVmUGpQaWkybXRiRUFNd19URHRTTGRqd01ZZ203MWJ6NHlaVWZ6X1pwZHNVcVFWV3NTQkVBd1RtVzc5LWpkYjlCVlN0NGR1UG9EMTRCTy1sWXNNdkIyRERRdEF2SmZrUEZyRlk2Ml9wMnlfQ092d2pDOS11TFJzeHJsbWY2SVlhdFUw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):AI产品教育管控,负责任举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-399
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Advancing frontier cyber defense with Gemini Titanium"
+  quote: "Advancing frontier cyber defense with Gemini Titanium"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPZmhyV1dhYW4wa2RHLWwxUnZJNDUwT1N6bzBRbi1fOUpFcTNYcEFDdWk0enVOdjVMd0E5MmVFQml0NDVwZmhmRTJyR19HN1h3WmJlc201aWhMZVktaHAya1JuREpJX3pvMFktVTNHdmU1UUQ3OVB5SVRYZjNiUl9yeGd0ZEcxWkt5dzNVZWZwV2xBT2JuQWhIQW5DMzRGcFhCejZzQjlwcjA5ZnVFSUVSVA?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):网络安全防御新品Gemini Titanium。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-400
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook."
+  quote: "Make learning more engaging with Immersive Audio Overviews in Gemini Notebook."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZVk0X2ItWXpIdkRuLVE2OXI5ajJPLUFwUjRYZVVtT1lVdXR2VzVPclg1bXE0eDN2czZHV01zb0V3QjhuYWE1ZjVEOHY1bzllMDBxcWJsV3BNUkhfczdxT2hjMy1HbTh6a0oyb2N1R1pyS3ZOR1BCbjd2R21aQzVDeVMzUjg1U1EwTHZ0VndJRUF4MllRcHVSUHU0d2dWTjJXNTFwZGxBUEg?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):Notebook功能更新,一般产品迭代。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-google-401
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing Lyria 4 in Google Flow Music"
+  quote: "Introducing Lyria 4 in Google Flow Music"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxPZEVMN2Y1SWNFcTBKVm5nQlNrVk1jc09TYndZRTFxWllfUnhRYTljRjkwMS1MN25iMWV0X1UyTnlmVFVXcjl2WWVDaEVYSUR0YXNEUEwwNS1IREFvd05OYjVrbnJzTl9XczdBRVhpOWJPR3hiQWxQaDBSTUV5ODRwNTVpalBHZVpjTjZMaTFFUVJSRl9Z?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):音乐生成模型Lyria 4发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-402
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打"
+  quote: "花钱实测完谷歌Nano Banana 3拆图层：抱歉，这次还是国产更能打"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBXVnFkWVZHWmRBc0dVVVJPR1FvY1dTb1A3N0NXN0ZxdGxXYkZHRFNCUUJ3THU2SHVsdDNwX3JNd3VYWnZ2eWY3WnM4NVlxc1hOeThWZU9vel9sc2JX?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):实测评测称国产更强，负面口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-403
+  date: 2026-12-16
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌AI扩张遭遇监管挫折：同意支付10亿美元创纪录罚款，允许学校关闭搜索AI功能"
+  quote: "谷歌AI扩张遭遇监管挫折：同意支付10亿美元创纪录罚款，允许学校关闭搜索AI功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WTGk4eWxHd2tRdlFpM1RvTy1pb1BDQWdSZkx5X1ZVT2RTYnNGcWRiQ0phMTVqWXJ1cGYya1dzanlYOFQ0UFNjaFh5TVJ6RzdKNEpNN2hWV3dMd052?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):监管罚款10亿美元已下达。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-404
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Google与《纽约时报》达成AI内容授权协议- Google 谷歌"
+  quote: "Google与《纽约时报》达成AI内容授权协议- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBka2Y5Sy1rSElZM1JJdEx1SWJTRFhvSDVYYjF5YmNCazVnYVotaDJnZUtoZTc4Z19Bc1VnYmF6X2gxdk1mdFZnaXEyeEpRMUtzR2tHNk1PdmVlTENuMFBnQw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):重大内容授权协议达成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-google-405
+  date: 2026-12-16
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "谷歌：家长将可通过Family Link在Google搜索中禁用AI功能 - 博客"
+  quote: "谷歌：家长将可通过Family Link在Google搜索中禁用AI功能 - 博客"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOSk15TDMtQTZNeE9naXAySDQ2T1FQX3hzU3N0SVFHLUpKOUpHWEZlZU9oeE1RdWxSdHdKR2ZxbDZ4SmYzRmZ5eklYZV82RmpkdjFjLVNVRUFucHBSN3N0SkZEWGpPODYxcFVySS02bldvamdhVjlsWkQxVmtWMFVHQlQ3S0E0WExyM0s5NUl2RzVoNVZ4OGtJUWpqRi1CUkMyUlp6aVVwQ19YUQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品功能更新，涉及未成年人保护。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

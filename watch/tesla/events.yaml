@@ -5068,3 +5068,94 @@
   source_type: media
   note: "LLM 预分类建议(med):欧洲自动驾驶对盈利影响分析。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-15-tesla-334
+  date: 2026-12-15
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "欧盟已投票批准在全欧洲推广特斯拉FSD"
+  quote: "欧盟已投票批准在全欧洲推广特斯拉FSD"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8wTUgxZ1Vrd0FvejRiUTdJRnp6V2hmVkc5bk5laFpwYjdIWWNkWmpJWUZHV21OTm1fRnlmNnE3UzZqQ3pyQUJQQ0l4eHFYeTdZN0pHQWwzVVgtMmRm?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):欧盟批准FSD推广，监管利好重大但属社媒转述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-tesla-335
+  date: 2026-12-16
+  dim: W6
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉自动驾驶系统获准在欧盟全境使用"
+  quote: "特斯拉自动驾驶系统获准在欧盟全境使用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fYjVVUkpSWXB1VUtKVlJfbnRvTTVoQm83NFhqZjJ4bjVJXzRuRFJzTGRDVnJWXzFxTXVYa2hSek4tRi1Xdm5KcVNkRkExWG5PM1FzLTFra2hrVEk3XzE4RXpxZWFYU0XSAWxBVV95cUxPRW5QMm5PeUlEY2tzNXFlcDB0d2J4SDZmYXBqSDRpWWRvX1BDRGNOS0xFMU5RZ0Y5Zmh0dDIxZ3F6VHVhTm1wZGdmR1RJRWY5X1h6Si1xT2xTNVV0YjNKcGVwM3EtZkdfNmtTVzY?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD获欧盟批准，监管放行属重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-336
+  date: 2026-12-15
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉Tesla App上线“2026充电足迹”功能并推出超充活动"
+  quote: "特斯拉Tesla App上线“2026充电足迹”功能并推出超充活动"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yWEJTVEdHLUllUlRwZkRLT1djNWNMcktKWkRoMGdmWmd1ME1QdGhBWVZuc0FxQmREVHhDaUJmelJkaG0wZXUwUzVYWWRWQTBlZnMtUl9rSTVHTWM?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):App新功能与充电活动，日常产品运营。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-tesla-337
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "歐盟27國：特斯拉「輔助駕駛」系統獲准啟用"
+  quote: "歐盟27國：特斯拉「輔助駕駛」系統獲准啟用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9xMFZRdVhyQXdKOFYwUmlobEs2aGhlVnUwUDdHSmY4dHJYSG85NWcxeHBpWWJ2enBEWWtoWHhRQk5KVUpCU0hZWTA4X0ZTVlk4QVVvT0JFSG51TjhEOXdoUtIBZkFVX3lxTE5OV2owbHJ5R3dwU0xGWWpPNE5yZzZNRDlpdFB0VDRIWXd6SGJXWFpNVmo4SXdGY3pfdFE3YVFsck1nbnAxYTFvTXZhR2k4dVVHb0JucFlOZEh3S3ZMTF9EUm94OEFOUQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):欧盟批准辅助驾驶，重大监管利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-tesla-338
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉TAD获欧盟全域批准 月费99欧元 适配HW4及以上"
+  quote: "特斯拉TAD获欧盟全域批准 月费99欧元 适配HW4及以上"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE93RmJtX3QzUktrcnIxUTF5QUJaRGE3Z0pPeGROcXcycmJ6ZmxtSHlBX3VMd3JoSzI3MDJVeXdrcERQM0lZdE81NlJqbkw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):欧盟全域批准且含定价细节。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-tesla-339
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "辅助驾驶系统获欧盟放行 特斯拉迎重大里程碑 | 财经"
+  quote: "辅助驾驶系统获欧盟放行 特斯拉迎重大里程碑 | 财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE4zSF9pVGRIUERIQWFRN05rZE5lc2pxeGV1Qk5qRHhTOGFPSWJmMmxmamx1RDB1OTNaU2d4VWp1b05CYzBGeWx5elNYUVZ5dTlOT0IzbzNiazQzYUloYjFYUDA5b3l4MVppeFgwaFBIcEVlUQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):同一事件里程碑报道，信息略少。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

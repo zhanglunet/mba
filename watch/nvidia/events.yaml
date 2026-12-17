@@ -5414,3 +5414,94 @@
   source_type: media
   note: "LLM 预分类建议(med):AI供应链金融动作，观点性较强。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-15-nvidia-357
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达暂停对华出货 L20、RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？"
+  quote: "英伟达暂停对华出货 L20、RTX Pro 5000 等四款合规芯片，合规型号为什么也要停？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFAyalZENzZkSm4tam1KT3llS0NxNWtYZ1NGTVAwdWNFaDVNNk5QdjZWNlYyQjVUc0plcUN4eTZKY1J4WGFJLUlXWF93cTI1VVNaajBxSV9mRUZtQ1E0Smlj?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):暂停对华芯片出货，重大业务事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-nvidia-358
+  date: 2026-12-16
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia黄仁勋风波：晶片业竞争对手寻求蚕食市场份额"
+  quote: "Nvidia黄仁勋风波：晶片业竞争对手寻求蚕食市场份额"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9aNkE3R0cyQXJtc20yTUZ2VGU3NUJhTWdJdkc3TVIxUkJ3RDFiSFI1b0czTkx2LUhjeEhHYm93NnlqekJYdDZ4b0VUQms4cjh0a3FpMGhPRzdKMi0wYlVRam5HUURCVXPSAWxBVV95cUxPcUl6NXVNMzJ2MmNIYk5ST3hQOW82QlJHRmJaU3RxeUtHSnJWLW9Jd3l4MElSZVZWNVg5cGg4Wk5VankxdndmWk1DcGZvSlV5WloxQUlndkl6ZldURWVfazFsWEtxUjN6U3pnVnY?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):竞争对手蚕食份额的竞争舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-359
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "纽约州总检察长对英伟达展开调查"
+  quote: "纽约州总检察长对英伟达展开调查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE5jdHpkcXo1bXBmeWFGaHRmelo4LWVUZW1vREtLaUVaZENwNnozMUsteUtYVGdaQkJsRlY2SC1HbVdzbXhKTDA4WkZLNHpiYlFja0tHMy01XzVOandVblg1R1pCS2YxTVhRUmc?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):监管调查启动，涉监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-nvidia-360
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "市场传闻：英伟达向甲骨文、亚马逊提供优惠融资及宽松付款条款"
+  quote: "市场传闻：英伟达向甲骨文、亚马逊提供优惠融资及宽松付款条款"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxNSzI4dFk1Q091LW5fMWY0VF81NlJHSnJqS3lpZEprZGo1amhwUmRSLWxESjVROFNWU0dseUNvRTVwc2ZLWDl1MXdBeVhhaHBZODBQbWlwRV9zTEpfNVdQWmUyaVJMcmdockNxSjdvaHczRFQtU1FmOElxWUN6ZnI2ZGFMZnhsWGJibnVnc01MN2RITWVpYXR1RGhlYjBUcTBlNTREaXhic3lDZDE0cXd4Qng4YnotWGp6blhnUUZ1RQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体称英伟达以融资优惠绑定大客户，影响商业生态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-nvidia-361
+  date: 2026-12-16
+  dim: W6
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "采购记录显示中国军方已在300多个项目中寻求采购NVIDIA芯片"
+  quote: "采购记录显示中国军方已在300多个项目中寻求采购NVIDIA芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE4tTjNCVTZyN09hOENmVFNiOUVBcVo0aEN3dFF4dENnUlY1eWNaVExlMlpfUWdwLU82SHRXYm5mWVcxcDdVeUFWbGUzekFwV3ZmZnI1ajBwNmNNU09lMUtOQg?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉军采购敏感，或引监管制裁风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-nvidia-362
+  date: 2026-12-16
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "中国军方对英伟达芯片渴求不止"
+  quote: "中国军方对英伟达芯片渴求不止"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTFB1UTdiNEpZalpfdEd5WDh6d3dtRl9SVnhiSjJIand0S0VnLUZVYjZtczJpcnYxaWZhLUt5SUhnLTdhQTdzcHdlLUtlZ0ItVVZENXY3UE5hZXRGMEp3S2NKRUVtS0kzeWxzNzZLRllzTldTUQ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):军购需求报道，涉及出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

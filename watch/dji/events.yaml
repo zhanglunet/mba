@@ -1610,3 +1610,34 @@
   source_type: media
   note: "LLM 预分类建议(high):大疆配件新品发布，定价信息明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-16-dji-105
+  date: 2026-12-16
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "双十一开门红手持智能相机市场数据出炉：大疆以79.7%份额位居线上销量第一"
+  quote: "双十一开门红手持智能相机市场数据出炉：大疆以79.7%份额位居线上销量第一"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HS3JYbkR5ZmNIV29ENG1ZYjNnYzg5WDlmU0tsRXBWV3RGa3IxS0t0MllPQ3ZodkNlMFBzd0tTdXBYUGw4dFpBdkZCamVlX094d3ViWHVidFo?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):市场份额第一，正面销量数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-dji-106
+  date: 2026-12-15
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美國國會關注中共在美發動法律戰（三）"
+  quote: "美國國會關注中共在美發動法律戰（三）"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9pNTJReFBSWHRVR1dzLTdmV2RiR0xxS1QzQzg2SXlON2E0a3BPalk4T0RFOGI4RW1scU54djNJMkl6YnFDTkVpdmYtbUFjU3lROXJlU01DOUZ3QdIBVkFVX3lxTE9aTDB2aExWTDJhQm45LWZZZUdveDVES3p6SDQ5LTNVS1dhZjY2NktrN2x3UklkUDZDZVIzdDYzSmFOUHdSSWl1TlF3Q3M0aXlUTnVmb3R3?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉美法律战议题或牵连大疆监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

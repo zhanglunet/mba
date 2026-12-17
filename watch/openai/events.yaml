@@ -6596,3 +6596,124 @@
   source_type: media
   note: "LLM 预分类建议(high):与日本政府签署官方合作备忘录。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-14-openai-433
+  date: 2026-12-14
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Preserving human understanding in the age of superintelligence"
+  quote: "Preserving human understanding in the age of superintelligence"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14cHk3WUkxSmFCLUduWExxQ1pLVlZxUk1sbjgzM05mclNMOHE5M01TeVlPaVA0WjlkTU44SUg3WVI1X1BpU2pWNC0ySzZTWk1OMVQzWXNaZWJsaWo1Y01MOFlHcFlWTVU?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方展望超级智能时代治理立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-14-openai-434
+  date: 2026-12-14
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+  quote: "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE83cWpIWml2bm8zU3BhVFJBU29BUHlldV9wZ1BWS3RjXzQ3NEhwQ2E1S0t2d3I0REdOellaeXZnQmZhNExHUVJXbWhJSGx5SnNJRm9PSU41bGFQckNLRlE?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方合作品牌营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-openai-435
+  date: 2026-12-15
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "如何看待 OpenAI 又发布了四项数学成果，包括百万美元悬赏的 Beal 猜想？"
+  quote: "如何看待 OpenAI 又发布了四项数学成果，包括百万美元悬赏的 Beal 猜想？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBJU25qaVJ4ZlVpWC1TTkpoRnR1SHEtcks5X0ZoUlQ2M3NBYzZsMk02bDI2d3VEZmZNUWFjVnk2MExoYW1jWlNmNVJEOVJjRmlDcnRTZGthLU9XcExYMmpZ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):数学成果发布与悬赏，研究进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-openai-436
+  date: 2026-12-16
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI 推出 Skydive，可用语音快速实时操控Mac；Fish Audio 开放全双工语音模型权重，支持实时打断与工具调用丨日报"
+  quote: "OpenAI 推出 Skydive，可用语音快速实时操控Mac；Fish Audio 开放全双工语音模型权重，支持实时打断与工具调用丨日报"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wN0JSNF9fR0JiSlJkanBzVkxvZVhBdWx0dHNJdjdCeEdoZTE3eXAzZ1hBRjZPWndUcHZNdHZQRjZSZFVWZmlkdzVacXUwMmpPNUVsZS1DU2FXeWln?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, category]
+  source_type: social
+  note: "LLM 预分类建议(high):Skydive新品发布，重要产品动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-openai-437
+  date: 2026-12-16
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "郭明錤预测OpenAI 首款AI 硬件明年出货600-700 万台；Epic COO：AI 可以在几个月内做出《GTA 6》；「豆包整容」冲上热搜｜极客早知道"
+  quote: "郭明錤预测OpenAI 首款AI 硬件明年出货600-700 万台；Epic COO：AI 可以在几个月内做出《GTA 6》；「豆包整容」冲上热搜｜极客早知道"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE95Umx3UzJiN3NfR2lyNmpMQzhyQ3ZGVVZONi1sUlBRN0VkZFNwcGdOeWliaDJxbmZFY0hBejhXbFlrcXp0eGlQdzUwUDRMU0M2UzJQWFlONDd6LWpZ?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方硬件出货预测，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-openai-438
+  date: 2026-12-17
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI版“贾维斯”首批体验出炉：有人惊呼太强大 也有吐槽用不起"
+  quote: "OpenAI版“贾维斯”首批体验出炉：有人惊呼太强大 也有吐槽用不起"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBTaVRUdTRXMHJvSmphWGF5STZsNVNSUk9zRXJjYkxrMEplUmd4czVYQ0ttM0V4bXNGSlpKeTg1ZHlSZDV3T2FUYw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰新产品首批用户反馈，口碑两极。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-openai-439
+  date: 2026-12-17
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI被曝最快明年2月底启动IPO！冲刺春季上市 目标估值超万亿美元"
+  quote: "OpenAI被曝最快明年2月底启动IPO！冲刺春季上市 目标估值超万亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE41ZS1FbmVDVlJZSENIaTVKSk9YMVM1RWczZmJtdi1SRi1tdE9PaUVYQmhvZ3dhZF9EUTBfVzVJV2Z1QTl6VE5vVVhJQTB1X2ZaWXFKLXNYTmc?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO传闻尚未确定，非正式公布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-openai-440
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI落子上海，注册资本50万元，这些企业有望进入“O链”视野"
+  quote: "OpenAI落子上海，注册资本50万元，这些企业有望进入“O链”视野"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE40akdRWHA2MTd1czFLbi00RVRVdlRFNUxFUVI1dmRnSlJyZHFLVV9odkhwbTN2aHlhZWhlaUMtVzRfcVNPV1J4VENPNkZaMGN2Yk10MjM5OGlGNUVISlJ6YUdMbw?oc=5
+  fetched_at: "2026-12-17T02:24:39Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):OpenAI在华设立主体，扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
