@@ -2181,3 +2181,19 @@
   source_type: official
   note: "LLM 预分类建议(med):官方讲述世界杯服务保障，正面案例。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-17-lenovo-142
+  date: 2026-12-17
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Infinidat, a Lenovo Company, Recognized as a Gartner® Peer Insights™ Customers’ Choice for Primary S"
+  quote: "Infinidat, a Lenovo Company, Recognized as a Gartner® Peer Insights™ Customers’ Choice for Primary S"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQZlh0QXZFU21rdlh4VHFReGtnOGVvQ2FjWlpWdVZRdVlvRnFDVnlTZTM3RlNFZzZWU3k1eHZhU0J3UDhySXNOTkNkdXRPVGdCdFBJQ29NdzB3WThQS0pYWGdXUkFrQkx4VXhMT0dHX1hKUzRZSS1hLXF6RzUwdldTZzYxc0t3a3V1TDJGb1FzXzUzWXdsekxSRWFIcFNpZEdzVGRLMXE5eVRYdHdBVHc4bkxGczlydjJzeUpyZHlIWEdOdUw0ZUlXRmZrdU5JN1l5SDJCVjNKRm5uNUloQzJ6M0t3SkpNT2pQd1VlRzk0ZU8?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方公告获Gartner客户选择认可。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

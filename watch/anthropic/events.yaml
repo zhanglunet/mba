@@ -6770,3 +6770,139 @@
   source_type: media
   note: "LLM 预分类建议(med):灰市转售访问权限，涉合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-16-anthropic-446
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 公开内部 Agent 团队数据：给一个任务多加 Agent，到底能快多少？"
+  quote: "Anthropic 公开内部 Agent 团队数据：给一个任务多加 Agent，到底能快多少？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE85SGFRTEMwdE5fOGpyRUFFVWJPQ0RJNXpycXFFSEVSSjJUbXBtN0MyVFRqWVlPMm5PNXl1R1pVZl9uXzF4X3RjZDZWNF9CVzM3eHpYTHA3MU9DZzJW?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Anthropic公开内部Agent数据，技术能力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-anthropic-447
+  date: 2026-12-18
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic桌面端Claude新增Quick Write功能，支持跨应用语音输入 ｜#AI资讯# #Anthropic# #语音交互#"
+  quote: "Anthropic桌面端Claude新增Quick Write功能，支持跨应用语音输入 ｜#AI资讯# #Anthropic# #语音交互#"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1l0a2dVZ1pDMEpJSzhGaVhsYU0zUjVIVDlPa0dOb3lWVzVCcTJ4TlFGMU8wTC12b1g2Z1NnXzJaN0V4a0M3U0JQck1rNFZjZ3hIQlUxZllhMjI3aFEtR25Zc21tREhLbGxYRHFEcU9LbEdVZzROSTRkb3ZKR085VzVTcE02YVp0QnhxVg?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude产品功能更新，跨应用语音输入。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-448
+  date: 2026-12-17
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言"
+  quote: "Anthropic推出跨应用语音输入工具，Claude语音对话扩至50种语言"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBpV3NOR1lPSG4wMEp4bHQwaEhtdGlaRmIxX0lSR2UxMVVqc2hzYXFrby14WXg3eTBaZTJKNGRtMk12d0cyajRIQzlDd29uUE1zLXphYllR?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):语音输入重大功能扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-449
+  date: 2026-12-17
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic推出Claude一键登录首批支持22款插件- AI 人工智能"
+  quote: "Anthropic推出Claude一键登录首批支持22款插件- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5rN0NKR2xlVHNPeGhKQ1lieGN4TkJKWDJERkRDSHJOSHIxbm1pYk93aG5IUVlqbVY3SG9qTE94ZWF5dTZHMXFxMTUxTkJoMDRvMHg2c1pTQzhjSUFwaTJnSA?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):一键登录新功能发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-450
+  date: 2026-12-17
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic推出Claude Conjectures，并提供资助支持实验室测试"
+  quote: "Anthropic推出Claude Conjectures，并提供资助支持实验室测试"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxQamx5dVdCLVRWTVdvbnRkdEsxcnlqYm5qSXp3eVB2anpuVl9qYWdYTXQzM0dvTDhYNU5taGxkYUtHRFVNU0NqdlNaLTNQVklFVF9vWjE5YWc2MUtONHFsNGZQdTMyTjhaVDVidFJocmJKVThFUDNHMUNYczVHMW5ieF91bkxBbHJJaENMWXZpWW13SXRLd2xCWA?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新研究项目与资助。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-451
+  date: 2026-12-17
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude大规模封号波及海外付费用户，Anthropic称在严打养号农场与模型蒸馏"
+  quote: "Claude大规模封号波及海外付费用户，Anthropic称在严打养号农场与模型蒸馏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBadFZtU3V6eWU3RDR5ay1sS19WXzRqOEkybTNEN01HdGxYVXZubjFzUHl4R2w5Yjk3d3dlUy1hMWYtUVo0dmJIUl9mUU1Melc2THdmbHdR?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):封号波及付费用户。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-452
+  date: 2026-12-17
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic拟出资1亿美元请科学家验证AI提出的数百项生物学猜想- AI 人工智能"
+  quote: "Anthropic拟出资1亿美元请科学家验证AI提出的数百项生物学猜想- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1OajVsVWNhNkNoSVBLSldIcjl4bzJZNXlUQlpKenRXRVk0a3RId2JueDdlejVsYlhhZzlLT0tzZHM0MGFPbExELW0yUkNjZXZRdW5Vcm1Hck5LMlZoSFI2OA?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):1亿美元科研投入。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-453
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 推出 Claude「快速写入」和实时翻译测试版"
+  quote: "Anthropic 推出 Claude「快速写入」和实时翻译测试版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQWDdqZnZoSWFjclluOUdqWWIzclE5R3ZFT0ozQUFFcGdGbGQyZjMyc25nR1Z0WGNGT0h0OG90WUUtcWQ0amRfMlhfUTRuQTRPT3ZCNVRFdC00aVgwZ2JNUTRTUGhsTzdFM1RFeGRPNHRJSW5tX0c1YkJVcVh5el9Fam9BZXUyaDFHYkNrYllWYlhveE1qTW02Ukhn?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude新功能测试发布，属产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-454
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic用Rust重写Messages API，CPU占用降70%"
+  quote: "Anthropic用Rust重写Messages API，CPU占用降70%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxNaEd4Y1g2dk02WUM1dXR0OU5kZW5sRXpSOThxMm1YaTBlX3h1RXVMY2FqU2p4bFUtTWZYRS00X1EzVUJFR25iS2RIaFhUb0x3NVNEbzY3dS1HQ2toVWZ3MWNJRndXTk0xSmhHZGh6Vzd4Y0JKOUE4VmRzaGVDSGo0dF83QnZrWnI4LUwtLXpBUUkxZlpQd24zMA?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):API性能优化，工程进展非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

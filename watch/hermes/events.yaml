@@ -1847,3 +1847,19 @@
   source_type: media
   note: "LLM 预分类建议(med):门店遭暴力闯入，涉品牌安全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-18-hermes-120
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Principia Research: 从 Psyche 到 Hermes Agent，Nous Research 的去 Web3 化"
+  quote: "Principia Research: 从 Psyche 到 Hermes Agent，Nous Research 的去 Web3 化"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9SSzAzWHctbjBadWh5NFkxamN3T0lMSldNcFAyMmR5MGtRVE1PdWRNRmNsQ0k1YXIxSVJsNWlrdW00QzJYNTVWZGNJajRacWppUjFzYUszS0pCRk9ZS0RTOXdWdDYxWWstU0xvYUllQTBDT2dyNzBkRGsxMDA2dEU?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体报道Hermes Agent战略转向，可入库。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

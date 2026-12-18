@@ -4994,3 +4994,34 @@
   source_type: media
   note: "LLM 预分类建议(high):运动健康沟通会，产品技术发布活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-15-huawei-329
+  date: 2026-12-15
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei OceanProtect Data Protection Passes ESG Technical Validation"
+  quote: "Huawei OceanProtect Data Protection Passes ESG Technical Validation"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxOX2JMV19mWURiMWItakt2Yk9YM09CcUZnQkNUeTlaTmRNWjFqVFBvUjhhMC1zM09ZSW1za2hnVlQ3UFdRZW01ajFVeXJvR1JRbmdMNmtXcTd3ZWZkRTVWTnZjX3doRHlZcVhPUy1Qb1E2OC1zbFZYSVViV2ExdXJnWUNLaHgweE9MRk4zYndVZThJdWM5?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方技术认证通过，利好但影响轻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-huawei-330
+  date: 2026-12-17
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "搭华为乾崑六件套加持 东风奕派M8将于6月28日开启预售"
+  quote: "搭华为乾崑六件套加持 东风奕派M8将于6月28日开启预售"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9vVVYtWDRRR0xHMXcyc0JVb1R5QS1ueWo0N2lreDdYd3gtUkcyQWpPNmprWWJoeVdnakZFMk9MaDVEYUVxNUlLaEZjc1VsblI0eHpYaUtrSzM2Y0Zq?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):乾崑方案上车新车型，生态扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

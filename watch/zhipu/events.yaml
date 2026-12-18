@@ -1231,3 +1231,49 @@
   source_type: media
   note: "LLM 预分类建议(med):中国AI宣传性测试报道，波及品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-16-zhipu-078
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "大模型API接入评估与用量异常排查：从glm-5.3-turbo到Tibo事件的工程启示"
+  quote: "大模型API接入评估与用量异常排查：从glm-5.3-turbo到Tibo事件的工程启示"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBhUUpJXzNyX19oLUhqaWxZYkl1bkZnZTdINzdyTGFpQ1ZjQmFaQzVhZUdxdlRYdU4wcVpBWDREZG5abExLQVRTRWdhZTJfTnZDTDlaRnAyeG9TZndiRndZ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及GLM API用量异常事件复盘。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-zhipu-079
+  date: 2026-12-17
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "AI開發不顧安全底線 4州告美中9公司 痛批拿居民生命玩俄羅斯輪盤"
+  quote: "AI開發不顧安全底線 4州告美中9公司 痛批拿居民生命玩俄羅斯輪盤"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE8zYTA0aE5mYmJFZTdsVlp5b0xMblpOR1Z1OW1sV014aTN0M3ROenV6WHZUTktvekRWWW9rUVpzd2poNExNNWpPZVB3UFYzUHJCd0VGbXpBY0VyZjhDcy1DejhZcVpmNlJOX1HSAWdBVV95cUxNNFdjZkQ3WWRxbGQzYUpzR1kyMlpzVGxETjJOM0h2UUkxckZFTVdlbl8wczFzanBnS1hYOHNyLWtvLTNpOGRrZkZIYWVUaUdSNmlGZ2FoLU5Sdld2Qm0zd2tUSks3SEZJ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):被美多州起诉，重大合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-zhipu-080
+  date: 2026-12-16
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "四州聯手提告5家美國AI公司及4家中國公司"
+  quote: "四州聯手提告5家美國AI公司及4家中國公司"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxPZGhTU0tDWnlaU3BEbVZFVUZ0OGRuMFRQczE3RmdDX0hGUWtmWjJfNTFPcnNXYzRhczVtZkJuQUp1UlpWVEY4Q0VaNUVjXzczclFUYW9CRU4wS3JiNkg0MGNtc1gzSmtoNUpOUjNkSk9DSzdSbnVpSnVBMVNmRXdCV2dGc1hOZ9IBZ0FVX3lxTE02cUo3M0w0TVU0bnNRU01UMklqOU1qOUR4TVJ3RU4tbVBnWll6NlVYY3V0QzJaZWJqcWZORF9Ia2g0cTZDd2EwMFR6djJsWjdaQ0VPNGgtSVB2eWdlbHhJS3Z0b2x0MnM?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):诉讼涉及多家中美AI公司，智谱或被点名。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

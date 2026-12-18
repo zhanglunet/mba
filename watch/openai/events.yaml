@@ -6717,3 +6717,79 @@
   source_type: media
   note: "LLM 预分类建议(med):OpenAI在华设立主体，扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-17-openai-441
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI Public Benefit Impact Report 2026"
+  quote: "OpenAI Public Benefit Impact Report 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wcWFaWHhZcW56Vkl6cFNfZzg5YmRMTXdmQnNZUzdtN0txM3JIR2dyNFVhNUdLdmFHVVJUV3AxNWJ0TkljQU5kU0RxdmpBNU1sdDVDdGJKelRSQ1Q3?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方影响力报告，品牌形象事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-442
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "C财经｜OpenAI从大模型切入硬件赛道，要靠中国供应链补齐“关键一环”？"
+  quote: "C财经｜OpenAI从大模型切入硬件赛道，要靠中国供应链补齐“关键一环”？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxNMU91UmdfanhlOEJDa3oyZzhzbk1TaU1kWWh1NEJqMl9hb2JwMnZIa2xSdUxuWV9SbUJGc3NUdG0xZkRmQmJLMUotNHdBUlA0WHhQVkJfVExzM25uZE5RUThuOWZEVUNTLU90TXpJT0pEMXNRa1dDcUNEUDlKa0d2STNfSQ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):硬件与供应链战略报道，非正式事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-443
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI高管讨论2月下旬提交IPO文件，或为春季上市做准备"
+  quote: "OpenAI高管讨论2月下旬提交IPO文件，或为春季上市做准备"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxQNEJrZVphREdNWkJjVFY5UEw5XzVDOG8zcG9HWTlQR2FreFZscG1OTjVrWlZWMTJBYlhPVjNLWjUtWi05ckV0UFBNNklpeHlVZm9WUjVCMFp6cXIyXzhTbmFIR19NREZrM1ZzNW1jcHJMMXpvR2tBNF9mdDdMQUlXTjR3?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO计划传闻，重大但未完成。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-444
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美国星际之门迎关键突破！OpenAI 1650亿美元数据中心获天然气管道批准"
+  quote: "美国星际之门迎关键突破！OpenAI 1650亿美元数据中心获天然气管道批准"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE16SzBqelpNQzhpUEc4Mzl4Q21oTXpjX0dXS1FmaHg0MHM3ZEYySGRkbDdCNzVsN0JnWUJEMEtGcnBIX0ozZjlia2FwMGZYUFMtdTA2dzBDU0U?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):数据中心基建获批，重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-445
+  date: 2026-12-18
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI首款AI硬件推迟至最早明年3月 管理层要求补上企业级应用"
+  quote: "OpenAI首款AI硬件推迟至最早明年3月 管理层要求补上企业级应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ORHVuUXktRWtyRUMxSjllemJvZ1JpZGdlR2VKazZfT3NzY0VXSWZ6UTdUb2l4dTFjQjlwMUNrYTJZTzVhUEtmSzg0T3Y?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰硬件延期，战略受挫信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

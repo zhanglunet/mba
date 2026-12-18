@@ -4741,3 +4741,49 @@
   source_type: media
   note: "LLM 预分类建议(high):配送服务扩张，业务动态一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-16-amazon-312
+  date: 2026-12-16
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技被沙利文评为可持续信任的AI云"
+  quote: "亚马逊云科技被沙利文评为可持续信任的AI云"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ONmVPV3lNVUxQVU9DZjhxOUYxSVN1ZjBTNXhmTE4yMTdnamRYaUFFWXc2MVJDVkM4NElLVklIRy1rSU5lQ0owdDFJamx4UEtoUDFBcl9fenFqeS1E?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):权威机构正面评级，属品牌信誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-amazon-313
+  date: 2026-12-18
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "纽约市议会通过法案，将改变亚马逊包裹配送模式"
+  quote: "纽约市议会通过法案，将改变亚马逊包裹配送模式"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxORkNmTFg2MHJIUl9UdnNwUmwyRC1qWUlKQWlRSEdzd0s2dnNrUnhfc1JTR3J3UGVYcUd4VmZiZ294RTZhcThsQ3hORjdYLTBsdDhFUTk2RXFKeWtXTnRzNm1Jb0pHMGlZYVJVTkgtYk10U0tvV2hSMHE5ZlpHWWpkRnlwZ3BaaWFhb1ltclR3SGxmTXlySW11dTJ5WHNjVmV5aFJz?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(med):地方立法影响配送模式，合规压力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-amazon-314
+  date: 2026-12-17
+  dim: W3
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "亚马逊CEO坦承2200亿美元AI账单压力：“我也想把这笔钱摊到25年花”"
+  quote: "亚马逊CEO坦承2200亿美元AI账单压力：“我也想把这笔钱摊到25年花”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizgFBVV95cUxNa29HTGVqNGFkMmdxM0tQZjJiRThVbWVmdlp2YmFCVkJzM2hINklsa1lRTlJOemI4OFJfdXQzZ2dtdHdtSUpaSDhJSVFtZXYtcUF4dUpsSUU0SEtyNW9zbEVQbXpNNGY3NFRxcWRkejlhT181U3RTVDhKSzc4aHZoWkpLQXR4akNlVWhPTlJHNjU3bm81WlR2TkgyV0tjdy1wajJUTFMyMXRRaVo2ZmhsRUpFYmluT1p1VV9yRWI2NVZvSEs0cUhONVJrNGh1QQ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO罕见表态巨额AI资本开支压力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
