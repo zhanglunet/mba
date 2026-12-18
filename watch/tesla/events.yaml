@@ -5159,3 +5159,124 @@
   source_type: media
   note: "LLM 预分类建议(med):同一事件里程碑报道，信息略少。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-17-tesla-340
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "6.4万权益能\"过户\"了！特斯拉推辅助驾驶套件限时转移"
+  quote: "6.4万权益能\"过户\"了！特斯拉推辅助驾驶套件限时转移"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5GNGZqRW9vWGlTS1NwaThicE13MFdFcGkzc0lfaG5GdkZEbHRjUVZQTWMxVlBUaG12Q3Y5eW1MSWFuS25CMnlIbUc5R0VMbk01bl9lSFU1OTcxVGlx?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(high):权益转移政策变化，利好用户体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-tesla-341
+  date: 2026-12-17
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉中国区将内置豆包语音大模型 或率先适配新款Model Y"
+  quote: "特斯拉中国区将内置豆包语音大模型 或率先适配新款Model Y"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE93MWlrd0p5MEN6QXA2WE5wNnc2WC1hTnJMMFM5M3pEVC1mM1g2cVRZU2MwaTZOeWV6LXJtUEdnOVRXeHAtTmhpMUprYTd3UDhtU0VlV2tjUklSWVRw?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):接入豆包大模型，产品功能重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-tesla-342
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "智驾收费引争议，央媒：一车卖两遍？网友：我不要智驾能退钱吗？"
+  quote: "智驾收费引争议，央媒：一车卖两遍？网友：我不要智驾能退钱吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CWXFKdy1WR3dSTzM4T0xYa0xnNlp2Vl9RSUdVeFlFTzhOS24xdHl5aEdYOUVwd1FINWhZbFRsMWVhNlJRVUw2eHlubXNIM1NQVkJXQ0dXMUppTHRW?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):央媒点名智驾收费争议，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-343
+  date: 2026-12-15
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉 Tesla App 上线“2026 充电足迹”年度报告功能，车主可查看全年超充数据"
+  quote: "特斯拉 Tesla App 上线“2026 充电足迹”年度报告功能，车主可查看全年超充数据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBob29XUGQ5cThEeHNIVUJMUlREekZoMFQ1SFU1VFR3bTZEVzNqQnlCZXVuZDRKd1JVUmg4MkJoZW5QVEhUcnlaTF8zQlJDeGJXMmhUdUNmQVBxVG54OHM2dGlobWk4amNoRVh5ZHBaSkhzamJXMGJvOEF4d1BOYW8?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):App功能上新，产品体验类一般事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-tesla-344
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD获欧盟批准，奔驰、宝马城区辅助驾驶瞄准2027年，高阶智驾竞争正向欧洲延伸"
+  quote: "特斯拉FSD获欧盟批准，奔驰、宝马城区辅助驾驶瞄准2027年，高阶智驾竞争正向欧洲延伸"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBxLS0ya1lndWFMN1JMS3cwS3ZMdmk3ZUxSOEhEX3Q4LTItSjBXUUV1MEZWdUFoYXlFNWZncHlyRjJXWTh3dkFmemRNeFM0T1lGMEpEMEU3M2FIRnFsa1NJMTdQVUJnQQ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD获欧盟批准，重大监管进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-tesla-345
+  date: 2026-12-17
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "据最新SEC文件显示 Tesla内部人士出售价值12,023,046美元股份"
+  quote: "据最新SEC文件显示 Tesla内部人士出售价值12,023,046美元股份"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxQUkpWeWczT3ZXTXhHMWQ4VU8tdHFBd0xZUEplQjZEbE5tUldjSi1DcmZHZGsyZEpVdjlodTUwUm1hTDY0YXBvQ0FSWnFnVmhoNGN6S2w3RWhpY2xMMkdsa3NmUV9uSnhRb2E4eXFQeHMtaGFldlFYQmtKYkE0Nk5YT0ZyVE9ZMUNfMnhkU0dQTTAzVXlPMjh6UjE5UHhSZ2FqTHR0MA?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):内部人减持，轻度负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-346
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD拿下欧盟，中国智驾出海冲刺2027落地欧洲"
+  quote: "特斯拉FSD拿下欧盟，中国智驾出海冲刺2027落地欧洲"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9GaGxhbExUSzl3Z1h6eEdteHQwQjVjQ2g4M2ZyTHZtTDFFb21JSjVJeUxaZWd2dDZvamJPV1ZlZFFpalE1VTN6TnQwY3FjVEN2TmlR?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):与i1同主题但视角不同，保留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-15-tesla-347
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美股异动｜特斯拉涨超4%，FSD在欧洲迎来关键监管突破"
+  quote: "美股异动｜特斯拉涨超4%，FSD在欧洲迎来关键监管突破"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTFB2Zm9YcVpTREhXM1NVTWQ4ajMyVTlyNk55ZkpBd0RRak1KejRmTzhYelQ2b1FkWjZzVWR6SVQ1dTRLZWtiNlEwekY2bV8xcHhLYm5RdW5oUldYaHpfZThpSXJvel9ORGxpUnc?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD欧洲监管突破，实质业务事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

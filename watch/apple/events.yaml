@@ -5719,3 +5719,49 @@
   source_type: media
   note: "LLM 预分类建议(high):用户反馈体验问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-16-apple-377
+  date: 2026-12-16
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Apple智能正式入华，千问接入Siri"
+  quote: "Apple智能正式入华，千问接入Siri"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9samtnRER6MjN6eEZMVDhPd3k5SndKZnJnVTY3Mlh5LXItNEREUndGVlBDQkVwVlJZSWxsbXhndEhYWFU1Y1BwYlVtYS0xWUM5NFF4bWFvVnV1WWtK?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):Apple智能入华属旗舰级产品正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-apple-378
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "国行Apple智能正式上线：但你的iPhone可能吃不上这波"
+  quote: "国行Apple智能正式上线：但你的iPhone可能吃不上这波"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBZR1dGNXo5ZjRJdFd3WTRlMXpsNE1hdGU4a2V5Sy05ZXAwSERqQnZqbTdQT3pqWHlkTUd4YTVDeTNZM055X29DNUlZVGc5UGpubnFoQ1ByX3Q1cUVm?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(high):入华落地但设备覆盖受限，信息重复度较高。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-apple-379
+  date: 2026-12-17
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果收紧Apple账户换区限制！转入国区需验证+86手机号 新增90天等待期"
+  quote: "苹果收紧Apple账户换区限制！转入国区需验证+86手机号 新增90天等待期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ERkhEX2VOTEJlSG1JdnU0cDBQMVJxZ1VLODNwLWI3QTQzMWloVlR1c01OdkhWd1A5WTVjbkIxbVk0MVZsM2ZxclpuX0hGbDRZSWJESU9nVFI?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):账户换区限制收紧，影响用户体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

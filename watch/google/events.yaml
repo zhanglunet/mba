@@ -6154,3 +6154,79 @@
   source_type: media
   note: "LLM 预分类建议(med):产品功能更新，涉及未成年人保护。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-17-google-406
+  date: 2026-12-17
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing EmbeddingGemma for Biomedicine"
+  quote: "Introducing EmbeddingGemma for Biomedicine"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihAFBVV95cUxOdzhzNnByd3BkSFkxTVB5clp3TnNtbENEV1RkenJSQzdEZHFLekpPYThFVWRNUXpOMjIyNkpaZUNwZGRtbGtyOFFJbE1RT1JNckN1YjZ0V1VqTDBESk9ZVXN6YWFWa2dKZjhXWHBtWkJCQVZkdV9ZMld6UElDOFVtUFFqb00?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方正式发布新模型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-407
+  date: 2026-12-17
+  dim: W4
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布 Gemini Titanium：专门做网络安全的前沿模型，只向审核过的防守方开放"
+  quote: "谷歌发布 Gemini Titanium：专门做网络安全的前沿模型，只向审核过的防守方开放"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmTGNpMHBmb3lMU2ZzMWdJOUV1VXh5eXQwZ3Rob0xKMzNzXzVDTmd0NzhDbDh3dV8xS0lOTC1ndUtuYkhXQS1CbWd2N2FCc2pkajl4VnBEd3ZVX180?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):前沿新模型正式发布，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-google-408
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "谷歌收紧权限：第三方安卓启动器无法再调用Google Discover信息流集成功能"
+  quote: "谷歌收紧权限：第三方安卓启动器无法再调用Google Discover信息流集成功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPS29wVDdqTXp4bHRoSVhLLURRZUlHSDMwVFBwMkREYkdsZm5kZTVlRlFxUFQzanBQZlhyUWVWb1ZlUE5ZaXJKcnpxbUlTM0FJZDBvT3lFRUtqc3lpMnpkQ1lqTU1wY09nWFlpU2I5WnlwanJJVmxOdHlocVB3VWtBMnd0dUZGczRp?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):收紧第三方集成权限，生态策略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-409
+  date: 2026-12-17
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "Google财经推出专属iOS应用"
+  quote: "Google财经推出专属iOS应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5JdlRaQUJlMUU4RV9PNmJqWVRzN01TWncweWVraThMem1rTWtiejdIVzNNbkhlY29mTU5RLTRHNFpFekNjS0VFX1ZMd3JfYktYeUJwZl9hYjlob1ZyTHBCcQ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):小额产品更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-410
+  date: 2026-12-17
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌被罚10亿美元后让步：同意学校可关闭搜索AI功能"
+  quote: "谷歌被罚10亿美元后让步：同意学校可关闭搜索AI功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE9kV2hGMExsengtNWhyeDhwUXFHSTBVRWtlaVI3QzFWQkJWU2lheW9wZk0yMU9LcXN2RTQwVktMRnNiRUJZMmpPTzU3MWtidUxQSllxdUoyT1hPTExIZ1dMcC1hYjQ0cnVKd2c?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):监管罚款落地并做出让步。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

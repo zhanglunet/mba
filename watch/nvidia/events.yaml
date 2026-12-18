@@ -5505,3 +5505,124 @@
   source_type: media
   note: "LLM 预分类建议(med):军购需求报道，涉及出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-15-nvidia-363
+  date: 2026-12-15
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达只租不卖：算力从卖铲子变收租？"
+  quote: "英伟达只租不卖：算力从卖铲子变收租？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE55Q2pJSVFrTkhtQnN0U2RpLVZ6VGpiWTNHNGxRb0xyVzE5WEVQekJaMFU5YVFETmp4aHV2dWM0LXVQYXZ0MTUzeUJ2QkRQVEhxbTVKTWFIRkJOMnRW?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):商业模式转向讨论，观点性但含信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-nvidia-364
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达一度跌破每股120 美元， 股价较历史高点腰斩，市值蒸发2.9 万亿美元，哪些信息值得关注？"
+  quote: "英伟达一度跌破每股120 美元， 股价较历史高点腰斩，市值蒸发2.9 万亿美元，哪些信息值得关注？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9XMUE0YVVXOEc4cWx1c3c1MnVsS0NXMVJKQUJQdGxDSzNQWENyZFV3NlgxZHJqZVFReG1SSXg1cXBIang1Y09wZGtNakdPdUJIRGYwNHk5UTlvMWhvaWRv?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):股价腰斩，重大市值波动事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-365
+  date: 2026-12-17
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国参议院银行委员会将要求NVIDIA董事会主席及三名董事就出口管制问题作证- the United States 美国"
+  quote: "美国参议院银行委员会将要求NVIDIA董事会主席及三名董事就出口管制问题作证- the United States 美国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1UNGUyVnZUeE04RmNQS3dGYWdKUGFRbm9JVEphNktuSlgyM2ktTEZ1bERuSkZORHJfNXhGM0Y1Sm8tZFk5UV9VOE5HYlFtYWFGRXNwcW0yUHYzQXUwVllxcg?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):参议院要求作证，监管风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-366
+  date: 2026-12-17
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片"
+  quote: "“没必要当炮灰”：中国AI企业为何不愿使用国产芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE9qRFFJLTljQmQtbVZIZXg4NVhoUE8wRmVQMDNYNDRSUXNmekxMWElZbkRaOXBsalBITXJjM183ZENuM0l4RlJDSWVjVGYwTHFYRHEzVGdJVjVCTy1LUTYtZXA2bVFiTDhlV2tpMElHYmI?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉英伟达在华生态，舆情关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-nvidia-367
+  date: 2026-12-16
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达芯片流入中国成焦点，美国商务部长参院听证将面临五大追问"
+  quote: "英伟达芯片流入中国成焦点，美国商务部长参院听证将面临五大追问"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNVnJmWE5kaHVCdHVCc1A1NW9lQW5jb3o1bmhzTjUwRVFWZ0JjeklGcjR0REhMRWJiVWVFVFJfNkExOEZHNjg1dGItcUJQcGdidDBLNjVOS0RFRzZIT1BfY19VZ2NPbVNYLWtaVEM1TWZjTndQSkRyd0dDa3dwdkJGdDNZcjFWYVhzVVdhanM2RWlJYUxRUnlMNjE2SdIBngFBVV95cUxQSGktWXREWEh6R2d3RWVpWWxFOWNVRXRSSDdTWXFNMkhYbGxRc2ZBQ0EzZHhncjRyVV92OXZhTk9YbTNuSnV2ZDBSS2dxYUtUbUUwQmlnMTY4R0M0cWJEQUhsZm1XTVo0a0RIUjdwMUJUT0d3WmNwdEpieU94R25ZZ2l1QW8xNGJhZ1FCOUdzLTZtVkJEbHRoNXM3Z1NaUQ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):出口管制听证涉及英伟达，监管风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-368
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少10人涉案"
+  quote: "鸿海旗下鸿佰科技近百片英伟达晶片失窃 疑至少10人涉案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdkN5ZTIwSTdBRHpVaVI5eXlpdFRMRWRMNVZJOEVHQ25ONHVDWnpQdkJWdVN4cnpiN2FYZkt3bEF3LWdmZlZEM0owNzJKUTdJZFlpVEg3RTBkWmJ4VTRMbm9LRWk5c0NOVHRYT2ZKSWhVaUNkaEJwOUpEVHRRb1djWDZjQ1R4bTdQY2Jz?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):晶片失窃安全事件，涉品牌产品流失。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-369
+  date: 2026-12-17
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黄仁勋在闭门听证会上承认曾与更多外籍人士有过性关系"
+  quote: "黄仁勋在闭门听证会上承认曾与更多外籍人士有过性关系"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBFS0FIU1VWeXNGXzdIaFl2c002M3pNQW9ZTzdYUEczU2NWRlNCd3NyQ0VEU0pfYXlCbHprcGNIUE02RzZJTy1tdDBROGJiZDh0TnRpRFpwUzVUaDdOTzdDOFdBUWd6cm_SAWxBVV95cUxPYzhDVDQyN3hCaU54dlRodnN3Nmxyd2tlQkxKTDBsY3ZaREszbFNUdmQwUXBrOWsxcHMxbUIwT1pMUmV4bWNfT0t2dTFxbzdnSm9VZUs5NDA1LTBtdEV1MVZ1WFBlNjRFSGdzSVY?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO个人负面听证信息，影响品牌形象。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-370
+  date: 2026-12-17
+  dim: W9
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国商务部长阻止英偉達芯片流入中國被斥失职，參議員：是无能，还是腐败？"
+  quote: "美国商务部长阻止英偉達芯片流入中國被斥失职，參議員：是无能，还是腐败？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi1AJBVV95cUxQM2hPRjNMc0g2aUo3LVVIckdRMmVtX0NmX0tKWWdnNjVwV3kxOE5neFMtVDA1ZzFTQ1FDbVBNb0dZQ2dIeUw5TnBqN1dMQXRvS01aOWY2VGJVemo3S3BCMFpwdHNrdHIzT3dlS181eVFrcElhM1Rlc2g2ZmtpajZBWE5GeWFrMk5rMWZJaElkT3F4SlB6SDVKVnZTbVB2REE5UzlzaVU5QVJnR0hCRUl3czZGSko2U2xCWDAxdVVDUXdLcmtlMUxBMDF0UmVieVduamgxTVZMZUpxcjJPSXZ2bjV6Q3pBa203VjFJU1BwRm1sWkRpaERwaThvRF9NT1VjUTAydjE3ODBFQVBoRVRBRkVNcmV5UG53bDgyeGd4WkpRbEt3VGQ3UW1oZmt1c3k0eEJwZXVKak9XS1ZOcUNlNGNITzFBUkdfYmtvUG5ndnR6UlRz?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):芯片出口管制政治争议，涉英伟达在华风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

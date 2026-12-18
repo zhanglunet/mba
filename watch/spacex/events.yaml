@@ -5817,3 +5817,124 @@
   source_type: media
   note: "LLM 预分类建议(high):联手博通自研AI芯片为重大布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-16-spacex-383
+  date: 2026-12-16
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "火箭助推器不再一次性丢弃！SpaceX本周末“双回收”可能成为新里程碑"
+  quote: "火箭助推器不再一次性丢弃！SpaceX本周末“双回收”可能成为新里程碑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZZThsZzlQekFmSWJFQ0Z0SjhtOWhHNGZINjlMd0N3T1M2T2pzYkJKVHhYX1BmYWlRbkZOWEtTaHRYNk5pWUlRNTBJekllV0N1M1p4TmZvNVpuenhK?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):双回收若成即技术里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-spacex-384
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "太空算力，是泡沫，还是下一个超级共识？"
+  quote: "太空算力，是泡沫，还是下一个超级共识？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE82S3pyZDFmYmFBM01tUzBqWUNSYUpqVFA4WGQxNkJJdTJRbHB2aHpUZXV0TEREZENudHd0NUU1Z3Y5MHZESThOWXFTUFBYVy1zTDE1dzY1akdMb2FZ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):太空算力行业争议，涉SpaceX生态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-spacex-385
+  date: 2026-12-17
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "白宫《超级智能协议》拟扩容，特朗普称亚马逊、微软获准签署"
+  quote: "白宫《超级智能协议》拟扩容，特朗普称亚马逊、微软获准签署"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tN0g2aUNFTGhmcjUyTWlGQno0ZDNROGJPaEE3TnFXc29OVE5ZWENqZUViYlVPX2tQSHFXSzJ5d3JfazFKMzlCY05jLTREY3FRbmR1SGFyd0dyNWcw?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):政策协议扩容，SpaceX关联方未明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-spacex-386
+  date: 2026-12-17
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "马斯克称，SpaceX股票可能于周二进入特朗普账户"
+  quote: "马斯克称，SpaceX股票可能于周二进入特朗普账户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxPOFNaXzJSV3pZb0doZ3dCQmZSMnl6Q016ekVwanhSS2Z5UG5hcmdabGhjSnF1VnpqZHo0YzZfdHZlYkNnOHFJZVZSSHBicVpnVWRYTjgtNHRFVzFrNmdnSzRrM2VXWWJoMUY1QVg5RkdIYk42X3FkcmdBY2VZNXJUWWQ3cER5anM?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):股票入特朗普账户，政治关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-spacex-387
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克给美国儿童的圣诞礼物要到了：每人一股SpaceX，价值152美元"
+  quote: "马斯克给美国儿童的圣诞礼物要到了：每人一股SpaceX，价值152美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBpNk1sVWNBOHVvUkN6REd2bktCZTJYV0RIN1A3LTVxcGtkc0RiTUJ5U1lVbnB4TXYxdWVMT0lTUm1wWXlocWxaVHREWmg?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):每人一股事件，品牌营销性质。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-spacex-388
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克否认联手博通(AVGO.US)自研AI芯片，SpaceX(SPCX.US)仍双线并行_全球市场_财经"
+  quote: "马斯克否认联手博通(AVGO.US)自研AI芯片，SpaceX(SPCX.US)仍双线并行_全球市场_财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QXzJKLWl2RWFfeW8xOTRBTHpoVTFZbS1LNm5jM29HUEV1SkwwWXNObTRSZUxXVGtEOGxmeFRfT2hXX2NySXZaYnVIcXRaSjNqWURfTkJfMHJwa2pGRVRuVg?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO公开辟谣芯片合作传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-spacex-389
+  date: 2026-12-16
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX获首张“太空数据中心许可证”，马斯克太空算力愿景更近了"
+  quote: "SpaceX获首张“太空数据中心许可证”，马斯克太空算力愿景更近了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1Za3lySmpLQS1ubEZOeFdMME9pbXJIZnpoeE16QzJjTHJiVVpuT2c0dldCZmM5dl9QcXRfVTFrQjF4UjJ0RVgyamt2SnhxTkRKMU1n?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):获首张太空数据中心许可证，监管里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-spacex-390
+  date: 2026-12-17
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX联手博通开发AI芯片？马斯克回应：不是真的"
+  quote: "SpaceX联手博通开发AI芯片？马斯克回应：不是真的"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE51V3dhSUw4Y3RlbmZzdjJJRTRNVXNBMHFwRHlxOE5wbDd5VFFyU3pEa01RMFhiU3pWWmthMV9RS3JqWkNNYnNmUWhFLXZGaklGeXNGdHQ4bkhJcW5kQjRqdA?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克辟谣传闻，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

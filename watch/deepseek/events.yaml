@@ -3947,3 +3947,94 @@
   source_type: media
   note: "LLM 预分类建议(med):芯片联合训练体现供应链与地缘策略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-16-deepseek-259
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？"
+  quote: "怎么看待deepseek v4.1 flash 1214在AA榜单拿下41分？符合你心理预期吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1INTgyclVWUWp4eVhZN1dwdzZ3UFFmdUR4MnR0T1pNWE1FaUVvQk0wYk9DOTVRNzBOMHVjUzRxUG01eHg2d3liSnhwNGlFRVlGZ01kNm1tMGhWdXhCMnk0?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):新模型版本上榜表现，版本更新事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-deepseek-260
+  date: 2026-12-17
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek投了一位95后"
+  quote: "DeepSeek投了一位95后"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1RSGFabTRtUHlMQjg2dno0TjhocWZjQlR6aTIzSVlZRzRYQkVGM21CZ1Bhc1pDc1BWV0loT1JtSVU1UHpESWRRaFpKVktRTll6RDgtdVZvVndSWFJEZzhKSm1ZMkZlWV8zYkMzd2pVaGltSjVzYlZmZktZYWplNDg?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek对外投资动向，有一定信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-deepseek-261
+  date: 2026-12-17
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek，投资了一位95后|股东|瓦力|俞涛|程鹏|杭州"
+  quote: "DeepSeek，投资了一位95后|股东|瓦力|俞涛|程鹏|杭州"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE1TeFFmc3lCUzFTa05SZjJnY19JS3p3T205ZjF5YzNmWnk1TU9FdnlBdlRpT2k4MzBvV09tZTd5NjlHSlRxTTBpOVl0cktkQ2RSejBaWWZ4OEZtOFZQOUI1STlFU0tNTXNzUjhENGNB?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek对外投资事件，具信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-deepseek-262
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "实测DeepSeek新模型，可能是个天选打工仔"
+  quote: "实测DeepSeek新模型，可能是个天选打工仔"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xZ0dFbGRWcmM3TUZucHBDNlpZd1Q3Ml9CNlVaa0gtZTY5MlZ1QWpETmJKT3NneWdGWFBfMWxRRkY5bVY1Vkk0X3drQ2RUNzNwQmllaFh5dzE3ZWJw?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):新模型实测体验，正面口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-deepseek-263
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "大强AI说的想法: deepseek官网更新了专家模式| #国产大模型#DeepSeek #深度求索#专家模式"
+  quote: "大强AI说的想法: deepseek官网更新了专家模式| #国产大模型#DeepSeek #深度求索#专家模式"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5NVjRHeWJfenFPQTRZQVNHTGs3Z2M5aGxCYUV3SDJoc1ExVFYzXzA1WEtiUnZzX0xBRk1XUjVjS3lDRm13Y3gxT1d1bi1FRGhKQkxVaFRYcm8?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):官网功能更新消息，轻量信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-deepseek-264
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "实测结果来看，Deepseek v4.1flash1214究竟怎么样？"
+  quote: "实测结果来看，Deepseek v4.1flash1214究竟怎么样？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxQUUZ1cDZjRWdXQUZqNnhiVVBqVTgzZlE4dDM2VUxJZUdRTnp6aDVQRlZlMWVoZGlHd0ZXLXEwTERDQmFrN0xQVnEwZHFpSEJHcXBWRHJYUUdWc2VoeWZUdUlZXzVrYUlJcHpIZ3M3WDFpaVpiR1NDaXk3MGUzWDdWZWM5VQ?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):模型版本实测，一般评测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

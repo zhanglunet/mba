@@ -658,3 +658,19 @@
   source_type: media
   note: "LLM 预分类建议(med):AIPCon发布企业AI主权战略，属产品战略事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-17-palantir-043
+  date: 2026-12-17
+  dim: W3
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "帕兰提尔究竟在乌克兰做什么？一家美国数据公司如何改变一场战争 | 2022年6月，亚历克斯·卡普带着Palant…"
+  quote: "帕兰提尔究竟在乌克兰做什么？一家美国数据公司如何改变一场战争 | 2022年6月，亚历克斯·卡普带着Palant…"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBVUzMzLXI5aWNQY2NnRlozRkp5R1dBYThiSUg1QjE4OXpyQm9tcjRsMHpubjlEQ1lKQng3ckJvTDBJUkN6eGtYZGN0MjBLTXg5eENBS2lJVGc?oc=5
+  fetched_at: "2026-12-18T02:24:44Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):深度背景内容涉品牌与战争关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
