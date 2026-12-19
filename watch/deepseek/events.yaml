@@ -4038,3 +4038,49 @@
   source_type: social
   note: "LLM 预分类建议(med):模型版本实测，一般评测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-16-deepseek-265
+  date: 2026-12-16
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "深度求索DeepSeek创办人梁文峰估计身家1260亿美元 将成亚洲首富"
+  quote: "深度求索DeepSeek创办人梁文峰估计身家1260亿美元 将成亚洲首富"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVmpuOFhhckxfc0NqUHBPQlVjOG1kXzhrN0ZzYmZleldEVUljRW9iSFVfVXNaNjBvNnhMOWRSVkVVamJmc0lndlVWRDV5NEFlRWowTGJYVXpnOVRoUDRwb09TLTRFVEJ1WmNmVTUya0FGVDFITy1iTEdHTEpLUlhTWXpJQk5WUmZm?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):创始人财富传闻，影响品牌声量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-deepseek-266
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek 等入股具身智能公司理格万物"
+  quote: "DeepSeek 等入股具身智能公司理格万物"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE53UldjVl9EQzFQMG0xQmZhaVZkYzZVdFlHOG55dTVBNmdyd3ZPbWZzSnlIc1VyMGNGTnFLeEtpaHhFcUVyaHYwSmJqaGJYdTg?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌对外投资事件，金额未明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-deepseek-267
+  date: 2026-12-16
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "蜜雪冰城5亿投DeepSeek，消费企业跨界AI"
+  quote: "蜜雪冰城5亿投DeepSeek，消费企业跨界AI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTFA3TkFNTlNKLXF5bGlfYUtwM0N2SjIwZ3NUSnByU2FOa1Y5LUw0a2ZaLUJMcFpaaHZUT3djX2p0Z053U1RIeXpZYkJGZzhmT3RUSzV5VEtHekljdTRPcER0a0d4Z0s?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):5亿投资，金额明确，融资相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

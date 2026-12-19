@@ -2033,3 +2033,49 @@
   source_type: media
   note: "LLM 预分类建议(med):券商评级观点，中性偏正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-16-meituan-132
+  date: 2026-12-16
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "下一代规模生成式重排序：美团基于树的生成式重排方法"
+  quote: "下一代规模生成式重排序：美团基于树的生成式重排方法"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBMOVJYV2Y1eVhYRzNLTGdpTlotbm9zMEtwMnlrMUhqbmlINFVqdjlFR2JuVzBpTVVKWHU0eGpST2tpZmh2ZTU3MmhtRHh3WjZ2cEF1dm9tcw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):美团技术进展，AI能力体现。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-meituan-133
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "美团创始人王兴连续四日减持理想汽车 套现约3.8亿港元"
+  quote: "美团创始人王兴连续四日减持理想汽车 套现约3.8亿港元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNRTVIM0JxbF92VDIxWXFiWVYxZ0p6c3UxVHpKZnZOUW5fV2dOYUVhS0FxQlZQSUpKWjlIbjM1V1hvV0gyV3I0NkdGVzJKY2NxV0RaaVBJVDE0REdvREVMdUE1TnZYcEJ5NFRHeWIxcHFXME9jSXpVSTJ6bFM4a2c3dVdPVTBydDIwVHZXTlJwNWx6YnBmR25wNWVCTQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(med):创始人减持套现，属股东行为。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-meituan-134
+  date: 2026-12-17
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团入股消费级桌面CNC提供商无限工坊机器人"
+  quote: "美团入股消费级桌面CNC提供商无限工坊机器人"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1mQjZ3bk9RYmppT21HNkpGeVFWMTlMTExyQUQ0R3JsanViMlVRWnFGX3Iwc1VkdnlMXzMteXdNeU1yN05saVlqUWdnY1NxQU1DLWE3WDZB?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):入股机器人公司，战略投资。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

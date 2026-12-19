@@ -5626,3 +5626,109 @@
   source_type: media
   note: "LLM 预分类建议(high):芯片出口管制政治争议，涉英伟达在华风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-18-nvidia-371
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？"
+  quote: "贝森特称：未来比H200更先进芯片或卖给中国，英伟达涨近12%，大空头伯里已买英伟达看涨期权，怎么看？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE11cnNUbXgtQkloRm5vTHJRLUhjdE5DTTB2dnFmbm55M0ZzV3p1amdrY21FOHlZTi1GYnJZREZfam9uN0tBaGU2dE5FNVdRQkMzNTlnd2VfNUYzR0VJNGpz?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):对华芯片政策利好英伟达，行情+政策。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-nvidia-372
+  date: 2026-12-18
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达开源模型蒸馏方案，基于 8B 决策模型的金融新闻事件自动标注"
+  quote: "英伟达开源模型蒸馏方案，基于 8B 决策模型的金融新闻事件自动标注"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBfZzVqX1R5aThYWEtOQXBKNDJ5N3ZWMEJhNWpPM2xYNVBvQXYtZk5kTVVwd25VTk9XbHV1aHJtdk9HaFRfWFEwSVNYb1MydVZYSUxlSlNxN3pqOERr?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):英伟达开源技术方案，生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-nvidia-373
+  date: 2026-12-16
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达丑闻持续发酵 纽约州总检察长启动调查"
+  quote: "英伟达丑闻持续发酵 纽约州总检察长启动调查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi0AJBVV95cUxOTDFkX0FxYXg0Q016MmJJdmZxNTJqMGtnak03Q1hPVnFHSnVRb1E0akY2RmFJRmxiLW1hOEV4VXJicWEtNW9OcnlNN3EyLVBodEpHT1k5Z1dLQWdMeFJFY1YxSDNVT0dCQk5tdUd0MmVQajRlMGxSRFZzTzF3RTRPbUhMNWRJbzdwT3lwNWg2S2xqT2dCX0ZPTk5BeEt2OHZIS3lZaTlnOHJPTVBWVjMzMmp1UHVxV2F0TlpFTE1SUlBraEU2VC1uTDEwR3BqTkhHQmpheGl5ZkoxcXJYNEQ4XzlCcTE0YW9mODcyY1dZcW9ibDdncHhWVWpZb0c1RnY4OUlwNWs1MUdiM1hDX1Z2OEdHREpUSFllZHp6OWZJc0Zzc2hOXzlId2lDOHpuRmxTM1NncUtkQWlQelFnRmxvcFZta1NEV2h3eHdMVmJsXzQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):州检察长启动调查，监管压力升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-nvidia-374
+  date: 2026-12-18
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "既当裁判又当球员？9名调查Nvidia议员拥“双重身份”"
+  quote: "既当裁判又当球员？9名调查Nvidia议员拥“双重身份”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE9tZ0RlMmk3eEMweW1aZmJJQTVoXzItUjRWY3BwYWRPMHpjX2htTGhIQ1lvTkgySGZsWml2elNJWDZ6Q3RwOURFbS1QMkE3b2R2bWw1anVQSkMwT2ZVZ0Z3clVHNXZ3NmVnR01adUJwWVo5UQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):调查者利益冲突，涉监管公正性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-375
+  date: 2026-12-17
+  dim: W4
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "卢特尼克国会听证为英伟达风波辩护，称黄仁勋不应被起诉，预告AI芯片“自毁”规则"
+  quote: "卢特尼克国会听证为英伟达风波辩护，称黄仁勋不应被起诉，预告AI芯片“自毁”规则"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAFBVV95cUxNSGFNamNwcVdHUzlZejIyWFp1TFJ2UGxBMzhxR2NlVWVSNkJJVEFCYnNoVW1zVnFaZzlaWjNDM3l3TldVdkN2QVhlR055THUxSkFWZi1RRHpEWm5BVFNlS2lWVEJ2UEJGQUhwTDFtZUpKMmtEY000NTk3S1lYVEpzbE5VNWh6Q2syQmN3V0FkSlNDa2k5Tm51ZW1Fc2xsZnhlQVI4cjdnZURTZGljZHB1YmRJVVE?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高官听证辩护并预告芯片新规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-nvidia-376
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "机构：北美CSP大举购置NVIDIA GB/Rubin整柜式方案 2026年AI推理算力将跃升1.2倍"
+  quote: "机构：北美CSP大举购置NVIDIA GB/Rubin整柜式方案 2026年AI推理算力将跃升1.2倍"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE9HSWR0YjdGM1ZqVUZhcWszcnRGQTNXeERsZWtfZ1RHZjNaWDJ6c1RyNlYyeWk0WlZ2Mm9EX2ZGU24yOW1zSlg4TlJoZS0yRTZxLWlHVHFiSUlmSDgxdU54U2otNzN5TlBMVlE?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):大客户采购利好业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-377
+  date: 2026-12-17
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "放任英伟达Nvidia芯片流向中国？ 美商务部长今面临国会5大拷问"
+  quote: "放任英伟达Nvidia芯片流向中国？ 美商务部长今面临国会5大拷问"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipANBVV95cUxQWGhZSkd2UXFYMTVQMmt5eEhoX1lGWUx3X3R3LWpualhyMU44eHl4TUQ4amxYYndyZmNFbnluVHN5UTRkdUZOcUl1WnlwNUNtdWg1TFlSQVBCVHJqSUhYVkxFWTBxVmtlMjBxc1V5M2VWcklDdnJfQUJEdzNTZ3JKUjN6dmZicmk2Zks5akNUSWZmNGNoQ09HTmdZa3NTT3B3SGUyS2JTb3BZaTVGTXNfWHNpTHNJRG9fRUtBQTZwdzAyTUgtTGcyWkp3UnlNdjNsWEdZRjhvMFgyTWcwM0poM1lLX0NBcE1TbVVPQTl0RjZEamo5UFlJYno5amI2SF9teVRNQU1nRDZ4ZlN1ZTNxWkpRTWtrNW9NQkhqYl9IRGZoRkxKZGFlZGdUY19JbnlCX2hLV3RKX2pISUtXdkNaMVRYMzVjem0wcHBQUHkyMVBITmtqQk1PaXBKV2tIS0pKYXM4X2s2b3RMMWpvR2FmQ2sxVU4wS1RfZHF6UDR4Rm1zYnpNZEpRMk5oeWpIMHpsVkk5OVVRa0xVbllJc1ZDeU9JWTM?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):监管拷问涉出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

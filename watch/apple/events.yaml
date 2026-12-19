@@ -5765,3 +5765,109 @@
   source_type: media
   note: "LLM 预分类建议(high):账户换区限制收紧，影响用户体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-16-apple-380
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple Home Collection available starting today"
+  quote: "Apple Home Collection available starting today"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOMmIydm5uOVNQcjMxVTlzQXlFSDd2MFJHY0ZCUi02ZHd0ZXdUOG5uUDdmaUx1bGdjQjFmNlhpVER1a0RNUTFHaUFhYjVLdTY5by1YZ0lOR0UzT1NLaG05OUk1bmM4MFdKY3NUN2xiLXhOaFVMS2dhU1YxM185a25GRjd1OExDUWQ1dnNLM3lZOA?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方新品发售公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-381
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果增加限制！国内Apple ID不可再随意切换地区"
+  quote: "苹果增加限制！国内Apple ID不可再随意切换地区"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WTzcwSmpiX2RYdlZSODluRnVoNWpScnpCOWwtWFowWkhCZU0ySzVKME1WQkh6YzMybXRHNlltWkpwbFVSME9razZfTVhWLTdlSTBad0hlOE5OeWxQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):账户换区限制收紧，影响用户体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-apple-382
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "国行苹果AI正式能用了，但这三件事要先对上"
+  quote: "国行苹果AI正式能用了，但这三件事要先对上"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE90NnFOc25Rcnp1eGlCY3JfenMzbU1JMTNIa2VyNEMwRV96ek93Q2hZNWdBd005bW5xbmNGZy1MbTRVOGhvaDlTV2o1MVk5R1IxdlhSMTdNZHpLTUFV?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):国行苹果AI上线，本土化里程碑事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-apple-383
+  date: 2026-12-19
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果发布Apple账户换区新规，新增90天等待期"
+  quote: "苹果发布Apple账户换区新规，新增90天等待期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxQdTlPQmtnbHRsNXlsYWhPdV94M29jRDB6dnJlUW90bC00cnF1YXB1R19FZ3Bnb3prQl9jQURCSWV5U2x0ajFpV0g2RjRFakdReUw3TVoxX3MxZy1xa3BwSnBWWnF2amhvcG9ySHNldEFfQkRtRDFQQ25WeHhzZW9laG1POA?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方换区新规，政策性变更。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-384
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "一财主播说 | 苹果收紧Apple账户限制引热议 苹果：出于风控和反诈 境外账号登录不受影响"
+  quote: "一财主播说 | 苹果收紧Apple账户限制引热议 苹果：出于风控和反诈 境外账号登录不受影响"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTFBMdUN4UnFIWlV5WmpxdGg4c2xqcmNXQWtPSzJEcDkyMXFtaUptdGJLUVdJMXpoZDZqSWhiNERTTWdudlRfMmhleFhIRTBNdHBVQlNZVQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方回应换区限制，含风控解释。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-385
+  date: 2026-12-18
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果收紧 Apple 账户限制：新增 90 天换区等待期、中国大陆需绑定 +86 手机号"
+  quote: "苹果收紧 Apple 账户限制：新增 90 天换区等待期、中国大陆需绑定 +86 手机号"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE5SX19tNXJkUjBXazA5RTVXbWoyRVpNSkVNZ2xqSmFfRk1nTlhhRXRoTTYycDh2S04yZzNhSkthbHhfSHZRSjF1Sm1LZw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):账户政策收紧涉用户体验与合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-386
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "28年历史正式落幕！苹果支持社区12月18日将全面关闭"
+  quote: "28年历史正式落幕！苹果支持社区12月18日将全面关闭"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1UQnZCTmJvUDZ6YV95R0Qwa21QN2tJTmxuOFpBZTVST0xneVV3cW15OC1xbndRSV9weTdaaThfZlJLdm1WYU82cTlqOUoxaDU4QTI5WFFvdjc?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):社区关停属产品线调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

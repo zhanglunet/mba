@@ -6793,3 +6793,124 @@
   source_type: media
   note: "LLM 预分类建议(high):旗舰硬件延期，战略受挫信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-18-openai-446
+  date: 2026-12-18
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+  quote: "Staying in the loop: Measuring human oversight of agent-mediated AI research"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1UVU9FRk1kbGJ3cS0yVk9OcXhDT05ZX3NsUWt5cDdiNXh3cWp1N3h6MU1lRHgtUU1GYWNFbkJnN0ZReGdhbmlrdXh0S0dEai1EWThVYnlSTEdSc3pxbDUwUEV6YmhFOHc?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方AI安全研究发布，展示治理能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-447
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "How we built Intelligent UI in ChatGPT"
+  quote: "How we built Intelligent UI in ChatGPT"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9oZEVqSXlVQXRoaXdfWG8tbkl5RUtvaWM5MnpZcUJ3OXBaTlU4ejRYcWNRaEFwa0QxaW0tSkswNmd5MzFvZzJqb2p3OEUwcnZ0WEc5V3cxc3FBeERHOUZTNlZaSQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):ChatGPT重要产品功能更新，官方一手。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-448
+  date: 2026-12-18
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing GPT-Live-1.2 with full-duplex video"
+  quote: "Introducing GPT-Live-1.2 with full-duplex video"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5HMGFwSXJlaGdjcTh2Q01aVkR4QnhUMnRpejMwajNTdnhVeENZTUlSbEstb1pKZ2M2Vl9NX1VFNXljZHFnQ3ExWTRURmJOeXhBWkoxTXRhMmtobllzbENV?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方发布旗舰模型重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-openai-449
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Global post-election report"
+  quote: "Global post-election report"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE0yTmxqa0xJNkZaTVNRRGRBTlZSMmV6N0VQbEs3VkZhTHI1WDNpSFpBbF8tTF82SHc0UTgydUNZaFNCakdWcmw5X1Q1Y05wTUlaVFhWMWFydTN1NHFIeWhRaERqZw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方社会影响报告，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-450
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话"
+  quote: "语音AI迈向全双工时代！OpenAI推出GPT-Live-1.2，ChatGPT支持实时视频对话"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JZ3hYeUJUUGRvS2RXMklyT3FURFpoNGJoRDhSakVrNnhXUmV2VVpyMkF1bXpEUjRZQ1lOUEZ3UjJQZ3YxVHJJNnVXREIxclZlZW1Vbl9zcHIwemdh?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):媒体传播重大发布，与i0重复但覆盖广。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-451
+  date: 2026-12-18
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "3天拿下28k星星！OpenAI Skydive最佳开源替代方案，支持任何模型，Mac、win都可用"
+  quote: "3天拿下28k星星！OpenAI Skydive最佳开源替代方案，支持任何模型，Mac、win都可用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iRW15VTNLX050T2J6dloxcG5LejBpUEowU2xmZVFTWVdnYkZJbXRQQzBBS1c2bVdYbzBxWUJWamptaXUtQ19vblViM2UyY0k3d1puVEFSR1pxb3VG?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, category]
+  source_type: social
+  note: "LLM 预分类建议(med):开源替代方案，与品牌实质相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-452
+  date: 2026-12-18
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI发布GPT-Live-1.2：像真人通话！能同时听、说、看"
+  quote: "OpenAI发布GPT-Live-1.2：像真人通话！能同时听、说、看"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE94UWhVeEZPUUd1c3dvZzRwSlo0OGNzSC01VVB1eEQ5eFJkbENpVEc2VjcwQ3ROel9fXzhkSmZYV2tHbFA3VlVoZkFWQTJDeVZMcUVwb1FLMC0?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-453
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "AI圈风向变了！曾经抢着投的OpenAI，新一轮融资竟遇冷"
+  quote: "AI圈风向变了！曾经抢着投的OpenAI，新一轮融资竟遇冷"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1RQVhLbXhjemVYNGZtdUxIdmg5UUp4a2ZBTFhQVlJDcWdnMHdGOFd5cTdXSW9qNHg5Ri0zM21YdHdpVDVDcEFLaw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):融资遇冷传闻，负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

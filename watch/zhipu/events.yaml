@@ -1277,3 +1277,19 @@
   source_type: media
   note: "LLM 预分类建议(med):诉讼涉及多家中美AI公司，智谱或被点名。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-16-zhipu-081
+  date: 2026-12-16
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "四州联手起诉AI公司 指控安全防护不足"
+  quote: "四州联手起诉AI公司 指控安全防护不足"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiRkFVX3lxTFB5dWlEWGt1WGFINGdzNTVLbWhRbE5RTVloeU9tTERZS0FQT0tBSXpLczB2TGJiWjdqSml6Sjk3S2xta2dwUGc?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):多州起诉安全指控，监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

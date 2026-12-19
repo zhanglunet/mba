@@ -5938,3 +5938,79 @@
   source_type: media
   note: "LLM 预分类建议(med):马斯克辟谣传闻，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-18-spacex-391
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "国际科学家联盟IUS支持国际天文学联合会IAU反对太空探索技术公司SpaceX百万颗轨道卫星计划的声明2026-12-17"
+  quote: "国际科学家联盟IUS支持国际天文学联合会IAU反对太空探索技术公司SpaceX百万颗轨道卫星计划的声明2026-12-17"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE45OXFQU2ZybjJHbks5cjhhRFowSWRlXzNXMDNyN1lBZlNlak9kd0JsVXd4NXZuUFZhN21ER0RGdkdiQVZRMUY3UnZ4Wl9yenZBcWF4NDBHS1hRb3My?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):国际组织反对星链计划，声誉压力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-spacex-392
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克带火的太空算力，投资人抢着下注"
+  quote: "马斯克带火的太空算力，投资人抢着下注"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB6UTBVUTVoVWVseFMtZXpDemVnM0JrSDVJV1ZyeE1NQ1puLTAtT0laSmRsWFJxbkptcC1fY2ZqNWZfMzkwODZFaFJhNTJVWF9oNjhwdzNYQ1VCeFNC?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):太空算力赛道受资本关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-spacex-393
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克宣布：给美国儿童的SpaceX股票将在圣诞节前发放"
+  quote: "马斯克宣布：给美国儿童的SpaceX股票将在圣诞节前发放"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE9Oa0paR1dQZmRiN3c5THY3NEc4cE4xT3duQlJLTE1KT1BZWUNmd2liOFhTNlFSMGJGVkRPQlg1NXJSSGhsY1B3Y1l0SlRNVW5HeVc1ZWlrazFkSjMxTUJBVkhUdw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克承诺向儿童发股票，品牌影响力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-spacex-394
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX Is Taking Another Shot at an Elusive Move That Could Unlock Rocketry's Biggest Prize"
+  quote: "SpaceX Is Taking Another Shot at an Elusive Move That Could Unlock Rocketry's Biggest Prize"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPaGZnSXN1QXZMV3pWUHF5eWJaOHpRdEY0VU5oVUZVWmhRVWloR3R2TFI1NjRoVzNIY3Rrbjl0MU83Uzc1TjBiMGJwdmFRTmxTcE8ydmRhOGpyNFo0WWVfVjZTaGM1RlRRbnlpaHdyck9MTlc4c3hBVnFqQTV1bFpCejYzTURkTklEenM2a1oyb3ZobFJPTHVhMQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):星舰级关键技术尝试报道，属业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-spacex-395
+  date: 2026-12-18
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "美民主党对SpaceX步步紧逼之际 共和党议员已出售所有股份"
+  quote: "美民主党对SpaceX步步紧逼之际 共和党议员已出售所有股份"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFAyREd3YlhSOC1LNzlhanlEMzMtaDZaeFl6LVNzWk9KR1JRNkJIQ3YxSGtGOG5wakd6SVNwVDNwUUlGVFlUZE1zSHVOUnM?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):政治压力与股东减持，涉监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
