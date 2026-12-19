@@ -6906,3 +6906,139 @@
   source_type: media
   note: "LLM 预分类建议(high):API性能优化，工程进展非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-19-anthropic-455
+  date: 2026-12-19
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Expanding our safeguards on AI research"
+  quote: "Expanding our safeguards on AI research"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBRdXF0N3dOZHpkY3RzWUJxaUVTdVlTVXZXMTQ2Smt4UlVaZ0VkeXQ3LVZZeFVVTHZRRXk4OGNKM2xKSDk1MUxEQ1hCU1ZWVkZHR1ZkcUo0ZW55QWUyU0VfbUN1OXdVT09MXzVXUi1NREc?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方安全研究政策扩展，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-anthropic-456
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "刚刚，Anthropic拿出1亿美元，请全球科学家验证Claude的数百条「生物猜想」"
+  quote: "刚刚，Anthropic拿出1亿美元，请全球科学家验证Claude的数百条「生物猜想」"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9mcnNzRnpHZVZFSUZSd1d6RDhidHkweGhVMDNmeGNQajl1RlZNOVlKM1B0S0g4QUcwQjJHd1pQcWlUUXJSVTlXUXdvWlhQdFFxUnUwSGhYbzFvb2RP?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):亿美元资助重大科研事件，代表条目。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-457
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic拟提供1亿美元资助科学家验证Claude猜想，或颠覆生物学基础"
+  quote: "Anthropic拟提供1亿美元资助科学家验证Claude猜想，或颠覆生物学基础"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxPb2l0bDRBWWJaV1VmVFhmTTlnZ3FKSWhHU2NPTnJRdW9iUFFlSUt4ajlBQ0NvZVl3ZWMzcWhLRzZYVThBSVRtR1NaN1o5TVY2bExkaHNrcEFDOHFRa18xRlFRd3I3QkxWaW1Yb0FaRHBuUGY4VklHNlNxV3JSd0RYaWI4bEVyLUU?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):媒体确认亿元资助事件，实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-458
+  date: 2026-12-19
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic的Claude获得快速写作口述和实时翻译功能"
+  quote: "Anthropic的Claude获得快速写作口述和实时翻译功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEhFakdfWTV3YS05MnJLUUlYS2p6YWMtUi1ROGs1dGxVcVR6RmROZXRKdGpVanlTdWxkR3Fhc2RNNi1HVFV5amxLVklQUDNrN3prd2hvSXdLZFAwSW4tSnlrNzByUzRrdFduYTNFSUJKYkpVWkp1cmVGNGJiLXdIUS1JRUUtSGpU?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude功能更新，非重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-anthropic-459
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic：Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案"
+  quote: "Anthropic：Claude Mythos 5.2和Claude Fable 5.2错误率上升 已部署修复方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBDSWprWFl4U1g0LUFHSm9GUWtKaEVkc1NERFdxTDlfYkUyWjNvSjBMUHVZVTBpMDB1ZW5UV2dBUjk3MGVNdUpQVXlaaW5jSzBpYWVTcENEMS1hR3FMbHFveWk2Zw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型错误率事件，已修复，负向但可控。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-anthropic-460
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic首席执行官阿莫代伊：我把Claude想象成一只金毛"
+  quote: "Anthropic首席执行官阿莫代伊：我把Claude想象成一只金毛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxPLXp2Uy16Mkl6c3docEV5bVFsVGxodzB3MzlrSGtvVUJnOFBlQlpDVXFEckFwM3FodDd4R21FRGJCN0ZNZFBlVjVVLXoySFJhUUcxa2RGVVZMYmVNVEhJcUplbmVGQWRoSmtlX1VjMVZIOHZIMWpFX21DUm40dEFwVWZ3ajE3RTdjMEdxRGlfZmxHQThfQTNveXJ6RXo?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO谈产品人格化，软性品牌叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-anthropic-461
+  date: 2026-12-18
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic扩展Claude语音功能 推出实时翻译测试版"
+  quote: "Anthropic扩展Claude语音功能 推出实时翻译测试版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE95TFhuQUl5dGpkQldQb0YtbWxtdGM4V18xTk41Mlh2anFLX3ZiRkZzd0lNOE44eXJkdjFmdEs1Y0VOd1pkZWtVZVVIUDIxaE13NmpVbWU1Slktc25hTEpFSVcwSEl6N2RBaVdB?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):语音功能扩展，产品能力升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-anthropic-462
+  date: 2026-12-18
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic Claude桌面端上线Quick Write功能"
+  quote: "Anthropic Claude桌面端上线Quick Write功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9kU09HQVNZVUVkTEFkcXU4X3hjanpyQ21DR3pMbDhEYWdaQjFsWW5oVnhMZ2JPOFlsM2tUOHJrbG9SUXpNekhNUjVrWEc?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):桌面端新功能上线，常规产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-anthropic-463
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Claude破译生命密码！Anthropic发布270条生物学猜想：最高资助1亿美元"
+  quote: "Claude破译生命密码！Anthropic发布270条生物学猜想：最高资助1亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9KNTBjMHl0M2xTZzJPWlhRczZxODRVSDNsZjkxbG9IaWRyYUpISWFJcUNLWF85NnNGRXg4c21CbUFBbzlFRExjc0E0VXVqM1dEZFF4eVZmaHc?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大科研计划发布，品牌技术声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

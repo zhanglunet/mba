@@ -2912,3 +2912,19 @@
   source_type: media
   note: "LLM 预分类建议(high):Kimi主力模型能力对比评测，具参考价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-18-kimichat-190
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "2.8万亿参数旗舰只活了5个月，Kimi为何下架"
+  quote: "2.8万亿参数旗舰只活了5个月，Kimi为何下架"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TQVhpRGNzLTg4YUxjWlZkMS05eFYtUVplUnp0WFFCRGkybENnSGlQZVhsOWdsLTdWQnZ5OXNmYWs0NEhXeC14emxlWlJ0TW14bVhXOTlIcUVja19mbG03NGx3WV9QbTA?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰模型下架，产品线重大负面变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

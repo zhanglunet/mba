@@ -1641,3 +1641,64 @@
   source_type: media
   note: "LLM 预分类建议(med):涉美法律战议题或牵连大疆监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-17-dji-107
+  date: 2026-12-17
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "大疆发布 Osmo Mobile 9 手机云台，好上手，跟拍更拿手！ |"
+  quote: "大疆发布 Osmo Mobile 9 手机云台，好上手，跟拍更拿手！ |"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9pVDR6RlJ1UDF6TU5IWTIzTDYzdGFibEEwVzBmV3ZvNmt4bTFHOGlqMlFqS1VtTFQ4anVCZkdtSUxpdXdwdHZPVG56bEV0OGhIMjV0dEplXzI?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):新品发布，非旗舰级配件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-dji-108
+  date: 2026-12-18
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "大疆发布Osmo Mobile 9：升级智能跟随至9.0，新增多人跟拍与舞台动态追踪"
+  quote: "大疆发布Osmo Mobile 9：升级智能跟随至9.0，新增多人跟拍与舞台动态追踪"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBreWdENHdqYjF6OFZhY0RKSkYwMVdBOXc1MDNWNnJjZkNaOXJjVDUwSEI4WXdkSnp1ak9oa09LM3dmbWw2S2dueThVbkRBOXYxQTY4ei1DM1ZkdGgw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Osmo Mobile 9发布，功能升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-dji-109
+  date: 2026-12-17
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "大疆发布Osmo Mobile 9手机稳定器：智能跟随9.0+多人跟拍+Apple Log，轻巧全能再进化"
+  quote: "大疆发布Osmo Mobile 9手机稳定器：智能跟随9.0+多人跟拍+Apple Log，轻巧全能再进化"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5aRGxDaVdrM2YybThaeTJfY2RUaVpVRFU5T1FEYmZCTEV6REhJVDR3SUlOS2JyUmJnbWZwNmd6X1NSS2pWTUFLNl9lWi1FN1MxVkVRZ2Fya18ydnpKRkE?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新品发布，与3重复可去重但信息更全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-dji-110
+  date: 2026-12-18
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "北京首都禁飞区通用航空几近停摆 天津河北等7省市空域纳入管制"
+  quote: "北京首都禁飞区通用航空几近停摆 天津河北等7省市空域纳入管制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE0tRG4yNW83YTdGa1FEbnNwQm1QejVKdHlSLUh3b2c2OW9fSU1DbFpCcW54d0VYT1lJa0JQcEVWYTVjMnRBUHg1bV84MHY1b3RxcWRLNUFtOGd2aHJ5RFg2NHRZcjBoYlRodkQ3SjdFc25nQlVTSnFLVFlvTldwdWs?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):空域管制收紧，影响无人机行业与大疆业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

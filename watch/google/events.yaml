@@ -6230,3 +6230,124 @@
   source_type: media
   note: "LLM 预分类建议(high):监管罚款落地并做出让步。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-18-google-411
+  date: 2026-12-18
+  dim: W6
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Gemini Helium: fast AI for high-volume workloads"
+  quote: "Gemini Helium: fast AI for high-volume workloads"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxQX1VDRmsxUzNPbjFuaXBtM0ZtV3NDZzlFSm00dzN4ZGF5MzIyUXNITjhJU1hnRHgxTC0wUXhKalB2TEd6d3FTZTh5TWxYQ0F4VkpTT3V1WThjWm9CVmtBWjg1Y20zZXVjZmxaYl9pU2hQVXE1SmN5UHlwWnkxS0diUHpjbEtxblRIbDVQU2M0OE5GdmFmcE1IRVYzWWM1MVk?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布主力模型新版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-412
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "A new fund to help scientists validate AI-generated ideas"
+  quote: "A new fund to help scientists validate AI-generated ideas"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxPQm9CaG8ySERBZXpKcG90WDJ2TXdpZVB1RDNUX1B0S2VOajdsUTltVlFwQ1J3QUJZQ3ZSaUJHd2xNN08xOUpFM2RlV3VrMjdhelAtdHVraHpRNDh3NjRMekRsNXNvVXIwaEVSXzNDdExiRXpzcDFINkJ0MXFjVzlfREE1SEZxcXRXUlZFZFd5OThnQVdsRzJMNnNn?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方AI科研资助基金，正面信号但非P0类事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-413
+  date: 2026-12-17
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌旗舰快充天花板：Google Pixel 11 Pro XL 充电评测"
+  quote: "谷歌旗舰快充天花板：Google Pixel 11 Pro XL 充电评测"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kVnhCT3RHd2VOTlJQRGhyVWxDYmoxMXFiT1NaNFMtbGZJTjVtWVdaRXNBUEVYY1M2STBKbFBnWk1pQTBkMG15eDVJenhNZGQ5dTJZNXQ4UG43VmNq?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰机型快充评测，产品口碑信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-google-414
+  date: 2026-12-18
+  dim: W6
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "谷歌创始人布林回归后，多位AI 元老出走，诺奖团队被拆散，为什么最近Gemini 反而越来越强了？"
+  quote: "谷歌创始人布林回归后，多位AI 元老出走，诺奖团队被拆散，为什么最近Gemini 反而越来越强了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5XWFZBaGpGTEk2dWhxd1hJV25oS1k1NVhqcURmdGNqNU1kZmNlZHhWX0ZISEJPb2JzTnFLa3RGa05uVlFKb1A2d2FxbEJEV3RrNmlnTk5MVmw3SW5oNHNr?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [origin, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):核心人员变动+模型表现，组织叙事事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-google-415
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？"
+  quote: "如何评价Google DeepMind于12月18日发布的新通用模型Gemini Helium？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5KSkZKbmJ0alY5UGZac2ViZ2xvTFZ1VHNGRXJXMVN5dlFPeEhVWkxrVXJ4VHpuRktSY0NWRzJxcGFqY2pzUW14NVRWSW9oX2NSdHFiOS16RHBXZndpNUJj?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):新通用模型发布讨论，社媒转述故P1。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-google-416
+  date: 2026-12-18
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Google发布Gemini Helium模型瞄准高频编程任务并大幅降低成本- Google 谷歌"
+  quote: "Google发布Gemini Helium模型瞄准高频编程任务并大幅降低成本- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zYjEwcHk2VmNEUTRYbjdDNXhqcGpXWGNTUDhxaGMwNGw3aXBRSUNVME9LRG5IeXhiNm5BSWRYMmNFNmZqWmtpUEF1VjBOdUZZRDhwZkNyQjV5TEhRSnQ5dQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型正式发布，属重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-417
+  date: 2026-12-17
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用"
+  quote: "谷歌扩展了 AI Studio，以支持基于 Firebase 的全栈 Android 应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBlenhscDhEYW13NzBIWm94U3ZqazRqWjhmTjJyN3BvZklTckViY0p2bk11bXh5djNuaUJIY3piOE14Z2swb3ZIRjhINVQwVDZqWHZUa0hEakRCd3FjQWc?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):工具链扩展，常规产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-418
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "全球最强网络安全大模型？谷歌Titanium两天挖出上百个严重漏洞"
+  quote: "全球最强网络安全大模型？谷歌Titanium两天挖出上百个严重漏洞"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE14X0NsWmYwcThNZnhLSEpvV21RNjRUZ1QxdU5jYnVCaXJlUU9vWUtsVTlVX28tY0xaZVVESWszQ0JIdzdLNGp0R1BOQjR5UQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):安全大模型重大能力展示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

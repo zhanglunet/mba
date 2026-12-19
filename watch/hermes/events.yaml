@@ -1863,3 +1863,34 @@
   source_type: media
   note: "LLM 预分类建议(med):媒体报道Hermes Agent战略转向，可入库。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-18-hermes-121
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "爱马仕为什么那么难买？配货1:2还要排队6年，3条潜规则说透+FAQ"
+  quote: "爱马仕为什么那么难买？配货1:2还要排队6年，3条潜规则说透+FAQ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxNLXFJNVhvaXNlS2d4Y2VXUkhzLXhOY0RPTGVZa2xIeUYtb2RuTHZGTHZ4aWUxM01JVmY5ZFFfOHNlTlVZR19hMWp1dVRiMld2ZkNVWUhCb2xjc080aENHS2l2QVlNSDFnMEJxYlhIaWtEWElfdHFLYl9qZWhWRjBCZmlZRQ?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体解读配货潜规则，涉品牌稀缺策略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-hermes-122
+  date: 2026-12-17
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Hermes Target Cut to EUR1235 From EUR1325 by Bernstein"
+  quote: "Hermes Target Cut to EUR1235 From EUR1325 by Bernstein"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxOVHJ5aG9tWUxnaGQ0VlNQUGM2YkpsaFJleVFzNkc5TlZBS2JqclU2VnVIUjBiZHNlU29aRzhNQ3BadEF0elVzcXh4TU1CQy1KanV2eEdfanJzc3o4ajl6NzBTYU43N2RKMFdzMHhtTm5OQWthYjFzTHgxSkdHaWk5TGFfdXJUY2JNN0hfckY0WjVjLUpZbjJSX0xZcm5KSFBXOHZBQlFR?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):目标价下调，机构看空信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

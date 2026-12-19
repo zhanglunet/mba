@@ -5025,3 +5025,109 @@
   source_type: social
   note: "LLM 预分类建议(med):乾崑方案上车新车型，生态扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-17-huawei-331
+  date: 2026-12-17
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei Digital Power APAC Launched LUTERRA™ S2 as Industry's First Full-SiC All-in-One Residential E"
+  quote: "Huawei Digital Power APAC Launched LUTERRA™ S2 as Industry's First Full-SiC All-in-One Residential E"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE9mS19LMjBlSndrREdjN0FvNHR0T0hrWFBCS3FSNGVwMHg1UjRHOFM0RXYySmtVbDVqTEtTS190R1BXTVhyMXNsUnZUSjFjTy00MjhMOHZIY3NCeG4yNGh2Y09CQmsxZnVYVHF0MVVB?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布新品，细分产品线更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-huawei-332
+  date: 2026-12-18
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei and Partners Win 2026 Glotel Awards"
+  quote: "Huawei and Partners Win 2026 Glotel Awards"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE8ycS1URjgzVUxsRGhDN0ZackpHOVFPTWRNVEhHYy1MVzJSNmk3WjJQYnp5MUJTQUVtNkduTkYtTUZNbng5UGdtdVc5VzVwX2xkWTRuYnRlT29DTHZjbjV1ckl3?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):获行业奖项，正面但影响力轻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-huawei-333
+  date: 2026-12-16
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？"
+  quote: "如何看待 ISC 2027（国际超算竞赛）主办方静默移除所有入围的中国大陆高校队伍？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFAxSWhIY09HQXN6enoxdGhqOFB5TlhCbWFQeGJFQWRUYV9Od0hoNzFlX1RxR3EyY2IteFVWV05aN3owTDF6ZU5tcnBlOEpCUnkzQ013MmVQSXd1OXFWTHlR?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):涉及华为关联高校被国际赛事排除，地缘信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-huawei-334
+  date: 2026-12-18
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为携手运营商在智能化运维运营领域荣获多项2026 Glotel大奖"
+  quote: "华为携手运营商在智能化运维运营领域荣获多项2026 Glotel大奖"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBtSHBKYS0tTm8yeElnTGtQUXluNV9FZEZFWGVyRndacEpQei1oS1p1MmlQWE5MTXlaTzVmVHduV3ZzSFpuS3ZWcXc1YmxoR1lhdHFoc0VuMjhOOWdZTmVJU2hn?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):华为获国际运维奖项，正面品牌力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-huawei-335
+  date: 2026-12-18
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "数码闲聊站曝华为阔家族出货量"
+  quote: "数码闲聊站曝华为阔家族出货量"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOdEFLc010RU4zLVRpVDJrajlDaHQxMXctVEp0RHUwb2JsZXRPcVFrc0ZGU3phTzdYaDZNbE5KamVOcjI3RXJJNHpocUtDUkVhdnVPdkxaZTlVZkNOd2NPNDlIQWhFelV4UG5OSHUzYXFCOXdKRXdhaDFZTW1ZSzFkR2Nn?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):爆料出货量，市场表现信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-huawei-336
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "时隔五年HUAWEI标回归：麦芒50今日开售，麒麟8020+8800mAh电池，2599元起"
+  quote: "时隔五年HUAWEI标回归：麦芒50今日开售，麒麟8020+8800mAh电池，2599元起"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE14Y0psX0lvdkVkb09HdmtRMzRrVXJVcjZ0d240ZGpYOUFSUk1NeU8tTHRWbkRvejd5THV4ZmtFSUJ3RW5aMEdzN1I4TS1IV2N1c1FqR1hB?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):HUAWEI标回归属重要产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-huawei-337
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "华为瞄准2027年出货逾200万颗AI芯片内存短缺成最大变数- Huawei 华为"
+  quote: "华为瞄准2027年出货逾200万颗AI芯片内存短缺成最大变数- Huawei 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zNmpFWVNsTVpPeFZsSmtscmI4dUZZMldkRmsxR2E3cnF3MVFrZDFCbTcxS3NnNVU4V1VTY19mZlFTV3gzMnU5YzhVd3NWcl9lZzZXdGlVSTM3bWV6RzhBRA?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):AI芯片出货目标与内存短缺风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -5119,3 +5119,49 @@
   source_type: media
   note: "LLM 预分类建议(high):大范围服务中断后续，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-18-microsoft-337
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "2027 年 1 月起Windows 正式移除Legacy BIOS 启动支持"
+  quote: "2027 年 1 月起Windows 正式移除Legacy BIOS 启动支持"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBzTFM5Xzd4UklFVENMREtDVjQ2dlhsZEd1dDNiNkNjNlc1bjhwWDdib19zNTFfMVpRdmZ2azBNelRJQnBWblZLUldvQ1ZpbXFBTnFBOE5mODM3cWd3?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):Windows重大变更但非旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-microsoft-338
+  date: 2026-12-18
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "微软年内第二次提前“后量子时代”安全升级时间表"
+  quote: "微软年内第二次提前“后量子时代”安全升级时间表"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOaGp5enVfUG5RN29CSDh0clg3ejdpaHlwOW5oSTZldFlmVS02Yi1uanNoeThmaG1KeExFWGlXNDN3dmV1LXVES0tXdGNVelFOeVFPUzdlZi1ZcGx2aHRtZkp4eklTTmY5eHd6N1ZkNy1pYmc1NkVaS2EyaG1PcVU0Qk5NaHRObm9CRU5kSlVOSjBEUkh1NXBkX1dlRmJjSnNxLVRPTDFhZ19WdUJJM0E?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):量子安全时间表提前属战略动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-microsoft-339
+  date: 2026-12-18
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "微软用AI将老工具改用Rust重写Teams、Outlook和Copilot仍是网页应用- Microsoft 微软"
+  quote: "微软用AI将老工具改用Rust重写Teams、Outlook和Copilot仍是网页应用- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sbmRId0lxMy1pWEYtd0VTODAyQmlDQW5DY01xMlJtZ3I5RE1yTktQSFB1OTVMRDdiRnM0eDk4SW04ZGx2OUJTaXg2UzU4a0lHTms0MndkdVRQa01rMzFRaA?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Rust重写核心应用为技术路线信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

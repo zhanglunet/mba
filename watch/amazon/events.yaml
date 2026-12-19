@@ -4787,3 +4787,79 @@
   source_type: media
   note: "LLM 预分类建议(high):CEO罕见表态巨额AI资本开支压力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-18-amazon-315
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers"
+  quote: "Amazon and Zipline sign agreement to bring Amazon’s ultrafast delivery to more customers"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPR18yWWd3YndBNFM3SlhENFE0N0lsdm9SOGM4bk5xVzl2dDU1ckUwQXhsQ1AtZXVnNndGYWFObzBxRkMtNlNCVjJpMWNtWHhySVVPVWtJclg0R3RBSWtJaUZKLW1UNnVtY01JNklFMW9Qeng4ak91d3kyZ2Z1TFNac0oybzJDX2VkWldKMk9R?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(high):官方合作公告扩展超快配送业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-amazon-316
+  date: 2026-12-17
+  dim: W1
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Fire TV tops 500 creators and podcasts, adding Nick DiGiovanni, The Royalty Family, and Alan Becker"
+  quote: "Fire TV tops 500 creators and podcasts, adding Nick DiGiovanni, The Royalty Family, and Alan Becker"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE5qdzBkd0V2VmRrM2psRFJHbDNMTUQ0VmduRVl1N0hrX3lkUUl5UDVkbWFWZURFZURfM01ESXFTLTNkWjhCb0xwa2JfU0NIenp4QVhJMnA2MGU3Wkl4MURZWTgwNlhKdngtUHBnb3poREE0TWNW?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):Fire TV内容扩展属轻微产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-16-amazon-317
+  date: 2026-12-16
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "卖家速看！2027亚马逊全球开店跨境峰会总结，重点提及这些"
+  quote: "卖家速看！2027亚马逊全球开店跨境峰会总结，重点提及这些"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PZnBrVTVNOWNCYUEwNmFNOWt2ZlJjckdoYlVKVVdRVF9RSWtrTkl0cXBKeV9iUUt6TTRJZmhFcDVyeWhMQ1JOdHNydXRVZ0Q0WWdOdlRzUDhOTnY1?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):全球开店峰会要点，商家生态动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-amazon-318
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Amazon Pay印度CEO宣布离职"
+  quote: "Amazon Pay印度CEO宣布离职"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5UaENfa2gybHB1cDZXcnIzRUw0NmdsUWN6bEVDY0tHRmpBek5tbUc5eENJbDdEX0FRWTdaVnNKYzVuODhkRUQ1Vl9ZOXByTEY0aFZ2VzdfXzZSRUlfRTJIeUJhaw?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(med):区域业务高管离职，属高管变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-amazon-319
+  date: 2026-12-17
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API"
+  quote: "亚马逊云科技推出 API Portal，要帮企业找出“自己都不知道”的 API"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BYjM1TVJTd0R3Z1BwbGRSanQtS19ZZ1BmR1V2dEh4VTBSb1QzR0lHdHJjOV9ISXlzMG1oeVhxaDdLbHF3UlRvZTJkTzZTYXdBQ1N0Tzkyb2xEdjJsRFE?oc=5
+  fetched_at: "2026-12-19T02:24:03Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AWS推API治理新品，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
