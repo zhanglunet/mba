@@ -7042,3 +7042,139 @@
   source_type: media
   note: "LLM 预分类建议(med):重大科研计划发布，品牌技术声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-18-anthropic-464
+  date: 2026-12-18
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "将来可能真的不需要输入法了 Anthropic 为 Claude 推出系统级语音输入 Quick Write"
+  quote: "将来可能真的不需要输入法了 Anthropic 为 Claude 推出系统级语音输入 Quick Write"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaaG5LYkNUWDExYnZMTlZqbGxzbFc3Q2JUWDZwYXM0dWNyalFPeEJuSGo1MEgxZGMyUWNBVkdqSTZTX2Ffc0MwX3ozaDFvdFZGT1hRcnpFOWV2WEpS?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):官方新功能发布，社交讨论热度一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-anthropic-465
+  date: 2026-12-17
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "如何评价 Anthropic 公布数百条 AI 生物学猜想，并配套 1 亿美元资助科学家验证？"
+  quote: "如何评价 Anthropic 公布数百条 AI 生物学猜想，并配套 1 亿美元资助科学家验证？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE43SVBHNnNvcmctdF9MNGIxYXBYTG1fYWNPc25pVnN6SHZwLTZNQTNNUmdyT09jaUlPZmRYQTJKRVFhQllDWGdZWWlPSkFHQ1AwbE1EeDZhWFE1SEpCdDBV?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):亿美元科研资助，展示品牌前瞻布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-466
+  date: 2026-12-19
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "突发！Anthropic全面禁止下一代Claude大模型预训练研发"
+  quote: "突发！Anthropic全面禁止下一代Claude大模型预训练研发"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE40MVEtZDVXZVJHZkxmNERMZXRPQ2dCVDlYdjNCcld6VWNGMXdQTWxBekxLQ2hoR2Yxa01zQW1FTFBjWm9BQWsybE9BaXQxbEpYSjN6TlprcjVyeGFBMTdPaHVLT3U0RXJ4dTJqVFdfNHEtdmhaWmc?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):限制下一代模型研发，传闻性突发报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-anthropic-467
+  date: 2026-12-20
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic限制Claude研究遭开发者反对，中国开源模型成海外AI研发重要基座"
+  quote: "Anthropic限制Claude研究遭开发者反对，中国开源模型成海外AI研发重要基座"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1VaHlYNnljV0l3SHRTY1dXZ1ZKTnJySXBBejdwei1fak5pWjJQV0t6UVZLYklmaXBPQ25Pa3dmQzhJNmRMYWN2TlQ2cjU?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):限制政策引发反对并利好竞品基座。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-468
+  date: 2026-12-19
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic限制Claude 参与大模型研究引发部分科技界人士质疑"
+  quote: "Anthropic限制Claude 参与大模型研究引发部分科技界人士质疑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE0tWkM3YTFoUjcxcEFtNWtkcmNQcWE0ZnBpQmU4dXZFSEoxdmVSTTFIejEwc05BVGdRb2hMdzdhYlphWEFmMmdUdkEzMi1HdllhUmV5blRlVQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):使用限制遭科技界质疑，政策舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-469
+  date: 2026-12-19
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic发布Claude Conjectures：将AI从编码带入科学发现"
+  quote: "Anthropic发布Claude Conjectures：将AI从编码带入科学发现"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1LTkZydHExOXVSRzdMYVdNLV9nMlcyNGV3Q0E1UjZ4M1VXQXFUOGU2cWd1WGJMcGw2cGFkOFYzQ3BkQTR5Rnhsc0tGdER0Zw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新功能发布，非主力模型重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-470
+  date: 2026-12-19
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic加强Claude保障措施 限制预训练研究"
+  quote: "Anthropic加强Claude保障措施 限制预训练研究"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTFBPRFV2clF1SHZpeTl6X0dRUFpvXzU0eGdncnpQX1pUNWZhTk9talVySmRFWGQtbWpCa3R2Y0ltNF9vZDhEZGIycFBCdThlNTZVUVhkVW9OYVJfdVZ1Q2JkaWEtbkh1RDRqSVBB?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):安全政策调整，影响客户使用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-471
+  date: 2026-12-19
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic官宣封锁大模型预训练研究 部分客户不满"
+  quote: "Anthropic官宣封锁大模型预训练研究 部分客户不满"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTFAyRVQ5TWZJc0xXcGROd0dXLTVqX0JjcjI1eWRPT1BUc2hDSXFlOGhpRnZDVXpJdWFkZTVRUVo1VWh2V1EtcUFjeEpLbGpQS0JFNlZpa2w5UzlrbEtrOTBlODNKcHU3Nzc5?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):限制政策引发客户不满。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-anthropic-472
+  date: 2026-12-19
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic：正调查Claude iOS应用中使用Apple登录的问题"
+  quote: "Anthropic：正调查Claude iOS应用中使用Apple登录的问题"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE9QbjI5Rl8tRnh1VjhhNkplbHo1bS1nUnJVS0twM2RkZGJFMXNId3o0M1UyTGZRSzdPdkphOE9wVU8zMUdKcXFrRTFHa0hVemVaVnY3ejA2VWZ6UFQ0QWIzN09EUEVRbUdpeXkw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品小问题调查。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

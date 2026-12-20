@@ -2079,3 +2079,34 @@
   source_type: media
   note: "LLM 预分类建议(med):入股机器人公司，战略投资。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-15-meituan-135
+  date: 2026-12-15
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团AI浏览器Tabbit 2.0上线"
+  quote: "美团AI浏览器Tabbit 2.0上线"
+  quote_type: title
+  url: https://about.meituan.com/news#NN261219308001454
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方产品版本发布，但非旗舰大模型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-meituan-136
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Kuaishou, Bilibili, Douyin, Hongguo และ Pinduoduo ถูกระบุชื่อจากปัญหาการแก้ไขปรับปรุงด้านการชำระเงิน"
+  quote: "Kuaishou, Bilibili, Douyin, Hongguo และ Pinduoduo ถูกระบุชื่อจากปัญหาการแก้ไขปรับปรุงด้านการชำระเงิน"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rc1RLY3NxRDVpSWxTVU9aREFPZ1ZQelhGWk1GXzNqRjViOVltRzZOVDBNZEJBR2hhbXBTYU1SQXp2Rzl4QzFmM1BMN0F4XzJyTDBZeWFkNmZGZw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):支付整改被点名，涉监管合规负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

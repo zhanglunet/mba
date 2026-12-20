@@ -6351,3 +6351,109 @@
   source_type: media
   note: "LLM 预分类建议(med):安全大模型重大能力展示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-18-google-419
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+  quote: "Google’s 2026 year in review: Research breakthroughs for the agentic era"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNNTRJQW9sdHZpejFUNkNTU29QY2loVTFyYVJyOC1ZWE1SRGdhVWxTclBYdDVtV2lfU2UxcHk0ZEI2OXI3YWZSWmNEc1R5VXM4NXFscWE1a0xmSU02bDhuTHZaWnZIZi1WQ2J1Z24yUlluVHZWNC03aDR1UjhIYmFCWWQ5cFFmZw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):年度研究总结彰显技术实力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-420
+  date: 2026-12-17
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Here’s how we help cities time traffic lights to cut emissions."
+  quote: "Here’s how we help cities time traffic lights to cut emissions."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQaDBCM0RSMlRaTzM1dWp5VkxoVXRROFFsTFR0Z3dhS2tRNTJRdmVEUUlQUjFvcEhKZ3Z6bkF5WDFnTGI0VWpmbFREMUdTTV8zdUljOWI2Q3VYME9JQmwwWG5uek1WSzlRTkZRTWRiYnY5eXhfX1hEb2V1Y0h1YzQtX1RaNXJQRjdfSmV6VFlzMzA0c0JrLTFYYTNPWHQ2bVdMdUhCMWJDSzR4cjhh?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方环保公益举措，轻微正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-google-421
+  date: 2026-12-17
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌AI家庭组和Antigravity地区问题终解！"
+  quote: "谷歌AI家庭组和Antigravity地区问题终解！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE13SmtkR216RjVCZGI4Z1lCdjVQdUdrY3l0Qk9DWXlhSUhHVUJ6ZDBMYmZLZXVCZmhDUW5Pb2UxMHdERnRnX2NJZ3VFWUlQdDVPWEtGSVIyMDJxQ1Ax?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):AI功能区域问题解决，一般正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-google-422
+  date: 2026-12-18
+  dim: W7
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "AI陪伴产品PolyBuzz被谷歌下架，因涉嫌向9岁女孩生成色情及暴力内容被诉"
+  quote: "AI陪伴产品PolyBuzz被谷歌下架，因涉嫌向9岁女孩生成色情及暴力内容被诉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9lZW9HT0w0b1VQcUdURENpMGhEcFJPQ3hYazJPdjRYLTlUX21Ray14OHBxOEc0VE1hRFkzVXRYYzVhWlc0ZldDTmcwd0M0WmZzeF9PR3MzMVphWENW?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [origin, identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):下架涉诉违规内容，监管风险负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-423
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "中国开始允许大学师生合规访问谷歌等被封网站"
+  quote: "中国开始允许大学师生合规访问谷歌等被封网站"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE4yQUxneHZqWTd5RmRKSjd0MkdzZVBoVFJQcWJ5cjJaWEVjaXhfYWhLYXNuOXpKZGk3N1lsWDVCdTU0VVBwejBPY0lTYjBRS2Q3SFNKMFFLZHZIa2NuZWU3X3lWX0VyNUpEWFJF?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):中国解封谷歌访问，重大政策利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-424
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Google新模型Gemini Helium 快到让人怀疑它没动脑子- Google 谷歌"
+  quote: "Google新模型Gemini Helium 快到让人怀疑它没动脑子- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9kQUc4UnpQQlFYR184clBubm5iaVNvT2RZQU1UY0F3Z0ZRa2wxTmlYU3JNR1VqczFNcmRjOU53S2dkUFo3V2RVVW85cldZYVJuajF5WGpZZjAyWm1HbE5FUg?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新模型发布但含负面质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-425
+  date: 2026-12-19
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布新一代AI决策模型Gemini Decision 2：性能跃升，速度更快，价格不变"
+  quote: "谷歌发布新一代AI决策模型Gemini Decision 2：性能跃升，速度更快，价格不变"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxObWhlYm5vQm9OeW9hZXNRdVNOOWJQdUNweGhKUkJ2b3k0ekZIOWdGZlpvVlZJM0tPS01PSWtsWExBZUdJcTdFdVd6bzE4cVQ0MWZjaWxGX1dsdkZpT0toZU5RenlhTlN3b05CNFQwNU02b2M1OFhQckRpY0E3aHhmMVA1dFlTMjllOFVpU3MyYXZCdGZrczRVb2k3QXZUUEtHZVpaclFBXzlJZw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

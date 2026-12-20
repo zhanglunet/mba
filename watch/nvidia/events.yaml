@@ -5732,3 +5732,94 @@
   source_type: media
   note: "LLM 预分类建议(high):监管拷问涉出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-18-nvidia-378
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "《控制：共振》免费 Demo 现已上线，《燕云十六声》在 DLSS 5 基础上支持光线追踪和DLSS 光线重建，《异人之下》登陆PC平台"
+  quote: "《控制：共振》免费 Demo 现已上线，《燕云十六声》在 DLSS 5 基础上支持光线追踪和DLSS 光线重建，《异人之下》登陆PC平台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBGYTRER0ZrLTBYUDFiS1Q0QmVHd0wwRnY0d2dlcFliUGs5eTBIbk1yNGNyUW9oSm9FN3E5eUszNEdLVllCSDNhd3Q4YmZGVUV0SkV1VHFOZVk3Y2pL?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):DLSS生态游戏落地，正面产品生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-nvidia-379
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "富士康员工涉嫌盗取英伟达芯片运往中国，公司称正配合调查"
+  quote: "富士康员工涉嫌盗取英伟达芯片运往中国，公司称正配合调查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowNBVV95cUxNV1NoZ19wMXlqcFBSMU1SeUpSTmVkNzJ0MTEydFdhTkc4ZVNFb0FCbHByaXdWMndXT1FLWEFaNFdZWmd6NmRqOWJhZjE2LTVwdUx0bk93bWJqRS1wWktrLVNHakY2elB2aGptWk5DM3lfTWJlUERwbEMxS3J1REd1UzkwWlBCMEJkcDJpNzhiSDl6OEc0cnV6d3g3MjRFeGlEVjNPV0t2NUhiZWxURjNmQWozQmxXWlJXdU9temQ4R1hzdXBNTlZJaGpuYTFldkVsbTdwX0VpRUhtTXpPcmhnT0d3Y1BPWWtYQTlMVnE4d1BEbEo5al91U3FxSk9RelV3UlNPSTJRMG82Ump6V1ZGaW95b0RyVS02YkJwRDhvWTZXVUwzMjRwTnJTZlM4VGFua1pJSURGLWI1b1ZJSGNiWmk3c0k1VHlZYm5lRGxEMHRNY3dqM1o0WlhuRFk2ODR3LXBHSGNMSkxlTzNPYTJPVERkMWZDYW1MUUVfZ0xoS2xZeW9xYXlMNWowR3UtTmx3bE9JRGE5Mk50bFlvUk5FVHpvWQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):供应链盗窃走私事件，涉合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-nvidia-380
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达拟改用租赁模式 防止先进晶片被走私到中国"
+  quote: "英伟达拟改用租赁模式 防止先进晶片被走私到中国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTE5qWmxGUUFZSy1Kc2ZFZHJ6ODZDMTFELW9zRXVKcXd3Y1h6dUhvY1dnd2JHUHBmTXU5TklqRU5acEhUYUtNREZFM0tHY09wbU1aT3FBeFNJVGU4OHdWcnJSZGxiQVlKR0Y2X1RReWZJa2dHTHpYcEJB?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):租赁模式防走私，重大策略调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-nvidia-381
+  date: 2026-12-17
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "中国军方秘密基地出现采购英伟达(NVIDIA)芯片的迹象……美国管制形同虚设"
+  quote: "中国军方秘密基地出现采购英伟达(NVIDIA)芯片的迹象……美国管制形同虚设"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE9YUGpxaHlBaXRaZ0k2eUN6aDBHOHpoMVhTZ1FDOGg1WTgtQXdGV2JtZTV4dzZ6bS10eFdwSTliQ0lQczEwOEl1WnlLQXE5T3M?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉管制规避与军方，地缘合规风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-nvidia-382
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Governance and Business Risks Remain Persistent; Bank of America Cuts NVIDIA (NVDA.US) Price Target "
+  quote: "Governance and Business Risks Remain Persistent; Bank of America Cuts NVIDIA (NVDA.US) Price Target "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxOendVVnhObDBHczZjeWJqc0ljd1N2Y3Jvd0NoTzk1TmRhNXY5VHdveDBaLWZwN191dzFscFh4YnRvVTdjSVNZQ2Y4R0tONmJmX2hNSlVZcjJqRThhR0Y3WUVLVmtQcHRUVGRoam51Q2x3RnhPdDIzandORkJNc0NjRGpTQmhSSTh0YjkwMXN5YngwamJtLWFIVHdlcFU5Z1Zwc3I1NlN0bEZraXR3aUxVSg?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):投行下调目标价，治理担忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-nvidia-383
+  date: 2026-12-18
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局"
+  quote: "股价大涨近12%！英伟达变身“AI算力房东”：自持服务器、按时收租，新模式破解客户融资困局"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxQRDQ5YURRVkpTNlE1V1NoaVVTUUsxMHpCZXdxVmdOdGNPa1RJdVVQZVcyODBVV1FabWhCaHFQLUM3bFRsdGlhXy1PY2JSN2tPSmJYTW9HNHlYVGs4a3IyY3ctcTVINDZhQXlSQ1hiRDlGQVJaNmFMbnlPcm05bjJiekdnM1NKQ1pUVVhnWnVIX1J2VUZxblFyUnZnWWNhZw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新商业模式落地，重大利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

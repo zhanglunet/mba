@@ -4084,3 +4084,64 @@
   source_type: media
   note: "LLM 预分类建议(med):5亿投资，金额明确，融资相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-17-deepseek-268
+  date: 2026-12-17
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek首投95后，具身大脑赛道又添一子"
+  quote: "DeepSeek首投95后，具身大脑赛道又添一子"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5saUtrdU00TmVfYlhFS0FHRHVjWXE4RlNXVUR2TDZSd3Bpa0Rfc3lReHlwQm1iTExBNWdLbGhjVkNHQ2k4b2dlUG1QQkF1UWRpNXBacnFKTUlXay1k?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):DeepSeek首次对外投资，具身智能布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-deepseek-269
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek，投资了一位95后"
+  quote: "DeepSeek，投资了一位95后"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTFBndjZxX01GcVJ2c0dpdTF2SjYzRm1uQ0p5Qmx4eUNZV1RCdmVFTVJUdm5qV2Y5VVJkZ09nMG5vRnJRTmd6SmhEdGx1NnFfaktadVhZNkVsMVI1b1VmMmxtUHlGR1FlQTA2ZFpLSkhDNFNTM21B?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek投资事件，具身智能布局信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-deepseek-270
+  date: 2026-12-18
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "本地部署DeepSeek Harness 加 Qwen3.8-27B教程，实现token自由！我还发现“梁圣”在源码中的彩蛋！"
+  quote: "本地部署DeepSeek Harness 加 Qwen3.8-27B教程，实现token自由！我还发现“梁圣”在源码中的彩蛋！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1CTFRac0JNRmM0OGpnRjFRRm5WR1pITlJKcjM4YnBwTU5hN2ZkWkVCcnRjU010ZUJMRlpVVEVkSXhQUXhsb19GZnFXR2U4ZmZQalNzMEo5dU1qa2Yw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):本地部署教程含源码彩蛋，正面技术口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-deepseek-271
+  date: 2026-12-17
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek 投资了一位 95 后，这个人是什么来头？"
+  quote: "DeepSeek 投资了一位 95 后，这个人是什么来头？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1XbnZhdnhza1dSRC15MFdPU3poUFJhSlpranpueDl2cnNMWGQxQU13VnhYNVR6U05OdEVWaUczellpcmZsTV9oSDdSemxBNlFpS2tjVGMtSmFkZ1V4NVpr?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):DeepSeek投资动作，具信息量但细节不明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
