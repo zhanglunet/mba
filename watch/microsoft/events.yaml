@@ -5165,3 +5165,64 @@
   source_type: media
   note: "LLM 预分类建议(med):Rust重写核心应用为技术路线信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-18-microsoft-340
+  date: 2026-12-18
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline"
+  quote: "Microsoft responds to AI advances with an accelerated post-quantum cryptography timeline"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi3wFBVV95cUxPeVp0b1dzNnpxVFQ1eE92RW1YUXZDSndTdEVMRGtmMDdPQUR3VVN2dUJQUzJuQ1RMRm16VV9CLWp0OXhQZ01WVHliQWRFZ2FDV05DMHFjalBYejBqQmtwTVY0bHFiOVFwZVQwMmZPcm1hODVaa1l3N0QzQkxreHQxUzdVX19KN3FmNlRXY0pKWWpfYmZ3aS1mUkhjbmt2S0RiUk5XRmoxdFdVYmNNdzZDRlYwci1ucGVVX3JqZmFsYUZ6dFdHNV9PeXozVFIwWTF0b05DR1hEdnBxX3I4R2M4?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方安全战略时间表调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-microsoft-341
+  date: 2026-12-18
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Windows 11 触感鼠标：Microsoft 与 TITAN Haptics 亮相 CES 2027"
+  quote: "Windows 11 触感鼠标：Microsoft 与 TITAN Haptics 亮相 CES 2027"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOTmwwcDFPaklSbWdJdHBXX3R3bnVYX0ZMd0Q2N1Y0ZjIteFNKTFRoaG43MGoxcGc5QTFXajhiTzZtVTZMcGVod3ZENVFsRmxnU2pMQjhkS1ZNRkFUZFp0Q09kNmdCMGRpUmRYOVA1cVozSEhRLTJ3QVpFZ0t5eEY1b2I0dThlWW5zTUxDQk9BUQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CES新品合作亮相，产品创新事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-microsoft-342
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Microsoft 365 Copilot付费席位增速放缓，微软未再披露最新数据"
+  quote: "Microsoft 365 Copilot付费席位增速放缓，微软未再披露最新数据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1dwck1lV1N0YkNUbXdIUWRsdkh3RWNjOWhLa3RvZnhFYzVlRndQMmlNc2htSGdTajRhSzNrUkNhb1JHYUh1ODJCdUZacDZXTkk1Tm1GWTh4UXljaTFVdXNfa3hBMnJtNkdwVWtUcElKU0xXYXlEY2NhZnlxSlpxUXdLM2lXd01XcUJEWWIyd1lsclYzZ2RpQldIaUtKQk00eVdGYl9KRFNWM29zbXc?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):核心AI业务增长放缓且停止披露，负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-microsoft-343
+  date: 2026-12-17
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软将 Outlook classic 支持延长至 2035 年，叫停强制切换"
+  quote: "微软将 Outlook classic 支持延长至 2035 年，叫停强制切换"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMie0FVX3lxTE1VT0JQUHBWU0JYUHhOU1VSUjNYcUZFWmNFNE1rX0RERElvTmd4dWFZZjV6bEU3Wm9CZV94T0lmcHBZdEFzMjhGek5BeDlKZW0xeU5ndmZ1ZlU3OHdLQ0NJUlctZzVoSXZaNHFmcVZ6N01qZEE1cWR4ZE93TQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(high):回应用户诉求叫停强制迁移，重大政策调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

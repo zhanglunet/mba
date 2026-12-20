@@ -2213,3 +2213,19 @@
   source_type: media
   note: "LLM 预分类建议(high):IDC服务器营收数据利好联想业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-18-lenovo-144
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Bringing Physical AI into Energy Operations: Lenovo Expands Collaboration from Local to Global Marke"
+  quote: "Bringing Physical AI into Energy Operations: Lenovo Expands Collaboration from Local to Global Marke"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi7gFBVV95cUxOdl9taXpTQjZNU2ZnMWN1ZjhUSHZLUGFwWEhJdFBDeFJmaFpFcV9KbDVPX2hLWUZLcGktVzMwX2hQXzFzUUZSRDdMcHFtbnNTZ18zYnBCN3FRNjRCcFJ5SklkTWxBbE9PMV8wakZCbkU4UEpYejlSN2hPVm1SdU1CeTVTYjBVdUhBOURDT1FHbmR0RFNaaEs0eER6TV9GdmFaZ3hsTHRwa0gtZmxEVW9wbnVvcWdIRnJ3YjRORjRJU0Z4SS1Vb29pVUxTS2hfRWdsQWZMaFNncGhTRjBaX1BLMVlfVUxVR1k5ZnhBOTJB?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布合作扩展，业务扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

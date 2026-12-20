@@ -5131,3 +5131,79 @@
   source_type: media
   note: "LLM 预分类建议(high):AI芯片出货目标与内存短缺风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-18-huawei-338
+  date: 2026-12-18
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "小米18销量疑似曝光，没打过华为折叠屏，首周销量8.5万台"
+  quote: "小米18销量疑似曝光，没打过华为折叠屏，首周销量8.5万台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE45WmQzUUdWMHdxZ29uWUVLLURpRnJlOXBxZ21xNmZDN1FrOC1uRzV5d2NIWXpaazBIS3lNd1M3WXhTVC1MSHJBLVZyZk1wUmF6SUxXLTIxSHlfT0tJ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):折叠屏销量对比，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-huawei-339
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为突然“发飙”，16+512GB突降2000，麒麟9030Pro旗舰售价更加亲民了"
+  quote: "华为突然“发飙”，16+512GB突降2000，麒麟9030Pro旗舰售价更加亲民了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9JSmFGZVp3d0tKbXVMbWxHWkFEdmhlWGI2YmVjRlVZVm9qS3JyekNfMXBiZDM4NjNTSFpLdzRkUFZzTGlMNHhTSUd5RG1DSFpWNF9EUllDdk9tWTNN?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰降价促销，一般价格事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-huawei-340
+  date: 2026-12-19
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "尊界V800调查结果公布后华为和余承东保持沉默 此前曾喊话“正义可能会迟到，但永远不会缺席”"
+  quote: "尊界V800调查结果公布后华为和余承东保持沉默 此前曾喊话“正义可能会迟到，但永远不会缺席”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5OWi1xUUlGVTA1N1FnaE5WOWE4dHNVd1pWeng5a2lKRUN1cm5uMkY3N2dCbGJvZzkzODRUeUYteGkwR2ZxeVlNSlNzUDY5cDB5U2xGYjhJQkFzbm94cHpmcQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰车调查风波后续，涉品牌公信。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-huawei-341
+  date: 2026-12-19
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "尊界V800今日上市：华为把 MPV 卖到了120万，凭什么？"
+  quote: "尊界V800今日上市：华为把 MPV 卖到了120万，凭什么？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QUTRrVEtMSUxYMnlPY3M5bDFJNWFhd2FqRE9MSlVGRE5fYXYzU1BtSVEyY3p4VzJEY001Y2N5YUV4dXhZS2hfVWVLOHRnMlZUSlJEblNPeTJ5c1E?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰新品上市定价事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-huawei-342
+  date: 2026-12-19
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为“阔家族”出货量曝光：Pura X View阔直板上市百天破200万台，大小阔折叠累计360万台"
+  quote: "华为“阔家族”出货量曝光：Pura X View阔直板上市百天破200万台，大小阔折叠累计360万台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE1wM3ByTzVaUzF1d0twTTl1QV9jNEk2VHE1ZUdMdjlJYzRKanE4dkM1QmJVaE1oQ01nb2MtdlVMeDhzWklJRXUzWEROUktsazVFckZwR0dZaWhtNk1xVkR6QzZIdU4yQkdrdmxLMDFDaFQwdHFCT19NTmxlaUgyUQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):出货量数据披露，显著市场表现事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

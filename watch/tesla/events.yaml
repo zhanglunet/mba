@@ -5401,3 +5401,49 @@
   source_type: media
   note: "LLM 预分类建议(high):充电网络开放获伙伴接入，生态利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-19-tesla-356
+  date: 2026-12-19
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【网通社快报】特斯拉于12月14日向瑞士提交“TESLA ROBOT TAXI”商标申请"
+  quote: "【网通社快报】特斯拉于12月14日向瑞士提交“TESLA ROBOT TAXI”商标申请"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE82ZkhVS0RkRGJ6bGszalFfWkVfRGxIcDlaS1ZaSE1pNkZXSUlfd0xSOG9aM2JVZi1IQkVhTGxyclBsR2QtVWo0SnExdjk?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Robotaxi商标申请，扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-tesla-357
+  date: 2026-12-19
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克：二手特斯拉价格正上涨已停产的Model S/X未来或比新车还贵- Tesla 特斯拉"
+  quote: "马斯克：二手特斯拉价格正上涨已停产的Model S/X未来或比新车还贵- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE45UTF5eUFGMG4ySGZLQjVoa3MtMkQzb2F3TENaUThQQWlTQXR5dVRVUWlCMFdpU085UHlIRlZSS1JNb3pKaUk5V1M0OG9VY3BzN3dSdWpnU3YzS25vWWVrZg?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):二手价上涨及停产传闻，市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-tesla-358
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为拓展自动驾驶网约车市场做准备"
+  quote: "特斯拉在瑞士申请“TESLA ROBOT TAXI”商标，为拓展自动驾驶网约车市场做准备"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xTkZGY0dHalphMENfZXZvNkZaaFRKUnd3S1l0ZUowQWNPUW9MVDVaakY5ZlZ3N0pFUU1oZ19FRktDMXBybzNzOEVMMkE?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):海外商标注册预示Robotaxi扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

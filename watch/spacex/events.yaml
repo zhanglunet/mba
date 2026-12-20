@@ -6014,3 +6014,64 @@
   source_type: media
   note: "LLM 预分类建议(med):政治压力与股东减持，涉监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-19-spacex-396
+  date: 2026-12-19
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "当一家火箭公司成了AI时代的\"算力地主\""
+  quote: "当一家火箭公司成了AI时代的\"算力地主\""
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kaDhMZUVpY1JiWm1nZ01CaHRZM3BjNlh4aWRETlBobVNvZWNRbXRnMFFIUVczR0VCV2FZQTJWeHJ5M2VHSHpYODdDSnUzUS1meFpaTDVhdkhZbGNC?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):评论其算力布局角色，有舆情价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-spacex-397
+  date: 2026-12-20
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX星舰完成堆叠迎接第16次试飞，有望首次实现“筷子”双回收"
+  quote: "SpaceX星舰完成堆叠迎接第16次试飞，有望首次实现“筷子”双回收"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOVkt3djduZk5tZnpCWUw3amZ5Ml8wb0dxRnFvMlZpX04zSWp0dHI2R2ZBS3FSQ2tNTXdKd2dKQUo2TmVhZ0I4Z2c3NUVDRFZnSVhFeE11SjJWTEF4X29JZzVpUURMYUlYWG9nRFlrT1dKbVlQM2NRbHZ2NG9hMG1NY05TWTNyNF9lMG5Icg?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰重大试飞里程碑事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-spacex-398
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "连SpaceX都被评表现不佳？美国“金穹”天基拦截网络传出新消息"
+  quote: "连SpaceX都被评表现不佳？美国“金穹”天基拦截网络传出新消息"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE41X3NuZHJtN21JWFRjZ0xzdnFKaFpaSE5SU1Uxd1pCSGl1blhQTDRKODB4eWNkdVAtbEhJY00zeUw2djNDa2tXVw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):金穹项目表现不佳涉品牌声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-spacex-399
+  date: 2026-12-20
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美股讯号 | 特斯拉与SpaceX合并谈判终止，股价大跌超10% ｜#美股资讯# #特斯拉# #股价波动#"
+  quote: "美股讯号 | 特斯拉与SpaceX合并谈判终止，股价大跌超10% ｜#美股资讯# #特斯拉# #股价波动#"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNVlR6N2l1Ni1rcmpZS2Z5eWpPQzN3cVRyUHc3dmR0ZGE5ZnhGYmZZREpHZTJxSnhEYkVqSEdya2RIeDV4bmFtR0tBUDNSeWxQS04yWDA0bE5tZHFLRDQ5U2JydHU0ZUJaZHlkbVNfNzlyWjAtVXZYbnRYbk9DblE0TkZrU3hSdzhkZjUwcw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合并谈判终止，重大业务变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

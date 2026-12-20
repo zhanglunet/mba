@@ -6914,3 +6914,94 @@
   source_type: media
   note: "LLM 预分类建议(med):融资遇冷传闻，负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-18-openai-454
+  date: 2026-12-18
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "如何评价 OpenAI 12月19日发布的 GPT-Live-1.2 模型？"
+  quote: "如何评价 OpenAI 12月19日发布的 GPT-Live-1.2 模型？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5nb3lvVjJ5VVY0ZDN6T3lTd240dEpQdlpmaWlBRFVvMnN1THM1RGhRMEl4azM2QXVWU3BBUHprcmxBLTBjYmpzOVRnZ1RvQVl1QXNpeUhZWUdKNWtNaFlV?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):主力大模型正式发布，符合P0判则。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-openai-455
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI首份公益报告出炉！12亿人在用的ChatGPT，被奥特曼紧急踩刹车"
+  quote: "OpenAI首份公益报告出炉！12亿人在用的ChatGPT，被奥特曼紧急踩刹车"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFA3c3lVeWxKQkxsV0d3NEtyVmJzUDJ0SFBvWW8xZnVicmVqaDZ5WjhaM3cwaGV2ZnloLTR5Zll5SEdpaU9KeXZNM1NmekRDQVRESXpKejRVbk9ENG9BamZMVDNxQXpicEUxUkVPeUxzQTJlTXpxVFdtVlhjVHo1Z3M?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):首份公益报告属公司层面显著动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-openai-456
+  date: 2026-12-19
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI承认GPT-6.3 Astra更容易在该停手时继续行动"
+  quote: "OpenAI承认GPT-6.3 Astra更容易在该停手时继续行动"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1INFVOQW56YUd6Z01ZdXJaeDVOSnZHVU52SU91TVhwUFhld1ZmSEtZQ3l3YkNTSmU0Rm1LSFpZbHRqVnNkdDcxNk1tMTE?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):官方承认产品安全缺陷，负面显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-openai-457
+  date: 2026-12-19
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点"
+  quote: "郭明錤：OpenAI首款AI硬件明年出货料达700万台 或成IPO关键卖点"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE85aGdzcFdxbUFGU2w0N1hGOGpJel9sS0R6WmRSdUZfLUJCanc0bVR5UW1zVktSWkxLNjJteXpWYWlwNnNrUjdHYg?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):硬件出货预测涉及OpenAI重大战略方向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-openai-458
+  date: 2026-12-19
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI干翻机器人？真机数据一拆，System 1都还没稳住"
+  quote: "OpenAI干翻机器人？真机数据一拆，System 1都还没稳住"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE85YXAwT1NONVlCOUF4bFFsTHl5d1h3MGktWVE3aU9WdlRyQlRxWUpmUTBDaEQ3QWF5eWJiQ2NlRVR4UkExMkp5X2N5MzRXalN0RllYNklKck1VQ1pZRHpvZA?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):质疑OpenAI机器人能力，涉技术实力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-openai-459
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI和Anthropic前员工指控两家公司为赢得人工智能竞赛降低安全标准"
+  quote: "OpenAI和Anthropic前员工指控两家公司为赢得人工智能竞赛降低安全标准"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5mRHU1NW5jTkVvN1pEbkNzaWVibnRHUDMzNndvTDZjRXBtUXZ3UDVLd1RHOG1fbnRiYUxGVVJacllReU1NSnNXWm5rY3pIZ3RkNVU4VmhlZVNLdw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):前员工安全指控，重大负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -4863,3 +4863,64 @@
   source_type: media
   note: "LLM 预分类建议(high):AWS推API治理新品，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-17-amazon-320
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "群星同台，亚马逊云科技创业加速器2026年度盛典"
+  quote: "群星同台，亚马逊云科技创业加速器2026年度盛典"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PWHJyS1BQMkYzaFBHMlBqZ2JoNE5aT3B2Vi04ektzTXdScXNjYzJqQ1VfTGZyLTI4NVdZRWwxRk92VVpBTTdIMFpjRnBPNzM4QjBZSHRsbUt6RTNm?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AWS创业加速器盛典，生态建设正向事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-amazon-321
+  date: 2026-12-18
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AWS有望成为万亿美元业务！亚马逊CEO贾西详解AI战略：为什么既投Anthropic，又做自己的模型……"
+  quote: "AWS有望成为万亿美元业务！亚马逊CEO贾西详解AI战略：为什么既投Anthropic，又做自己的模型……"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA1MERHV3NxNFU4YmJCeWpaZ3N2cVhWRWxSX184SGRPYnZNenpSSHUyZEtvbnJNNVpMTXJPT3htRE5Lb084ZW1IY1I1U2pZM2loTVRiLURxbFNQVVFD?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):CEO详解AI战略，重大业务表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-amazon-322
+  date: 2026-12-20
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "亚马逊对决沃尔玛：一场送货速度的竞赛"
+  quote: "亚马逊对决沃尔玛：一场送货速度的竞赛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBXY2ZqZ1djUWJoTGdvbHZMZk5RZFMzQWZ1VWNIaUlON2gwN1NqVklFakJWMHNHQlFCS2F3X2Z4SjR4d3BMSVpRR0VpR08yUGRfWWxWMnJ4bnpnRjhFQ004VEZlSXk1VFHSAWxBVV95cUxNenY1YmVYdElLcDZzb0pNTW5yV1YxU1NPeGxLeERDa2RDQ1F5MFFzYWxFMDVmclNISFRvbkFVTGR3Qkt1OWtZLW5ITzRxdHJtRHFxc0ZXZjZDakN5aDZ3SFJwNXhBQzN6eXlEby0?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):与沃尔玛竞争叙事，竞争维度事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-amazon-323
+  date: 2026-12-19
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊 Alexa Tablet 11 评测：出色的屏幕让这款平价平板给对手带来压力"
+  quote: "亚马逊 Alexa Tablet 11 评测：出色的屏幕让这款平价平板给对手带来压力"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBsZEhSUnliakhmN2w0V2NlMjRkYlBZcUNudlMwX2o3Q1hqVEp2M3liYjZNWng5RzhPNG9ZUDBxNEhSRUwtTTZlTVVQT2hvM1daWllaTDhDWWRXNnJEOF8zM2N1bW1wSFRCWk1TaTRPY24?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品评测好评，具口碑参考价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -1702,3 +1702,19 @@
   source_type: media
   note: "LLM 预分类建议(med):空域管制收紧，影响无人机行业与大疆业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-19-dji-111
+  date: 2026-12-19
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "大疆时隔一个月再调价，记者实探门店：涉无人机和运动相机等多款产品"
+  quote: "大疆时隔一个月再调价，记者实探门店：涉无人机和运动相机等多款产品"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE93Mk5TelRnZVNfaVgzVWhXSmlKOEd3enZBS2QxTzRGb0piNmxXRUYwWE85bElLV0ZrQXpmMFlZTWx0dDYwXzRrdkZ5QVJrY1hWMGZ6RlI4MlFpdWYtUW04QnVZMEt2RW9fMjUwclFB?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):一个月内再调价，媒体实探，显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

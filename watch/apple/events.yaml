@@ -5871,3 +5871,49 @@
   source_type: media
   note: "LLM 预分类建议(high):社区关停属产品线调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-18-apple-387
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期；明年1月21日起生效"
+  quote: "苹果收紧Apple账户限制：中国内地需绑定+86手机号、新增90天换区等待期；明年1月21日起生效"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBjeGJQUXphemRHT2pvTmRIMjJrUWhxbDNjckZBY3kyU1REZmlEMHZhNUFfVjg5M1V5QXl4VHNqeDJha1gwN1JxYm45TldDVUNZbWJmdVpDTWI3bUF1ejVmVA?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):账户政策收紧影响大陆用户，信息最全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-apple-388
+  date: 2026-12-19
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "苹果更新Apple账户规则：中国大陆需绑定+86手机号，明年1月21日生效"
+  quote: "苹果更新Apple账户规则：中国大陆需绑定+86手机号，明年1月21日生效"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPZXJqRHowQmtuV1pHZ1M5YzYwUDNjOFdQSFR5Y0JOeGpMMUV1N19iaVRpSGUzZGFwZ2x6RHViTVZaMWwyWEpIbWRyTE8xU3FyZUp5b3dUS3VPeXRWVGM2V0l6NDhWck1tYlpreGZjVktCR0dVYmlZejN5R09yeHV6VzBQeDBEVWVhbU9UYQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):账户规则变更影响大陆用户。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-apple-389
+  date: 2026-12-17
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果收紧Apple账户限制：中国大陆需绑定+86手机号、新增90天换区等待期"
+  quote: "苹果收紧Apple账户限制：中国大陆需绑定+86手机号、新增90天换区等待期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE03aXpLMmJjdHhYQkZFS0JXdHcxNU5USE9iWlh3aFlaVGQzODNKN0ozaXdoUWFBZmNKdGFTdGR3anp6RFkzNlhzQzQyR1Y1UG1DVzMwZ1ZqU1d0WUtwdlZzcTB6elZlQQ?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):账户限制收紧引发用户不满。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

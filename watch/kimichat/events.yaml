@@ -2928,3 +2928,19 @@
   source_type: media
   note: "LLM 预分类建议(med):旗舰模型下架，产品线重大负面变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-19-kimichat-191
+  date: 2026-12-19
+  dim: W5
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "刚刚，OpenAI、DeepSeek、月暗等被起诉，要求停止开发新模型"
+  quote: "刚刚，OpenAI、DeepSeek、月暗等被起诉，要求停止开发新模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOZW9IaXEwU1pzNHVnZnNHZHlDUGkweVZ4QlNJeXZndUVDdGNCNUFKcjZBRkdMaDBuWDhRbl9FV1U0WEdob3BuQlp6dVhDMnE3b2JPZXJON1VvYl92TzFoZm1qMUpmbVBsd3NNN2tRbW9kNWQ3enl1NWxYSjdNVlNLQ1BkaE1xRlVS?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [signal, leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):诉讼要求停研新模型，重大法律事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

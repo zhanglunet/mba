@@ -1894,3 +1894,34 @@
   source_type: media
   note: "LLM 预分类建议(high):目标价下调，机构看空信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2020-09-26-hermes-123
+  date: 2020-09-26
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Regulated agreements"
+  quote: "Regulated agreements"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3dzlkUWprMlVlVWVxUng2YjVPV1FQS19kdFRISGd6ZkJmc1l0OFJJR0Y3VFppZ28xeEtKN0FkSkRTampSUGE4VUlBWV82N256LUVsYzREMXM1ZTZ6cUZlMkF1Rmtzdw?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方受监管协议披露,治理信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-17-hermes-124
+  date: 2026-12-17
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Hermès reveals its new Williamsburg store in Brooklyn, New York (USA), connected to the neighborhood"
+  quote: "Hermès reveals its new Williamsburg store in Brooklyn, New York (USA), connected to the neighborhood"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNeTZpUjJOM2hPSk5JdVB6d0xlSlZnaVJiMmlDTDEwS3ZiSENPTldnYmNnZmZuNFNXbTJHN2hKQlVXY0hKUnUzYjZWWjduSl9RakZTeWdTeTloWDFSMkRZX29TWGlLQ01BYUlyUGVZQ2lOTGtqazdhT2JDUHBDYVk5QkNyVXRDTmdlSDdMRmxxRFBNQ0tBRWw2dDRmeTJwb2thSUQyRTdmSVlKWjFTV29RRGEzcGxsWGJVVmp5ZU5tVjA?oc=5
+  fetched_at: "2026-12-20T02:23:54Z"
+  lens_map: [origin, leverage]
+  source_type: official
+  note: "LLM 预分类建议(high):官方新店开业,渠道扩张正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
