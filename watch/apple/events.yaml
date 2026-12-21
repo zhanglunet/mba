@@ -5917,3 +5917,109 @@
   source_type: media
   note: "LLM 预分类建议(high):账户限制收紧引发用户不满。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-18-apple-390
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "换区不再自由！苹果收紧 Apple 账户限制，增设 90 天冷却期"
+  quote: "换区不再自由！苹果收紧 Apple 账户限制，增设 90 天冷却期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9GNjBDdzRDUXFLb1N2TUVFcW9jRV9Jd285NTdVYXRXRlRvc1h3ZjZqWHJ2X1dPQTQ1Q054c0RfaW94cnlpWlpRdmU2eEpTYWN2a1o5WGRzNjFIVnQy?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):账户政策收紧引发用户不满。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-391
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果收紧Apple账户限制 中国大陆新增门槛"
+  quote: "苹果收紧Apple账户限制 中国大陆新增门槛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYZnpHazFScEEyVmJULUdfRnJtVF81OGZaX0ZCNC1RRVNCbDQ4cXA5SUY2VjE1d2V0aW5OeVN3RW9tYTd6Nmt2SkVaRTNWNDdjN0w0QWRCZEdnZFZM?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):账户政策收紧影响用户体验，涉华政策争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-392
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果宣布收紧Apple账户限制，中国大陆需绑定+86手机号，新增90天换区等待期"
+  quote: "苹果宣布收紧Apple账户限制，中国大陆需绑定+86手机号，新增90天换区等待期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE15OXRSMjVJZVZmQUkwb0ZkX2JqT0gyaFpfblczZk5aVm5JWGlyRjZnMHUzcEFFWTlLaXY1bzZjOTB6RjVxRkNENTBsT1g2RmFZSkVBQjlqMkRVWmxOU1cwZGVxLWZZdnp5d0x0em96YVQ1eG1abkh5NW1B?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):账户限制政策含具体规则，信息量足。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-393
+  date: 2026-12-18
+  dim: W8
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Apple收紧账户限制引热议 苹果回应：用境外账号登录不受影响"
+  quote: "Apple收紧账户限制引热议 苹果回应：用境外账号登录不受影响"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE8xQjFKZHdyRlFQRU82UWduMkVieU9Jc0VxaWdBaUlTM1RGc2NXMC1NLVBOZWplUDZ1aHFpOGJlQ0Y0VXZla284UGpCczdjLXlRbzJQSkxCWUlQeWNHSmdLU0R2TQ?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):官方回应舆情，含品牌澄清口径。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-394
+  date: 2026-12-18
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "ChatGPT智能体Dots登陆苹果Apple Watch"
+  quote: "ChatGPT智能体Dots登陆苹果Apple Watch"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBjX3BsSWpmd3FnZXV5OUxHRjUxQUR2VmVjSWRvaVFtek5Sc3Z2MnYxSlZiTUxxLTlMTW1LM05tcEhPUEtpelY2ektPenY?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):第三方AI应用登陆Watch，生态利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-apple-395
+  date: 2026-12-20
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果发力端侧AI智能体正研发新一代Siri服务全球10亿用户- Apple 苹果"
+  quote: "苹果发力端侧AI智能体正研发新一代Siri服务全球10亿用户- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5MLXFWcEcxbVVDT2JPQUdlMGhKd0twNEZvSS1GMU9qMm5UT3RSQndlVTg3VEhPOUtnZnFjWTZlR2IzaFhTaTgzWGFQV3FfdnlNZ2FBRlBSWVNoZlNhN0M4Tw?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Siri研发传闻，非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-apple-396
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果收紧 Apple 账户换区规则：转入中国大陆须绑定 +86 手机号，新增 90 天等待期"
+  quote: "苹果收紧 Apple 账户换区规则：转入中国大陆须绑定 +86 手机号，新增 90 天等待期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTFBjcHQxQlo0TW5kNjd4QmJhdlBTbXMtSWhVTGs3ZDl3WnJhOEtIVE1ib1FkczdEWWlNa0R1UE9fM3JaaGNta0w2R1NIU0FPVGJJdHRKMml4NjFuTC1BZS1mSXg2TEcwbW0xb2VfeGtR?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(high):账户政策收紧影响大陆用户。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

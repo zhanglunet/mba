@@ -5207,3 +5207,64 @@
   source_type: media
   note: "LLM 预分类建议(high):出货量数据披露，显著市场表现事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-18-huawei-343
+  date: 2026-12-18
+  dim: W3
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数"
+  quote: "消息：华为明年拟出货逾200万颗AI晶片 内存短缺或添变数"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5YbG9SSkt3c0E0N2ZJTDBaLVB2TkpsYjE5cm1CS1JKNVUxREczOWhOdFh4NHAtUEljaUNpUVV5SnZxc2dYTGZxQmFDVWY0SzJZeUxtRlY2RV9QdXZr?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):AI晶片出货计划，涉供应链风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-huawei-344
+  date: 2026-12-20
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "提供增程和纯电可选/售27.98万起奕境X9累计交付突破10000台_热点推荐"
+  quote: "提供增程和纯电可选/售27.98万起奕境X9累计交付突破10000台_热点推荐"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzTnZLdzhpRF90ODJMYWl5cmg5UHFkTlRkSUFlbVBOaFVrNzM1b1F2VkpKd0NrUndlUTJvWmRGT0hYalQxOGphVU10YlBhd3B0dzZCMmtidTNMckFyUEQwRA?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):交付里程碑，品牌关联待确认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-huawei-345
+  date: 2026-12-21
+  dim: W3
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "【视频】广州晚高峰实测智界RX！华为乾崑ADS 5到底行不行？"
+  quote: "【视频】广州晚高峰实测智界RX！华为乾崑ADS 5到底行不行？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5pblhreDJZd2xwaWNScG9UeW9UOVFNMm1YZ2paekxJZWl3LWdrNWwzcDZ0S2ppcnBGMGVFNXEtVDdkYWN1U3piWjVObExuNnRTZlNoVEh1THAzcGs?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):实测华为智驾功能，有舆情参考价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-huawei-346
+  date: 2026-12-19
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "奕境X9座舱细节曝光！首发鸿蒙座舱6，标配华为智驾ADS 5"
+  quote: "奕境X9座舱细节曝光！首发鸿蒙座舱6，标配华为智驾ADS 5"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE9mLThaSUtXWFlKVHJsckFxOTdIdE9GRUE3aWhJM2ZHemc0YllBWm1KMG0xWC1WeVVydE1fZDdkQmhnV3JSUm5XUndRZ0RRa1hiN3RZZVJ0RG52UDNPREJEbTlRTE52eHJCQ0JF?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新车首发鸿蒙座舱6及ADS 5，合作车型披露。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

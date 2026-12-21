@@ -6457,3 +6457,94 @@
   source_type: media
   note: "LLM 预分类建议(high):主力模型重大版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-18-google-426
+  date: 2026-12-18
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "实测谷歌 Gemini Live Duplex 1：距 OpenAI Skydive 它只差“动手”这一步"
+  quote: "实测谷歌 Gemini Live Duplex 1：距 OpenAI Skydive 它只差“动手”这一步"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5KS1BncVVrQXpzX1V4RzNsTGt2X015c2lJekEwY2YzSV8tRzJlQlo0bzJaX3R0T0VlVGxYN0xjcEN2bWNLWE1UOXQ1WkZXeFhWTkdadVZXbWx5YmxK?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):产品实测，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-427
+  date: 2026-12-19
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布 Gemini Helium：轻量模型接替 Hydrogen，价格不变但更省 token"
+  quote: "谷歌发布 Gemini Helium：轻量模型接替 Hydrogen，价格不变但更省 token"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE45dEM5QW1IekhyMVFRbVV1a1NDSGhEcHM5SzlTYmNPNGhDbk03NmpFa1hqWHF2VUlraE9jbTJHMmhwUXRuMEEyTHIyZ0hkOG1nUjB5TnpqdFA3LWFO?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):主力模型正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-google-428
+  date: 2026-12-20
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Alphabet欧洲销售额1000亿美元在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款- Google 谷歌"
+  quote: "Alphabet欧洲销售额1000亿美元在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GaERvMEVpTTh5dWdrQ1RLMEN5WmtQYjNsel9Hd3M1YkxWN0lJdTVwM0ZBUEZWWjNkeXdpQ3BPUlZkR0ZjUWhUMkRTd2xRMUU3QnBkZ0JxY2M2Q1hOSmVBaQ?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):欧盟税收争议涉品牌形象。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-google-429
+  date: 2026-12-20
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Google Finance推出iOS应用：谷歌为用户提供AI驱动的金融问答功能"
+  quote: "Google Finance推出iOS应用：谷歌为用户提供AI驱动的金融问答功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOVlh0M0VqNDhBS1FkT2ZzbkthUTBIYlRRWmpJNl9fYW5CWGY2VEJrVzBCQ3c0RUxMT2c0c1FPSGtzaDV0R2xVMnRLWEtaN2hJWG1SeFlUVFhXSVhaMGtGd0dLNDNZRHRPdlhRSlJpR2tVdGVmSnQ4WHprejI0RXRsbVRrTkZKaHZ3WWlJMw?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):产品功能上线。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-430
+  date: 2026-12-19
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线"
+  quote: "Gemini 又上新了，人人可用的新模型再次刷新 AI 斩杀线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9BNDdzcVZzWTRvenVPTEtrNHFJQWNJeUl4d1pLb1gyS2ZLc2JISjBwWGpuRF8zS09xU0o0MGFVZVpSdG8?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):主力大模型重大更新发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-431
+  date: 2026-12-19
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布Gemini Helium：主打速度与效率的新一代AI大模型"
+  quote: "谷歌发布Gemini Helium：主打速度与效率的新一代AI大模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBfTmNyWEtfSTdBbkZqeUxtWVFzMXVKREdlZHJiSlUyekotQzBqaW9mS0ZuU0ZER3VQRDljNTZlQnhfUVdZSVhoTE8tc1VuZw?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Gemini Helium正式发布，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
