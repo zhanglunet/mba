@@ -1718,3 +1718,34 @@
   source_type: media
   note: "LLM 预分类建议(high):一个月内再调价，媒体实探，显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-19-dji-112
+  date: 2026-12-19
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "大疆时隔一个月再调价，记者实探门店：涉无人机和运动相机等多款产品，一款运动相机昨天卖2198元，今天涨了400元"
+  quote: "大疆时隔一个月再调价，记者实探门店：涉无人机和运动相机等多款产品，一款运动相机昨天卖2198元，今天涨了400元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5KZHYtblY3RHNuM21DeGlyWnFFNk51TUpPdkFpRlRsVnZkMjlzS1QxdUR3cWt3YjhXWUZSdC1GRUZxbUQ4SFVRTXFMY28?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):短期再涨价引消费者不满。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-dji-113
+  date: 2026-12-19
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "大疆时隔一个月再调价"
+  quote: "大疆时隔一个月再调价"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OaHM0dTVKbzUyU3JNc3pWVWVsazBuWUstR3Z3R3VERlhCbnlzSFhyUzRFeE5fc0NYSktHTkdvbHdrcXVpSWN0VDZBRUU?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌官方调价动作，影响业务但非重大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

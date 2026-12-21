@@ -4145,3 +4145,94 @@
   source_type: social
   note: "LLM 预分类建议(med):DeepSeek投资动作，具信息量但细节不明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-18-deepseek-272
+  date: 2026-12-18
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek 3FS 出来了，大伙咋评价？"
+  quote: "DeepSeek 3FS 出来了，大伙咋评价？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xc2Vnb05yMXdHQk1sd3hqa2U3cE5ySVVaR3ZoUWhNVGUxcHhGcklaQlhfNDlOMEx0NTFtUURydG1UZVh1dWkyYktKTUNLOW5EVjNLb0lmdzg2YWYwYVlr?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):3FS开源发布引发社区讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-deepseek-273
+  date: 2026-12-19
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek更新自研分布式文件系统3FS，首次公开系统论文"
+  quote: "DeepSeek更新自研分布式文件系统3FS，首次公开系统论文"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE92V0habXItYURxWkhPdnZmTnVja0pIcXVzNmw1b0JZUklFTkFoeUFxWXVyc296Z1VUaTZkcVQwb2pIWmdTQl9ZeEVtSnE?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):3FS重大技术更新并首次公开论文。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-deepseek-274
+  date: 2026-12-20
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Upstage超越深度求索（DeepSeek）……在美国编码平台上的使用量排名第二"
+  quote: "Upstage超越深度求索（DeepSeek）……在美国编码平台上的使用量排名第二"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE9sMDYwRzJzdllOemF5ZmhhZVZWb1FPaWZ6MVkxWVZqa0RNN2c2YnRyWmxTSVFpN21GQlMzWl94YlFidnlnYVU1T1ByUQ?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):竞对在编码平台用量上超越，格局变化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-deepseek-275
+  date: 2026-12-20
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek更新自研分布式文件系统3FS并发布系统论文 披露万亿Token日均服务规模"
+  quote: "DeepSeek更新自研分布式文件系统3FS并发布系统论文 披露万亿Token日均服务规模"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE02bURhVFdJVE5XY09Jd1VLd09CcXk2VGlTVE5vME9aMWpZNnZ6d01rWEFrcm5hcWZDck83TldsVHRhbjl3M095UWo0azRFeUlkcHFXS1kxeUxJdw?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):3FS更新披露万亿Token服务规模，与i1重复度高但信息更全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-deepseek-276
+  date: 2026-12-19
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek披露V4系列AI大模型KV缓存平均命中率"
+  quote: "DeepSeek披露V4系列AI大模型KV缓存平均命中率"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE05WWladV9CZ0t2UGxNNU5ON3gzcDdFNjRRQU1STUNmTi11WHVvQjVjcmpGS2J1RVlPVFd5N1plTnpIR0laRlRHUmRNUzNSUFJJY29ZUkxfM3UxYWNYN3Y3anFR?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):披露V4缓存命中率，技术细节一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-deepseek-277
+  date: 2026-12-20
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "架构不变，长任务能力显著提升，DeepSeek v4.1 Flash 1214 正式开源了"
+  quote: "架构不变，长任务能力显著提升，DeepSeek v4.1 Flash 1214 正式开源了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1lS0k4VXZ1S082UlhYX1ZQUmx4RVBSOWN3cy1NUjVIMlVMbmYxTmloZENnenZ1Rkl5eXRLcFBoWDR3ZkMySWIwZDZiM255OGRIZTV0N2ZDTXE?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):主力模型重大版本更新并开源，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

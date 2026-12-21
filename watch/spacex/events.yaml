@@ -6075,3 +6075,79 @@
   source_type: media
   note: "LLM 预分类建议(med):合并谈判终止，重大业务变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-19-spacex-400
+  date: 2026-12-19
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "SpaceX星舰Starship第16次试飞核心关注点"
+  quote: "SpaceX星舰Starship第16次试飞核心关注点"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UeksyUlFVRWlHeTBaNWpKWl9RQzNtX1JYYmNmRjZRSDl1WF92enc2aDNIbEZwWU5XelZsX0IzeGgwQjlaU2RFSThDWExHREd0aC03RTM4NFhfVjN1?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰星舰试飞关键节点，具事件性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-spacex-401
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "SpaceX因天气和发射台故障推迟星舰飞行，马斯克称推迟是“明智之举”"
+  quote: "SpaceX因天气和发射台故障推迟星舰飞行，马斯克称推迟是“明智之举”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBva3JfX3dlbUh3YUlTd1hWQl9UX21sVXY1Yk9PNDRxdmFQV1R3Q3NydzhWTld6Y2NESTVCLTk1dGxpYnVUZ1VadHE0cktWUnJNN3RBZG1Ia3o0TGJpUHdGRGt6NHRRdw?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰发射推迟，官方解释缓和负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-spacex-402
+  date: 2026-12-20
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "地面设备发生燃料泄漏！SpaceX星舰第16次试飞推迟：将挑战首次双回收"
+  quote: "地面设备发生燃料泄漏！SpaceX星舰第16次试飞推迟：将挑战首次双回收"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PMFBuWGJ2TjJTWGpGWm14N01yT0hUSXlQOFVYdjltd19PWGFjTnFMeXRfMUVrMHBINTJjdHM0VXEySUUwQ3pqb1RkV2dWemlLeVhyczdrN0Q?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):地面燃料泄漏致试飞推迟，安全隐患。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-spacex-403
+  date: 2026-12-21
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX“星舰”发射前20分钟紧急取消：推进剂系统出现严重泄漏！马斯克：今天出现多个问题，包括天气状况存疑、发射台故障等"
+  quote: "SpaceX“星舰”发射前20分钟紧急取消：推进剂系统出现严重泄漏！马斯克：今天出现多个问题，包括天气状况存疑、发射台故障等"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPelItUVNNdllJLVA3ajdwY01SZjR0Vi00TDVsYlM2M1lLbVJZcmVoQkNjYWkxWXR4dnJueDlOTWRfYUl4UmV6VUZ5am9jUUZZU3NMWWhWU3AyNnBKd1VwSnozcUIwZV9BYjNPMjVmSTUtay1YQmJ0clVGYVh5ZUwwUC1ENTlHTGVS?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰发射紧急取消，技术故障显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-spacex-404
+  date: 2026-12-21
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "发射台出现推进剂泄漏，美“星舰”第16次试飞推迟"
+  quote: "发射台出现推进剂泄漏，美“星舰”第16次试飞推迟"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE5TQUtZakFuV0h5NmVDYWxJajlOQzdZc2YxaF94OHJMdHBoWTl4bUJKdzV2TW1tdElYMWVBbkQtWnJyN1k2RHR0U0hUeUU0b0dQcUk5NFFtV1FVM0RzTlppS1Y3RnBidHdWdTFWYkN6YUk2VFk?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):试飞推迟，与前条重复但可入事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

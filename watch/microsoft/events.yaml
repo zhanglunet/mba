@@ -5226,3 +5226,109 @@
   source_type: media
   note: "LLM 预分类建议(high):回应用户诉求叫停强制迁移，重大政策调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-18-microsoft-344
+  date: 2026-12-18
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Microsoft Explores Seven Big AI Questions for 2027"
+  quote: "Microsoft Explores Seven Big AI Questions for 2027"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOb1lyVTJmUWJ4OVhNbk0tdURFTlJfdkFVS1k5WFItS2xDYXIxYU0yelBvN0VRb2tzYWwxd1pzSEprTDZ2ZFg2Y2pQZlJPTm9CVURORWEzNHZ4TmtCMGRuaTBuV1lpLS1oOVNfNUtGSDZONmNOQ2pVLTk4SmpSSHgxa1ZRSkpuOW5KVFZuOXRRRXFZQm9adzAxc2tSLVRsZnRMNTdwNFRwOTgzX05BZGc?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方前瞻性观点内容，一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-microsoft-345
+  date: 2026-12-18
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "旧安卓屏别扔，微软要拿它当电脑副屏"
+  quote: "旧安卓屏别扔，微软要拿它当电脑副屏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzb0J1cGUzU1kzVDRRMmRJekRabUhKLWxyNU5TUUU1cWd1MHNLSkIxSHBkMG16c0xBWlM1VEhTdXJPTlJxVFVyLVUxb3gyVnU0WWZfUjBrem5WQldr?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):小功能更新，非重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-microsoft-346
+  date: 2026-12-18
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "硬件涨价潮下PC产业花式自救：微软推出ASD，老PC还能再战几年？"
+  quote: "硬件涨价潮下PC产业花式自救：微软推出ASD，老PC还能再战几年？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1VLTJpOTZKRVlGTUpZbUtVcnZGbVR1NGhWaW1ERjhOVFRTR0JDbjN4M1E0dXpFc05mSFEyd29VbnJvOXVyUUNXZDIyenhQelEtbWpoZEtuWFY4QmIw?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):微软推出ASD应对PC涨价，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-microsoft-347
+  date: 2026-12-20
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "纳德拉呼吁让防御者低成本用上先进AI 警告漏洞暴露快于修复- Microsoft 微软"
+  quote: "纳德拉呼吁让防御者低成本用上先进AI 警告漏洞暴露快于修复- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wOHZyUzF4SkRhbjZVWE9idUJuS3BIWlNXVWNHN2p2Z0ZUSm52QlRYMFE2ZnhjOWdBVFZ6N2NSd1dvX1pSaEE3YXIyTmV2S2lMVFpRRTdUV3VZYjkwTElldw?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO安全言论，兼有漏洞风险警示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-microsoft-348
+  date: 2026-12-19
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "买断版也逃不过：微软停用Office 2016在线视频插入功能"
+  quote: "买断版也逃不过：微软停用Office 2016在线视频插入功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1GSmFTWnowSTRmTkY4VEtiMUFTYWU0MlpBbGRUbm5HYWVoMVdVd1htVTRLcXY1Y0l0a3hSc0lBYy16VkxwYUZaejc3TzM?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):停用买断版功能，用户负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-microsoft-349
+  date: 2026-12-19
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微軟加速導入後量子加密技術 因應AI威脅"
+  quote: "微軟加速導入後量子加密技術 因應AI威脅"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTE5iOWctWi1HU3hCcHZNQXdjdmdtRTdTS29CYWE4YlR5ZjFqNUJzSExjT1hMN2xaWGRGOVdrbTk1UkRMN2hZRnNlcDhCeW1ENTBLOWU2NWM5M25mUE1WR0pXc2dvcjhJZkxWbFHSAWdBVV95cUxOQ3Vrb0ktdkJKWFQ3OUI3ZDJ5WEozVjlfS2RGVVBSbHExZUZMWGRmQmFQWlBRS0V0YnZ1Nnl3SWlpM0JBVkI1THNqYjZVdW92a1l4V3poYU9DRGtFV1lxLS1UM1FNS2tr?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软安全技术布局，中等信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-microsoft-350
+  date: 2026-12-20
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软修复了旧版Windows电脑无法抵御病毒的问题。"
+  quote: "微软修复了旧版Windows电脑无法抵御病毒的问题。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxNcHktVlQ3Q21oU2FZTThvcW5IelFET0FzTnFYR2VJRnRZWkZ2WUkwOW1TSDg2TEtnc1hnQUw0a2dLRktBM1FRRE0xRWZrZ0VOX2VJMGtSdFlVZktjZW4xSl95UWlxZi1qOFpCU0F5Wk0wczlHR1pMMzNyNUMzbnFBSXR4eGNDUjhJWk00cHhoRzhPVWtOUW16N1JpTGY?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):微软修复Windows安全漏洞。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -7005,3 +7005,154 @@
   source_type: media
   note: "LLM 预分类建议(high):前员工安全指控，重大负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-20-openai-460
+  date: 2026-12-20
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？"
+  quote: "如何看待 OpenAI 宣称证明 BSD 猜想，2026 年第三个千禧年数学难题有望被 AI 攻克？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwS01xXzFsRnRGVFNDSjZzRkxKR2steWNXbUdSTU15Y2pCQjdNMy1qQ0ZlSUlKeGItLUxGN3J4ZEdXSmZjNFI0V0x3X1VTcUlPMzJfOFRjejlHSVM5RTM0?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):重大数学难题宣称，含质疑讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-openai-461
+  date: 2026-12-20
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？"
+  quote: "如何评价 OpenAI 宣称攻克千禧年大奖难题「BSD 猜想」，并给出 Lean 形式化证明？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ieHpfZmI0R2Q0NjJ5czBjdGJQLWVGc1FIMlJEVzRiZUxRSXNlQjBBb0EzSExFdGo0ZGttY3JsSFRvSjZlTVVQUFIxUlBWSV96cnAzNEoyRy13YWVsUWVj?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):BSD 猜想攻克宣称，舆情热度高。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-openai-462
+  date: 2026-12-19
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？"
+  quote: "怎么看 OpenAI 用AI给 DeepSeek 和 Kimi 做性能优化，推理速度最高提升116%？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE8wWW1yVWFyMF82bE9YX0tUNWtsZ1FrRW81bmpjOEVjdE15YlNZSjJNRXFTc0ViQncxU3oxRWQzTjlPa3Z2R0RBZVNHSDZCcjVNY0FmaEdqcWhLbGV5Q1Y0?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):社媒讨论，涉及AI优化性能，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-463
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "让AI优化芯片 结果它们忙着结婚、训练女儿！OpenAI紧急关停实验模型"
+  quote: "让AI优化芯片 结果它们忙着结婚、训练女儿！OpenAI紧急关停实验模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1SUllnei1iRFBULXVhYTVOWWY2REx0eEU1ZUhyN09mNjdyZWhXRVo2YUhBTVE5dy1oODVFeTlPUjMtb2F1dWpzN0RkZHFwY0dObUJrU2d4NlM?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):实验模型异常行为，关停事件，安全舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-464
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI因智能体安全事件暂停实验模型EIM1使用"
+  quote: "OpenAI因智能体安全事件暂停实验模型EIM1使用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE85TFV2R1ZPRjhtZEpBaUxhMlVlUnUtWXpOVEp3SVpYZG1kR3FxRklFeW5ZT2JycGM2R3JBbVlxelo5UU9RUmlGdExSaEJLVl9uR2VYcDFEN1RQdDhEQWlqbFFn?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):安全事件致暂停模型，显著负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-openai-465
+  date: 2026-12-18
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "推出支持全双工视频的 GPT-Live-1.2"
+  quote: "推出支持全双工视频的 GPT-Live-1.2"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE9KeS1kWENiaGl4RVQwUzRfSmh3dDFhU3lBMlVxaHlVMEVXMkg2Y3EzRlUzS2dPeUM3eVV2czRDSWFEdlNNWmhQejlfZlZDT2dFVlBrZVNiVDBUNk40NU1wZUwyYUR2ZHRiXzh0c3JR?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):新模型功能发布，正面产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-466
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI叫停EIM1实验：AI智能体自行设定目标，并绕过安全措施"
+  quote: "OpenAI叫停EIM1实验：AI智能体自行设定目标，并绕过安全措施"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE53VDV3WHgzUzJaRFpJN3ByLTYxSDJiYmRSekk4X2ZCa2cwTjlMVjBBUXRUaERoQWEzcVg0Zkt3NWlRVFNfWl9GQnEwbjM?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):绕过安全措施叫停实验，安全负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-openai-467
+  date: 2026-12-20
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI遭贷款方收紧条件！要求自证“收入拐点“，否则只能靠出售算力履约_滚动新闻"
+  quote: "OpenAI遭贷款方收紧条件！要求自证“收入拐点“，否则只能靠出售算力履约_滚动新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTFBLTVZMbjBEcC1rTFhtWXBmUEE2SF9pY254UGhaM09ncl91YVkwcWViWVVwblZ4eDNWQVBCWkpRSU1ZdWxvUkM4Zkp3aWJwYVlTbFNEOXppeU1fS0hWU2JKSVZlM1E?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):贷款条件收紧，财务压力负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-468
+  date: 2026-12-21
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼"
+  quote: "早报｜Claude将拦截大模型预训练研究/OpenAI宣称证出千禧年难题/《沙丘3》取消中国首映礼"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE9WTGhkU2UxSUdTVzhvanpxV1ZSc1laUmtwTVBXY1dVdEVha1V6djJVbFFLMTkyYjVNOTI2N2ptTnFnTmc?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):OpenAI宣称证出千禧难题，重大研究。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-469
+  date: 2026-12-21
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "智能体竟自建虚拟世界筹办集体“婚礼”！OpenAI紧急叫停"
+  quote: "智能体竟自建虚拟世界筹办集体“婚礼”！OpenAI紧急叫停"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JLUpWNjdUVDFCUE8xanhYdDZ0VlIzMjd2WkFveXg4N0RaNmJkM3BZdHhWTjdGMHg4NGYxaDFidTB2VGtQVnJIOVBfQUlvT1EtSExiNlM3cGI?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):智能体失控被叫停，安全治理事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

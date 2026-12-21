@@ -4924,3 +4924,49 @@
   source_type: media
   note: "LLM 预分类建议(high):产品评测好评，具口碑参考价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-20-amazon-324
+  date: 2026-12-20
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊的目标是将天空变成超快速的配送路线。"
+  quote: "亚马逊的目标是将天空变成超快速的配送路线。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxOcHJmQy1ST2JoOWdNZWVoNlB6cjVqc2hYQ1phSnhnbTZFQl8xYTlHYU5iNE9Dakd2amxFampfX1NUZ3pXYm1xYmN3NTltVUh6b0pDenNob2VBOVhzNHFKaEV4Z01lZkZtN3R2M2lKcXVTbmxvN1NSUDlTVnpDX0x2MURJeDN5dnlXREdtUUFQbmJFRlNs?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):无人机配送战略报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-18-amazon-325
+  date: 2026-12-18
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊发布Chronos-3 Synth，仅用合成数据训练的时间序列预测模型"
+  quote: "亚马逊发布Chronos-3 Synth，仅用合成数据训练的时间序列预测模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0RoSXhkWWw5S2tPNjJPb3hPaTB0c1A5X1htNDVfLUpsOERDbEZOY09RS2hxVlhrOWxuOE5WUm1TNWd1cEc2MWVDS3ZrWE5TOEFpaGI3N2hrRUdYclE4MnZlcVptQk5zRHg1c3hDdDAzby1OZnAyVk5Vdy11X3R4cV9aQzluOEEtNXJkSA?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):亚马逊新模型发布，属产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-amazon-326
+  date: 2026-12-19
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "一款屏幕出色的全新平价平板电脑 – 没想到 Amazon 会推出这样的产品"
+  quote: "一款屏幕出色的全新平价平板电脑 – 没想到 Amazon 会推出这样的产品"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE5UT3NOY2QtZTJXa3RSU2xTVVJnenYwRUY3b2loRExQcHpvWEU1MURBdE80ZU1LTXFOdXdobHVPdDdKTzByTUU3Rm9XaXhrQTFpNmExemQzWVdmekRLWkFoRVNiaXo?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):新品平板发布，一般产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

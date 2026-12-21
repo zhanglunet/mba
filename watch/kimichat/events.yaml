@@ -2944,3 +2944,19 @@
   source_type: media
   note: "LLM 预分类建议(med):诉讼要求停研新模型，重大法律事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-20-kimichat-192
+  date: 2026-12-20
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi首款Flash曝光！保留百万上下文和视频"
+  quote: "Kimi首款Flash曝光！保留百万上下文和视频"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1KYkNQMjFreVd3NWFTaU4ydG5aZlc4YmNEQ2FYVjlYS29MNHp2dzhFdEhNdEpxT0RpQXhlck5WNXRQaXRxTlhHaHlWa1ZWSi0zTTVOMzRxSkZ5OWRH?oc=5
+  fetched_at: "2026-12-21T02:26:42Z"
+  lens_map: [category, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Kimi新品Flash曝光，旗舰产品类事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
