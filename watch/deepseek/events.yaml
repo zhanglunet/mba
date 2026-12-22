@@ -4236,3 +4236,34 @@
   source_type: social
   note: "LLM 预分类建议(med):主力模型重大版本更新并开源，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-22-deepseek-278
+  date: 2026-12-22
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "DeepSeek据报将首次向普通用户收费 采按量计费模式"
+  quote: "DeepSeek据报将首次向普通用户收费 采按量计费模式"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE82alhwam45VGIwSkszY1JSaWNUN3RDYUFacGVTWVotLUdYYnRlQjFZSF9OZXFBTTNFXzNSbTBYTnlNdk9RSHpLYU9tSk4wQVh6cm9PcVhCeHp0a2lPQ0hYb2FtcjFvWUVtMjdN?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):商业化收费重大变动，据报待证实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-deepseek-279
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek包揽OpenRouter周榜前三，V4.1 Flash 1214首周处理110.1万亿Token"
+  quote: "DeepSeek包揽OpenRouter周榜前三，V4.1 Flash 1214首周处理110.1万亿Token"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1oWmZrUHpLbG9uX01pel9NUEpsZkwyNl9LUXVtVEgxTDlfRVM3YndBZElxbXlORWw3LXR6RTQ1ZFdKYnhOUVhPZkFsNWVDcndsV2tHeXJtTHF6TWpuVVNrSDNubTkwbTYyZDNKc0d0M3p6ZWxQT25KekhjNE92TWM?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品登榜且用量数据亮眼。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

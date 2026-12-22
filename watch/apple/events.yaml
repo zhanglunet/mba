@@ -6023,3 +6023,79 @@
   source_type: media
   note: "LLM 预分类建议(high):账户政策收紧影响大陆用户。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-19-apple-397
+  date: 2026-12-19
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "苹果收紧 Apple 账户限制！90 天换区等待期来了，美区 Apple ID 还能用吗？"
+  quote: "苹果收紧 Apple 账户限制！90 天换区等待期来了，美区 Apple ID 还能用吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE40aWNZdE1lV2ZxOTVNeGxyLVpzSmUxcHNTSE8zeGdNT1N5MW5MMmZyVlhUQjlPWEY5UmhoVHMwdDlZSl9fWUZWNFZFZW1vTXVOUzhKUGtneEJwY3li?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):账户换区收紧，影响用户福利。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-apple-398
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为MatePad Mini开更鸿蒙7“130”新版本，上线苹果Apple Watch互联"
+  quote: "华为MatePad Mini开更鸿蒙7“130”新版本，上线苹果Apple Watch互联"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5OSU9oZXJVY3hjdWlOZnd0b242bVQ1aEF2RTFfaFZDcGRkRGVpdFJ4LTVNWGFwMXhwLUN3aHExUUJRNzY0RDJSSlppbG8?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):华为鸿蒙支持Apple Watch互联，生态互通。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-apple-399
+  date: 2026-12-20
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AI周报|苹果智能首批功能在国内推出；谷歌一周发布五款模型"
+  quote: "AI周报|苹果智能首批功能在国内推出；谷歌一周发布五款模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5pdG5tdW9CczVSa01CRmlWUGR4TGR5ZVlKbVdpM0lmaVpyUERYQ3BpQXNXY1RhTUxEWDJIdTdiX1dsRWJiZ2Z0S0lyN3NaSlExNkpaaHlB?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):苹果智能国内落地，周报综述但含实质进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-apple-400
+  date: 2026-12-19
+  dim: W4
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "苹果：Apple智能将于11月4日起在中国开放测试，接入阿里千问"
+  quote: "苹果：Apple智能将于11月4日起在中国开放测试，接入阿里千问"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5jcEE1aWZJekFzZloxUFAxRVl4akdPSmRTN0I0bnpEUjl4YmRXaFRMWV82TG5pSGlocE9aUWtIbXJ5WU9JWkpFalh0VDIzcE9NTjU0QldhZjFqQnMwX01jLTAycDlFQQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):主力AI功能在中国正式开放，重大版本事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-apple-401
+  date: 2026-12-21
+  dim: W9
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Apple就Siri延期和解 7款iPhone最高获95美元 香港果粉无缘"
+  quote: "Apple就Siri延期和解 7款iPhone最高获95美元 香港果粉无缘"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4AJBVV95cUxOUjdqQUtCOHRPTHNMVFJ3XzZkd2d5T1lBbVVQX2dFM2l0VDlkaDQxNUxpZWViU1Z1UzluOEdET2NyOXFaVEdzdTRwbUtxc3k1Z1hMdE9KMWhpQVhHekV2Njh6eUN0bzBGRC1yeFBXMFVGVmctR20yVUptYkh0TzBvaHg1WVE3WUdGeUgxRlR5XzhpQUF1bmwzMVNfVkRwbUdxYUhqQkVCa3l5UHpaX0tOX3BpRGg1ZVMxUEp6LWVLdGtUSkJmeHNnRW1ZX0hPSjRIT3U0bFNTamxxY2c1SG45VmJ1bXZLRWJlN1kwOXYxNTA2U0lpZ0FXaFlMSEd3TmRFd1Z1UFVJcG5LLVFzM1dER2RNOGdqVjJfRUk2WTI3WlhNS1loMkRJWmdFcDh5YmZHUGprckVVWjlGRFhWV1BCWnVyYVJiMWp6MXAwTmxjMXNKU004Qm8tTDZnbFpXeWJE?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):Siri延期集体诉讼和解已下达。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -2110,3 +2110,64 @@
   source_type: media
   note: "LLM 预分类建议(med):支付整改被点名，涉监管合规负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-21-meituan-137
+  date: 2026-12-21
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "外卖“三国杀”，美团份额又悄悄回来了？"
+  quote: "外卖“三国杀”，美团份额又悄悄回来了？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxPSGpCN1h1c1VvbzNIVHBBMHoxTW9ZZHpqZjNzSmdnVHBkMktZbjZ2WEVWdUlxMW9LSkFaeG0wTXJ0MVpEbEgwMG1YQkUzUDdmcWdnZlhRVklvbmxwOUMyRmNqTmcxVWxxRHlmYXdLbFZ1ZjFWMUxFNW85TGVyWFRJV1dtV0hrSmg5Q2pWLXVQYXgwcVpvSzFnOHN2QXpWM2tlUEc0?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):外卖竞争格局中份额回升，显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-meituan-138
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团AI个人助理“小美”全新上线"
+  quote: "美团AI个人助理“小美”全新上线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBmOEZHS3BOY2hGcExJYkNtcDZDZ3VxTGNTb3BTU0hNM1pVMEpDUF9DZUNndlhIZ2hXYWZiYURsX3QzbWg3dlRnV2tac0VCeFFpalRneE9jV0k5OXJvWS1fOA?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):AI助理新品正式上线，媒体披露非官方。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-meituan-139
+  date: 2026-12-21
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "美团旗下AI助手“小美”全新上线"
+  quote: "美团旗下AI助手“小美”全新上线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9zSFZSd203WjlVOFRTczE5bUdSTGNEUmFId25ZbllJLWdQOEZnT1hDdkw1LU5hSEhtNDhNa2VwOWNnUEhTOGZXOXEtd2VqczFBbGFESg?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):AI助手正式上线，旗舰产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-meituan-140
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团加码个人智能体，向AI开放小额支付权限"
+  quote: "美团加码个人智能体，向AI开放小额支付权限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxPRlp0VkdTNEFoLVNIbjFEdnBmWHNXcDc3WVhkcUpFTDBlTEd0LTNBRXdiX05Zbm01bmwxck9yc3JxRVEtM1locld6aWM4eW9VSmhOaE9VVnEwd0dsMEV6NG1HUWQtV0I4Z0VzcWduemdqUTRTamZtQ0dyWjdnU2RKbGN2UGd5STV6ajdMYllsWDRPcERTWExsYl81ZGVMbU8wckViekhB?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AI战略推进，产品能力升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

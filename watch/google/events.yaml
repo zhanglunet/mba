@@ -6548,3 +6548,124 @@
   source_type: media
   note: "LLM 预分类建议(high):Gemini Helium正式发布，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-21-google-432
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Spot market shifts faster with Google Trends in Ask Advisor."
+  quote: "Spot market shifts faster with Google Trends in Ask Advisor."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQWdiQ2wwWnktWDdVTzgzV1hfSkR1OHBFTGk1b3NpbzVGeVJ2MWRIdXI3YnJSWk11YlNtdGZwME5PWFg1dm5KOFpGNkQ1OUhKaXdGclg2cnNBbk1lVGJCSTVzZ1JXWjg3ZUxEUDZPck9jcllfdVlGS0hjWFBVa1M4WWhVZjB6Q1V0eGEw?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal]
+  source_type: official
+  note: "LLM 预分类建议(med):功能更新公告,非重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-433
+  date: 2026-12-19
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing Gemini Helium"
+  quote: "Introducing Gemini Helium"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE9iSk16NEZISG9GdXhERjhGclVtWFhCWUVNclBlcmx5Vm0xYUQ1Nlp2clY5dGhTdk5DMk5nZ3VRV1F1Z0UyQk16Y09jTHpJcTd1RlJnUkRhMmx1TEQzYjlTUUxJbDJGN21MWUp6MDJWZnlZWEMy?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):主力大模型正式发布,官方公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-google-434
+  date: 2026-12-20
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Making it easier to find trusted health information on YouTube in Saudi Arabia"
+  quote: "Making it easier to find trusted health information on YouTube in Saudi Arabia"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4gFBVV95cUxOU3lQNU96MGFHMHNyblNqLXZmUWlRWlhVVlBodlZDeUtxSW1vOVdkb3p6MU9feGw0R3dheFprVlpTVElJQzZYLVdjWWhGOXllQjRGTEJ6ZmpRS1BaOTNlMFRJUHU2ZFdzNnhnT28wRFNmMnZhZndMVlJkSHlCTVl3TXVBSjlkQ0lQVExxYngtU2lZSVZPZUt3YXhJM0ktd2YxdGtad0tURGlqWHc4ZG1xV1FOLUNISHE3c0tjVDk5UzI4bTZkZUxsSmRvNWQ0Z3ZqZDhFVlVPbGw5UlByQnFpUUFn?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):区域产品可信信息举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-google-435
+  date: 2026-12-21
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Sportsnet to Livestream Marquee 2026–27 NHL Events on YouTube"
+  quote: "Sportsnet to Livestream Marquee 2026–27 NHL Events on YouTube"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxPdkN6VXFGY2JKbFRTUzFrNzJRVmtFQktKOTY5REppSFNVbW5XQktObzN4YlNZY05CYnpoejJmZGh0QUtEd1RZMUs2Wng2UGhwMXJjVFRhSWVfMUlxTFZ1RzhDam4wRUNBZmtZMV9Eem1BSG5rX0dzbWhwc09VMU1feDZOd1dRVzVJOUg5SGV5TWZaSzlDOTRJejRjMEdlQkxGejhXY2Fjcms5dDV3bU1EbHAtSlhEeWZqamlxc1lCUQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):重要体育版权合作落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-436
+  date: 2026-12-19
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布Gemini Helium，综合评分追平Claude Opus 5.5，任务成本低近七成"
+  quote: "谷歌发布Gemini Helium，综合评分追平Claude Opus 5.5，任务成本低近七成"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uTkJPSnBxN01oeHhVdFYxa3hZN1BPUXFOM3ktSFg4YnpUWXFyOGZUWlB6SHZkMnR6akJ3M2dWNTlZbUpLWnlCUWx0OUsweWZIQ0owM1hna3BWUkV4?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):主力模型重大发布，成本优势显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-google-437
+  date: 2026-12-19
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "一场周六的算力会议后，Gemini 三位技术负责人都走了"
+  quote: "一场周六的算力会议后，Gemini 三位技术负责人都走了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5sUlAtbERNYWl4ZHhIMDFYSUNlQnMwY3J6MmZYQzhzcG92TnFxUGtOU21GTG5ubFRrdDdUQjd1RmtVeGxnMTV4UDdsREVEdUItYmR1MlprLVByZ0Jh?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Gemini核心技术负责人离职。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-438
+  date: 2026-12-22
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌撤下AI搜索流量博客，称表述过于宽泛并致歉"
+  quote: "谷歌撤下AI搜索流量博客，称表述过于宽泛并致歉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFB0WWtjQmwyejh3a0U5ZkhSRFFaU0QwNGhWZHgtUUVRbmtuS3RGX3ZPdmFPZHBvUXdtNTJETUpycFFMc1JZVkdJag?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方道歉纠错，涉公信力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-google-439
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "谷歌确认AI编程平台Antigravity将推出手机版"
+  quote: "谷歌确认AI编程平台Antigravity将推出手机版"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE10NDZNZ0dnRGoxZnZXUE1QNU1jYlFiVEtSY0hvbDVRcV9jOWNUcW1kbXFvR3k5U3AwRzBPTUdJaWg0Mk5ZWk9TX21BTnFfZV9xdU9QXzZnR3hwNWtmdWtrN2VuMnNpVFRFV2IxcktBc1ljeHBFS2JmcWc2MmlvQQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):产品路线确认，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

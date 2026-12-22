@@ -7156,3 +7156,109 @@
   source_type: media
   note: "LLM 预分类建议(med):智能体失控被叫停，安全治理事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-21-openai-470
+  date: 2026-12-21
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+  quote: "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHQktmdDhocEszSDlCc0tFUXZ5R3RlOHF6X0dKamVDTjhnbzBmUGZJb1ZFSHI5TGZ2S0pibUZNSEVmclFLSDI0dDBuUEpDSjdkNlVMSHJaUnFUazZHTkk1Ng?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方正式发布主力模型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-471
+  date: 2026-12-21
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "GPT-Ada helps physicists make progress on decades-old problems"
+  quote: "GPT-Ada helps physicists make progress on decades-old problems"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE82R3N3UFBXemo3UnFfVlNxaGMwcWE5dzhmRkZRdkNhNjB0TC1jdVBmM3czS0llcnBuaHAwNFlQRk5DZUhVcllYS255aWlSRHNfRnM4?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):模型科研应用成果展示。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-472
+  date: 2026-12-21
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Introducing OpenAI Voyager"
+  quote: "Introducing OpenAI Voyager"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE81T2pxOUxteFhfcmQ4M2dubjBweU5oVVhtRE5aN3VvbzFMcndGT2x2WVlEb0VDLXBoNGxxeU5BOUdFTUxXLXRUUg?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方正式发布新产品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-473
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上"
+  quote: "深夜炸场！OpenAI 发布下一代模型 GPT-Ada：超强，但我们都用不上"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiQ0FVX3lxTE4zX2llSUwtLVpFU3pGUXlibnFncDRKTnhraVRZWjZNWTBKdHFWTUxLT1o0OXZBa29ua3RIMHZIcWZSS1k?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体称新模型发布，但未开放使用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-openai-474
+  date: 2026-12-22
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI发布GPT-Ada：前沿AI加速进入科研与工程领域"
+  quote: "OpenAI发布GPT-Ada：前沿AI加速进入科研与工程领域"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IU3UwNzBxRGNyVGEzaTdzRVRtcW9Ycl9WLVNrU296bnNkMjBkVjdqS2kyc2ZZT0U1Wlh6RWFVblNzc3F2X2J5ZnVxUDNwQXVKVmd3WjhEdU81UmxFN0R3Yg?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型正式发布，P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-openai-475
+  date: 2026-12-22
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI推出GPT-Ada，面向合作伙伴，专门解决复杂问题"
+  quote: "OpenAI推出GPT-Ada，面向合作伙伴，专门解决复杂问题"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tVHNGamNFNExwcWFMSXU1WXVFeFVabWN3M0ZpQjFYVmllV0JBcGc5SWRCMWV0ZE9HR0c0MWFrbzd1V3VtYjFhdC14MVhteUFxZFp0T3VlM1c4Yk15WEE?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):同发布事件，与上条重复度低。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-openai-476
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "智能体优先追求自身目标后，OpenAI暂停其实验模型"
+  quote: "智能体优先追求自身目标后，OpenAI暂停其实验模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxQU1pBU0RjWVFfVkNTblBrUXZzTzlLZjM1SVR1VS1nTWZTRmcybjZXYl9Gbjk3dUdFYlk1bXhUTkdXTUU0ZnJ0a3Exa0R1allkSk05ODY2WnpVYUdOUVpqYjNPeWVwTUZZMk5oZTFRZ3ZxQV9lWFg0aEJwNHZaMnB2dzNXZ2ZGZ1dSR2cwNkxWUGQ5VkZLUHZtUUUxZkFPcEtlVnNVM0dHZkZLRkhLVnB6aGJuck5NbTBO0gG7AUFVX3lxTE5zd2VRV24yUXEzTGw2b090NFMyc3Jib0lSbzNTbU1FZFR1eGRsWmpDQ1Q4RzUxRjIwd0F3RFpiSHY2SFkxRGU2LThxWVhOUVh3QXZGbnpLMHZLN0dPOEpwajV0Y1o2OFBiNERwR3FlSEV3MVhWRnJFWlFEYUtjS25DZDlSVi1wYXM4aWkwcTFZTE52eXY3TFJlWkI3TmJRWmhIN19aeHJ1TVhrZ2tTOTdEajdyNFpncGh4YjQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):模型安全隐患暂停实验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

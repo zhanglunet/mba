@@ -7314,3 +7314,184 @@
   source_type: media
   note: "LLM 预分类建议(med):开源社区针对性限制品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(12 条)──
+- id: 2026-12-21-anthropic-482
+  date: 2026-12-21
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Piloting a speed limit on AI self-improvement"
+  quote: "Piloting a speed limit on AI self-improvement"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1SNW1VUEtSbmtvR2FpUk5KZUpXOFRvSnBINmNPRHF3NmhSU2xQSXlUU1k0LWtvWTVaTnRYZ0NPUThWeHRiczRqbm5BeFl3eGNBWWpPZ3FpVmhwN2k3UFNkY281bw?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方重大政策表态，安全姿态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-anthropic-483
+  date: 2026-12-21
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Updating Claude’s constitution"
+  quote: "Updating Claude’s constitution"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方更新Claude宪法，重要治理动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-anthropic-484
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？"
+  quote: "Anthropic惹毛AI圈！网友：Claude究竟站在了多少人的肩膀上？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB0X25qcUdWNkRCclVwcVJ6UV9JamNJd1lQYVZXRlBtLVhXVjFfVUZOZVlJckY0di04SEJtVW44MnJPdVFCUmZLcl9jR3pmM0MwSGZkTzVRMFY0Y01s?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):社区负面争议舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-anthropic-485
+  date: 2026-12-20
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic 不让 Claude 帮别人造大模型，华尔街赌它自己停不下来"
+  quote: "Anthropic 不让 Claude 帮别人造大模型，华尔街赌它自己停不下来"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE42UmMxTFppbG1iQzJrMmUtaE9ETWJrMU14UWFjQjZVZ21ZZmJoay1EQlNFU3habzc4aFNmREZiV1dyc0FQY3lIYUpYdmZFSktJaHZJeXU0X3FMRUFX?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):政策引发市场与舆论争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-anthropic-486
+  date: 2026-12-20
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic封了Claude的预训练研究：下一代Opus不帮你训大模型了"
+  quote: "Anthropic封了Claude的预训练研究：下一代Opus不帮你训大模型了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XckNxZExBQXFJRTRhTXRuRVBSSHcxV01rek5OYUlIbDZQWG9EMFN3V29TTE5fNkJXXzhuMU5fRllKdEIyYXRjMlpfMVBqVjdZcHBEdXhmTlVYdVRI?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):重大使用政策变更，限制预训练。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-487
+  date: 2026-12-22
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic推出Claude 5.6 加强安全防护"
+  quote: "Anthropic推出Claude 5.6 加强安全防护"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE80RlVfc3RoN0RINTVLS3pMdkh6T0lFQ0IyQlliNmhMS0pxemdWeldtaDJ3TlhyOTN0eXUxOFh4UDc5WkVDWTBUcXF1cGJ4OGFTdFNhdS1OWHpLdUFyQmFpaWUweTczNWJlLVp3?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型重大版本发布，触发P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-anthropic-488
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界"
+  quote: "Anthropic更新Claude行为准则 新增多智能体协作规范并明确自主边界"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE0tUkNTSEJzVFNNQkI1b2hrUlFTMXg2RVpCVmFtV3hCMXdaNU5aU2ZEOWZXelNpekQxaGNBNENlS1AyajRkODJuQQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):行为准则重大修订，涉安全治理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-anthropic-489
+  date: 2026-12-21
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic连发两款新模型！Claude编程能力提升 一句话生成3D模型"
+  quote: "Anthropic连发两款新模型！Claude编程能力提升 一句话生成3D模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hc3owcl9LVExvNlRfVHg3MEZmdVNyQ203MTNtN3pwRlpFTzlCREJ1NWRmQVltamQyWFlqYWlnWklOUXlxdk1VbzJRTVNac3hueWRyX3FXeDk?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):两款新模型正式发布，重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-490
+  date: 2026-12-22
+  dim: W3
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究"
+  quote: "Anthropic推出新模型Claude Opus 5.6和Claude Sonnet 5.6，阻止用大模型进行AI研究"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTFBNay13ZnlwclRVTE1lUkxKTVRaVUd2UV9mOTBfUi1KbU0xcFZEaEpaZVh0Uk52dnJtYU9hRVQxXzFtRXFNTjBRRzA5b1prQWk1d0E?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型发布，附带限制争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-anthropic-491
+  date: 2026-12-21
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一- AI 人工智能"
+  quote: "Anthropic发布Claude 5.6系列：自称追平GPT-6.3 Astra 成本仅三分之一- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5VVVZ6QTk4R0dPRUhfczN1cGJRc2V6enpON3dZeV9VdVRkTjU2MUNodWpaaW81UFA5eWdWMVAzUEdpaHFONXBZVHBkbXllbnBlUjdPLUdzRjlvZnRTS2tCRg?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰发布并涉竞品对比，可能夸大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-492
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic修订《Claude宪法》：未经人类确认不得执行破坏性操作"
+  quote: "Anthropic修订《Claude宪法》：未经人类确认不得执行破坏性操作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5ZVXlWM25jQU1iYlpvVTV3Ui15endaNFU5d0NJekFKcUNkMjdmb0xhY1c4UGN6SkJCb1NOcjhxM1JmcEdEMzF6MnlMX18?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude宪法修订，安全边界收紧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-anthropic-493
+  date: 2026-12-21
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic干了什么？\"弃用Claude\"运动席卷全网"
+  quote: "Anthropic干了什么？\"弃用Claude\"运动席卷全网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9iSHpuUFFENzhNTVVqRmZPb1VES3JWa3RrNmU5ck1UQm9PelQ4TnVNVlM0TGpIMkRfWWl3ekNZNGYxUHlGZzE5TEQydkxmY0NvNi02ejRSdVBkRzBmRW90LVZZLWs4U2Qw?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):弃用Claude运动属品牌声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

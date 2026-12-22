@@ -5268,3 +5268,79 @@
   source_type: media
   note: "LLM 预分类建议(med):新车首发鸿蒙座舱6及ADS 5，合作车型披露。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-21-huawei-347
+  date: 2026-12-21
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP 5G-Advanced Network Infrastructur"
+  quote: "Huawei Named a Leader in the 2026 Gartner® Magic Quadrant™ for CSP 5G-Advanced Network Infrastructur"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBMdUhBRUJUM3QyVllmUWlMVkhZQXRYV1RCTDk1b3JsM0dfVDZZaHlJaXZTSXlfMnRSQ2hfa0l5R2ZzT283R2Zrd2VzRW1Sa0otZHUtTmJtZ0Z2S2I4clFjeTBPTQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(high):官方公告获Gartner领导者认可，行业地位提升。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-19-huawei-348
+  date: 2026-12-19
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "又一款华为阔直板来了，这次是 nova"
+  quote: "又一款华为阔直板来了，这次是 nova"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5BXzZtcmhiakc2aFpyaUdvcXBXMHBGblhQRXV4TmVYZEhmRFdqMG5kVzFUSkJfNzVtcV9Od1NyUms2RlEwMnA0azZkU2pZRkZ2M2N1OGpYWFF3RklB?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):nova新品形态曝光，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-huawei-349
+  date: 2026-12-21
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "奕境X9交付破万，东风和华为乾崑押对了宝，值不值得冲？"
+  quote: "奕境X9交付破万，东风和华为乾崑押对了宝，值不值得冲？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE12bU43WGhDajJxWjhUVWVYVFZsM3JraW5jZ3J1b3BWQldOSERLeE5haGZVR1QxTEN2UkhncjhQUUQ5NWhGdHZVOURISFBWXzNlRW9IbEFoaTR4bGs?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):合作车型销量里程碑，乾崑合作成果。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-huawei-350
+  date: 2026-12-21
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为鸿蒙智能手表小艺Work官宣上线：工作自动跑起来，支持任务实时推送"
+  quote: "华为鸿蒙智能手表小艺Work官宣上线：工作自动跑起来，支持任务实时推送"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5yMzVMNlAyWEp1OWxlMzI1WjVJLURNODZKNE9BeTR0Rnlid1RnTml5Tldtd0paUGJkM05kRHpCUXJWbnk0ZWp6T1R3SWU?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):小艺Work官宣上线，功能更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-huawei-351
+  date: 2026-12-21
+  dim: W3
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "尊界V800召回，车主拉横幅庆祝？官方暂无回应- Huawei 华为"
+  quote: "尊界V800召回，车主拉横幅庆祝？官方暂无回应- Huawei 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1IUFBza1U1UkM4MFJkTGg5czlqSC1lcVdXSW1GNV9WMWJXbVQtMEYyVGhZczVyTF95NDRuMndwZ29QTFFxS3I1LXU2MFQ5d3JsZDJObzhibWlFY2R3eF9ybg?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):尊界V800召回引发舆论，事件显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
