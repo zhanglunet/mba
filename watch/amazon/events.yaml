@@ -4970,3 +4970,94 @@
   source_type: media
   note: "LLM 预分类建议(med):新品平板发布，一般产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-21-amazon-327
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon and Instinct partner to make agentic shopping easier"
+  quote: "Amazon and Instinct partner to make agentic shopping easier"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5LTkxqS0ZTc1pYdWNWYXUtTXBOT01VMDBtOE5lN09ET0V6c1JEZFluTmJzRjRHTnRseWJ6RTRiNWJ3REpIT3NWX2dWazBVazRzZHJIZEdSRlJqYVpCbmRYdVZIanA5VGZhZHN6S3d2QXV6MmVibEt4MHd1SXFGekU?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方宣布合作,agentic购物体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-328
+  date: 2026-12-21
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made"
+  quote: "How Prime Video and Amazon MGM Studios use AI, from what you watch to how it's made"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNWVQyVS13anFqRGEzQ0NiQXJnSGdsb25fVFdvdVd5WEMyWW5Uc0xZNmVWdGNjeEg3UkRoYUI4NzRIcmVhQ29IZm1Xb200Q01KVFNUejJ2S2VYOWpqMEQzNloyRFJfUjJidnc5RklRTHloWnNnMDFISUhyZEFnS09DLVJfMTZRcGs?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方展示AI在视频业务应用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-329
+  date: 2026-12-21
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amaz"
+  quote: "Amazon’s response to NLRB complaint that Teamsters unlawfully blocked and endangered workers at Amaz"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQYnd5LTFZR1lRdG00WWptbmxOeDVDR09qc3REdGk3NmR5Ml9xdWZCczdkeDFXNXBHeC1ZbDdLY19MZFNyQmF0TjJPV2U2YTQxbzNQM2NqWTJMWGZwWDVDVDROcGVfcTc2aC1WTU5RZkI1aHNaQThXaE04eGtxN2hlbEVRY3pyNkk2NWhXZXF1cE50VEF5T2ZwRjZB?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [origin, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方回应NLRB劳资投诉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-330
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊对第三方AI助手松口 允许Instinct帮用户选购商品"
+  quote: "亚马逊对第三方AI助手松口 允许Instinct帮用户选购商品"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkNSWGh6UTN3Tk9RRERQOXc4U29WWmRMSVh2djc5OVdiQTVnUkRobWxoemtqT2IwS29QR2o1YlI1RkNkbGlKX1JrMmdRUFUyX081cFJVelRzRmZudTVOYWRFRk44WVg0ZHVkSHZESnVvYTJOcm9Db205MG1DTWpJNUR6RlZ3UjFlTEw3dEZlcHM4cUloT05kTGpaSk43azRlWUhSNkdOcUFCZzFLOG1YN1Vn?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):平台策略调整,开放第三方AI接入。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-331
+  date: 2026-12-21
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Leo借助猎鹰9完成2026年度收官发射"
+  quote: "Amazon Leo借助猎鹰9完成2026年度收官发射"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4QjhnN2F5NjMwdGdWSjYxU3N5eFFhOWZJSlJsYS1pb29KSzNKTGxLVk5Udmg4STB4X1A4cVRuUVg5RmRINksxYkVDenFuOFBPaFE?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Kuiper年度收官发射,卫星业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-332
+  date: 2026-12-21
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reactor Beaver Valley Study"
+  quote: "Vistra Soars 6% on 20-Year Amazon Nuclear Deal and 12-Reactor Beaver Valley Study"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxNRmJ4UzVlNGZHVUxXcVM0UUhva2s2ME1jV0tPS09nU3dqR0plY0RsS1VURFEwWVBveWFxR1ItVW04TGh4a09HbmRUdzVxTGFMT0JMUWxUR2VTNjNjV3hKVEpZb2tZUy1tYXlGRThxZklpLUVrd1dGN2FWRVZvN0lROHNzZkVkdVNQNkhRTVRKd09WanNGZktUZkxSYjZ3ZXhhVVBZYkRSS0JoU0M3Rmc?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):核电合作与数据中心布局相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

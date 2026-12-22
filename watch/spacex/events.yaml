@@ -6151,3 +6151,94 @@
   source_type: media
   note: "LLM 预分类建议(high):试飞推迟，与前条重复但可入事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-21-spacex-405
+  date: 2026-12-21
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX Shares Now in the Hands of 9.2 Million American Children"
+  quote: "SpaceX Shares Now in the Hands of 9.2 Million American Children"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi3AFBVV95cUxNNnMtd0stMEhDVE1uVmx4NWl1MTZyU0lyV1FEM0tDZS1rNXVzLXRyNm9WTUVQbExFT2pBLUJ5cGtEMEVGZmhJd0VDUXYwYjBNcmdIbGtBWEhTWktBYy1ucXJMaksweUlHbWtVMGlEWnJTMU1jdHFtZXBmb1lwX2I0bXBxNU9jSzZNeDNZMVhuLW9mWmRWb0JrRHh3UnpyeWNzMWZ0VUJJZG1fcm1lNWI2OWhRT2VXUWlCWGphaGVNUzFsSTVTRXJXRlZjNDhjOEluclcyRE9rYUFyTHhn?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方披露股东分布，品牌形象层面信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-spacex-406
+  date: 2026-12-21
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "AI 正把人逼上“绝路”？马斯克、OpenAI 全被告了"
+  quote: "AI 正把人逼上“绝路”？马斯克、OpenAI 全被告了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ON0tsMHlhNTFiSGh2SjIzdXJGZ2hvd2t1ZEZ4MTgzNXRLRG1KTktoUzV5bjJOeUV3WWtyQlZYa2pMaV94N2FrZ19HY0NlWXBoM2p0eVBLSEllSjRs?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):马斯克/OpenAI涉诉讼，涉SpaceX关联方声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-spacex-407
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢"
+  quote: "马斯克赠股到账！920万儿童账户获SpaceX股票 特朗普致谢"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOVlBCREdjYXg3ekk3RzhtZjNuNmtNMm5MRWFBSU5GdzBEeWtrSHhQVXdnd0NWNmRJcEQwaU1tU3QtMjdMRWYxczJHdVJLQ1paeEh4UzdJU19WQXdYYnVzV2lLdjFZQ2Zod0FTYkUtME1ic2ZXMTBPeGkwcnBRRHJUYjM5clFRNTlxcmV5ag?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):马斯克赠股落地，920万儿童获股，重大公益事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-spacex-408
+  date: 2026-12-21
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX星舰的第十六次试飞点火发射升空 SpaceX将首次尝试完整回收星舰的两个部分"
+  quote: "SpaceX星舰的第十六次试飞点火发射升空 SpaceX将首次尝试完整回收星舰的两个部分"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE8tcjFQSXMxbG5xekhMQkczVG5mYnM4aFJIQVlGOFAwbE0zampWYkE3R0lnM0ZBcHRqNGZqNWlXaDNncmxoRHNEOUNaR002eWYxNE0zZUZCMFdreHFVV1BwV053TQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰第十六次试飞并首次尝试完整回收，旗舰重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-spacex-409
+  date: 2026-12-22
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "新型助推器首次被发射塔“夹筷子”回收，马斯克发声！飞船将在22.5小时后返回，公司股价拉升| 每日经济新闻"
+  quote: "新型助推器首次被发射塔“夹筷子”回收，马斯克发声！飞船将在22.5小时后返回，公司股价拉升| 每日经济新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE0xRnYySWVkNTc3eU9tV2J5aDdyQ3R2ZnR0dHVWX3M1UmlfT05tQ1RDb2Z4NDFaSzFpaVR6WUl4eWUtTXU0ZHhnNlNWdGRlNXNEZnBZOFRPbTRodjNWc1VMX3c3Wm5FQQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):助推器回收重大技术里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-spacex-410
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克与SpaceX赠股惠及美国儿童 总值或超200亿美元"
+  quote: "马斯克与SpaceX赠股惠及美国儿童 总值或超200亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5RZ0xSNnllUWhSRkdUU2ZGVU8zWjN1WkRadl82MWJkUHN5WG1ELWxLRjlkMHRPclgwVk83Y2pTM3lQMXZVME1mRWJTZW4wbV9tWVVhMl9jT1JxVC1OSGQtYXhhTzNJNWs5SUtZ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):巨额赠股涉品牌价值观事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

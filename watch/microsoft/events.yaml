@@ -5332,3 +5332,124 @@
   source_type: media
   note: "LLM 预分类建议(med):微软修复Windows安全漏洞。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-21-microsoft-351
+  date: 2026-12-21
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "微软CEO纳德拉回应“找纵火犯买灭火器”争议，呼吁AI防御按算力成本价供给，大模型安全定价要变天了吗？"
+  quote: "微软CEO纳德拉回应“找纵火犯买灭火器”争议，呼吁AI防御按算力成本价供给，大模型安全定价要变天了吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1IN2dBTXgtdnJvNTYzYmRxUGs2aE1WQlRuLVZNYzdEc1BXT2x0WnplX2lKeVBiUlJ2RmRNQ21XbFpFd1BvWE9pVHdMejRZdlVHakZscDdMNUhWb0s0?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [origin, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):CEO回应AI安全定价争议，观点交锋。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-microsoft-352
+  date: 2026-12-21
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软自愿离职覆盖6万人，码农最后的归宿也在加速坍塌"
+  quote: "微软自愿离职覆盖6万人，码农最后的归宿也在加速坍塌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBDaFVHQUwzaFZ4Nno2N0R5ME9GRFZfOHF1OEdSWFhTRkVPWTZFYnhDbndDWTI2bzlpckxkU0pac18yMDNzWXBWX0dvNWRLVjVxYnFTUmF0bHFVS3hf?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [identity, category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):涉及6万人自愿离职，规模性裁员舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-microsoft-353
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软&复旦连发2篇RSI，自进化AI大爆发"
+  quote: "微软&复旦连发2篇RSI，自进化AI大爆发"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JNFBLOEg5cTdaUHdNYlpqY1NWNWlxNkF4M0YtWVk2SzdYN2dwaGJ0Um9lODNqUzhwSy1Cd3ZHQmw0SXlIZlowWTJVZGZYZlRPTHdDcDItbVJqNkhE?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):自进化AI研究成果，技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-microsoft-354
+  date: 2026-12-20
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软再出故障，Azure刚恢复，Microsoft365又崩了"
+  quote: "微软再出故障，Azure刚恢复，Microsoft365又崩了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9ab0g3R3d5bi1pYzBMTkU5YjM5ZFRxNDZHalkzYW82QU1FSkhiNHp6WkNiUkZxN0hCTTVFUUpYNDdCNllZT0NxZklHUS1fMld5aWR2YzhDbmRfN0NjdV9ObA?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Azure与M365接连宕机，服务中断。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-microsoft-355
+  date: 2026-12-21
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "网络安全引爆担忧！微软CEO解析：AI进步怎么成了“永久税单”？"
+  quote: "网络安全引爆担忧！微软CEO解析：AI进步怎么成了“永久税单”？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxQTjlvZjdtODZ4QlF2UFlMZS1ENjBKVFdvcDBsSGhGTW53LW5jUzJfaHZod1pzWWZDYUJEbjZILUdRaFRWb3o4Q2JLSERSb0ctdDNRcmxnV1R6ZFlCOGk3ZVZ6TmdOblVESnZNZ3lxR1NuS1FxNlJrWVJQWTZsUGFubjRJQkZLa1lsZ0VHdC16enctbnBiaFJ5WGg1dDNBbmdWdDB0M0liUnRqMmVfQnp3ZQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO就AI安全成本发声，观点性但涉品牌立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-microsoft-356
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "因AI进展，微软将后量子加密迁移提前到2027年"
+  quote: "因AI进展，微软将后量子加密迁移提前到2027年"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxObGZ5eF92dEJTTG03eHQ5Y0hZdFpxbjAzOUtiY1BDeUhVZnJCY2s1VGtKTUFVUXJmWXdjUUVtZk4wdTZzZUlvWlJ6R0IyamdRTnB4ZjhjZUZyQXdkdmRaMWp2RzV1YzVnbm10RDNnMXQ1OGx0bWxEX05ZWWJDT1BxU2tn?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软提前后量子加密迁移，安全战略实质动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-microsoft-357
+  date: 2026-12-22
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "S2W与Microsoft Korea拓展金融业AI安全合作"
+  quote: "S2W与Microsoft Korea拓展金融业AI安全合作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4wFBVV95cUxONzFlWF9ua3RQYkEzaVgyNlN5NGFNRHh6alFHcmprc0U4aW1sRHB0RC1nRUlzSWlxWWZFczU4YUhtQ05sYmx4TC1pZVJpc2hpci0wTVAyc0FBTTZHU1RVWkZDcnFOTFFuanRJZmZuWXl3Smx0MEFLSXRNcjd4cmN5NkE0U0xJV0VwaXdubGhYbVlrakM3RUhFY2VTd1NpSngxcGpld0EwcC1nY3ptYmQyZzVBY3hCQTRBN1BVODJIYi1fTnpvYTUwV3BlSU1BVHZxZk1iV29MdlprYjRfQ0FYZ2g2RQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):韩国金融业AI安全合作扩展，业务实质进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-microsoft-358
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Microsoft多智能体系统：Windows环境下的契约式协同设计"
+  quote: "Microsoft多智能体系统：Windows环境下的契约式协同设计"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE8zR0piTmlxVWJaQzlIajdNc3p6T3oxRklSdWc2bEhmMS1pbFI3TGU1dGdjckgtNUNMVVNWTUxwQk41ZkZhRnpFNE85dTRvX2hoRlNibFUxaUxyMmhHRE04?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软多智能体系统技术设计研究，技术动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

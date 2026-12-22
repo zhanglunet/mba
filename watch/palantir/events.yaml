@@ -674,3 +674,19 @@
   source_type: social
   note: "LLM 预分类建议(med):深度背景内容涉品牌与战争关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-21-palantir-044
+  date: 2026-12-21
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？"
+  quote: "资讯很有料丨英国借乌克兰战场数据开发军事AI 意图摆脱对美依赖？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE8yRWJlV1Axc1kxYWRFaWtiSFZiVm1kcVdDcVJFU0lMZ0o0Sm1uV3NrdFc2RFJQbTYyZkoybDc0ZnFZMXM1SEFaX1N0ZkZsbGpaczdhYTVLWklCMTBGdm13bFdmbmo1Ml9rTUNQZDVjY2QxeFhlSmJ2TA?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):涉军AI地缘话题，与品牌关联较间接。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

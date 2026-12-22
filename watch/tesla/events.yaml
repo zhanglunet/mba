@@ -5493,3 +5493,64 @@
   source_type: media
   note: "LLM 预分类建议(high):商标申请显示Robotaxi扩张筹备。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-21-tesla-362
+  date: 2026-12-21
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "【视频】Tesla Cybercab 特斯拉赛博无人驾驶电动车"
+  quote: "【视频】Tesla Cybercab 特斯拉赛博无人驾驶电动车"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JM0FucnpaeWx2NFV3V1ZNd0c4WTJ2Wkt2R2N3R0M1VGY0dXdRZW5QSFdrY0lQTWlMNGhMLUlrU3hramltLXNwdko0WXJXOXJXUDJGMllKT0JIOGM?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab官方产品展示视频，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-tesla-363
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉将在德国投资约30亿欧元扩建工厂，预计新增数千个就业岗位！"
+  quote: "特斯拉将在德国投资约30亿欧元扩建工厂，预计新增数千个就业岗位！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWnpfVzFXSEUzQzlxajdFWFBaQmtvV0dtY01DZmRrUVFDeEs0WFh6ODVQUGkzYzQ3ampmTktWMFN4SXJ3WTNqQ3RXd2FLd01EOW9OY0d4dDJ1Z2NJUUMtWjh3WS1yNjBLbTBSbmp0NXJWN1JWaE5BbmFMZFBBZW16OVdiTlVpYmd0OUlNSnFXREp3RHpURENPbXprVF9SM0VxTUxBYjdyTjVtVW1YQ1EwMFg1eENhY2pMQ1h3OERid2ZtWldWcjJzbWxfVWUyZEgxMnJxSE11czZ4SG5mRzl6X0ZKbFJEa05C?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):明确金额海外扩产投资事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-tesla-364
+  date: 2026-12-21
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉Cybertruck在二手市场意外火爆分析师预计销量还将继续增长- Tesla 特斯拉"
+  quote: "特斯拉Cybertruck在二手市场意外火爆分析师预计销量还将继续增长- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJMmFpd2k0bkQtX29CQ3V1R2p0d3o1Z1ZaUFFNTWM5RmltTGpLMXptUjk0Nm5rX2EtMTlJWVRoTG45RHJlVDV6ZlQtRTUyWnJzbjA4LVVIVVpHV3UzVGFUMw?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品二手销量数据及预测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-tesla-365
+  date: 2026-12-21
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克承诺十年的无人驾驶车，首位买家只想了10分钟：他为何敢买？"
+  quote: "马斯克承诺十年的无人驾驶车，首位买家只想了10分钟：他为何敢买？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CLUJrTFFDb3JVN0tURGxJVVRkdjJPSzFPcGp2NW5lUnVPT2toelNQZlpXeXRpbGg2X2RsLUhtdkVueW11dGdydGtaV3hkTjRCYW9zMXN2M25zdWVJZS1FZQ?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):Robotaxi首发交付相关叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

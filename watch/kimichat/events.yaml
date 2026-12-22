@@ -2960,3 +2960,49 @@
   source_type: social
   note: "LLM 预分类建议(med):Kimi新品Flash曝光，旗舰产品类事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-22-kimichat-193
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面发布Kimi K3.2 Flash"
+  quote: "月之暗面发布Kimi K3.2 Flash"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxPc2M2azdVT1llODRWV0wyWXRJWGljSDRXdU5wczBtNmkycm10aGw2OHUxc096R2VoWnEzN3pZLVVLOHhsMldwRGpUcHQxVzBUQUxOX2VjLUphZU5iNWtTX2dtclNFNTVtZlpCQjJrYmJqY2VzWXVjMjl4TkVTMjNwR19fbw?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Kimi主力模型版本更新发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-kimichat-194
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "300146，完成对月之暗面增资"
+  quote: "300146，完成对月之暗面增资"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYZTJwbnVUODZ0X19yRWVmWUdUNUp5ZmxZcWw2d2hBRzJ3ZmJkVXZaYVg2ZXpWcGx4aDUyMWxFTVdKNkRxTC1ieWhkUkowMDJzalVmQl91MDNMVDRtSS1GR2FGZw?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):上市公司增资月之暗面,融资事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-kimichat-195
+  date: 2026-12-21
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "汤臣倍健正式签署月之暗面F轮增资协议，本轮投资完成后累计投资金额约为1.75亿元"
+  quote: "汤臣倍健正式签署月之暗面F轮增资协议，本轮投资完成后累计投资金额约为1.75亿元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTE9pbW1BYmJXb1NhQWEyVW8wSjVuTFVramVUWTJWN1Z6dG5VZHoyOV9mbkNia2N0bzFRUmwtTXdtS01NRndlQTNpMkdPdXM0M1JacUJGVndscWhHVHd4eGJwaWpwZXV2a2lLY3hGSE4wYnhrc3lFWUcyd21B?oc=5
+  fetched_at: "2026-12-22T02:25:43Z"
+  lens_map: [leverage, origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):F轮增资协议签署,金额明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
