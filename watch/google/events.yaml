@@ -6669,3 +6669,124 @@
   source_type: media
   note: "LLM 预分类建议(med):产品路线确认，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-22-google-440
+  date: 2026-12-22
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "How we got Gemini back to the frontier"
+  quote: "How we got Gemini back to the frontier"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxOdC12Q0trX1FhWUhCanlhVTI4cDd4ZERiZkNpUlRVTlNiYnZ5b1lnQzJwZHpZWDVnSVB2VFgzM1pTNmtyQXR5NjVvMElCeWpTX01aSWl2TXV2TUcySE1fSHdEVHg5MWlSdHVvM2pkRFViU1B6RWxGNG1nZUk2ZFpwOTBlT3VBX3phUGFLamhDWVRZVnVrVE1xTFMtTzNESWdmaFZKSEh6NmRobEdyVzhvUlFzbw?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方发布主力模型重大进展公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-441
+  date: 2026-12-22
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "GM is building its new in-car OnStar assistant with Google Cloud and Gemini"
+  quote: "GM is building its new in-car OnStar assistant with Google Cloud and Gemini"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQWDdjMWlyc0l5TzJQZ3owN0puTUtycldtcTdEYnBpTlRQNkxzbWpiUF9Gd2lBUVE2Wm53emdLUFJOQzVuckRHTUFWeVZHa21PaWl2N1Q2dUdYaFJ4LTR6UmNicDQ4Vi1jX01kOEd3cHpyekdkVWNCT0JqX05BeG45YmcwektnTEZZWWpoUjBrYVM2cjJhd3VLSVl0czZkRGprZUV6US13cGQ5czk5?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Gemini企业合作落地，非旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-442
+  date: 2026-12-22
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Bringing real-time security oversight to AI agents"
+  quote: "Bringing real-time security oversight to AI agents"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxQeTRIN3dHdXVJM2JscF9fblVrdzBuVHg0UV9xakpvM2FhNG94dUJnUDZrMG5ZR0pHOUh0NzdTUFVUS0NPd1dhemtuVXVnMnFiT3U0WGk2OE4tSzdtUUtDZjl2aXZlZXZqWWVydU1LVVo5eWtCelNuanJEbDdkR1dDdUZHQ21DcFY3SzFSS0xkSFlydWh5UzFVSUQ4ZmNLSjM1MkZzUmNn?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方AI智能体安全监督功能发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-443
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Bringing Connected Apps to AI Mode in Search and the Gemini app in India"
+  quote: "Bringing Connected Apps to AI Mode in Search and the Gemini app in India"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPQXBzRjJMTTRrNEpPZXd3LVRZalhqd2RXaTFkRV83N2tBUHZWU2NlczdfaTJVV0lZTE1EVE96Wkg5cVp2U3c2LU50S2lOT2owZ3NMSEtNdmttU1BCclNxOVFIcEtQRE50RzdmTi1KdmloSWZFNDh3Z0FmVjFnblItbFpacVhQRzYyajJqUUpNWWZqb21hLTVqRkUtdTA5Z3RtVEFDQjExS2MxekxPZ3lHVjR4Zw?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):Gemini应用新功能扩展，官方发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-google-444
+  date: 2026-12-20
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "怎么看谷歌创始人布林说Gemini 已经开始RSI，内部模型领先公开两个版本，AI已经在研发下一代？"
+  quote: "怎么看谷歌创始人布林说Gemini 已经开始RSI，内部模型领先公开两个版本，AI已经在研发下一代？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5JY0ZpVzZhZkNCTkc5SHd4Z3hRd1F2d2Z0R2N6ZEhsODRZeU93aUY5NXQ2TGtmdzUzNVVycGl4S0tnbXZwUUhTcDRLdlZvWE5iSll4dDIzQVM5MXg1MnRF?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):创始人重要表态引发讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-445
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌AI协作数学家平台（AI co-mathematician）：依托AI智能体助力数学家提速科研——Google DeepMind深度思维团队"
+  quote: "谷歌AI协作数学家平台（AI co-mathematician）：依托AI智能体助力数学家提速科研——Google DeepMind深度思维团队"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5S1lPTVVKVk1xRFRFVk5XSUNOaG5fQ3IxU2ZFR1ZCM3RrMlB3SW9FUUVmUVRJSVNlLXc0MkNINDJjTVA0TDRtbHhGVnFESzhvMUc3UWRBaGp6VGpH?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):DeepMind发布AI数学协作平台，实质产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-446
+  date: 2026-12-22
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌清退大量黑五半价 Google AI Pro 订阅并自动退款"
+  quote: "谷歌清退大量黑五半价 Google AI Pro 订阅并自动退款"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSTldyR0NvLUtuYTV3SkstOXJwaHF6andob3Zmd0FwRGhfM2FPcDRtSHRhVUhhUXJNM01LajN3cnlzc3RJSk9DWFc4Rk9nZWFGT3pFZ3RGYjV4eHo0MVZ2NkVtbVpuUQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(high):清退违规订阅引发用户不满与退款事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-447
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化"
+  quote: "谷歌发布最强网络安全AI模型，48小时发现逾百个零日漏洞，借力Wiz加速商业化"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxQa1ZZQkxEcVpMQkw5eks5SUFrSnhObGZVZnVCRFFmRlRDWjhiZDRLbWoxVTIzZUlLUlVHVHZhOHR0d3ZFWGxQVjhVR19hQ1hQN3FtY0RaTFQ3MXptQTFUZXp1ZTZMYTVGZXk2MnJKUzhYWE04aHRzWm1zT0J1dU5raklSLXVpRGE3QmRfQkowMjlhdmIwZEJHRGZGUy1KcHFOVVMwbnQ1VnVuX0w4aGJR?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):发布重磅安全AI模型并商业化，显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

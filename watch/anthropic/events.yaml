@@ -7495,3 +7495,154 @@
   source_type: media
   note: "LLM 预分类建议(med):弃用Claude运动属品牌声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-21-anthropic-494
+  date: 2026-12-21
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic发布Claude 5.6系列模型：编程能力超越GPT-6.3，价格不变，曾因安全顾虑推迟发布"
+  quote: "Anthropic发布Claude 5.6系列模型：编程能力超越GPT-6.3，价格不变，曾因安全顾虑推迟发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wa1Q2Qm1jbGFWR0tiaEdaVC1UVzBqNVl0blg0VVQxdkQ1TUJwUXFtamlCTUVkeTF5X04yaTFuZndpazRDUG5yRDdoUldnLWpxU0RZY2RaWkNZVTI0?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(high):主力大模型正式发布，附安全争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-anthropic-495
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了"
+  quote: "这回轮到Anthropic被封了！开发者直接「拔网线」，英伟达也下场了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE03b0ZRMzdLeHBKTWdTSXFwLUxTc01JWDgyN1E2V040Y29XVXNHajdENTk4a0tnNlZhTVRNZ2pmWWpLVDlPYk5BbTJrT0hpV092cGtVaXJrUHFuSDNR?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):封禁与开发者反抗，负面舆情事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-496
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic更新Claude“宪法”，外界不买账"
+  quote: "Anthropic更新Claude“宪法”，外界不买账"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTFA5cTVYVFd0d3hTRjFrbUlURDdzV2ZUQXB4azhPR21UbUFkRWNiZV9xekNKR1NlYzBGRTBBVElYV1FiWllxUTlwdGV1dWtPUGhZMUNUMlJTcDllSjVrLTI2eUNQQmE?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):宪法更新遭外界质疑，治理声誉受损。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-497
+  date: 2026-12-22
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic 在 Claude 应用中测试跨项目消息功能"
+  quote: "Anthropic 在 Claude 应用中测试跨项目消息功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxOdlBQcGhuRm5NRWRNWlc3TE5nUXZrVUpWTUNJTE9xeWpTYmtzOFNndWJqRWZTbkNRVnc2c1hYc05iaDh3ZVd4Q2VQOVJzMWZvM3ljdXVxRHlHS3RpRjZDUVp2bDFJMDhBSVg3LWlIdy1td3BiQUlOSHVoVGNtZXVub0UxQWN1WXN2UWRrODNDbnJIQTA?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):产品功能测试，一般动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-498
+  date: 2026-12-22
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 公开 Claude 密码学研究仓库，探讨比特币与Zcash 后量子升级，ZEC 24 小时涨超30%"
+  quote: "Anthropic 公开 Claude 密码学研究仓库，探讨比特币与Zcash 后量子升级，ZEC 24 小时涨超30%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Fd3hLRkt6Tk02VmhvZDVFYTFLUEhWVng5WDk2NmJKOGdCV2lZX21KaGlZRGV5eTEzZHJFdl9td0tBVmtjd2FUeDlhbFpaRy15NzdNSGszSUo4VFk2MzAzZ2dSRFkzQQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):密码学研究公开，正面技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-499
+  date: 2026-12-22
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍"
+  quote: "终结“写给人看的代码”：Anthropic开源新语言Rattle，目标是比Rust快10倍"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1hbEg3TVAtakVOckVfUTlkTUFPcE5UZllwUXAxTFY4X29MYVVWSzE4dHBudEFNamlLTVJNVGpEQ2dYUDBvWWFCZGQ5TE5GQQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):开源新语言，正面技术发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-anthropic-500
+  date: 2026-12-23
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 公开 222 篇 Claude 密码学笔记：比特币升级方案被挑出漏洞，Zcash 一句评价带动ZEC 大涨"
+  quote: "Anthropic 公开 222 篇 Claude 密码学笔记：比特币升级方案被挑出漏洞，Zcash 一句评价带动ZEC 大涨"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBMSVZXekREVy1FOHRCRkpOSHU0S2V0VGN5TXVlQThVUmpvYmlpNWdCRk1USHFkM3BobVQ2RUQwN1BYcUp1Z1EtN0hHUWJaZGc4bVlfNzgzUGY3b09waEJDczNxMTVaYmVqbndHV2I3RjhIWENyT3AxREl1Q1BpbVU?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):发布研究成果并引发市场关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-501
+  date: 2026-12-22
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic，吃完了开源的饭，开始掀桌子"
+  quote: "Anthropic，吃完了开源的饭，开始掀桌子"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9NRlR0SEtadHQ3b29zNUtXR2pXX0NMQlVvOGd5NjVLM00zYmw0WG5FaG1GUmIzcTdoYmtMWlV4Rmd1ZzhMOWdoUVo2aDNwVWprTGU1TmlYa1FFTmFERlE?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):批评其开源立场转向，观点性但有争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-502
+  date: 2026-12-22
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic邀请科学家验证Claude数千项生物学新猜想"
+  quote: "Anthropic邀请科学家验证Claude数千项生物学新猜想"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNTWZQaWJKc1JBRFlKNE5ORGw3OGFnam5hZFNxWmdzU090Z1M2Z1QwNkdiTVgxQVNIcTJGbTlEb3J3eGI2VlFFMElxbGx6NVREOUNGVWw3M0NrdnlFUVU0Y3NSYlVwZHAyY2JaaFY4WjJlSHIwVHR3QTRmWG5jcUp1cTFTX1FXZWlz?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):模型科研能力获科学家验证。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-anthropic-503
+  date: 2026-12-22
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic日前发布Claude 5.6系列两款新模型"
+  quote: "Anthropic日前发布Claude 5.6系列两款新模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTE9fcUdhUWs1SHFkeEpQZDZMZWdPMmkxZGl3ZDJQZzVBOXpWSEp2SVpxeHR0TXlMMEQtYkVnalhWNW1hakgxMm5hVUp1Y3hYcHhjSFVKWnhoX2V5SWRXUm0tQ0tLN1d0UmIy?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):主力大模型新版本发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

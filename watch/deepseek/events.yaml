@@ -4267,3 +4267,49 @@
   source_type: media
   note: "LLM 预分类建议(high):产品登榜且用量数据亮眼。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-20-deepseek-280
+  date: 2026-12-20
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "“梁文锋，投了一堆看不懂的公司”"
+  quote: "“梁文锋，投了一堆看不懂的公司”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EcHotX3RvX3Q2WWFPbTl6LURqdXh4ZjlFUXhSZjJ6ZnJFeU1ZclZzUVVtYW9pSl96SzVCczFPWGhnVTRYU2FzTmEyN3NQeUxlUDRIT2paQlVLNUdB?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, origin]
+  source_type: social
+  note: "LLM 预分类建议(med):创始人投资动向，个人观点居多。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-deepseek-281
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "DeepSeek开始收费了，但它卖的根本不是会员：梁文锋先免费给你看了一个月账单"
+  quote: "DeepSeek开始收费了，但它卖的根本不是会员：梁文锋先免费给你看了一个月账单"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9uMDFfQXc3RnlWejFHQWloVGt3ZXgyaURQUnJ0V0pTVVJCQnlpU01YYS1hUF9TOVhCUE03M3Vpa0UwdmdtOTNGZ3I1dXdLTDRKY2prU09PUUVQQkJs?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):收费策略重大变化，涉商业信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-deepseek-282
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "采按量计费方式 传DeepSeek向用户收费"
+  quote: "采按量计费方式 传DeepSeek向用户收费"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE5TMmVaMDI5eUQxWlRoeTc2elBGdXRTdVhTeU82bEgwYzV6V3B1Mk5CdFRuX0lYQm1FaXlncmdaRXRwcC1oMlJwcGVtN0h6WUR3RDZXZ1N2S2lHcjJ6YTl0czFQYk45QXNzYXlQWVZMZ3Y2QQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):商业模式重大转变传闻，未证实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

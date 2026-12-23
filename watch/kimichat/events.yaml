@@ -3006,3 +3006,139 @@
   source_type: media
   note: "LLM 预分类建议(high):F轮增资协议签署,金额明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-22-kimichat-196
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "消费公司密集参投AI，汤臣倍健7000万元增资月之暗面"
+  quote: "消费公司密集参投AI，汤臣倍健7000万元增资月之暗面"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBmUVNTLUIzVzBtbFg0eUFjcDFEbUNRajFEc3V1cGd4TTY4SEJoTEJGMHYtbjhjNWtMbFVzSk9RVnJtU1dabXJIdTdmbUZOSUFFbW1hd1BOS0tfRy1G?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):汤臣倍健7000万增资，融资事件但细节待核。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-197
+  date: 2026-12-22
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "中国AI企业“月之暗面”推出新模型 称可适配国产芯片"
+  quote: "中国AI企业“月之暗面”推出新模型 称可适配国产芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4gJBVV95cUxQRGxsSkEzNUl6MmdORGZ6cVc4MWlKVkZVbUxaMVUzTExhZHdQNm1sWDdUd3NGenM3blFQck1FSE5BY09QbUNTRjJSYXU4blpyZ3RpZlNOS29tZS01YVJlb2pyaGhqRGEtWnhiOW8zazNwdnByQXJfNWRJNnBrT21wYV9wTjdRU3V3X0lNUlFxMVhwUXB3TkI1azhLOWJQYktUbGl4SVJpYnVqWWIzUTNqWFpMY0lCTHVyY1A3anpKMXhpVkxQbDFfZGVaVzNVSTdKVDRIalc1NmhPZklnLWtyal93M2pHcmJhSW9EeFN4T3NGSlpmcFJaRUZBYk9uazRwME9ZQ18zYm5STnZGTTJXcjBMUGNGb3lWM0huQ3dXeDlJU0Vub3RjalBTTFBLMXNTUjY4cHVjcEtpbkd5ZUZWU3hrcFBwd19wbGs2VXVMRTNCbXZUSXBRa1dmVDVMSy1Od3c?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新模型正式发布并适配国产芯片，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-198
+  date: 2026-12-22
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面推适配中国国产晶片的低成本AI模型"
+  quote: "月之暗面推适配中国国产晶片的低成本AI模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5ZVmpFc2czUUNjNlYyRlBkMjlYQ20tZE1uS3A0TkZSNlVxa213clV6d0lxbTNUaTJueGRSS1doQXNMcHFTbTg3U3MzeW9nV2kyZ0t3c25mcFZ3RWlQQndjb2pFLVloVXRrLW8w?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):与0重复但角度含低成本定位，保留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-199
+  date: 2026-12-22
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面推出新款低成本AI模型Kimi K3.2 Flash 提供者 Investing.com"
+  quote: "月之暗面推出新款低成本AI模型Kimi K3.2 Flash 提供者 Investing.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE12WTJBYWdSb2R0cm5HdnlXZWc0Z1BmR0RUZDEteDFKb0tOR0h5ckpibE5ZeDNud1gycGl5eVp0aTkzVk5VcXBwMENZY2JPSmJJSnh2bDVGWVAtUHhjV2hOcGE4b2dWZlZwMDktV09HVU4?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Kimi K3.2 Flash正式发布，主力模型发布判P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-kimichat-200
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "汤臣倍健7000万加码Kimi 战略认购月之暗面F轮股份"
+  quote: "汤臣倍健7000万加码Kimi 战略认购月之暗面F轮股份"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9SUVRadkJMOGt6N1hOdk5mcWQyMVhvdjRpMUN4ZXRQbnNBSXpzTVEzOHhJWm9hejFjSlN5ZnJXeUluZ1BXTV9tYmVwZDhKeV9Tb0JV?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):F轮股份认购，金额明确的融资事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-201
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面与腾讯发布高性能低成本AI模型"
+  quote: "月之暗面与腾讯发布高性能低成本AI模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LYm9TOGlTVURRWGQwVXdocU9CLVZoN3BsQUlhY2pSRkVyaEg4aFV1QkRXdENQY3RleURiZktLc0hEZnhDWFM0anlVYVl3QXU3OXpEdF9jRDM0V25paXVVa2FR?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):与腾讯合作发布模型，行业竞争力事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-kimichat-202
+  date: 2026-12-20
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi K3与DS V4实测：月付10美元的平价大模型能否替代高价AI方案"
+  quote: "Kimi K3与DS V4实测：月付10美元的平价大模型能否替代高价AI方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1tWmZVYnh3TGhZTHE4ZkxaOGtLNWpuVXdfNjF6Rm1HTXZKclV0NDNGS0NSLUVPbXdWc05hOGZtQ1Z5Ty1kQURkMHNadzl6andueUNidUFvTUZZWFVmVURJ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):实测评测涉及产品能力，可入库。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-203
+  date: 2026-12-22
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面注册资本增资至约1725.1万元增幅约20%_CNMO"
+  quote: "月之暗面注册资本增资至约1725.1万元增幅约20%_CNMO"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE1kSlg0eTRzYVRqZnBnX3dVUnY0U0k4VHl2b0JnT3J1ZFhKMzhBb01yLUwteTZ1MUNGazZsTXQxRE04NkxQWDFnbnRZNA?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):注册资本增资，公司经营信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-204
+  date: 2026-12-22
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi发布轻量高效多模态模型K3.2 Flash：支持百万上下文、国产芯片优化，定位高频实时任务与子Agent协同"
+  quote: "Kimi发布轻量高效多模态模型K3.2 Flash：支持百万上下文、国产芯片优化，定位高频实时任务与子Agent协同"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BZWpyYlVKVVJTbFNoR0dnWHdERlNpMmlTREFmM1g4X0hRd2Zzc0hpMmhpQzBvczlXMDA2QjBqcTBaanE1dXZ0WVJabVRDUDBXNDBoUnk1TDY5dTRZVEE?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):新多模态模型正式发布，P0事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
