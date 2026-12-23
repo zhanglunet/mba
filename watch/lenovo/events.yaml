@@ -2245,3 +2245,19 @@
   source_type: media
   note: "LLM 预分类建议(med):美芯片出口限制法案，重大监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-22-lenovo-146
+  date: 2026-12-22
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "联想凌拓打出AI存储组合拳！对话CEO杨旭：企业数据全景视图这样建"
+  quote: "联想凌拓打出AI存储组合拳！对话CEO杨旭：企业数据全景视图这样建"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xdTFUbk9EQ0djWFBGVmltZUhJYTBqajZQd2Z5RFVUX0lOWTZJaHJCSWFMMWFxaDhLYWFtMjNpdE9OWFZ4dVUyQ3JNUEQ3V1BnOXZJdEJEY3NmeExH?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AI存储战略访谈，含高管观点。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

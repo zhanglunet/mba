@@ -6080,3 +6080,94 @@
   source_type: media
   note: "LLM 预分类建议(high):黄仁勋致歉并加强合规，涉内控危机。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-22-nvidia-401
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "NVIDIA Nemotron 3.5 Decision 助力 AI 智能体快速、精准决策"
+  quote: "NVIDIA Nemotron 3.5 Decision 助力 AI 智能体快速、精准决策"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1DX2p3eW10TWZsTUR4Y1QxaVlMcjdHRkFTdU9rMTZSXzlRSWdjaVdoMEJSNXZsYUVVMjNkMUp4VEpjTENIY0FsNUlqNWNqZjFjaDNtd09SRmM5R01z?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):英伟达新模型发布，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-402
+  date: 2026-12-22
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？"
+  quote: "美国国会通过“史上最强”AI晶片出口管制法案 对中国意味着甚么？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE14QUdNZWpia3J3QVZBb2hDUDhhUWpmX3I1RGctNEFfRFFIeTFwQWQyN3FhYkx3ajBySERZd1cxbEdPTGpJdy1JcUJZOW8tbExQcEl4YWtDUVlxa05wYmJXRFRJSnVwclnSAWxBVV95cUxPdWJ0TUtlSkIzZlg3Z2JSQUptNzZzalF1OFVLNGNLTU5ZampSclRmM2syVXhxQ2ZkbmQ0M3N6Um9fOTZ2d2ZwRV9XLWNhaVBSU3ZQQXltNnZrOFRtLU9rSGNSTWR3SlZKTW5ZMTM?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):重大出口管制立法，冲击英伟达中国业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-403
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "标普下调英伟达信用评级至AA- 警告仍有进一步降级风险"
+  quote: "标普下调英伟达信用评级至AA- 警告仍有进一步降级风险"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOMUJUdXZDWlV3QUV4OGV4S0FIWXBxQVhIWlVoZnNfQ0FTSHhra1VfNXNWN0RKS3RsNDQ3NF9pY2oyQW1ud1dhMXR2cFVYVHVHUm1leDQzZ3NiV3JuNTZpSldBN3JmYnNDemNxZHVpZzdLcDZERWtFaUo4Ml9oSnhRaXlOTUpYTW8xMEIzZ3piZjNlSXVzZGVRZEIyaEd4N3ZFTnFtTXo3WmE4WmxvQXRqU3dpb1FtZTlaZEtzdmRfMkJMMUU?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):标普降级并有再降风险警告，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-404
+  date: 2026-12-22
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia遭标普下调信用评级 股价一度跌逾5%"
+  quote: "Nvidia遭标普下调信用评级 股价一度跌逾5%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuAJBVV95cUxNM3RCSlBnUTZkTk1hNzV6ZC1SUDBIVjRvS1FRb0lpSTJVVExLNTRWRklheUQxTmNoV0hGWXJvRWN2bUNfQjJLQlVDVEFtOTczNWRibU1Bck12WURfQXlzbHN6bGkxMk1fM3dQME5rbE56TTZKbVVaWmxYeWRvc0REY1ZRR0tLLU9Ea2U0YXBqaklBTmZYTTVqc3F5bE02VmppdlU1TWM2OUV2TnpuTTFiejBWMFo5TmVUSXVFLWhpS2QzUHJLc2ttU053T3llWlUzeUd4Y2FGZUkzVFZ4bHp3WVF5cDVfVXNod1E0dTZ2M3J6SGRHUzExUlVmVWsza2VBNFAtV01ENkRiS1pnVWp5OG9Oay1fUzNhYkdRX0dTZ0JGdXFQYmZFdXFyYWlKWUNDN2hOdUdFMmo?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):评级下调加股价大跌，财务面显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-405
+  date: 2026-12-22
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "NVIDIA国安争议延烧 美国会通过新法加强对中出口管制"
+  quote: "NVIDIA国安争议延烧 美国会通过新法加强对中出口管制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwNBVV95cUxOc1ZWUTgyUDA3OG9zSVZBRGZHZndTNnhxUHp4eVM5cHJxRS1RbzFLaHZITm96c1hFZTdxZFhMWDJXVTBpam9DVmc2LTlySVpySTNHczFBWDFhS3czQ216dE04OWFhSWZoVzFGY2V5QlFkUVZfTUhDUm9NM05rWklUNnp1WW1xTkVXdUFzUUQ3ZW9wY1B6VXhFN2FnWjg4UHV5M1Q2YnhNSElpVS0zOW5CUlpXMHkxV0dSdGhxby1ybWphUHRkakZyXzZVUUIzME9PMmhlYjYwQjFadWkwUE5TN1dvVXZIbnlqOXp1Y2ppanhUUzJwVjRQOW5yazRoajhmRmQtOTB4bXBTbGpEallRT3pnd29SbEs5T3k3Vnd2d0cxZ1h5NXA0bk1Kc2NKTGdLa1l4TEZ5ZWR6V1BFYzRfUDYwemlkZjlTQlJsVDBxUkV4ZVk0cndzbGFnbUJZX2RuV3Q5d1htR0kxZTRsa0Y5QXRYb29UU1V1Mmxxbjd0SUNfTHlEZl9tYnV1dGZONHhEai1fLTB1cjJQUHRyYzA0dFhpdjUtbzTSAacDQVVfeXFMTW1IS0dVelR6RWc5REI2Z050NlJxVGttZmdJdWt0TnprQkpHd0ZxNnpOOEk0OV9ablN0ZUlaRTRSOS0ybVBkeFhINGttLXRDakMyWHFtV0JOdlhLSEg5V0I5RE9HQjRGUnhtUVV0NHlmeG5hVTNQY3RSYldqS2w3OV91MzU5bC1KSmJvS2hkTlNGWDFobG1neUZ2bkt1SHVoRWNJMFAtUEwxZy1INkpIbWpDOEhjeFp5b29UcTNzdmtoSVJKRjVmeWtQd1VQZUZYTVRlbzI3M1QxNjdDU0E2QkRFZW5nVGFTTzRSMm5JekdJZzVheU1JMGdSLUU0X0VfcjQzbDlzbnF0T0Q5b0JycTg1VjhWbHFtZEg5dTVQTzVuOGxBbFZiMzZpQmxhUjloQ2NCSEl2R3BNaENCX0V5OEstdWx6aDkwWDBvSUFQZHpUNmN4YURVMWhfbGQzempYU04xMkdqNU5xcXowdndwbkpIVG1ZU2dmTmN5T2J3ZEVjcHJRTFZNRWVZemM3cmVwMGNvNlUwU2lURDNNcGZYbTZwVlVDMlVj?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):国会立法涉品牌出口管制，重大监管。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-406
+  date: 2026-12-22
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了"
+  quote: "AI需求降温？英伟达基板核心供应商：2035年的产能都快订满了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxOaUNzYUpRSzN2TmJSZWFZdHRIMnJncXE3bW1PUkx6Zm10b0VRcWR4bkduZXVZdzhGckZxc19ZLS1jUXZWQVJqUHR3YjVfeW9zaVloLXJnbDhBcHdsbTlwSnUyMDRycFRtNC1UYVJhcEk1Y2JCTGd4Z3pBN0c2NlRsc0xjZjBRa2ZlM2luVFB4Wi03RVR2cXVsZG5GdVN6Mzc2cTFoQ1lR?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):供应链订单信息，需求正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

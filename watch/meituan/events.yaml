@@ -2171,3 +2171,19 @@
   source_type: media
   note: "LLM 预分类建议(high):AI战略推进，产品能力升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-22-meituan-141
+  date: 2026-12-22
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "美团发布全新“小美”，推出基于 Personal Agent 架构的个人助理"
+  quote: "美团发布全新“小美”，推出基于 Personal Agent 架构的个人助理"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5wOTVmZENMRWI4ZS1Pd1pjWE1UUzdnXy1wRUpzVk5OZWdlVDgtY0JLQ3hXNEFVdEFPREM1NFVsSE1TVkFoNlpHMk13RWRUT1B6ektqUlBIdXhPUQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力AI产品发布，属重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

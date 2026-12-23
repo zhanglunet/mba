@@ -6099,3 +6099,64 @@
   source_type: media
   note: "LLM 预分类建议(high):Siri延期集体诉讼和解已下达。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-22-apple-402
+  date: 2026-12-22
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果AI战略拐点：Apple Intelligence如何重构人机交互与产业生态"
+  quote: "苹果AI战略拐点：Apple Intelligence如何重构人机交互与产业生态"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mQkcyalkzcGxOcFdJWHBYR3g0aXk4VUtRLUU1UmF0cXhkc2k1bktHZmhoNEdfUFdLZ25WM3gxVmhTRjJmWTJTSF9RNl9Gek1QRXhDXzdYSGFKVkhsanlN?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):AI战略深度分析，有信号价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-apple-403
+  date: 2026-12-22
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Slate：苹果Apple Store怎么了？“美国最佳购物体验”已变味"
+  quote: "Slate：苹果Apple Store怎么了？“美国最佳购物体验”已变味"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBnODRwM051SUZ0N0lPbXkwajRCQzRIUjNOMndra18wVU90c1hLY1VvUXdyb3J5Nldieklpc0c0cmdZZ0hzOTcxU29NTHY?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):媒体报道零售体验下滑，涉服务质量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-apple-404
+  date: 2026-12-22
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "苹果被迫在韩国官网公开承认App Store违法行为- Apple App Store/音乐/TV/新闻/播客"
+  quote: "苹果被迫在韩国官网公开承认App Store违法行为- Apple App Store/音乐/TV/新闻/播客"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5wQXdNNjhXejJDZU5zMy00RmZHYmdEeGZVdUctWjJXcF9NcEFoNnlQNTRia0VPLWlvaVJ1WU9xZS0tVk9IWkh4MWR5aVRRUkpheWxpcGI2aUxnWXNpNVk1bw?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认违法行为，监管相关重大负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-apple-405
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "苹果发布 iOS 27.3.1，修复或已遭利用的零日漏洞"
+  quote: "苹果发布 iOS 27.3.1，修复或已遭利用的零日漏洞"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxPZmJ5T0MyT3ZsZk41NjVXWXpHUWFEWFBHNjNPWHpRV2xDS0FmLUVRS1ZvR05ydHQyNGZwQk5BNFhlMWVxaWtsVk9GaHRfLUVQZG5ZZ0JSQ3A1RnVBOVkzVEtrS2UtdzBGb2NiZFE0Mm1iclBONzV3S2NDS0Y5bVIwaGZtRnRSZVZ2SFQ0dlh5cmJrcU9v?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):安全更新修复零日漏洞，属重要事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

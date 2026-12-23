@@ -5061,3 +5061,94 @@
   source_type: media
   note: "LLM 预分类建议(med):核电合作与数据中心布局相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-22-amazon-333
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "在Bedrock上用GPT-Ada！OpenAI Voyager计划开放受限预览！"
+  quote: "在Bedrock上用GPT-Ada！OpenAI Voyager计划开放受限预览！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlUXJkWlRyOUpCVklUOW56eElfMmF2M2NlXzg1TG1MdWh3Nm01UnZsOVhpYVZXTl9Cc2x4djgySE5wVUNNM1NGVDlmU1JodmhxSzZmOHdwTTN3dXBR?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Bedrock接入OpenAI模型，平台生态显著动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-amazon-334
+  date: 2026-12-22
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊签约无人机配送公司Zipline 2027年合作落地- 跨境电商"
+  quote: "亚马逊签约无人机配送公司Zipline 2027年合作落地- 跨境电商"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5rYkpUcGNKeWtTRV80RVFiLU83b0dIVVpjajVHSDZmV2NNTWVzVEtlRTMzVkNxVzlOQ19pMUFGVGItVm5EQ0ZxRkVDWk0zM3dwRVl1NGNR?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):物流合作签约，业务动态一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-amazon-335
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Amazon改变策略 允外部AI助手协助网购"
+  quote: "Amazon改变策略 允外部AI助手协助网购"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTFBxZW9vbjJfU3lSR2ZDcWtQOW02Vlh5aThwM01FaGI3eXNMWnU1Q3dwY2x3dWExYU1DTUF1TU1Kci02MDZMM3NvUHBzMlBYS0lpRzFTUkNiUDZIUnJHUk54NWRWcFROVXJSUEVSUWJoeEhFUQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):电商AI策略重大调整，生态开放。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-amazon-336
+  date: 2026-12-22
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊核电协议锁定 1,872 MW 长达 20 年，但 12 座新反应堆仍只是研究"
+  quote: "亚马逊核电协议锁定 1,872 MW 长达 20 年，但 12 座新反应堆仍只是研究"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivwFBVV95cUxNNDhqZ19CR1RWSXhPb1ZFb1B3TTFhc2xmV2JkWXN5cEhFSm1ZdWVrY3BnUUFrNTFpMGI1R0NSTnN5ZzBDTTJ0MlhHUGZjRV9oZ1Y3bmRaTzZKVFktSlVCYi1WQktLeWozVy11SElSWkpmSUltZ1RBVWFfd1ZxdkM5RUFWaURyR0F2REYtRVVEdWdUeUpiOTRZbE9URDBuSGFEUF95eVkzbmxXRWM3T1htRDhuNF85RERzWnc4T290VQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):能源协议重大，但属基础设施布局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-337
+  date: 2026-12-21
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "黑客组织声称窃取亚马逊1.02亿条记录,亚马逊否认遭遇数据泄露"
+  quote: "黑客组织声称窃取亚马逊1.02亿条记录,亚马逊否认遭遇数据泄露"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxPZUs2dS1UTFZVaUtYcXZHenBlYUdDVDdUR2hiWnVjUllkbXB1My0zWWVfYzR0OFIwdFpZQ1hNU3NKQmw4LWYtdTBaWHRVNmRteFhqcFVVVGlQUUZFdnhpby1wWk5aaTNJSi1BM2JJMGpKY3lqUXROb2NiLXl1c2F3UG5nZWRuV3U4RkNRQlh2VFJWZk5INHU4WEtoUzBKX1ljNjBoYWdsaw?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):数据泄露指控被否认，涉安全舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-amazon-338
+  date: 2026-12-23
+  dim: W2
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "“Six Hyperscalers Are Expected to Spend $1.3 Trillion.” Can Amazon and Meta Fund It Without Borrowin"
+  quote: "“Six Hyperscalers Are Expected to Spend $1.3 Trillion.” Can Amazon and Meta Fund It Without Borrowin"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixAFBVV95cUxOaDA0UUpLTFBlZW1YMFRTNHREcDZ6QTZhMTlia2dyUUQyOFo5WTBrc21PMjNZQ1hxNE1pNWY0N2lnY1ozNTBGbWxENmtLMEJ5Uk5mM0ZwVzJEX0RyekRJQkJWRGEzMWlkSGNFX1hxTVF0NkVQSzU0OGZRYTU5UjF1V2tLbW5ldDRydnVDNzd5ZWpfRDBkM1ZQTGVwaTRBcVVadFlLemFOcmdWTnh6UThRLWIxeURIREY2UVloZEpCMS1yQXBv?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):超大规模资本开支战略，涉品牌间竞合。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

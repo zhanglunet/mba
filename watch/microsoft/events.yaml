@@ -5453,3 +5453,49 @@
   source_type: media
   note: "LLM 预分类建议(med):微软多智能体系统技术设计研究，技术动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-22-microsoft-359
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软后量子密码迁移再提速，关键目标提前至2027年"
+  quote: "微软后量子密码迁移再提速，关键目标提前至2027年"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFB2UEV2c19fUC1udWFBSTBaaURoMHJ3X1ZXQVU1TW1kTUpQZWZQeTJ3VlF1MWZ4bUZlcXBjR2pQdDRuMnh5N0xZY19JcExiQQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):微软后量子密码迁移提速，安全布局事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-microsoft-360
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软CEO抨击AI公司破坏网络安全：放火以后逼我们买灭火器- Microsoft 微软"
+  quote: "微软CEO抨击AI公司破坏网络安全：放火以后逼我们买灭火器- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE50NjB5LVJTWnR1RWlGa25BR0VNNXRQUXpUa05kdW9Ea0hCSjhkdWN0VUFlM2dIMnFWc3c1Wkp5VUtsMFh1U3llSjBMcjBaNFM4cERNY1JzUFN0Z01fM0tZbQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO公开抨击竞争对手，涉舆论争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-microsoft-361
+  date: 2026-12-22
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "致敬经典Bliss蓝天草原：微软推出Win11新壁纸，还有夜间版本"
+  quote: "致敬经典Bliss蓝天草原：微软推出Win11新壁纸，还有夜间版本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9DdWlaaHUwWENxWDdpSWFLRVVPbDJWakxJbFUzcTZnSE5RMnRFQU5heHFUZjJLbEM5bVN2cVltX004OG9hNllKcEJCTHc?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):产品小幅更新，品牌情感正向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

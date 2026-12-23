@@ -6242,3 +6242,79 @@
   source_type: media
   note: "LLM 预分类建议(med):巨额赠股涉品牌价值观事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-22-spacex-411
+  date: 2026-12-22
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步"
+  quote: "人类航天史首次！SpaceX星舰实现“双回收”，马斯克距离“火箭技术的圣杯”又近一步"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0zeGY3U1g3LW9GR1Rmalhnck9aNEVLa0RuRkFNN0dFcjBfLWUxVndaOUZNT1NuN05SSDBzakZKVk9XNTNEamZtRUFmWnJaelFaSG5sQ0lKbHc3b0xz?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(high):星舰双回收，旗舰重大技术里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-spacex-412
+  date: 2026-12-22
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克与SpaceX向美国儿童的投资账户捐赠28亿美元的股票"
+  quote: "马斯克与SpaceX向美国儿童的投资账户捐赠28亿美元的股票"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMixwFBVV95cUxNRl9kdUUyMllDTDRNbnUzSHBZQzZkTHh3Q0lfVVhManFBX3NZUW0wUHFqSWpPNjZFQVZzT2xnTzBvNE1lSVZqSy1zc3FRZHNxOXRjY0pucGIwUC0zaWhmdGJLMHJmblJQV1VuZWVpaWpkTmxsVy12UVRXMmlsakxsdWhqd21oZnMyd0dyUnVZZGJ2MVpvdVJhYXVIVWdRU3FxU3N4Y3piQkdRcHRoZTE2MW8wVlFrei1jYVRyd05vZkdoSjNIZzUw0gHKAUFVX3lxTFBFV2JZUGlZejZwMVZqbHl1V1FtaTBVSGxVbmdUR3RCLXBsVW5PX0szTlVhY2ZWM1JSR2g4bzR5a0hnNjV3cE9GYTVlYkxvLWUxV19GdFQwSDVsMmxXelZSbFZKS3kycW1lZnhsel9hM2t0aUx4NFEwQlJuQm9La0lkMWlnaUVwQlZvZjhySC0tcXl5cUJBeXItLTJoSm0zbkI5NlVDMXBJbDFNWFNSR2pGRzFPTjJFR2ZlOE9wNlRyNl9KYmtRVXhnSmc?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):28亿美元股票捐赠，公益事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-spacex-413
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克兑现“送股”承诺，SpaceX最新宣布：920万美国儿童已收到股票"
+  quote: "马斯克兑现“送股”承诺，SpaceX最新宣布：920万美国儿童已收到股票"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE5ZN2FUZDhYM1h5Ny1Wd2RfNk1QY29VZWRzSUdYX3NEOUpOSkhNVG5GTlJjU0IyM3gyQjVTN3N4RE9Sd09ISGo2Y3lUb0QzXzRQXy1Sb1JmeHRiNmdpd1IwRTRiQ1o3RUd1RDhFblY1cXVwZw?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):920万儿童获股票，马斯克承诺兑现。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-414
+  date: 2026-12-23
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "史上首次！SpaceX星舰两级完整回收，马斯克：状态良好，将重复使用"
+  quote: "史上首次！SpaceX星舰两级完整回收，马斯克：状态良好，将重复使用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9TR3NvcG40S1AtVy1RVDVfU0dJZUpfaTFadGZyVXNQT2toeGpJSHFYOU12UGQ3V24wWUgyX2dPMklIT3VnUE4yTDBDT1lsVGJGb0UzeVpzY0ExSFpuZEZBMQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰首次两级完整回收，历史性里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-415
+  date: 2026-12-23
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX星舰一塔双捕，马斯克：状态良好"
+  quote: "SpaceX星舰一塔双捕，马斯克：状态良好"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5Wcm0xR09GX0tJYkJfdTJuME9nUmFCTlhObnlWZElqdXBmUUpwTkI0dVNfMWwtLTFMMGJ4b1p5MV9YNkFPenRtNmJ0c3VVdU9YUms0Q2gyOWFQdURncVRZdF8xcnVaaXI4eUJFTDhFWnRKWnhPdUliNHExR2M1Zk0?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰星舰重大试飞成功，塔双捕里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

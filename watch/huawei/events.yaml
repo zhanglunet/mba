@@ -5344,3 +5344,79 @@
   source_type: media
   note: "LLM 预分类建议(med):尊界V800召回引发舆论，事件显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-22-huawei-352
+  date: 2026-12-22
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei and UNESCO Empowered Over 11,800 Students and Educators Worldwide through the UNESCO Campus p"
+  quote: "Huawei and UNESCO Empowered Over 11,800 Students and Educators Worldwide through the UNESCO Campus p"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTE1TbVNmWV90bGtVVW1FYVZhVnpZMlFmeEl5VnJkVU1BQlJkNjBjYkNMeldwTVY2enhfc3FRMFBYejQwaGhwMWxnbWdGcHdvelBkVU9LSjNtT2xDVFBKQmNGTXU2Y19PYlctYllGRW4xWQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, origin]
+  source_type: official
+  note: "LLM 预分类建议(high):官方CSR项目成果，正面但轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-20-huawei-353
+  date: 2026-12-20
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "尚界确认退出鸿蒙智行，标都不要了，华为高管最新回应"
+  quote: "尚界确认退出鸿蒙智行，标都不要了，华为高管最新回应"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9pZzhBMm1uTjNNc3J5XzVVcmYzY255Y3ZKckUyZjdtUmd4QjEzNmctT1JrSjJXdXZ4RzZabzV5azBreEJfaDdoSThWSGdCeXRfbndHSjVCOU1yU3NB?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):鸿蒙智行伙伴退出，生态合作变化。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-huawei-354
+  date: 2026-12-22
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为入选Gartner® CSP 5G-A网络基础设施解决方案魔力象限领导者 - 华为"
+  quote: "华为入选Gartner® CSP 5G-A网络基础设施解决方案魔力象限领导者 - 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE4tT19YeFhYaWNtdXNsZ0ZseTRvUU5WZGhWUzVWWlUyck5NdmdncDdyNUNjT1piU2Q4cXpwVFBhMF91bWlXRVBwT3hKRnBuSU5UOXM3NTJubDFjNmV0SnFEc3MzTQ?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):入选Gartner领导者象限，行业认可。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-huawei-355
+  date: 2026-12-22
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式- 华为"
+  quote: "崖州湾国家实验室发布“繁|未来农业智能枢纽”创新实践，华为科研AI数据湖使能AI4S新范式- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE1zMXdEZGJ3T2JxbUJPMXBkQkNNVFFWMXNIbFZoZ0F2QWJsVlQ4RlMzUm5OTk5LQ3VnVDZZWXM2ZEMzVW9NaF9tZy1jbHFuc2pQSTJhR2JFeDJBS29HY0d3WVJHVTY?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):科研AI数据湖合作案例，正面案例。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-huawei-356
+  date: 2026-12-23
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为Pura X View阔直板手机最新销量曝光：逼近150万台，周增依旧超十万"
+  quote: "华为Pura X View阔直板手机最新销量曝光：逼近150万台，周增依旧超十万"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTFBGU2VaYnpmRVhsQUZKNFl1RHBGcHZadVlOejJvS1JmOWw3QzZ5aHUtQ0ktMmtmQ1l2WWZESzdjR2tJVFNLUnhZanJQT1YtQ1dtVUwxZmU5b19iYmZBeVVlN1VRQ0VXSWJQM3ZkYnhMQ29BcVlsazc2a2d1LWFFZw?oc=5
+  fetched_at: "2026-12-23T02:25:40Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):销量数据曝光，具市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
