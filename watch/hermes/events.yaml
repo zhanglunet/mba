@@ -1957,3 +1957,19 @@
   source_type: media
   note: "LLM 预分类建议(med):产品选购比较,涉品牌包款口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2020-09-22-hermes-127
+  date: 2020-09-22
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Share and dividend"
+  quote: "Share and dividend"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9XaTBQMzRaREVQT0ppRFAyUzN5aFVmSkhBTGp0dWNVcWVhSW91THA4RlVYS1JBUGZZeE5xRDQ5X296MjZWbDJyRGxxZXBlQWdGTEFSUDZjLXdndW0xYzJUNg?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category]
+  source_type: official
+  note: "LLM 预分类建议(med):官方财务信息，财报相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

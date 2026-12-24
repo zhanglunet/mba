@@ -1309,3 +1309,19 @@
   source_type: social
   note: "LLM 预分类建议(med):GLM横向对比评测，涉品牌实力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-23-zhipu-083
+  date: 2026-12-23
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "智谱开源GLM-5.4 AI模型，总参数754B"
+  quote: "智谱开源GLM-5.4 AI模型，总参数754B"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBlLWc3cXFITmRYMV9yQ2w5Z0RtWTR5ZllZOHhWeEhxLTYxZmN5dFlsZWIzeEI1TU1OdjRFN2ZSdGVWcWEtcVB6bURGX0U?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰大模型正式发布，754B参数。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

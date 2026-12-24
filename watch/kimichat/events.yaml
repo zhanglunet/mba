@@ -3142,3 +3142,124 @@
   source_type: media
   note: "LLM 预分类建议(high):新多模态模型正式发布，P0事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-23-kimichat-205
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "实测 Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口"
+  quote: "实测 Kimi Flash：定价与 DeepSeek 拉平，月之暗面补齐小模型缺口"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1YaExoTkFnZmtsVzJUdnZBdTRuUE9zcFFuTzk0cGlORVBUak4zOGVhN29GdUJnaFhWOTRVaW9KcWZIN0Z6bnBEUTZPc3JmaXh3ZG04bjBNS1A1V3dw?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):小模型实测对比，定价策略信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-kimichat-206
+  date: 2026-12-21
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Mistral 5 对比 Kimi K4：K3.1 Pro 才是真正的对手"
+  quote: "Mistral 5 对比 Kimi K4：K3.1 Pro 才是真正的对手"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvcmhwMlNScDJEVVg4Zms0VmIzbHF1UDBMenRJQTRCeC1lam8tT0J4dDhaa0VWQmZWcjdVTlVTT3N4R3RqTElKOUliM2x0QlRpOFN3NmNibkprOFQ4UWsyX3hlUTkzTUlQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):竞品对比评测，正面提及K3.1 Pro。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-207
+  date: 2026-12-22
+  dim: W4
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "汤臣倍健正式签署7000万元月之暗面F轮增资协议"
+  quote: "汤臣倍健正式签署7000万元月之暗面F轮增资协议"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9wNmJobXN3SUZJRjJmUHlZN3RZWGhrZ1J3VHV0azBITzhCei1lOXRrUzJia2JqTFFRRW1YWm83OUVUTGhwWXA4bVZFejI?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):F轮融资增资协议签署，金额明确。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-kimichat-208
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi K3.2 Flash登顶Code Arena开源权重榜 成本仅对标模型6%"
+  quote: "Kimi K3.2 Flash登顶Code Arena开源权重榜 成本仅对标模型6%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE53bFhmbmxxYmFfeDI3UEFqV3BIMmhIME5hRGpwUERqektLVUpnOWZmUWRrclU1ZEtMbC1NeTB1VVBNRk1xNzA4LUh1QVg?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):登顶开源榜，成本优势显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-209
+  date: 2026-12-22
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面发表首款Flash模型Kimi K3.2 Flash｜即时新闻｜产经｜on.cc东网"
+  quote: "月之暗面发表首款Flash模型Kimi K3.2 Flash｜即时新闻｜产经｜on.cc东网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxQbjVOWE8wTGh3TXBOXzhiTnRDNFF1WVY0ZTR2cEFQcXdYVXlLcGtpcVJ5MWkwNFhNZDY2bWcySFMyZDllME1tNy1SRFBXY2hiTUYzYmRaekdxUFdJdGYzNVFiWnc5Q3NmZV8xYk1TU2plLTRGSXVIUGszR0JuSzcwekFIc29MNHJkWjJ3T2VEcENrOWs?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰Flash模型正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-210
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "从 100 万到1725 万，月之暗面半年完成了十多倍增资|北京月之暗面科技股份有限公司|杨植麟|增资|注册资本_新浪新闻"
+  quote: "从 100 万到1725 万，月之暗面半年完成了十多倍增资|北京月之暗面科技股份有限公司|杨植麟|增资|注册资本_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1ndUROU0l0emNuQVZDRDczbkNnYllZVnpNVU1mWWE5N2NwV3V6MDUyVngtS2JhYlBpbmR1TXZfUEllSGRHLTR0ODYxVkZock93eTcxRDFQNGhvRENyTjg5eVptYw?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):注册资本大额增资，具实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-211
+  date: 2026-12-22
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "汤臣倍健战略加注杨植麟 大健康巨头加码新赛道布局"
+  quote: "汤臣倍健战略加注杨植麟 大健康巨头加码新赛道布局"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9fZkpZQkZUbjhHRGZ1cEl6OTdMZnBmNlQ3cGVJaFNVT0c4azNBamExWTBuRVZDbWVCUDEyRHB6ZkQzel9sMHNvN1VQZ3JmbHQyRlpZ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):巨头战略投资关联品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-212
+  date: 2026-12-22
+  dim: W5
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "月之暗面Kimi K3.2 Flash定价降88% 国产芯片适配"
+  quote: "月之暗面Kimi K3.2 Flash定价降88% 国产芯片适配"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxOSTkzSGE0UHpaSlBQYkF4Qk9pcUV2MVpmR20weDdxYVl0MURfU0NiZGQyaWtjNXVUcExoVlFIZFUydWI0eHpuR0gyMFV6STlEVGxhRmRYbkNiakpaYW9nVWpmTldub1BhYzdFYnhGZ3huckNMMVBVMzdhUGh5VlNBdVBSZGtGYzIzcGc?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):主力模型定价与国产芯片适配。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

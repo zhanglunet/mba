@@ -6160,3 +6160,79 @@
   source_type: media
   note: "LLM 预分类建议(high):安全更新修复零日漏洞，属重要事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-23-apple-406
+  date: 2026-12-23
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "苹果账户换区新规：1月21日起从中国大陆切出去，90天内切不回来，家人共享组织者一改全家锁"
+  quote: "苹果账户换区新规：1月21日起从中国大陆切出去，90天内切不回来，家人共享组织者一改全家锁"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE94ZHlQaXpWb2hjZG1UYkFKSllUTGM2dDdkbXgzTkh1ZG1JNWdGTnA0WHRmc2NLRnZUVjZvWmVVLWZISExBOVo4bnI4NS1DWlU1U2laU0tsMVNZQmtX?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [identity, category]
+  source_type: social
+  note: "LLM 预分类建议(med):账户换区新规影响用户，有政策性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-apple-407
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果请求法官驳回OpenAI商业秘密反诉- Apple 苹果"
+  quote: "苹果请求法官驳回OpenAI商业秘密反诉- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QWC1vQWEyeXNKZU9vTjdlZVZkVGdmTENNYXRXV0VNT2dxVnkzME8xLUJteFhIQ3pyRTFBMXVSVTBxQUFXZFRoVGRQbXBlZkdIX1hZejNBR05GMHI1N2xseg?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):苹果涉商业秘密诉讼，程序性进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-apple-408
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Apple ID换区新规落地：切换国区需手机号验证，还有90天等待期"
+  quote: "Apple ID换区新规落地：切换国区需手机号验证，还有90天等待期"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5TcVYwTkR2RXQ0Um9POGx1Rk53Vk9iRlRVTGRNdW5KWTNkYmZzYy1SQ2JtSzRpejBFQlE0UzRCWV83cFlkX1h5Vld0UmkzalRZVDVV?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):账户换区新规落地，影响用户体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-apple-409
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果2027年新品大曝光：超过22款产品，iPhone迎来20周年大改款"
+  quote: "苹果2027年新品大曝光：超过22款产品，iPhone迎来20周年大改款"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5XX2lOaWVtY2pmVFNsS04yb29mT05oUGRyVDlsSFpDZjV1ckd3UGVBYVFjODhhOEdZUzhXdXNJUzUxMkdMMGdTemRKZXJsWEttUzVWUXE0aw?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新品路线曝光，iPhone大改款信息量较大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-apple-410
+  date: 2026-12-23
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "苹果OLED触控屏新款MacBook Pro销量低迷- Apple Mac"
+  quote: "苹果OLED触控屏新款MacBook Pro销量低迷- Apple Mac"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuR29fNDJTaV9pN3FoRW53NUpvOVZVRnJNcC1Gb0pxMEEyeVpqM2c2d0ZDRmJQb3R5X2lBQ3Qtc0FON3dtakRtRGZ5UXFVNWZzamh4aEdJOWFwSTRpQU9RVg?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):MacBook Pro销量数据负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

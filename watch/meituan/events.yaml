@@ -2187,3 +2187,49 @@
   source_type: media
   note: "LLM 预分类建议(med):主力AI产品发布，属重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-22-meituan-142
+  date: 2026-12-22
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团这波真省心，直接把整个本地生活装进了 Personal Agent"
+  quote: "美团这波真省心，直接把整个本地生活装进了 Personal Agent"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0wbWYzd3RhTlV1LW83bHkzWkVXbVZKaFdPcW9oajNZMld4TWNPVkotVHBZRnZXdEJxS2VMWTVMTWtIQnBtU1VzNDVkM1NNMEpuWjJJOGRBX1dpNEdq?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AI Agent产品体验，社交口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-meituan-143
+  date: 2026-12-23
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "香港株動向｜美団-W（03690）が4%超の上昇、UBSグループは11月の食品デリバリー市場シェアが55%に回復し、注文数が率先してプラス成長に転じたと指摘"
+  quote: "香港株動向｜美団-W（03690）が4%超の上昇、UBSグループは11月の食品デリバリー市場シェアが55%に回復し、注文数が率先してプラス成長に転じたと指摘"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxQT2JkaEw0VWViQWdLSzROZkZ6UjgxaVJwNXVwNmtlRm1ZU2JsVk80c0FBYVlHVVhMWGlwanZ4T0ttVDU4TTNYa2p5SVRud2ktM2gwNDhmazM4bjRBUEdnRl9YVHBtWHViM3p1cE40SXkxYzlmVm9MUVFuTnd0OVNqMm5GY185NG0ySG96Qm45MDRtTGVLOGVoXzdwOFF0Q2Ixblo1c3FB?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):UBS份额数据显基本面改善。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-meituan-144
+  date: 2026-12-22
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "币安上线快手、美团、英伟达三只代币化股票ETF，挂单零手续费"
+  quote: "币安上线快手、美团、英伟达三只代币化股票ETF，挂单零手续费"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMDlZMTQtdVBqRWJDVUl0ZXFOVUlEbmlCMGU1b1h0dDMzaC1JWW9zXzU0QWJJNkgyc2llMnV2TmktNFo0c2FyaHFkVjdSQjlFb2p2bnNkd1pzUF9RU3lDUGJqQlhoU0pOZkJRSHZQMExGMkprVGdTcFJlb1NkTmEtWXk5S2hBSkVxRmc4RDQ5ZVBNRkJPelJieFhaTWlWMVg5d2lQcWNtdnZtdnVGaGRDTnVrT3otdDlJdHJVdHh2YTJneHhGd2xVSW9yYnZHRFoxSmlJQw?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):代币化ETF上线涉品牌标的相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
