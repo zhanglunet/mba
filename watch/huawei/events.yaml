@@ -5420,3 +5420,94 @@
   source_type: media
   note: "LLM 预分类建议(med):销量数据曝光，具市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-21-huawei-357
+  date: 2026-12-21
+  dim: W7
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "华为FreeBuds Pro 5蓝牙星闪双模真无线主动降噪耳机测评报告"
+  quote: "华为FreeBuds Pro 5蓝牙星闪双模真无线主动降噪耳机测评报告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE12eHlHcjQtakF6anRzNnVfa1Jmd0hERW91Q1RFdjdNa2o2bnVDc0JxNzJ3aUtzdDdzRXRsbFZPRXhUS0xWYlVIZ1NOSk5XSy1wY1I3bE05UDlyaWd3?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [identity]
+  source_type: social
+  note: "LLM 预分类建议(med):产品第三方测评，口碑参考。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-358
+  date: 2026-12-24
+  dim: W1
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "华为HELAS联名款表带将于12月31日开售 售价529元起"
+  quote: "华为HELAS联名款表带将于12月31日开售 售价529元起"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE96UmxtNThwTjZvN05wWGpLbGRHR0pSdk1selZ1RGhqN19fYTBVOElaWWo2aWczV3p0VllsYjAwUldBTHBNRk5oSnFfaEt4S04yNDdTZnpjRm5tWm0tZE5mRVJxTWVXeTZxWlVOdm5SbVpKendqUkFZazE2TzVXOVU?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(high):配件新品开售,信息量小但属实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-359
+  date: 2026-12-24
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为智擎DriveONE拿下吉尼斯世界纪录"
+  quote: "华为智擎DriveONE拿下吉尼斯世界纪录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPdjJjbUloSURKT1RUaVJUWlh1WmVNWlBrb1RObkZtSElEOWFXT0FRWEo5U09laXFtRzJBS1lxTzQyd0VzWi1NNlFEdmpjT3NEeEg4Z2U1VFpQcm8?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):吉尼斯纪录,技术能力背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-360
+  date: 2026-12-24
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "华为发布Mate 60 Pro 国产7纳米芯片麒麟9000S亮相"
+  quote: "华为发布Mate 60 Pro 国产7纳米芯片麒麟9000S亮相"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxQRFVweDQ2SU5nNlVmS2lWLWRsSGd1RUN3TmlhX0RrOXh1U2hKTU5UWU1fcWRMVk5mcUo4U0NVQTAycTVnOEhBY3pNVmU3QjFqRVluUExybm9zelJGckc5R2dQSUY1eTZ3UGd1aDNjX3R6NUhEYjkyUkdGS3JpSGtGdE1n?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰手机与自研芯片重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-huawei-361
+  date: 2026-12-23
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "HUAWEI DriveONE拿下吉尼斯世界纪录"
+  quote: "HUAWEI DriveONE拿下吉尼斯世界纪录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTnVNcm5JUDhUYk1BaHpjbkhGd0YtbVJOdnROaTM5VE5iWG1xV1A3NHYzMFpyRGJoOExSQkpLOUJ5WVo3UHlFcmJoZy1lMTNuaXdESkJHT0l1MWkxdllBNG1jU2lqQ0VaT2Fj?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):DriveONE获吉尼斯纪录，品牌技术荣誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-huawei-362
+  date: 2026-12-23
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为官宣WATCH GT 7与HELAS联名系列表带 12月31日正式开售"
+  quote: "华为官宣WATCH GT 7与HELAS联名系列表带 12月31日正式开售"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTFB6QlBSVU1zZTdzQzJzMF9sTVVsYjJkTm1rM005bkRlWmlLelg5UnVuRFRBQ3FHOF8tS3IwdVFQeHJoejB4cFBoRHB0NmhsMGJINkpVelNBUkQ1Z01wbFNUUlExcUIwclRYc2dhS1IteERrVklYY2c?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官宣联名新品开售，属常规产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

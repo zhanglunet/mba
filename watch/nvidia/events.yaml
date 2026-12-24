@@ -6171,3 +6171,139 @@
   source_type: media
   note: "LLM 预分类建议(med):供应链订单信息，需求正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-22-nvidia-407
+  date: 2026-12-22
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？"
+  quote: "英特尔获字节、阿里、腾讯超 200 万颗 AI 芯片采购承诺，能填补英伟达留下的空缺吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVRndMOFBIYXBHeFBGbFlERWFDaERaOGwtM3hIZjBLX2pDYTNhdlJHWGVaR0JzODR0TFBiUUxEQXZPdnFGckt1Skl3Tl8zaVhCdHdGRUlla0JOWm5HY0tF?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [origin, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):中国大厂转向英特尔，削弱英伟达市场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-408
+  date: 2026-12-22
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达开源 NOCA：电脑操作 Agent 的 5 道管控闸，权限锁在模型外面"
+  quote: "英伟达开源 NOCA：电脑操作 Agent 的 5 道管控闸，权限锁在模型外面"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TQ1REUkk5WGoxaDZBeVhaVldtcE9ZSHNrandSb2dhR2t0SnQtUGtwWXpPd3hKV19OZXluNW9RNnZEODBtTlJPc09sSktRNktFbVVoWFdNTnRNVUpH?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):官方开源安全框架，技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-409
+  date: 2026-12-23
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达NVIDIA App被曝存严重Bug：截一张图就可能导致CPU高负载和SSD大量写入"
+  quote: "英伟达NVIDIA App被曝存严重Bug：截一张图就可能导致CPU高负载和SSD大量写入"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Yb2NfdDV5TEJXdzlUTHNxN184c1ViNEE1UXB3R3hfTThJdnFZdnNKa1JEcHdWTklkeW85Uk1aR2dCZS1UQWU5ZVlHZVQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方App严重Bug，负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-nvidia-410
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "“这家公司”成英伟达（NVIDIA）最大客户……明年光AI芯片就将豪掷334万亿韩元大举采购"
+  quote: "“这家公司”成英伟达（NVIDIA）最大客户……明年光AI芯片就将豪掷334万亿韩元大举采购"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTE5qaGhlYUhlanhfTzRsV3ZIVXdveENKUEpTZmVTZW5ETE9tVjBkZVZkLWZ0Ny1hdEhESUZjdTJ4WS1OSjJyZzVmYXU5TlhpaG8?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):大客户巨额采购，正面但属传闻性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-411
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达成立临时运营团队 应对黄仁勋无法履职情况"
+  quote: "英伟达成立临时运营团队 应对黄仁勋无法履职情况"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxPUFVVVXozY2wxWHJNeEFrSHdaZDc3c2xZZHFuZ1oxQ0NKN1ptb29MR1dXY2tVOTVJendBRGZ3VG54VERGU3U5TUxndjRhWmpCUGdzWVpIN091LVpCQl9reWNuRDV2bnl1RGJZS0NfcElqcG1RTk9wV0tlRnBNaWFmbjB1cG9uTUVUWUl6ak5LWG5SZ3NPbExGWTViUXhFMEJnRlBYWW1BSi1sTks1cEJn?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):核心高管履职风险及应对。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-412
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "美参议员促司法部审查Nvidia(NVDA.US)130亿美元收购Hugging Face交易"
+  quote: "美参议员促司法部审查Nvidia(NVDA.US)130亿美元收购Hugging Face交易"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaHZaeVIxZW94TGQtRjRwLWFjWlEycWc0TFR5NzNkQUFoMWxHYlFweHR1ejdUOEVlcFdMSlp3M2NrUGxnV3FuWWhqNUcxRE00Yjkwb243R1NJa2VxLXFoMGdZbnhucEp4UVpYOUxJVkQwM3RnQXM3bFRyY0RDd2dMZVpNYU82MzNKdFRj?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):参议员促审查大额并购交易。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-413
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达今年豪掷至少700亿美元押注AI行业，明年投资狂潮料将降温"
+  quote: "英伟达今年豪掷至少700亿美元押注AI行业，明年投资狂潮料将降温"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxPODZYMEREZThoNTRocDl0cVFPb2NhX3ZLNmw5eTIxLWpSNTNnRGk3U2ZkcFNVVTY0REtqWUY2c2pJbnhIY2RudEhib1pOX0hHeXdPWmlNYks1d19pZmNjRGlFM3czVURoMFJrUUR3elFlRGY4OHlTRjF4OGZFSmpicjlheXQ2OEpmMmJoemNkMnhCcGM2ZHhSbXF3aERSQQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):700亿投资布局，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-414
+  date: 2026-12-22
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Seeed发布基于英伟达Jetson Thor T5000的边缘AI计算机"
+  quote: "Seeed发布基于英伟达Jetson Thor T5000的边缘AI计算机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBnYV8tOUo3SDlBQXRER2lIanJNV1VxVDg0ZFh5SGQ4WUxhMWNtTzhJanZSazd3WllGWjBvTEp3QlZoczVrMjk2Uw?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):生态伙伴基于其平台发新品，利好生态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-nvidia-415
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "标普下调英伟达信用评级 股价收跌4.6%"
+  quote: "标普下调英伟达信用评级 股价收跌4.6%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxNMFk2aWJ3bW5EM1YxNXppU055OHJSSlJmQVdadlNTaExPNFdaXzlqZGZZRlNFQkIwNndQQWNBNFAyel9IOElqR2l5QWZoNUZQZHBQdlRkRHV5OHpfZkE5dnNXc05CbThjWkpXQUpRdEVIeUVKbHZCWkY2Tjc4R01wRlNMQkptaTNnMDl2N3BvaXJKZFlRWk9R?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):标普下调信用评级，财务面负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

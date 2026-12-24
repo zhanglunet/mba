@@ -2261,3 +2261,19 @@
   source_type: social
   note: "LLM 预分类建议(med):AI存储战略访谈，含高管观点。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-22-lenovo-147
+  date: 2026-12-22
+  dim: W8
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "参议院通过新法案，限制向中国出口先进人工智能芯片| 加拿大新闻网"
+  quote: "参议院通过新法案，限制向中国出口先进人工智能芯片| 加拿大新闻网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4gJBVV95cUxPY1Y5UmlOSjFBREYtaTFXNVoyX2VkUUdSdmFMc3R3bFYxa3gyRHdSSlB6bWI0U3dsMHkydnBDaFFiQkFXbVhKdkl4RFY0OUx5M0duam1pNEMwOGhUbXYxZU5MOHpna2Z4YXpKZ0ZJbm9YaGt0amF3MW15REFITVlmbHE1dndiSUFDZmpKUm9ELXBMbGhHbmU3QldCMXZBUUI3RlFnYnhzekw3dUdBbGg5V3laaDV5ekFIOFBiWE8xUG5TeW1MYmh0Y1prTGx2dXhWTGFnVjhMR2tpc0ZvSkJjb2VtXzVUdDNHcFJ0c1VCclEtaDZQbms2UkdLcEhkbEVaXzJMTTl0SUdqamxTUHpIVkJyLTlMWlU2QkJyNXZOdUZScjVXOG5fUVVUN1haNzIySTRndUVhQTVUWEh2RFE4dFF5MDBlLU9XeHlMRVgzSURlWDZaemMzZ0lLclhFSGloZFE?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):芯片出口管制法案涉联想供应链。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

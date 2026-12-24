@@ -5152,3 +5152,79 @@
   source_type: media
   note: "LLM 预分类建议(med):超大规模资本开支战略，涉品牌间竞合。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-23-amazon-339
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊与无人机配送公司Zipline达成合作"
+  quote: "亚马逊与无人机配送公司Zipline达成合作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5GRjJhYzRJTFJlbHkwZkdGand6bU85OERINXh1dDJ2bGVSd1N0Yi1ZNVBXRWdIbVhyWkNHbHFzd3N2Q0F4Yldfbm9PMzNLZ0ZSaUp1T2EyTHJwY3BRTTF1QQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):与Zipline无人机配送合作，业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-amazon-340
+  date: 2026-12-22
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美国亚马逊锁定核电长协带动股价上涨"
+  quote: "美国亚马逊锁定核电长协带动股价上涨"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE14NDlXNzFxQVZnaUtDOG1NeHh2TjdfQlF3YTFMb0FfRzk3NU4xLXcwSmdGaS1oRzlsX09BVlhPRGl1WkZDRktGc1BUNnFEVGlNM0E?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):锁定核电长协，战略事件但涉股价。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-341
+  date: 2026-12-21
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Instinct接入Amazon，AI助手可搜索美国站商品"
+  quote: "Instinct接入Amazon，AI助手可搜索美国站商品"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQbkZXelF1V1M1N1l6RlJGU09Ld0plQXhIS21jOWVNOUN6M3lPN3RXSkg0U3BwbkRmbmRodFVPdWFGUkNjVVBZRjV2NWJ3cUFhQ3JYd0s5LWhqcW4yb004MGlaZnFKQ0RZWUFSaUtFeGpRWGl4Yzc1aGFXN0NoYkVnMVQxZkRUV2NnZ1RrVWJma2lOUWFOOUNkQ3F3?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI助手接入购物生态，渠道拓展正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-342
+  date: 2026-12-21
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊与 Zipline 合作，加速美国无人机送货竞赛。"
+  quote: "亚马逊与 Zipline 合作，加速美国无人机送货竞赛。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxOOWpMVHI2YXhHS3JBcDJlWkYzTC02dUxIMXpGdXB2SnNWSGtHclNBNjhFUnM3bkpSaTBPcFpBTDB5dUNMTzVPY1RWWk9DZkM5bURRci1fOV9maFF4cTJDdmxRLS1NLTZwcHJrVGVnS0cwZmZUWkpadEViV1ZiMndNRnhhdlQ1XzZKV0g2QmUxbE5HZ2VDbUdmSUNJM0pDUQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):无人机送货合作，物流业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-amazon-343
+  date: 2026-12-21
+  dim: W3
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "Instinct 将亚马逊购物功能添加到 iMessage，无需关联账户"
+  quote: "Instinct 将亚马逊购物功能添加到 iMessage，无需关联账户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVlNFSkNUSWVGQS1rdnItQ0RON2pzdmJUMjZmWHZUVXhtOHY5WUFENjhrdWtzeUQ0T2dkRHNlWkpwaXk1VHBmRy0wNlgzR1doSXhFRUFycUcwWDBnenM1SXpoNHFLeUd0Y2RMdXFaTl9IV3dscEx5Q0t4Q0ttNDNmb0lOaS02cVVsUTVGS25qWkJ3TmJWWHNSREN6b0RTVkY2NUQ2a0tneEtFLTdZeXpDZU02eW9QdGluLUhGZEdfZ25EWlE?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):购物功能扩展，轻量正面动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

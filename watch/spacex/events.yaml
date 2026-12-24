@@ -6318,3 +6318,124 @@
   source_type: media
   note: "LLM 预分类建议(high):旗舰星舰重大试飞成功，塔双捕里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-22-spacex-416
+  date: 2026-12-22
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？"
+  quote: "‌SpaceX 股票现已交到 920 万美国儿童手中‌，会形成卖压吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5xdnJuM2FKT3dJcUJ2dVRZSVRFWDNtNm1FbTRDWmRrUWVsbU1IRzNScjB4TUxhaUZHV2xZOU41WW82dUpTQ1djZ0s4NklDWkxzZkFPcmZua0NJNDZORzNF?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):持股扩散传闻，仅涉潜在卖压。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-spacex-417
+  date: 2026-12-22
+  dim: W4
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "星舰第16次发射助推器与上面级全部回收成功，系人类首次完整回收轨道级火箭成功实现「双捕获」，意味着啥？"
+  quote: "星舰第16次发射助推器与上面级全部回收成功，系人类首次完整回收轨道级火箭成功实现「双捕获」，意味着啥？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1BT0JYczVERHZBbkVOZWdlTlBmSkJDdVpxZzZaWVdkazQtbWtmMkVUUkFuNXhiS3BCODhCY25XeTNkVnJYLW5FLWxvcGR1bHVxR0hQbVFzTjBKWU1LUmNB?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):星舰首次双回收，重大里程碑事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-418
+  date: 2026-12-23
+  dim: W3
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达、SpaceX突传大消息！明年拟狂买2500亿美元芯片！"
+  quote: "英伟达、SpaceX突传大消息！明年拟狂买2500亿美元芯片！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFAyOUVGUWtpc0luMXlSekloQjVkb1hOZ0VwUjJEaFlwa3V6OXJxeUtoSERnTVlvcWlHcThvSlNpTXB6bHFxRW40VjlDUXRVT09RMUczelVodzJ1bU9iN1lDbA?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):SpaceX大规模芯片采购传闻，涉供应链。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-419
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX首次承认：是我们限速的"
+  quote: "SpaceX首次承认：是我们限速的"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTFBtczdkdnVPNWdQVG1rcXpDaWdVMXk5Yy1Cdlp4TFJxeG0xU3VvMVRpa0tUWldoOU95cWlZM0NHSkZSQlYyNlQ0Y21OaklLU1oydlFOVUJCMk1PSWlaSlZuZjRJQnpHMHZoRVAwZkF0azdIdWM?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认星链限速，涉信任与争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-spacex-420
+  date: 2026-12-24
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX星舰第16次试飞成功 首次实现轨道级火箭两级完整回收"
+  quote: "SpaceX星舰第16次试飞成功 首次实现轨道级火箭两级完整回收"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE42bmZSVUhRc1NFN2xQbG5hSEoteWV1czF4NTVMRUlTTGx6QlVWQURWRUNvQmZHUkxVSENUdWk5bHdEZGRaVDlfTTgtUXJxUnZwRjFvZXdEOGpZa0MxcllVMEljX1A?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰重大试飞里程碑，两级完整回收。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-421
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX：在星链限速后，发现乌克兰存在“大范围”未经授权的无人机使用"
+  quote: "SpaceX：在星链限速后，发现乌克兰存在“大范围”未经授权的无人机使用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNckZwOGVfRmc3OEI3Umx3VnZPNFZ4dkFnR1JJQXNXa3g2V0JDTTRlTWtQaE1yOEt3MmxOemtVaW9DN2thSkc2MHlaQVVsYi1sN19JQm1JS3JYTHEzdWNvZVRmSFdneWQ4TTdPczNqYWJySnRnR0dSdk9XNTNwX1BxNUR6MFlZUXM?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(high):星链涉军事争议，地缘敏感性高。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-422
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "黄仁勋设继任团队，SpaceX供货优待面临重估"
+  quote: "黄仁勋设继任团队，SpaceX供货优待面临重估"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1aUHpyVEpkWmNlWjkzeHZtUXYxbE90QUVwV01IZV91d0ZDbkVGb25ueTVuSEVzcVJOY2VOUElBZnhoTS1IY2tDUVdBQnJ4eHpSMkM3cnFvYW5GbFhOMkFfcg?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):供应链关系变动预期，信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-423
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX披露限制乌克兰星链原因：部分线路被用于无人机，合同未授权航空用途"
+  quote: "SpaceX披露限制乌克兰星链原因：部分线路被用于无人机，合同未授权航空用途"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5uT2NwYjBUdDY3cWlsaEdvX1ktc2NQVklNd1pXUmNiUF9JemJCLXl1S0Utem1TMEk1QkdOUWNNMmY2UnVEZkVIYkRrejg?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):星链限速乌克兰引发争议的实质披露。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

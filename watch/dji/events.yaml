@@ -1765,3 +1765,19 @@
   source_type: social
   note: "LLM 预分类建议(med):涨价引发护城河质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-23-dji-115
+  date: 2026-12-23
+  dim: W8
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "IDC：大疆占全球手持智能相机市场73%份额，与影石合计超九成"
+  quote: "IDC：大疆占全球手持智能相机市场73%份额，与影石合计超九成"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiekFVX3lxTFBPUFNBRDQyYzR0dzE2ZTBwZWJYSUYtQm9TNjB3ZHVJQXlYNU55cVRIRWhFN1RIM3Z0YlNMSmhfUnN5TllWSVlFeC1PSXVTanNVNy0wYUVMbThreEVrNl9CaXNzLUFuUW1wMGRCV3pNT0dhU1JoN29rU2Fn?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):权威市场份额数据，品牌地位显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

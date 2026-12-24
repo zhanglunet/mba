@@ -4313,3 +4313,49 @@
   source_type: media
   note: "LLM 预分类建议(med):商业模式重大转变传闻，未证实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-23-deepseek-283
+  date: 2026-12-23
+  dim: W2
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "DeepSeek准备收费？亲测一轮对话5分钱，仍然免费，成本账已摆在眼前"
+  quote: "DeepSeek准备收费？亲测一轮对话5分钱，仍然免费，成本账已摆在眼前"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBJTEdrUERfQ2wzTG1CQmFYVnlUQnVFY01VQ3E2eVpYOXo3SXF3cWJkVzgweVhZY1BlNXVUZ29NbmJLMFVvRS1RUlEwbFVBdHBORVIxTFhSbHdRTnlj?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及收费传闻与成本讨论，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-deepseek-284
+  date: 2026-12-23
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "免费AI时代结束？ 传DeepSeek将收费 查询天气收几钱？｜科技前线"
+  quote: "免费AI时代结束？ 传DeepSeek将收费 查询天气收几钱？｜科技前线"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi0AJBVV95cUxObEE4ZGlBTGszY0NHZ3FTeGlDcGZJVlVCNnVmWkhjeDNVenh1TWx1eFJqQkdfT05nYnFsdVJRVWIxYTh1czBFZ0JyQlF1cktVZUczQ3FBLUI5dnJTNU85SG0ySHlLX3dTQlFOYmo4MGdOYXQ1QWlYOUx0LWNqZXNXUldrQXhIQmltVmt3ZWdIQjZxNk1PbUd3endHRUdKSEJEWWkzbHF1U0xoazhFaFpIUGF5bF85TGZlZDZTSzZxODJGYTE4WHpET1RwTGZmcjV0OEg2TFhmaEFsemVqZ0FrSWFib2VXa3ZZc0xiRjRUUUoyRXhSZGg2SGVJYWVvczNXamo2TERaekY4VFE5Rkc4UWxkc3hkdzNyVUtLUGJDR1oyX3c5SmJ0WTlJVkdZV016RVktV1hWOU5pcE1fb2NfNktNa3Q0a1BONFZlTVhkSS0?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):收费传闻报道，属商业动态但未确认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-21-deepseek-285
+  date: 2026-12-21
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "报道：深度求索计划首次向网站和移动应用用户收费｜长桥证券"
+  quote: "报道：深度求索计划首次向网站和移动应用用户收费｜长桥证券"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vcWIxTFZ5azJtdVJHQmpQQ25kcTNrSE1fZmluZGM2TXJkTEoxRG9kRVlnemJZYU53RU4zTnN4dXQzNEJTOVhoTmZiY2M2TG42TDR5SVVn?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):商业模式重大变化，非官方报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -5615,3 +5615,124 @@
   source_type: media
   note: "LLM 预分类建议(high):投行上调目标价，属资本市场信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-23-tesla-370
+  date: 2026-12-23
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉向私人客户交付首辆Cybercab"
+  quote: "特斯拉向私人客户交付首辆Cybercab"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFB4QTUtVEh6WkNHcDJZdzg1aU0xUEdYR2hMeWI3VXctUXdlMTR0Q2dONTNEa3hURk1YM00yWU1aUEhwT3NRWDdBbXBJNnRPYktRQjc1ZEVMaFVDeHFaOVZkYQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰新产品首次交付，重大里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-tesla-371
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD登陆瑞士，欧洲已覆盖13国、明年1月有望在欧盟全面推送"
+  quote: "特斯拉FSD登陆瑞士，欧洲已覆盖13国、明年1月有望在欧盟全面推送"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE9ZU3BkcTZOU0JmX0xSRDNkanR6enhsaEluRlhxWm1mb1JwQ1RrQktTSjFyRkhBSmZwU0Q1RVRuRU5JUi05RjRhYkdtRmVvcldQU0lhSmhSNjBmb1p0Rm53elVZdjdCTVdycWNtZDR2TWN3dw?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD欧洲扩张显著进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-372
+  date: 2026-12-24
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉TAD（原FSD）在德国获批并开启推送，月订阅费99欧元"
+  quote: "特斯拉TAD（原FSD）在德国获批并开启推送，月订阅费99欧元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE53a3hLX2l0R09ZcHZ4QTJfT1U3UXRuek83M0pRZnNTaTRDaC1VYXB0elIzc1FNNzFJVEJqVFR3WnBPTGYzRjJMMFYtOVM?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):德国监管获批推送，重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-373
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉得州单日新增416辆Cybercab刷新纪录"
+  quote: "特斯拉得州单日新增416辆Cybercab刷新纪录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTFBEdThINFEzZnpxOG5WR3dpMVB4bXZnMS16Z0lpOGNRZy1fY3gyWWJSbU1pYk5FWE9zcTlidHA0R1hpRVFPaVB4Z3E1TWN3Q2Z0Sy1rVWxZb1dMTTVNcnlyWjBXaVBWS3VUbjRJ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产量爬坡数据，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-tesla-374
+  date: 2026-12-23
+  dim: W9
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Tesla(TSLA.US)因驾驶辅助系统涉致命车祸遭起诉财经新闻Financial News"
+  quote: "Tesla(TSLA.US)因驾驶辅助系统涉致命车祸遭起诉财经新闻Financial News"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNWDRrLXNZaFJVN0x2ZXdXUXNxOGxrX29EcGN0YXNVQWc0bjdia1hWTEJyRHJfZEJZSm5zSWVjRWgxdnk0c3NueURlZERzWFR4VmgzM0g3UGtKVXZrbzF6Z3U4MGotbzRnbl9VZ1BWbzhqVGdvRDJ3Y25EV1ptMktIVWFjMXhoUQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(high):致命车祸诉讼，重大负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-tesla-375
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "市场动态：特斯拉获德国批准收购EMAG部分资产"
+  quote: "市场动态：特斯拉获德国批准收购EMAG部分资产"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxPSlNNdFdNa1ozUEVkVGVuTWNFSUV5dHBvX0V6bEthSWFsTGxob2FWZ2NzRUk4d0NBMHVKbEl6d0MzRDZKQTdqcXJRVjR6LW9sUWF4TWg1ZHVocWlpdVFPbTF6QmRPZTNSYktSYUF5NUozODZnLWdfcHFlUnVqZ09DVU1hVG9pTHk0ZkNac20ySzlKQzFKOFBiSDZ4RWZJTDRRS0ZGYmNLUzBueVJCQTJ4eA?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):资产收购获批但金额与战略意义不明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-tesla-376
+  date: 2026-12-23
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉遭控未及时刹车或警告 致命车祸死者家属提告"
+  quote: "特斯拉遭控未及时刹车或警告 致命车祸死者家属提告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUh4NzlZenRJTlRQbVNsYXUxendQTGxYWGxTM3Q5QlZrU0lYWWRiblkyd2RPTko1R1lQS0dWR1NjUVJpNlh4Y2NsQmRHdF85WHQzQkN5Mk9fWmVqbHdUTHVFaEcxbEJNbGZFWWlpV2g0Y0dBa212QnB1bWF3RWVGaUI3NkhOelkwY3VfdGVkUkxVTFE3eld3R2t4WlhxWEp1c2VvRGZ5aXJGUQ?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):Autopilot致诉案，涉安全诉讼。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-tesla-377
+  date: 2026-12-23
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉在Autopilot致命事故后面临新诉讼"
+  quote: "特斯拉在Autopilot致命事故后面临新诉讼"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwJBVV95cUxNaHJWV3ZZYUtBT1FaaENSUWFOTms3WVJWN2t3S0R1em50UFV1UEl2V210TGxyMWFwdGRMbWF4SmpfYXJrX21FN2VwZlp6Z21TT2NhRlpZTThka3gyRzU1NjBUZ0RVelM1dWlJa0Y4RWxGeHZWNjh4Uy1mNi1DbzlTT055M3JyQWk2LVRoOUZ1b3MwN2l5RlZuS0pOdzM1MUJ1emp0bXctMXN3YW9yTS1NQk9xU1pjQ0NZOGtEakdVelV6T2JXUmhZbmRUYkg3MWhoRFlDRmswQnlycEQ4OC01SklBR2NZV2dNLWtKSGxmZjRVejdOSm43UnNYQ3VxRkdYS3pYNDQ0ODhJQm8?oc=5
+  fetched_at: "2026-12-24T02:25:07Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):与上一条重复，属同一事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
