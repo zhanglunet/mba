@@ -3263,3 +3263,64 @@
   source_type: media
   note: "LLM 预分类建议(high):主力模型定价与国产芯片适配。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-24-kimichat-213
+  date: 2026-12-24
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi K3.2 Flash 发布：100 万上下文，输入 $0.30，AA 43"
+  quote: "Kimi K3.2 Flash 发布：100 万上下文，输入 $0.30，AA 43"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibEFVX3lxTE1wYk13alFVN1JIOGFHUW5HUXRmX2RmaGRrMWozZ0dqSWpnempzTUZPcUlBUGdkU3JEaXN3c254d1NoVFBQbE0zbTJjSllsZWpEa2tBSm9rQk55TUFGQVZycmY2bDFTdG5MRGxFZg?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Kimi 主力模型正式发布，按规则判 P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-kimichat-214
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Kimi K3.2 Flash: 中国这款快速的新 AI 可免费试用，但有点啰嗦"
+  quote: "Kimi K3.2 Flash: 中国这款快速的新 AI 可免费试用，但有点啰嗦"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTFBIMFVRTGJuUm9fZFlzQjlnWFNGU29KdGJjYXJ4NVdBVGczcXROYk5tdVQ5ZUZrcmcwNmdHajdJM2p5Y2k2azlMX0llQzNORFRYdU56aEYwbGVlUWVsQm9pV21oSF9JUjZFRjUxSExhWmVEbjRo?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Kimi新模型评测，含负面描述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-kimichat-215
+  date: 2026-12-24
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【欧媒看中国】法媒：中国科企“国产芯片”AI 模型吸睛科技界-欧时大参–欧时网"
+  quote: "【欧媒看中国】法媒：中国科企“国产芯片”AI 模型吸睛科技界-欧时大参–欧时网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxOVnpHaFdSTnpWbGhVZElIUjdlT20yY1V0TzZjUjY3VzRja2RidENmS1ZkR3VzRmxCdDVHTFpCU1pqREViVVpBN1BodDlyOUY2OW1LRGJia2F5bHprcUtETm1rRldXWkVwdFZYMmR1eWdxNjlnOTYwRHh5LVYycXN2M2hmRTY2UkFEdGRjWEQ1TWRqZw?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):法媒正面报道国产芯片AI模型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-kimichat-216
+  date: 2026-12-22
+  dim: W4
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "汤臣倍健7000万加注 Kimi，认购月之暗面F轮股份"
+  quote: "汤臣倍健7000万加注 Kimi，认购月之暗面F轮股份"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPNFdjZ1NlMzdVV1d1U2NPVFJGbmRsR25UNDY2c1N5SlRQUE11bElCNk5JTGhRWE56TnlRMWFtWDMzWEdwYlU4d0IxOHNtVjdvMWlYWFpkRkgwRWc3eXVTX0xoN19RN1B6c0RpeldhQUpNY1JveEo5cnh6dkItVXc2SXZWMlNVNnVXelJQUg?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):F轮融资，金额明确7000万。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

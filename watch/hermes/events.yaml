@@ -1973,3 +1973,19 @@
   source_type: official
   note: "LLM 预分类建议(med):官方财务信息，财报相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-22-hermes-128
+  date: 2026-12-22
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "John F. Kennedy 御用 Hermès 公事包將於 Christie's 拍賣"
+  quote: "John F. Kennedy 御用 Hermès 公事包將於 Christie's 拍賣"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOWUdtZjZoTnQ0M0ZRQVpDSTkxcHk5TERzSzBLa3o0Szh5UUg4RWdRYUVtMGRpY1ZQeEhfQ3NtQWNLbHRmbGZEdXJrT0tMX2J0M1RacUw2eFpKOVFJQzZUWHBvSlROV3RFaGo1Ukl3TzBhV3AtM21JWllnUkplRFc1aThOMEJQRVNkdWYzc282UWt1TVhGTDJieG5idmhFNWpNMFdKOEtPV2g?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):肯尼迪御用爱马仕拍卖，品牌历史背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

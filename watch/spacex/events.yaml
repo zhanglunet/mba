@@ -6439,3 +6439,109 @@
   source_type: media
   note: "LLM 预分类建议(high):星链限速乌克兰引发争议的实质披露。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-23-spacex-424
+  date: 2026-12-23
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "【快讯·国际航天】美国SpaceX星舰第16飞圆满成功！世界上首次实现火箭一二级同时回收！"
+  quote: "【快讯·国际航天】美国SpaceX星舰第16飞圆满成功！世界上首次实现火箭一二级同时回收！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIWkZYOVg5dUpHXzlJbW9mX2poU1Q4dHVsQUMwTXlLSGcxMzhlVHl4d21DZ2dlWU9IQ3NBTHFjeF9FYVlzYmVkOElzazJMWWlLYVY4ckV3djVRZTl1?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):星舰重大技术突破，旗舰级事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-425
+  date: 2026-12-25
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "马斯克突认限制乌克兰军方星链！SpaceX承认曾人为降速，乌军防御能力遭打击"
+  quote: "马斯克突认限制乌克兰军方星链！SpaceX承认曾人为降速，乌军防御能力遭打击"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxPQWludGU2SFU1MEFBQ1BEWXllZDJnQ3hhdFNPR3lwRjhFQXpDUTRWeDJvZ1E2M3VBOHpaZER5alowRjJnV3NLZmllVGJ3YU0wNnlPU0RSMWJQSG8tWk1lNjdSRHdralFhWGZOMS1uRHM0QTFxTzBnM2pKb3BUdWo2dG53?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):星链限速争议，地缘声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-spacex-426
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达与SpaceX加入前沿模型论坛 八大AI巨头共建事故上报框架"
+  quote: "英伟达与SpaceX加入前沿模型论坛 八大AI巨头共建事故上报框架"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE11WUlRME85bjgwbXo2bl92VVJqTXZkdVZSS0dISTBYbHNVS0Y1bnlidVgzU25BcXViZGdmdElqRWNnU2Q1TmRDMDU5ZW1oeFh2MlFEakEzYm93TExPMDI1VQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):参与AI安全治理框架，正向信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-427
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX疯狂扩张背后，全美多地居民说“不”"
+  quote: "SpaceX疯狂扩张背后，全美多地居民说“不”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9NdHdTaFJYbV80SzJKNnRSRS1wc2oxVWI2R2tXUi1qNzUtN0tWdFA1SjJob2cxZTlYRHNQTXctbkJsd1FKMHRNZWdJNkk?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):扩张引发社区抵制，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-spacex-428
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "乌克兰无人机赖以运作的星链服务遭限速：SpaceX称违反合同，基辅称合同明确涵盖此类用途"
+  quote: "乌克兰无人机赖以运作的星链服务遭限速：SpaceX称违反合同，基辅称合同明确涵盖此类用途"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitAJBVV95cUxOVGNzOGpEckVsdmFRUk14LWNWWWo5Q0o0c2pNQ0MzSmE3NWRwM2NVWk5XblVvTUM5MU5iX3hFaDl5SG1CWjdMZ3ktUXRrcTNYUmh0R3hDVG9VVXBZTWU1TUVoMXlON1dmLWdFaEctWk95MkgwQ3RId2E2RHJ2MnhSWndBN3RCc0lQWkFIV3V2VkN3dmM2U2F4Mjd6Zk5jbUJQSGphUUUtVTIwRlRjd3hyc2ZKN3hEYTUyQnlsR3dnSW1YTjlqSDhOdUJvSzFfZHNGbS1IOUFrd1FNWkZtcWZBVnVqMFZrdV9sd2VUSTljcGZRMGpkQkE3ZEh2ZzVtUFo3SGUtb2Y5MUtBSS15UTNLRWk4ZFhNaUJJU1diV3FhcC04MHpCNXBaQklTeVVJNzFiZmJlSdIBtAJBVV95cUxNUno0dC0tMzhPX0NDaWRjMG44amNlQmxBck9rUm5GRGdiNDRoQ0JLNjgzRnpxYmVrVE11NTd1aHlHSnVFT1VFU0FmVk0zME1JaFJ1azh5SmRNVENrWnM3UVF0ZnMtbkNKZFlzeHFTaFRlQXRnMXhEcGJjRnpGVmpuRWJRMTJHZlA4VUctZU5yeXpXSTF0ZHduVnVxUG5LV1BBV0dUUzAybFdYaU82amMwc29xdlRuRWNpREp6RnRUemdMZTVnQldOb2oxS2N4VFZtR1p4OTktcWtpSnF5V3NQVzd2ZV9sM1I1TFo2dExXN0hiMWpXLTlwNTNFTXNqWFRwUldVOTdZLWFpSjlDOEZQVzJYUFA0R21fb3hPalBOTDVUbWRHUTJDVHQ3V3A3eUZtb2ZLaw?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):合同纠纷公开，与限速争议叠加。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-spacex-429
+  date: 2026-12-24
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达、SpaceX加入！八大AI巨头联手制定事故上报规则 2027年初推出"
+  quote: "英伟达、SpaceX加入！八大AI巨头联手制定事故上报规则 2027年初推出"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tWFR4VjZtcUFHa0RaUHVQOGpGa3Q0dllmQTNLZlMxSVQtbzBQOTJpcEV4TlNnOGNHZ2JrUG0yaFJyTWR6OUJlUUtIUzMxLUNpdG9wd3R3Vl8?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):参与行业安全规则制定，轻微正向信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-spacex-430
+  date: 2026-12-24
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX成英伟达最大客户：明年或将采购2500亿美元芯片，并免费为其打广告"
+  quote: "SpaceX成英伟达最大客户：明年或将采购2500亿美元芯片，并免费为其打广告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE5ISUs4alM3T0YwQklYaVJ5MGpFWmVSZmVlUWJTaWV6aGpPNVMwRm1pVUtNanFHbDFaRWVFRmtTWnZGRlNOSlBzV1hkT3NqZFQw?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):巨额采购芯片，业务扩张显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

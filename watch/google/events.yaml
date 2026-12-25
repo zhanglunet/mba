@@ -6851,3 +6851,124 @@
   source_type: media
   note: "LLM 预分类建议(med):AI搜索冲击广告业务，战略隐忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-24-google-452
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌反重力终于支持中文了！圣诞还要重置额度？"
+  quote: "谷歌反重力终于支持中文了！圣诞还要重置额度？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5wN3ZqZ3RHTjdKOE5aYjZiV1IyNWRjdEEtMS14UFdyeGhPVFFpdnlKUmZyT3FVMUFpOVlUbENIOW55WWNjQ2Fxb3VLbjBZdVIxWVlJclMybHNJUF91?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Antigravity支持中文，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-google-453
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google打造名为VROOOM的Vulkan驱动让CPU也能跑图形任务- Google 谷歌"
+  quote: "Google打造名为VROOOM的Vulkan驱动让CPU也能跑图形任务- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8zNGpRYW54ZDFDMkJVVGljclZyWFVzZzNEM2xac2dRdk1fT3llU09MQnJUQzF4ZzJ4VmNSRE5KX2VaM2JrY1ZBdTRDaUFUWjdNU2p6Vzg5Q2k1WEpWWDVhRQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):技术项目报道，非重大发布，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-454
+  date: 2026-12-22
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌集中取消部分Google AI Pro订阅并自动退款，跨区使用成风控主因"
+  quote: "谷歌集中取消部分Google AI Pro订阅并自动退款，跨区使用成风控主因"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE95UmU0T2tZVWdZN05vZHI2S2JXcENacnM5RGMxX1hHMkVFajdLOXlZNnA1Z1lha3hJaTJiaFRhY29uN1FkLUpqTnVrZDM0VHVJcVQzTHJUdUtEeDU5ZUE?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):批量退款涉消费者权益风波，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-google-455
+  date: 2026-12-24
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "網購Google手機收空包裹 數十人受害 疑運輸途中遭撬開 谷歌在查"
+  quote: "網購Google手機收空包裹 數十人受害 疑運輸途中遭撬開 谷歌在查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxNN3Q2RmJ2UHJLbUdkb2VyYmxrRGs5TEQ4VXhGMEh6M0ppeWFpN2dKQUtFSjdaMHVZeVVQU0tyNG1FRnhBTmh6UUpYa2JMSEplaU1ZMTU5bG9YY1FqQTRxa0VraWxkN2VSWHQ1M0I1bWljZjVSZnpSTV8yMUQ3Zmp2eDZxMjBkd9IBZ0FVX3lxTE5lMy1OTTc5Uk9ORV9vOXc3RVZPdWdLZzh3RkhJSERveElDNlNaWlN3MC1tNTVORGxHbWN4MmFSUkxHWVlvRDd4M1A3cElBaVRSRC0yZkVaakVFWjEwN3VpS21LMFJUQVk?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):物流安全事件，受害人数较多，负面一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-456
+  date: 2026-12-23
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌批量强退黑五半价Google AI Pro年付订阅，苹果渠道也没幸免，重开须付199.99美元原价"
+  quote: "谷歌批量强退黑五半价Google AI Pro年付订阅，苹果渠道也没幸免，重开须付199.99美元原价"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1ZVW84ZzA1YnVWWE9wclpkd29QY2dHeWUtNFVLREw5ajlVTXZxMU13QjZrX0c3YXVkWjlNeEJiWlRWTVNobE9LNGktdGZzZjgxOUVTemln?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):强制退订引发用户不满，显著负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-457
+  date: 2026-12-23
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "订购Google Pixel高价手机却收到空包裹 谷歌与FedEx都在查"
+  quote: "订购Google Pixel高价手机却收到空包裹 谷歌与FedEx都在查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiRkFVX3lxTE1XbHdVRlBlelpCeUhRZWw1Q3hlVkFjSWlWRjE0Y1ZJSnlGR2N5aHBTWnFqNTBMTDRncnBMakRUeXo5S2xEZVE?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):物流纠纷个案,涉及品牌履约投诉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-458
+  date: 2026-12-22
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "谷歌被曝研发迷你主机 代号Google Lime"
+  quote: "谷歌被曝研发迷你主机 代号Google Lime"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE8zT0ExX1BPN2xlYXlqSlY1Sjd6c0JiSnF4MmdwdC0xNEpOcnJ6bHZWWUtqOFcyVG1nRzVUcEdXOGZPSHpXbEgxaGlBU0k?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):未证实产品传闻,信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-google-459
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Google团队承认AI回答正在减少网站点击量相关博文随后被删- Google 谷歌"
+  quote: "Google团队承认AI回答正在减少网站点击量相关博文随后被删- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1lZk1aZ1ppZUxNTmlkaWVNSVFjMlpCUnNXT3lzUXFreXp3dmw4TUlzZkhfWGVsbkJVWFNJMXRacDYxZ1E5a3loclE3Um0wYzVNVG5XZlZvaG9kM25CX0hjVg?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认AI冲击网站流量且删文。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -6307,3 +6307,109 @@
   source_type: media
   note: "LLM 预分类建议(high):标普下调信用评级，财务面负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-23-nvidia-416
+  date: 2026-12-23
+  dim: W9
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达 NOCA 冲上 GitHub 第一：OSWorld 跑出 88.1%，为什么直连 Claude 反倒全线 400？"
+  quote: "英伟达 NOCA 冲上 GitHub 第一：OSWorld 跑出 88.1%，为什么直连 Claude 反倒全线 400？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tcUhjclphdTFRN3FmQlVuSmt1SHdLdzI5V2puR3Zpa1VyTnI5a1Z0dm44Qko2WXBCd2tNZk8tYU5kanR0TmE5cHFMZ0s1dm5hMHpmUFRfSDNNZzJi?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):NOCA登GitHub第一，技术声誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-nvidia-417
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达、SpaceX加入“前沿模型论坛”，特朗普政府推动AI巨头建立事故上报机制"
+  quote: "英伟达、SpaceX加入“前沿模型论坛”，特朗普政府推动AI巨头建立事故上报机制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxPOVRlaHU3YTRWbTc2R2hJMllvTUxOemNPbWVtN25PbDByM1hMRl9PLTR6OHRvZ1FDT3Z0V2l6MGlCSTBzM3hfX1dHMFdmSHBlc2pUZGlLR3l5SDRrd3RIZmhYUmY0elY3S3Y3X2g1ZnF0UlpRVml1emlpZ2FQbU90YWNfTklpUDVuNk92M3VNR3BkazduZzlrSDFR?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):英伟达加入前沿模型论坛，参与行业治理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-nvidia-418
+  date: 2026-12-24
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "267 万底薪不含股权，英伟达薪资单里的另一面|Nvidia|美国劳工部|英伟达|黄仁勋|软件工程师|薪资_新浪新闻"
+  quote: "267 万底薪不含股权，英伟达薪资单里的另一面|Nvidia|美国劳工部|英伟达|黄仁勋|软件工程师|薪资_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1tb0c0ZWl6aWkzd1l2MFEzV0F5eEs0MjlBc2ljSmdqRkZkcjRiRkdPTmREOVYzRVpranJYX3A0cWsxdkY2UGZpS2NTWS1wWG94Ni1mNmFMcWV6dDJOUk9BN2RkUQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):薪资数据曝光，正面雇主品牌话题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-419
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌抢HBM，份额直追英伟达"
+  quote: "谷歌抢HBM，份额直追英伟达"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMWlPREJFTm9Hc1NrOGV2bHAwZVdxTUpRM0ZGbmNOMXhrcmZmS0hlWjg4M2tmZl9vNHE2OWhxbHY5cUVoajR3eWktZm4zRWNnNGgyMnpUY3BNSE1RMXJjby1SM0NNT3FBaWNnZVNaaU0xaEpGSzN0S0VFZi1lQmRPLXpFTEVfSTFfclNJTXBMNXpmblBHajcyNUJnSkhIQ29lYlFROTBzcHFibXlXQ0ZlaHRsSHR5elYwVFIwOFc4WGdvVC15YW4xUlN5QW9UTXVkalYtVkhxeVdZYXNoZVljWHVZUF9KZ1FWdm8tUWVacnBSdDB2VXJr?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌竞争加剧，冲击英伟达HBM主导地位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-420
+  date: 2026-12-23
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "標普下調英偉達信評 台日科技股再重挫"
+  quote: "標普下調英偉達信評 台日科技股再重挫"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE95ZjhUMnlPMW1xd2twdFFZMndYd1ZMT0QyWDhBY2tTOHh1ZFlJZlA4amhodTRpdEJ6N1o5SGRtdGJzb3M1RTZ0YUtTcjNLdXZnUUhuQi1xYkZ6ZXdRdElIRG9n0gFnQVVfeXFMUFFVVDhYS2hvVGRJTnNpZFNDdmxEUEsxR0tQZ0FrNXZYbFV5aDdGd1pWR0RSY3lEaEE0OHhxOHdiYm1KNzIxMS1rOWRkTE9ja2Y1R3JXVWo4NjlwVS10SVkwc0FQM2VyMA?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):标普下调信用评级，市场负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-421
+  date: 2026-12-23
+  dim: W2
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "美国国会批准芯片出口限制新法案 英伟达股价下跌4.6%"
+  quote: "美国国会批准芯片出口限制新法案 英伟达股价下跌4.6%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBIYWh1RVpONEFOTWd0MlpudDZMNnNkMWRjeGNsZEZMVWMwSjNUNGZ2cUJldG1WMENwcEFBUU5NTDd1RTRzNi1UYkZ2NTdQbWZDNTFHSTFnN2FUd0xqQkVUWlMxdDVLc0XSAWZBVV95cUxOZXdBRVZLWnRYbkdWX1d4b1dpb0FtcWdoWlN4ZGFyOWZpRF9CTjhvbnJGakhfMWN3Ykc3a2tRTnFvenVlVW1ST2Q3c3JXQ3dCaURPLTZxVDdlT3hjMTFHQWpJdV9ZZ0E?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):出口限制新法案落地，直接冲击业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-nvidia-422
+  date: 2026-12-24
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "被曝出老板与黄仁勋豪饮鸡尾酒，英伟达审计师普华永道被质疑“利益冲突”"
+  quote: "被曝出老板与黄仁勋豪饮鸡尾酒，英伟达审计师普华永道被质疑“利益冲突”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxOcU83cjlmRU5pQ3E1ZGVKaW1mQ3Rybnc0YktSNUR5QjlaQTBCRzYyLUlvZzZRMVd1VUgxdGdMbmV0d2dMU0RGVkFwMWhodE4zSHZPYUtDc1NhRjgxUHdRd0FTRUpCUFpqWFZtNUJPYVhlcmljcjkzdUJRdG5hWVBrX0VUN0lTSTZYSjJVOGhfbC1Wam1kbmswMW4ySXFObG1iRm9FWmZFYlMyRi1m?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):审计机构利益冲突质疑，涉治理风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

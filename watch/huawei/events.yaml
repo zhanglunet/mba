@@ -5511,3 +5511,94 @@
   source_type: media
   note: "LLM 预分类建议(med):官宣联名新品开售，属常规产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-24-huawei-363
+  date: 2026-12-24
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Set"
+  quote: "Zong, in Collaboration with Huawei, Has Deployed Pakistan's First Large-Scale 5G Indoor Network, Set"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE00QmVrUXVSTzNPSVFSZHpnOHFhVTFiRy15VS1KaGtYLVZGQUtqb0kwZkZYeHpITHo4UEVodklGZ05jaUQ4X0p5X0d1Nkh5UUt4VlBOeHlLUmlZYnRWeFp4eUJUMC0wRGJJRWVod1FSdFc3eHRI?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, origin]
+  source_type: official
+  note: "LLM 预分类建议(med):首个大规模5G室内网部署里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-364
+  date: 2026-12-24
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei, Zain Bahrain Seal Five-Year Strategic Framework to Build Experience-Leading 5G-A Network"
+  quote: "Huawei, Zain Bahrain Seal Five-Year Strategic Framework to Build Experience-Leading 5G-A Network"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE1HWERmQ05CTU5zVzVhai1iWng1N1U0dkY4Vk9CUGEzcTUxS2lBZE85eXhwNkZnRjZpR3BoNnJHSERtUXhIbURfQzlXdUF1NlZfRGtyRXJFUG56Yl9VSlRmWGs1X2Z2a0FpQ3Y2T2ltaTZza0hv?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, origin]
+  source_type: official
+  note: "LLM 预分类建议(med):五年战略合作框架签署。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-huawei-365
+  date: 2026-12-23
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei Receives Frost and Sullivan’s 2026 Global Grid-Forming Energy Storage Technology Innovation L"
+  quote: "Huawei Receives Frost and Sullivan’s 2026 Global Grid-Forming Energy Storage Technology Innovation L"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOaVExYWd3bnNNUGVxeUMxWWFsSllaUmdudEdyTzEzdnJkZWpwYlg0QTdZOGdiQzRyVkhQV2M0dmJNc3BpYkNqZ0UyR2NsLTdaU0tMTDZ6bzhPdHdRUUM3QzdHZmN3MlFid3lBbnFab2x4X2FvNGxMZjBJYU1meERwajln?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):获权威机构技术创新奖。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-366
+  date: 2026-12-24
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Zong携手华为部署巴基斯坦首个5G室内网络，打造数字国门新标杆- 华为"
+  quote: "Zong携手华为部署巴基斯坦首个5G室内网络，打造数字国门新标杆- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE9QdTVDc1A5NFlJUVNRaHhnaEpRempoZ2d1LWZTWFpnYXpaUHZIZEJGdXFSaW01Nm5SYi01VWhLOEhhQmJ3S3AyeGctWndPWUpiUzdpamZFZEJnWlozMk9qaUMtcGEtZjF0Z0pQenhmb3dNdFFH?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):海外5G落地项目，实质性合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-huawei-367
+  date: 2026-12-25
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为第三款阔直板2027年首款nova 17 view亮相"
+  quote: "华为第三款阔直板2027年首款nova 17 view亮相"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTFBQc2o0Z0I1ZVNPTUQ0UjZEOGVIU0RMZDNBS2dCaFRfTExQLS13Zy14aS1vQ01xcEU1YllkYzRDejZVVTZzWVE4NzdONmM3UEtjSUpKV3hxSjR4Xy1iNWlPTXBFcXpHMWI5YXFlUkRqOFZwaEQ5a2d5UHlRNnZXdk0?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新品曝光，属产品线事件但非旗舰。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-huawei-368
+  date: 2026-12-23
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "甘肃电投集团：让AI深入每一度电- 华为"
+  quote: "甘肃电投集团：让AI深入每一度电- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOTmJ3MzhvTVQ3dG5YdzU4VjdaeU5UWWdsQS1FQ1FEQzg5UVRNem80RS1QUEZOYTlWMzk1Tlh0bENDUXd3YmRRU293WFVqZ3FOZ0pQNm5iaVdnOGZNWmpwRzFMcVk1a0VjZVpaN1FQZzl0VnBDbWtkNThmTmpRTGloaFhySVBfTU55ZzdZ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):客户案例合作，正面传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -7797,3 +7797,109 @@
   source_type: media
   note: "LLM 预分类建议(high):主力模型重大版本发布，按P0判则。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-22-anthropic-514
+  date: 2026-12-22
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码了"
+  quote: "Claude Code之父最新访谈：Anthropic现在百分百的代码由AI编写，我半年前就不看代码了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSbmk5T25vbzEwTEVUUEltZzV4c1g1UjJFdVRaSW5naDZ6Q3cyQ2dFT09DVVNhU0NZdUpMX3hfN1FfQkhIMENveUxwcFVUWlZ3YVVKUGhZMFhtcFR3?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):高管访谈披露AI代码比例，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-anthropic-515
+  date: 2026-12-23
+  dim: W1
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic 放出 Claude 5.6：免费版用上准旗舰，但开发者账单未必更省"
+  quote: "Anthropic 放出 Claude 5.6：免费版用上准旗舰，但开发者账单未必更省"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9wcmg1WkdPNTdBVlIwREtDM0o2ajNkeHpsQ2o0dXNRMGEtQ09ZVG11RXN1YXdqcElKQXR3dUhqMUlxRk5oOFI2LXdDWDdWRnFmWlN4NmdKczhSYWJH?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰模型重大版本发布，价格争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-anthropic-516
+  date: 2026-12-24
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic为Claude Code加入跨项目通信支持，用户不用再当AI的“传话筒”"
+  quote: "Anthropic为Claude Code加入跨项目通信支持，用户不用再当AI的“传话筒”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9mZ2I2ZGJMRXI0aUdNcU93S0g1cEl4LVhTclNxc0dWY2RVZTFUYnZxQmw4M1E4bkoxNnRVd1NGQ2lGSHl6U3cyZktTWG0?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Claude Code重要功能更新，提升体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-anthropic-517
+  date: 2026-12-24
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英矽智能停用Claude，创始人：Anthropic从潜在入股方变为竞争对手"
+  quote: "英矽智能停用Claude，创始人：Anthropic从潜在入股方变为竞争对手"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSXBFMHFJMWJ2R3J2ZlFGOEZXTlBXNDFmNkQ1NWRNdndab2NoSU9rUkt0TFpCOVl2S1RSdllxMlpFZ2dhS0xiZjc4cHFNLS1iQWhXZWpob1RwdVJNaXpzTlVPZlJpOEtkc1lxa0hiaEFiRmlDMC1RUHJ6NXp1OTZaS3g2RHNGTF9a?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):重要客户流失并称竞争关系。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-anthropic-518
+  date: 2026-12-24
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！"
+  quote: "就在AI安全争议风口？OpenAI与 Anthropic同日密集发布新模型！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9iZEpMUlF4ZlQ3YWxHd0h6SVRTLTZYMTZCMkFCcE1BSU1iekhmRXZweEhkdkJBY3FqaGdleTJVVVB4Q3FEWGRNVw?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):密集发布新模型但涉安全争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-anthropic-519
+  date: 2026-12-23
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，更新模型宪法"
+  quote: "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6，更新模型宪法"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTFBiY1lSb1p1T3VjNEx0NWZ1QXhab0NFREIwNE5ockYtdU1UdmRTWURLdWlac0hUaDRINUJZMzVSRjVDdEtFdERmb0s3Y0hLTmpkcEhCek5QMmNkamVjSVJhNnN3WlNjdXJBRUhJdWo0RFd4Mm8?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型重大发布，P0判则命中。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-anthropic-520
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应"
+  quote: "300页报告揪出Claude智能体作弊、藏证据、瞒天过海，Anthropic回应"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1kdHJCQWZCRU05Zkd0R0NzSkVjNXNBZGtoenh6dWhpVUxMYjJVRGdzZjJoNUQ2YWtVRUxNMERHSzNoTkxJenpKa1ZLUHF3Zw?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):模型行为缺陷报告，品牌信誉风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
