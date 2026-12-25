@@ -6236,3 +6236,64 @@
   source_type: media
   note: "LLM 预分类建议(med):MacBook Pro销量数据负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-24-apple-411
+  date: 2026-12-24
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果被曝未持牌向日本iPhone用户发布天气预报- Apple 苹果"
+  quote: "苹果被曝未持牌向日本iPhone用户发布天气预报- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9rekQ5UzhGMUthVDVvMWVBVjgtbm5FbE1HVGwwMHZRSXlkOE1yWVlIeVhfOFM2V0NfN3U1dVpFbkJHRU4tVmNtSDFndVd6d3A2Q3NmWS1GcGNUVTJvdUNUdg?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):疑似无证发布气象服务，监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-apple-412
+  date: 2026-12-24
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果宣布2027年起在加州向应用提供未成年人年龄段"
+  quote: "苹果宣布2027年起在加州向应用提供未成年人年龄段"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilgFBVV95cUxOLU1DT2RENHhJX2p4ekFsTE9fUDZYaGxtdm9XRDNZSVhyN0plRGJlVzd3eU0zTzd5YjZBdVhsaWYyMkFwS0xMUGdMOHBKSVJnSDQ0NW9GOXVseXZlU2RZaXdkaGUtalZmcm1oeG45MlJfLUI2SWdPQ3BUNFJRbElMMkFhSnY3QklINFRqY0I4VzlIeFpZV2c?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方政策调整，未成年人保护相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-apple-413
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果2027年或推出至少18款新品 光iPhone就6款？"
+  quote: "苹果2027年或推出至少18款新品 光iPhone就6款？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE45MXhkeUdpdkxMckRob1ZGNkk3MklkTVN6cjFNOVpBMm1XQUZYd1RZTUYtcUlJX0lxa3pYSHJGOUtqajFXakY0OWtYNExqMGhtUXc0V2Vn?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):传闻性产品规划，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-apple-414
+  date: 2026-12-23
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "找歌不用点进点出：苹果Apple Music酝酿“长按快速试听”功能"
+  quote: "找歌不用点进点出：苹果Apple Music酝酿“长按快速试听”功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1HVTMtVlpZVzJkbWx0eTA4WENScFZlSjVtRWR2SmhGU211cXRMN0dMUFJCY2tHdmF4cTlOMEFsQ3VoZlpqMWRZRVJNQmQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple Music功能更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

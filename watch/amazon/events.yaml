@@ -5228,3 +5228,64 @@
   source_type: media
   note: "LLM 预分类建议(med):购物功能扩展，轻量正面动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-23-amazon-344
+  date: 2026-12-23
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "6 stats that show how Amazon’s data center investments strengthen the US economy and support communi"
+  quote: "6 stats that show how Amazon’s data center investments strengthen the US economy and support communi"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxONmJnYlNBcnE0TktreExPeUZGZUk3cXV6aVR0cDJDMkliYUdpOVhUR0JSd3JRU3Y2VGpUbU55dHpQa3MwVGhTcEFUaldnQXpnbjFYMXJ1enVxenYxaEZpV0JLRXdCd1VIMzJCWlN1bjYtcVZTVWhod05GV24tSGVuX3NxT1NUdUg5MEIya0VJUQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方数据中心投资宣传，软文但来自一手渠道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-amazon-345
+  date: 2026-12-24
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "ABC测试后，亚马逊澳大利亚下架AI聊天玩具"
+  quote: "ABC测试后，亚马逊澳大利亚下架AI聊天玩具"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxOZEJKbkxha3VlblljMWp2NlRXT1l1ZTlFWXF1ZUNMR3hHcWF6bzVYdUM1SnpOTnJrMUdsaDh2U3Q4SjNudERpcnpMQzVfZFNkaTdCRGZ6N0FvU09UZGJCSWt2anU5VXR1TEgtWkw0TWhnMWdEYjVDWWlBWUV5VWhwelhFMW1IcEc0XzVBYlV3?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AI玩具安全测试后下架，负向产品治理事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-amazon-346
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊与Zipline达成合作2027年将落地无人机30分钟配送- 海外"
+  quote: "亚马逊与Zipline达成合作2027年将落地无人机30分钟配送- 海外"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE42U01JNHhvWUI2bUxhMWdsaWtKOFRkaF9hcERLMlJVMm83a0Y2Y2JLTGZLeDJQUHBzNThHSkJ3Y0NVaGNnOTFQeFF4NURNOFlzUG1Hbkl6UU1jUQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):无人机配送落地合作，业务里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-amazon-347
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亞馬遜攜手新創公司 將推AI代理服務"
+  quote: "亞馬遜攜手新創公司 將推AI代理服務"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihgFBVV95cUxPNmpXbmRwVEw3NnVFd29xUDdTUlZaTGthTFNGUEVBWmY3cHVRaUFMYkJ0Y3VSSmFJd2VLY3FTY3VVSGYyUTBqV3JVRnp0VzFXcVpFejBXVVhLanFZR3VreFhhRG5lS3pINWFEc0VWSW9iWEtrelV4b0ZDZ1A1bkVUOUVPWWswQdIBZ0FVX3lxTFAycVlLX2NHOU0xUkNLUW1abmUzSFh0b3ZfRUY4b3Z0M0dHVldfRmoyMDBXZEhXSGdhZXBHbzZPYnRmTGZMS3Q5VWhzWmM0VUVkMHJDSm9fanBoeHhYN2FBWUhrYm1mSzQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):AI代理服务合作，正面但信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

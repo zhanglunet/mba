@@ -4359,3 +4359,79 @@
   source_type: media
   note: "LLM 预分类建议(med):商业模式重大变化，非官方报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-24-deepseek-286
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了"
+  quote: "DeepSeek Harness首次被形式化验证！Agent微内核vHarness来了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE40dTJLaGZwby1yMk82aEhTdWZFeTFjejE2VGJ6T2ljRERhX3NvQ2l1WEVuSW94SUtyXzc0NVEzWTNjNlJhdlpLZkFpZFA0ZWEtRFg1YUZNaGJLMnFM?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):DeepSeek相关工具被形式化验证，社区技术动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-deepseek-287
+  date: 2026-12-23
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek等入股瓦力科技 后者业务含智能机器人"
+  quote: "DeepSeek等入股瓦力科技 后者业务含智能机器人"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiNGVZVEpQUDZWclE4YTVDeXJmdnFXOEJoaFdmdHNNYXRFR3RVVEQ5enE0YUZWVlMwclcwVW8wR1k3NmtHcWo5TGRsWExhaGdMSGNUbEd6RFpGdlBDS3phWQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek对外投资入股，业务扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-deepseek-288
+  date: 2026-12-23
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "宇树科技战配“朋友圈”浮盈超76亿元！社保基金、DeepSeek、腾讯、中国电信等联手入股"
+  quote: "宇树科技战配“朋友圈”浮盈超76亿元！社保基金、DeepSeek、腾讯、中国电信等联手入股"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNNEZNUFBiZUZEYXk4dGZpTWZSaW1tWnFVMTZENXV6aHZMRlJxX1h5T2ZuRnh4ZXAzbTM3cHdMWHI2emVjbjYybkJVRTNHRDRnc2tpRnJtMUx1UkI3d3k4aHBNc3ItTXc5aDY4N1dyTDhTVTZpVGhpTC0wa2pCWFQ2bHZCWnB3ZHZnMUE?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):入股宇树战配，财务关联但非核心事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-deepseek-289
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "中国AI代表企业DeepSeek：“拟向普通用户收费”"
+  quote: "中国AI代表企业DeepSeek：“拟向普通用户收费”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE9vMHl5eGJRRXZDUlRMemFOMGptaUZaZFFWWjd0c0NHejNESGRqelZGSVdYUi14X3NnR2NUQU5MQUV4Q0Z1ek1tYTF5Q0U0cERFdHZVU0JDWXV2WVh2SzZwMUlDdnI?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):收费政策重大变化，影响用户口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-22-deepseek-290
+  date: 2026-12-22
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "DeepSeek拟首次向普通用户收费 网页与App改按量计费"
+  quote: "DeepSeek拟首次向普通用户收费 网页与App改按量计费"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE43MVE3S2xVT19LNTdza1BCNXV0QVFCaDROX05uRllySWtaM0pPNHpRb29mbzlNdG9fYkR1cXNHQXk0SGtNcm5EUzhYRTNxX29TRzlfRURHMzNtd3FRdjNFUzY2RUp4ZVBJNDA1bTQ5QkVfTkdtVWJrTzd0eTQzNG8?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):与上条同事件，可作补充入库。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

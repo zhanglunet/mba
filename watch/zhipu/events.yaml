@@ -1325,3 +1325,34 @@
   source_type: media
   note: "LLM 预分类建议(high):旗舰大模型正式发布，754B参数。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-24-zhipu-084
+  date: 2026-12-24
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！"
+  quote: "智谱GLM-5.4开源！海外开发者：让封闭模式公司更难推销！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBtemotYTR0RmM0SEtLRnB2eGcwQnZhcm5CdWpXdzc3N0F1VjdWQW5KOHRqMlpGQ1JjTVNfN200QjI4QmJFODlEYg?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):GLM-5.4开源发布，旗舰重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-zhipu-085
+  date: 2026-12-23
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "智谱发布 GLM-5.4 权重，7500亿参数的循环 Transformer 开放下载"
+  quote: "智谱发布 GLM-5.4 权重，7500亿参数的循环 Transformer 开放下载"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPa1ZneS1tX1d0MXo4MWJpQ2pvM2hRZm1CczN6d2E1S2I5Mnlad08yY3JxdzlRNTF2TTZsMFluVUtRVFRnRlpFWXNLWGF3NGljV3pqWkoxc3BhQzBMck55TURMaGQwZmd5OVEwTVlGSFgyb0FJdFVYWUNjeWZva2VRMU9YSjZzTElXdGRYag?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型权重开放，重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

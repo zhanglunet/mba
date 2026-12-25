@@ -5736,3 +5736,154 @@
   source_type: media
   note: "LLM 预分类建议(med):与上一条重复，属同一事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-23-tesla-378
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "12月21日特斯拉获瑞士特别豁免推送辅助驾驶系统"
+  quote: "12月21日特斯拉获瑞士特别豁免推送辅助驾驶系统"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFByeUtyZTJsT3I3N0FSMVE3SklyOGJPVktiOUJBLTNaelY1QUpWVUt0MVg2Nmo0ZnNiaEp3enlNdEdxVk4tMmpYSTdteENIUEM0d0ZVYVc2SlhLUTBX?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):监管豁免推送辅助驾驶，显著利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-379
+  date: 2026-12-24
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉Cybercab开启个人交付"
+  quote: "特斯拉Cybercab开启个人交付"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NbW81elpteDBNOEhJS2pxUWx5RjZtZUpoeEJnVWozcm9jeV9haEdOVHpsZ2xfd2d2RmxqMVNuYzcxUUlmRWd2VV9laWxmWHBQaTJ5SVZhYV9keDQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰产品正式交付，重大发布事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-380
+  date: 2026-12-24
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Tesla(TSLA.US)首次向外部客户交付Cybercab美股 US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote: "Tesla(TSLA.US)首次向外部客户交付Cybercab美股 US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTW5jdUluNEZENzN4aUdDdEZ6M1ZwcV9yQ1d1dnVJZ0J5VndJd2JGemdmMmdiVG5RNmJGZV9CSGxpLXJsdlhFcm5hdUZqRDFETTQyWVZMR2VwbXBPSlhLMjFIZjVYTTRIV21CdkJMdHc1SXdxWUI3eThSMWROeXFEeVEtMWpsd0RhOFJz?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Cybercab首次对外交付，重大里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-381
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "部分新款特斯拉Model 3/Y在欧洲新增对外放电功能，输出功率最高3.7千瓦"
+  quote: "部分新款特斯拉Model 3/Y在欧洲新增对外放电功能，输出功率最高3.7千瓦"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFA2a3I4T0x6a0poZExYOXhWT005X0JYanFYOVRFRE9oanBheEE4Z01CUnRrM05wSDE4UXBIT0V6OGtRbEpTa0ZQeFRnMTg?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品功能更新，一般产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-382
+  date: 2026-12-24
+  dim: W8
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Failed SpaceX Merger Ruined Tesla's December. At Least Christmas Eve Looks Green. -- Barrons.com"
+  quote: "Failed SpaceX Merger Ruined Tesla's December. At Least Christmas Eve Looks Green. -- Barrons.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxOVXFwTGZETTdqT2NpV3dXc1AwY3VUZUdCc3Rab1hseGZXSGpFMUZJRjVwRW9xYldtOW43Ui16Mi1VUFZDZzVxZnNtVXd5QmdxVXEzdkNMNWhoUGFWVUtlczFidlRKdjc1QXVERTc3djJPSW01U0poSERjU2ZtMXVrNk1MN3JWbnI5N2JoV0tFU1FOTHhJaTRRSFVMd1B4TGhFeXZacTdR?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):并购失败影响公司，市场评论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-383
+  date: 2026-12-24
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "花钱买车却没有完全使用权特斯拉Cybercab多项限制曝光- Tesla 特斯拉"
+  quote: "花钱买车却没有完全使用权特斯拉Cybercab多项限制曝光- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5zN1BaS242VGVmSUxpWVRPVjlXRE9JUk1VVDVlOXRsT19CcGpEMFdVM0VBaHhPMGJieDRMUWhpRkllNGNhSEhERHVacUF6TTlXOEhzWGtQZWVHbVdQMWhwSw?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品使用限制引发用户负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-tesla-384
+  date: 2026-12-23
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Tesla(TSLA.US)因驾驶辅助系统涉致命车祸遭起诉美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote: "Tesla(TSLA.US)因驾驶辅助系统涉致命车祸遭起诉美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRUpHNTVvWDlBVTMwbTl2d1pIdTdQQ0dJeUR5bFY5T1FZbThpUWpoMmdXN2RTVGVjeUdmTE1jUTJzQzZ5MVJZSkp5ODZ0SkZNdndqcHVZc19NYlV4T3pBTXQyYUZLbEhPckVCUnFMWjhLNWg2OUJfWDhkSXpBZmRlVGhHcDZLRzBU?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):辅助驾驶涉致命车祸被诉，安全风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-385
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉辅助驾驶获德国批准 月费99欧元且需HW4硬件"
+  quote: "特斯拉辅助驾驶获德国批准 月费99欧元且需HW4硬件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mSnZmU1lKYmExM011M19ya1lWTTBVekc2MV8xZkF2UWQ2UHRaZVcwUWxmampvMWlGOFhnbFNmazc0RTR5Nnp4cFQzLWdjNUNOcTBtSXQzLXFfMjg?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD获德国监管批准，重要市场进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-386
+  date: 2026-12-24
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉首次向个人客户交付Cybercab"
+  quote: "特斯拉首次向个人客户交付Cybercab"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5XRzM5MnhyMVl2SXNfSGsxM2RKSDg1MmhDWDFkZjF1eVhKWjdFRWh4RDVwX3g4enZXMVN2MlphYlVjWm9vRmltV3RBbjZmSzZweHNKNG1yTzJUQnc?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):Cybercab首次个人交付，标志性里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-387
+  date: 2026-12-24
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉得州单日新增416辆Cybercab，登记量达2862辆"
+  quote: "特斯拉得州单日新增416辆Cybercab，登记量达2862辆"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pUG5scnZMMzRNOW9ZYnhPQ1pkNlVyNHhqYm9DX2JxaDlvb1FRelQ0NUs2T3l2T3l1SWRObC1GSmJhcEI1QmZTMnRwZ245dy1qY29KUVZsZHZtRDQ?oc=5
+  fetched_at: "2026-12-25T02:25:29Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):销量数据进展，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
