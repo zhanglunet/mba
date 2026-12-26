@@ -187,6 +187,46 @@ def official_statement_evidence(event, source, brand='nvidia'):
             'verified_at': date.today().isoformat(), 'verification_by': 'automated-source-match'}
 
 
+SEVERITY_ORDER = {'P0': 0, 'P1': 1, 'P2': 2, 'P3': 3}
+ADVERSE = ('neg', 'mixed')
+LEAD_FIELDS = ('id', 'date', 'severity', 'direction', 'title', 'lens_map', 'source_type', 'url')
+
+
+def fetch_order(events):
+    """Major events first, newest first within a severity, so a fetch limit drops the least useful."""
+    newest = sorted(events, key=lambda e: str(e.get('date')), reverse=True)
+    return sorted(newest, key=lambda e: SEVERITY_ORDER.get(e.get('severity'), 9))
+
+
+def known_by(evidence, as_of):
+    """Events dated on or before the review date."""
+    return [e for e in evidence if as_of is None or str(e.get('date')) <= str(as_of)]
+
+
+def select_leads(evidence, limit=40, as_of=None):
+    """Unverified leads that judges and reviewers must see but can never score from.
+
+    Official-source matching only ever verifies a company's own announcements, so adverse
+    events would otherwise be dropped silently. Adverse P0/P1 come first, then other P0. limit=None returns all.
+    """
+    pending = [e for e in known_by(evidence, as_of) if e.get('verification') != 'verified']
+    adverse = [e for e in pending if e.get('direction') in ADVERSE and e.get('severity') in ('P0', 'P1')]
+    major = [e for e in pending if e.get('direction') not in ADVERSE and e.get('severity') == 'P0']
+    result, seen = {'adverse': [], 'major': []}, set()
+    for group, event in [('adverse', e) for e in fetch_order(adverse)] + [('major', e) for e in fetch_order(major)]:
+        key = re.sub(r'\s+', '', str(event.get('title') or '')).casefold()
+        if key in seen:
+            continue
+        seen.add(key)
+        result[group].append({field: event.get(field) for field in LEAD_FIELDS})
+    if limit is None:
+        return result['adverse'] + result['major']
+    # Keep a quarter of the slots for major non-adverse news (e.g. a reversal of an earlier event).
+    reserved = min(len(result['major']), limit // 4)
+    chosen = result['adverse'][:limit - reserved]
+    return chosen + result['major'][:limit - len(chosen)]
+
+
 def validate_score_evidence(ids, evidence):
     """Reject scoring changes without explicitly verified, known evidence."""
     if not ids:
@@ -235,7 +275,7 @@ def main():
                 if matched:
                     event.update(matched)
     candidates = [event for event in result if allowed_source_url(event['url'])]
-    for event in candidates[:args.fetch_limit]:
+    for event in fetch_order(candidates)[:args.fetch_limit]:
         fetched = fetch_source(event)
         event.update(fetched)
         if args.auto_official:

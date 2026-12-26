@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 from reaudit_judges import JUDGES, LENSES, validate_judgment
 from reaudit_review import validate_reviews
-from reaudit_evidence import validate_score_evidence
+from reaudit_evidence import ADVERSE, known_by, select_leads, validate_score_evidence
 
 
 def judgment_hash(judgments):
@@ -16,6 +16,27 @@ def judgment_hash(judgments):
 
 def evidence_hash(evidence):
     return judgment_hash(evidence)
+
+
+def escape(value):
+    return html.escape(str(value)).replace('[', r'\[').replace(']', r'\]').replace('\n', ' ')
+
+
+def lead_section(evidence):
+    """Disclose what the judges could not score, adverse events first."""
+    verified = sum(e.get('verification') == 'verified' for e in evidence)
+    adverse = sum(e.get('verification') != 'verified' and e.get('direction') == 'neg' for e in evidence)
+    out = ['', '## 未核验的重大线索', '',
+           f'{len(evidence)} 条线索中 {verified} 条可用于评分；未核验线索中负面 {adverse} 条。'
+           '以下仅为监控标题，未核实，不能作为改分依据，需人工核对原文。', '']
+    leads = select_leads(evidence)
+    for item in leads:
+        url = str(item['url']).replace('>', '%3E').replace(' ', '%20')
+        out.append(f'- {item["id"]} · {item["date"]} · {item["severity"]} · {item["direction"]} · {escape(item["title"])} · <{url}>')
+    omitted = len(select_leads(evidence, limit=None)) - len(leads)
+    if omitted:
+        out.append(f'- 另有 {omitted} 条重大线索未列出，见 evidence.json。')
+    return out + ([] if leads else ['- 无。'])
 
 
 def ensure_complete_review(required, review):
@@ -72,6 +93,8 @@ def build_draft(draft, review, baseline, evidence):
         out.append('- 无可归因来源；需人工检查输入。')
     if not referenced:
         out.append('- 评委未引用任何事件；需人工检查输入及理由。')
+    known = known_by(evidence, max(j['as_of'] for j in judgments))
+    out += lead_section(known)
     out += ['', '## 评委总体理由', '', '以下为 AI 模拟原文，可能包含未经核验的事实或关系判断，不能视为人物本人意见。', '']
     for judge in roster:
         reason = html.escape(by_judge[judge]['reason']).replace('\n', ' ').replace('[', r'\[').replace(']', r'\]')
@@ -80,6 +103,10 @@ def build_draft(draft, review, baseline, evidence):
     for judge, lens in changed:
         item = by_judge[judge]
         out.append(f'- {judge} / {lens}: {scores[judge][lens]} → {item["scores"][lens]}；{item["lens_reasons"][lens]}；事件：{", ".join(item["lens_evidence"][lens])}')
+        blockers = [e['id'] for e in known if e.get('verification') != 'verified' and e.get('severity') == 'P0'
+                    and e.get('direction') in ADVERSE and lens in (e.get('lens_map') or [])]
+        if item['scores'][lens] > scores[judge][lens] and blockers:
+            out.append(f'  - ⚠ 该镜头有未核验的重大负面或争议线索，加分前须先核实：{", ".join(blockers)}')
     if not changed:
         out.append('- 没有评分变化；本次证据复核只检查改分项，未对维持不变的评分进行独立复核。')
     out += ['', '## 限制', '', '来源核验、评分理由和时序仍需人工检查；模型复核不保证事实或判断正确。', '']
