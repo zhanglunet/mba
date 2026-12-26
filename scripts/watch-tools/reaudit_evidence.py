@@ -198,6 +198,15 @@ def fetch_order(events):
     return sorted(newest, key=lambda e: SEVERITY_ORDER.get(e.get('severity'), 9))
 
 
+def evidence_cutoff(panel):
+    """Last date whose events are fully reviewed; a partial review can publish later than this."""
+    published = str(panel['published_at'])
+    cutoff = str(panel.get('evidence_reviewed_through') or published)
+    if date.fromisoformat(cutoff) > date.fromisoformat(published):
+        raise ValueError('evidence cutoff is later than publication')
+    return cutoff
+
+
 def known_by(evidence, as_of):
     """Events dated on or before the review date."""
     return [e for e in evidence if as_of is None or str(e.get('date')) <= str(as_of)]

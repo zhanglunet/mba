@@ -63,7 +63,7 @@ jobs:
         run: |
           set -euo pipefail
           DATE=$(date -u +%F)
-          BASELINE=$(python3 -c "import yaml; print(yaml.safe_load(open('published/reports/google/panel.yaml'))['published_at'])")
+          BASELINE=$(python3 -c "import sys, yaml; sys.path.insert(0, 'scripts/watch-tools'); from reaudit_evidence import evidence_cutoff; print(evidence_cutoff(yaml.safe_load(open('published/reports/google/panel.yaml'))))")
           mkdir -p /tmp/reaudit
           python3 scripts/watch-tools/reaudit_evidence.py watch/google/events.yaml \
             --after "$BASELINE" --baseline-events /tmp/reaudit-baseline-events.yaml --brand google --auto-official --fetch-limit 30 --output /tmp/reaudit/evidence.json

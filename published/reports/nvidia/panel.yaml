@@ -1,17 +1,19 @@
 panel: vc-en
 locked_at: 2026-07-16
 mba_version: 0.4.5
-published_at: '2026-11-14'
-version: v4
+published_at: '2026-12-26'
+version: v5
+# 本次只核对了关键来源;此日之后的监控事件仍待自动重审。
+evidence_reviewed_through: '2026-11-14'
 mode: evolution
-previous_version: v3
-score_total: 213
+previous_version: v4
+score_total: 206
 score_max: 250
-score_normalized: 8.52
+score_normalized: 8.24
 reference:
-  version: v3
-  score_total: 220
-  score_normalized: 8.8
+  version: v4
+  score_total: 213
+  score_normalized: 8.52
 history:
 - version: v1
   published_at: 2026-07-16
@@ -29,6 +31,10 @@ history:
   published_at: '2026-11-14'
   score_total: 213
   score_normalized: 8.52
+- version: v5
+  published_at: '2026-12-26'
+  score_total: 206
+  score_normalized: 8.24
 overrides:
   add: []
   drop: []
