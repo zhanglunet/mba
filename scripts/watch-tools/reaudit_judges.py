@@ -8,7 +8,7 @@ from datetime import date
 from pathlib import Path
 import yaml
 import classify_candidates as llm
-from reaudit_evidence import select_leads, validate_score_evidence
+from reaudit_evidence import evidence_cutoff, select_leads, validate_score_evidence
 
 LENSES = ('origin', 'category', 'leverage', 'identity', 'signal')
 JUDGES = ('pmarca', 'paulg', 'pthiel', 'naval', 'rhoffman')
@@ -233,7 +233,7 @@ def main():
     if baseline_events is not None and (not isinstance(baseline_events, list) or any(not isinstance(e, dict) or not e.get('id') for e in baseline_events)):
         raise ValueError('invalid baseline event snapshot')
     ids = {e['id'] for e in baseline_events} if baseline_events is not None else None
-    evidence = fresh_evidence(evidence, panel['published_at'], args.as_of, ids)
+    evidence = fresh_evidence(evidence, evidence_cutoff(panel), args.as_of, ids)
     results = generate_judgments(report, evidence, llm._provider(), baseline['scores'], args.as_of, judges=tuple(baseline['scores']), disclosures=baseline.get('disclosures'), leads=select_leads(scoring_evidence, as_of=args.as_of))
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps({'status': 'draft', 'brand': args.brand, 'baseline': baseline, 'evidence_sha256': hashlib.sha256(json.dumps(scoring_evidence, ensure_ascii=False, sort_keys=True, separators=(',', ':')).encode()).hexdigest(), 'judgments': results}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
