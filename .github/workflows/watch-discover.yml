@@ -4,7 +4,9 @@ name: Watch Discover
 #
 # 反捏造(docs/15 §边界):脚本只回填**源 feed 的逐字标题/日期/URL**;
 # dim/severity/direction/lens_map 留 TODO,由人工/评委判断后才入库——**不做自动打分**。
-# 候选进 PR、**不自动合并**;人工 curate 合规项 → 粘进 watch/<slug>/events.yaml → 删候选 → validate_watch。
+# 有 LLM key:建议项折入 events.yaml → 开 PR → 对该 PR 的提交跑 Panel / Report validation → **全部通过才合并**;
+#   任一校验失败则不合并、本次运行标红,PR 留待人工处理。
+# 无 LLM key:候选直推 main 供人工 triage。
 #
 # 注:本文件是**新增 workflow**,首次运行可能被 GitHub 安全策略 withhold,需在 Actions 页点一次
 #     「Approve and run」(与 daily-report 首启同)。
@@ -34,6 +36,10 @@ concurrency:
 jobs:
   discover:
     runs-on: ubuntu-latest
+    outputs:
+      pr: ${{ steps.pr.outputs.pr }}
+      branch: ${{ steps.pr.outputs.branch }}
+      sha: ${{ steps.pr.outputs.sha }}
     steps:
       - uses: actions/checkout@v4
         with:
@@ -89,7 +95,8 @@ jobs:
             echo "auto=0" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Auto PR（LLM 建议入库 → 直接折入 events.yaml,人工审 diff）
+      - name: Auto PR（LLM 建议入库 → 直接折入 events.yaml,校验通过后由 merge job 合并）
+        id: pr
         if: steps.disc.outputs.new != '0' && steps.cls.outputs.auto == '1'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -97,7 +104,7 @@ jobs:
           DATE="${{ steps.disc.outputs.date }}"
           N="${{ steps.disc.outputs.new }}"
           BR="watch-auto/${DATE}"
-          # 在开 PR 前就本地把三件事做完,PR diff 自洽、可直接自动合并:
+          # 在开 PR 前就本地把三件事做完,PR diff 自洽、校验通过即可自动合并:
           #  ① fold_adopt:折入 events.yaml(删 _adopt 暂存、重算 id);
           #  ② validate_watch:校验事件流;
           #  ③ build_home_cards:重生成首页「重大舆情」条 —— build.sh **不动** site/index.html,
@@ -117,6 +124,7 @@ jobs:
             printf '自动发现 + **LLM 预分类** + **已折入 events.yaml 并重生成首页舆情条** —— CI 绿后**自动合并上线**。舆情事件:标题/日期/URL 逐字取自源 feed(客观事实);dim/severity/direction/lens 为 model-judged 分类(明确标注、不假装客观、不改任何审计分数)。丢弃/低置信项见下方报告。\n\n'
             cat /tmp/classify-report.md 2>/dev/null || true
           } > /tmp/pr-body.md
+          PR_OK=1
           if gh pr create --base main --head "$BR" --title "$TITLE" --body-file /tmp/pr-body.md 2>/tmp/pr.err; then
             echo "✅ 已开建议入库 PR。"
           elif gh pr edit "$BR" --title "$TITLE" --body-file /tmp/pr-body.md 2>/dev/null; then
@@ -125,18 +133,14 @@ jobs:
             COMPARE="${{ github.server_url }}/${{ github.repository }}/pull/new/${BR}"
             echo "::notice::分支 ${BR} 已推,自动开 PR 被拒,手动开:${COMPARE}"
             echo "分支已推但自动开 PR 被拒。手动开 PR → ${COMPARE}" >> "$GITHUB_STEP_SUMMARY"
+            PR_OK=0
           fi
-          # 自动合并:内容已在本步骤本地折入 + 校验 + 重生成,自洽可上线。先直接 squash 合;
-          # 直接合失败(如分支保护要求 check)→ 退回排队自动合并(--auto,等 CI 绿);再不行留人工。
-          sleep 6  # 给 GitHub 算 mergeable 一点时间,避免刚 push 就合报 not mergeable
-          if gh pr merge "$BR" --squash --delete-branch 2>/tmp/mrg.err; then
-            echo "✅ 已自动合并 ${BR} → main(首页随 Cloudflare 部署更新)。"
-          elif gh pr merge "$BR" --squash --auto --delete-branch 2>>/tmp/mrg.err; then
-            echo "✅ 已排队自动合并 ${BR}(等 CI 绿后合)。"
-          else
-            echo "::notice::自动合并未生效,PR 留待人工合并。"
-            sed 's/^/  merge.err: /' /tmp/mrg.err || true
-          fi
+          # 不在这里合并:交给下方 panels / reports 校验这个提交,全过才由 merge job 合并。
+          echo "pr=${PR_OK}" >> "$GITHUB_OUTPUT"
+          echo "branch=${BR}" >> "$GITHUB_OUTPUT"
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+          # 切回 main:后面的 Prune 会推 HEAD:main,停在 PR 分支上会把未校验的提交一起推上去。
+          git checkout main
 
       - name: Publish candidates（无 LLM key 时回退:直推 main 供人工 triage）
         if: steps.disc.outputs.new != '0' && steps.cls.outputs.auto != '1'
@@ -210,3 +214,38 @@ jobs:
             git pull --rebase origin main 2>/dev/null || true
             git push origin HEAD:main
           fi
+
+  # GITHUB_TOKEN 开的 PR,其 pull_request CI 需人工批准才会跑,所以在这里直接调用同一套校验。
+  panels:
+    needs: discover
+    if: needs.discover.outputs.pr == '1'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/panel-validation.yml
+    with:
+      ref: ${{ needs.discover.outputs.sha }}
+
+  reports:
+    needs: discover
+    if: needs.discover.outputs.pr == '1'
+    permissions:
+      contents: read
+    uses: ./.github/workflows/report-validation.yml
+    with:
+      ref: ${{ needs.discover.outputs.sha }}
+
+  merge:
+    # 任一校验失败 → 本 job 自动 skip,PR 保持打开。
+    needs: [discover, panels, reports]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Merge validated PR
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_REPO: ${{ github.repository }}
+          BR: ${{ needs.discover.outputs.branch }}
+          SHA: ${{ needs.discover.outputs.sha }}
+        run: |
+          # --match-head-commit:只合并刚校验过的那个提交,期间分支有新提交则拒绝。
+          gh pr merge "$BR" --squash --delete-branch --match-head-commit "$SHA"
+          echo "✅ 校验通过,已合并 ${BR} → main(首页随 Cloudflare 部署更新)。" >> "$GITHUB_STEP_SUMMARY"

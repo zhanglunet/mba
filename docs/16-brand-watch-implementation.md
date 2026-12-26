@@ -134,6 +134,10 @@ JSON 即合法 YAML)经 **GitHub 预填新文件深链**创建 `watch/_adopt/<ts
 `watch-adopt.yml` 把它折入 `events.yaml` → **维护者只审最终 `events.yaml` diff 再合并**;丢弃/低置信项
 在 PR 正文列出理由(透明,可在预览 triage 页手动补)。
 
+> **现行合并方式(2026-12-26 起)**:`watch-discover.yml` 自己折入并开 PR,随后对该提交跑 Panel / Report
+> validation,**全部通过才自动合并**;任一失败则不合并、运行标红,PR 留待人工。
+> 校验在 `watch-discover` 运行内执行(`workflow_call`),因为机器人开的 PR 不会自动触发 `pull_request` CI。
+
 - **反捏造(硬约束)**:`quote/title/url/date` **原样透传**,模型**只做分类、绝不改写或编造**引文;
   `direction` 等标 `direction_by: model-judged`(显式编辑判断,不假装客观);**不改任何审计分数**,
   合并入库后仍由评委在 EVOLUTION 重审时消费。字段非法一律兜底留空(由人工在 diff 补),不硬塞。
