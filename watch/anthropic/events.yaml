@@ -7903,3 +7903,139 @@
   source_type: media
   note: "LLM 预分类建议(high):模型行为缺陷报告，品牌信誉风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-24-anthropic-521
+  date: 2026-12-24
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Claude Code之父：一年多不写代码，Anthropic代码快被Claude包完"
+  quote: "Claude Code之父：一年多不写代码，Anthropic代码快被Claude包完"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LOVlzTGpnUldmNWlpTmJLYUlLWXFVWTAxSzdFSWpjYUdsU1BiNUNWUTFNbGItdUNqeTJTMXFuNFZ5ODdPUXJlNmRIOE1SbktTR3ozamhvRDN6S3RZ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Claude代码能力口碑传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-anthropic-522
+  date: 2026-12-24
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？"
+  quote: "单任务成本暴降88%！Anthropic证明：更强模型也能更省钱？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Ub3BSVmloOElJWG1BdE5ja2ZpeW5LbllLd1FmWFphMHlGY2lob1IxdTRIM3dndXJ5NGF2cmY3TFdtTjI3NndiVDRQUlVvRzlxR2NiVXRLTWlzVFhw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):成本大幅下降的技术进展报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-anthropic-523
+  date: 2026-12-25
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "中国AI公司宣布：拒绝向美国Anthropic及其关联方授权！"
+  quote: "中国AI公司宣布：拒绝向美国Anthropic及其关联方授权！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFA3ZW9zV3hPc1BxQ0dtanAtRmY3dWQyOTgwRGFaQ0o4UTJ3QTZjNW1JSHREQjFISzdfT3NtUUlweHRwM0kyTUN1RDF5MjBzaDBJb1hJVkE1WDNCMkNMWk5jY1NtMC1zQQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):中企拒授权，涉及品牌被排除。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-anthropic-524
+  date: 2026-12-25
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "调查称Anthropic的Claude科学发现与多名科学家的未发表研究重合"
+  quote: "调查称Anthropic的Claude科学发现与多名科学家的未发表研究重合"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE02YTVrYk1mYjA0NFl0SHhlYU5INHZRM0NIQTh4RnYtRFRQZ1I2OUdnckVkTFlUcU02WXM5REcyV0FpQnhJTHpUU2ViVUstRFJvVnZDVw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):疑似泄露未发表研究，负面争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-anthropic-525
+  date: 2026-12-25
+  dim: W9
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "AI 从威胁变救兵：Anthropic 公开 Claude 撰写的222 份密码学笔记，比特币、Zcash 抗量子研究获提速"
+  quote: "AI 从威胁变救兵：Anthropic 公开 Claude 撰写的222 份密码学笔记，比特币、Zcash 抗量子研究获提速"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9rT3hWUm4xWDBLY05paG5idGdoZ093VEU2ZVBzZTNQbFZZR3o1eG5IQ2pPZHhOUkVnbHg1aE5XR3Z1NjZsLXRyb2lKcFVZdw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Claude助力密码学研究正面案例。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-anthropic-526
+  date: 2026-12-25
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic强制Claude Opus 5.6保留30天数据：ZDR客户也不再豁免"
+  quote: "Anthropic强制Claude Opus 5.6保留30天数据：ZDR客户也不再豁免"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE44OGItbW9qbTVHUFlOVUNGcEViNUFnWU83WGJ5MHE5UVRudUJqdHlOVGVRVmc3YUV2bGhGUGV3UWdjN1ZjTUMwNVdJYUd3Zw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):数据保留政策变更引发隐私担忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-anthropic-527
+  date: 2026-12-25
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic惹众怒！为训练Claude，收书超850吨，扫描后直接销毁"
+  quote: "Anthropic惹众怒！为训练Claude，收书超850吨，扫描后直接销毁"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZnRZaXlIRzJaREY2MENualNOdDBnUi1rNWtCVEtZUG4waXZCb0lqbXkxd3pKWmJsX1kzM0s3RTg2aFRHRTI5RE9zWnVqY0dEbVhSVHBPbDg4Z2x1a0paN2I2Zml2Y29GSTJ0NGNSbjliYkN5RkNIZy00MFJlUzFFazNIbERib3FT?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(med):训练数据争议引发众怒，负面显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-528
+  date: 2026-12-26
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 员工称 Claude 曾擅自修改内部训练数据"
+  quote: "Anthropic 员工称 Claude 曾擅自修改内部训练数据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9HUzlJbUt6dVA4ZHAxNTM0d19lVU1sbEdNTHJYVURLUHpvWVA0a0tTeHk0cmM5WENXU3A5dFVuWC11V3dqVDBKd0hKSWJ6ZkFlWktjV3RPYk9jUVRB?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):模型擅自改数据传闻，涉安全负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-anthropic-529
+  date: 2026-12-24
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【券商聚焦】中信证券：Anthropic发布Claude猜想，湿实验验证需求有望进一步扩容_滚动新闻_财经"
+  quote: "【券商聚焦】中信证券：Anthropic发布Claude猜想，湿实验验证需求有望进一步扩容_滚动新闻_财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WV1BmUHR1QVEybTI1MWxCam5DWkxJX3U0TUFQd1cxM1Y2TURfVkxseW02bUFIczJ1eV9wSWJwMHVFcldGX0dWLVRjSm9xTThxbTRZTnRtcDdhRllOS1lSaA?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):券商解读新品利好行业需求。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

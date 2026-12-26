@@ -1989,3 +1989,49 @@
   source_type: media
   note: "LLM 预分类建议(med):肯尼迪御用爱马仕拍卖，品牌历史背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-25-hermes-129
+  date: 2026-12-25
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究"
+  quote: "卡帕西遭Hermes主创怒怼！Anthropic被曝限制员工参与开放AI研究"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE80ZWlNNUk3MXJpRHBhZl9zRGdsRzV0b29zR01pMzB3dVhPaXBQeWxjazlIb3F3cDMxeGpIV25kNFc5cEtidlBhSnRtMVY4aVRBakIyT0M2Qm85MkRQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Hermes主创卷入争议，涉品牌关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-hermes-130
+  date: 2026-12-25
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究"
+  quote: "卡帕西遭Hermes主创怒怼，Anthropic被曝限制员工参与开放AI研究"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTE9UNlc3aWJGV2NMZUF1MVNEYzh0NFR3dTVVZ1N0dC14SEZDVTNaTzdEVmc3N29oMWR0Ym5TRWpHU1lsY1FKZkdYTkJQWnRkeFVu?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):与第2条重复来源，媒体转载同一事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-hermes-131
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "哪三只大牌包最保值？2026年Rebag报告实测：Goyard反超爱马仕，第三名你想不到+FAQ"
+  quote: "哪三只大牌包最保值？2026年Rebag报告实测：Goyard反超爱马仕，第三名你想不到+FAQ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOM0ZkX3pGZmJYS3dCa2lmR0EweE5iYjRyNk9FZmR0VS0yWVhxUFZibVFCOTJQLUc1NmpaRm9HNVpvaVBWNWtSSjBGZmtaYi1aa3FRWHFnX2syeS1JTmh5UUZZd0VIMzU5Q215NEc4dkdBYTA0ak9NM3FtWkVfMzdEeC1rVQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):保值榜被Goyard反超，涉及品牌价值信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

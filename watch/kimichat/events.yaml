@@ -3324,3 +3324,79 @@
   source_type: media
   note: "LLM 预分类建议(med):F轮融资，金额明确7000万。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-24-kimichat-217
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Kimi K3.2 Flash 标价对齐 DeepSeek 高峰价，为什么实跑反倒容易更贵、开放平台还调不通？"
+  quote: "Kimi K3.2 Flash 标价对齐 DeepSeek 高峰价，为什么实跑反倒容易更贵、开放平台还调不通？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtbHZ4ZzhhVzNuSGRaWHZwNmd1MWlBcmJIRHZjeFZtemY2bEc1d0x3cmFSQkZNaTNYenQwazBmc09FZUZXcElmU3ZMQ1NnVVpqVXRCZVlwbF81cnB1?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):用户实测指向Kimi定价与可用性问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-kimichat-218
+  date: 2026-12-23
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "汤臣倍健投1.75亿获月之暗面0.13%股权 标的估值3353亿"
+  quote: "汤臣倍健投1.75亿获月之暗面0.13%股权 标的估值3353亿"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMibkFVX3lxTE9VbGdUQkhqR3M0aDkwWmxyZDdlbUNOMDdNWkJabmdYdk9LQ1ZhY19wNW1lbFJXcVY5VHA4U1dIdUJndG9STlg3Rlc0UXcwTlY5NUM1R0hBMGtUMzBXQVpQNEM2My1KQWNxLTJNT2pR?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):投资明确金额及估值，融资相关事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-kimichat-219
+  date: 2026-12-23
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi 第一个 Flash 模型来了：能力定价对齐 DeepSeek，最适合干活的模型"
+  quote: "Kimi 第一个 Flash 模型来了：能力定价对齐 DeepSeek，最适合干活的模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE42Y1Z2T0c2RkNXTjN1X0M3NE0wellRUlA3VFNReFBlMVd0UFNka19EODU3MWltd2lGcnI4Rlp0dVFmQUw2WkR6bA?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Flash新模型正式发布，主力产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-kimichat-220
+  date: 2026-12-24
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面據報跨足具身智能領域 組建約10人研究團隊"
+  quote: "月之暗面據報跨足具身智能領域 組建約10人研究團隊"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQUUp3RkxZeDk4R1EyT3JNMFNWUDZlOFAxd2Q1Q3dYd3dCamllUVlrUEZwTVpJaG5mMmdXTmR0S01odElKNnlDQ3dHNDZoZURHekdLcGk4STI1T21BWkZ6OC0zaWYzdkkybnZGTTNXV1NybU9uZS1VZWZhTTFsY28zbFNPNzRNTzjSAWdBVV95cUxONHRhOXVZZjFjQnluOExhNGU4dW5Kc0xfemRhb0M1eHV3ZVdsUmgxZGVpZ0R6UzVWZko0bWRmYkJPTkVISjBlTVlLZjVMWldEVU9EcHlkRGliTjdvci1EUGdrQkMyMTBB?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):拓展具身智能新方向，团队扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-kimichat-221
+  date: 2026-12-24
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi 原班人马不再只聊，要走进现实世界了|月之暗面|Kimi|具身智能|研究团队_新浪新闻"
+  quote: "Kimi 原班人马不再只聊，要走进现实世界了|月之暗面|Kimi|具身智能|研究团队_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1bUY2bkV5VV9NR29lWWdaU2YyYWttU1pScHRYTkVwT3BVM1VWYndlTmlnQkh2WE5kUGNXUmlyVjYwV01Rb0tPZE81Yy02UE1kaDZYYjJlWjZZaFItaFhnS0NoUQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):同上事件报道，软性角度保留一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

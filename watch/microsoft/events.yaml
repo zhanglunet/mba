@@ -5636,3 +5636,94 @@
   source_type: media
   note: "LLM 预分类建议(med):Windows产品AI功能更新，品牌相关事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-25-microsoft-371
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "微软发布安全公告提醒用户注意SMB文件共享漏洞补丁还在开发中- Microsoft 微软"
+  quote: "微软发布安全公告提醒用户注意SMB文件共享漏洞补丁还在开发中- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE56ZTF1eFRjYUZSRXU0X0dBU012aGtwT1VjQm1GcU5PQm1fVkhvOE1GdkgyMUVqbHVwVFo1SnluUmw4RXM2VlV2aHgySkc1Q0VzZGZRUHlyWE5NZkcwaG5ldQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):安全漏洞公告，产品安全风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-microsoft-372
+  date: 2026-12-25
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Dicker Data数据泄露事件扩大:影响53家合作伙伴旗下62个微软云租户"
+  quote: "Dicker Data数据泄露事件扩大:影响53家合作伙伴旗下62个微软云租户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNOVJMeUozWUlYZ0J1TDdWZEtsdFVMSExiV2JOR2tHZmlNVmtwTFp5cjhqdXV0NHJhTDQ4QXdFVkxNVmtIUlBTdmx4eDdGaHZwNExWcWFMa2ZrM2J2N2RTTkRwV1ZCMjBIM2tYdEwzaFM4dDUtaXlwWG80STVlUTVocmdBcF9YMy1UNE9wYy1DOGd6NS04d0hZQVVMUXBrUUN5MlVFdzMxWQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):数据泄露波及微软云租户，安全事件扩大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-microsoft-373
+  date: 2026-12-24
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "微软Teams被诉侵犯专利 涉及“听声辨位”等多项视频会议功能"
+  quote: "微软Teams被诉侵犯专利 涉及“听声辨位”等多项视频会议功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWXlKVW1wMFRld2FqRmN3cmxLbFQ2Mzl3SkJkMjR3LVFYSl9UbUVJay1PMi1xaWRNbHJGTGZwNTJzVmdndXNOZHVRUVphd3JWZzQ5NmRXMjQwSHhIejF1Rkl1THdfbTV0Q3BPMFVkMnFfNjVvVzd3eHA1NlFBVDM4YlpwYkNnYW4yWlVDbkNCY1J1aFRkajhWXzRMNWlsRm5HMnJ5TjFpQzZyN2YybmRSZWplUUtRRks1?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Teams专利诉讼，法律风险但未判决。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-microsoft-374
+  date: 2026-12-23
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Demon Cookies钓鱼工具包曝光：针对Microsoft 365账户发起AiTM攻击"
+  quote: "Demon Cookies钓鱼工具包曝光：针对Microsoft 365账户发起AiTM攻击"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5mWVpVR1hYVE5RZlczOHo5MHpvR1huMHlld1lCWGRwN0pQdGRTNmJLZEFrejRjVlVCVWEtaGpDNlpDVi1LSHozRnFIV0NMbTNpLW9LYURR?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):针对M365的网络钓鱼攻击，涉及微软产品安全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-microsoft-375
+  date: 2026-12-23
+  dim: W1
+  severity: P3
+  direction: neg
+  direction_by: model-judged
+  title: "加州擴徵數字工具稅 微軟和AI等用戶恐多付錢"
+  quote: "加州擴徵數字工具稅 微軟和AI等用戶恐多付錢"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBTckt3NWJYVUNMVWtkbW1hckhxRnFIZEs0VldSTDJvcndOU0pWWGJaT2R0TW1oSUdaN1RGRjNQbFk0amRzejdyNGl6cEhwNF8wMHN5QkhCdGpsTHpVQ19Nc0t30gFnQVVfeXFMTmhzTk10dGx6Yk5yS0MxNDZ3Mzk3WVlUeHRIcGxSMXhOWWZ3T0NCVDg1eUhLVWN4M0wtaTRpV2xjdzRlQ2xTRDVMeEV1NGpJcl80Vktib1Q1VWJBQkFDQjdXTG1zemhQZw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):税收政策间接影响用户成本，关联度弱。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-microsoft-376
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "微软提醒 iOS 27 版连接助手存在缺陷，可绕过 Defender 拦截"
+  quote: "微软提醒 iOS 27 版连接助手存在缺陷，可绕过 Defender 拦截"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1rT0sxZm5wNHhiVExWenoyZm83WVJJOHc4ZzMwalE4OXFHUnF0SU1PMnJxUUtpU0pOdjBydzdKbEV0WFByMXhQemFMaHlTTkZLc29ETEtB?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):Defender产品存在绕过缺陷，属产品问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

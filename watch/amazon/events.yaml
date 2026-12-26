@@ -5289,3 +5289,94 @@
   source_type: media
   note: "LLM 预分类建议(med):AI代理服务合作，正面但信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-24-amazon-348
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "毫秒级全球访问，VAST依托亚马逊云科技助力Tripo服务全球创作者与企业"
+  quote: "毫秒级全球访问，VAST依托亚马逊云科技助力Tripo服务全球创作者与企业"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqN2V4VmFBVTl0cVdLTWJfMVpPVW5NQWdObzM1U1k2QXI5WUlKZXdFMkJCMjF0WF9qdXQxNWRDRmx6TmlSR21lMDFDRGJLNHFIQ0E4amFPR2xxX3JT?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, category]
+  source_type: social
+  note: "LLM 预分类建议(high):AWS支撑客户案例，正面生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-amazon-349
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "车企出海新解法：长城汽车依托Amazon Quick打造欧洲AI协同底座"
+  quote: "车企出海新解法：长城汽车依托Amazon Quick打造欧洲AI协同底座"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vSi1hZUUzMXM5R3dpMkM5alFKNlB5dUJybUpfRUNJTTJxcnVJa2xzVWlWamRmWl9sSXJ5SHB6c3NGRFJIX19Cdzg3Q2xhTWNmZTJpSFEzcHBJS09x?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, category]
+  source_type: social
+  note: "LLM 预分类建议(high):长城汽车采用AWS服务，客户背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-amazon-350
+  date: 2026-12-25
+  dim: W4
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "依托Amazon Bedrock AgentCore ，Plaud 解锁会议 Agent 规模化落地的技术密码"
+  quote: "依托Amazon Bedrock AgentCore ，Plaud 解锁会议 Agent 规模化落地的技术密码"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRVHVheDg2MlNaX18zUElSYTI4Z0o3MldsVjhpUjh4RVU3R0I3UmVNclRuWGR3Vkk5OVVVdURzSnpNZVMzUUZ1ZnZRczNqaUkzaGhpMnZuMngwNExh?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Bedrock客户落地案例，软文性质略重。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-amazon-351
+  date: 2026-12-25
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技让 Aurora 直接同步到 S3 Tables"
+  quote: "亚马逊云科技让 Aurora 直接同步到 S3 Tables"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5Sc2k2RG1TZlRza1lUeG5sRkJxZ2tuaEg3bUp1Mm5OYUxsY0phM1gtdURTbW5sWHMtUU1OSVRlMElRRFBwVUVUemFsbWRtQS1BRlppQ091d1lFSUlQMnc?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):AWS产品功能更新，正面技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-amazon-352
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "亚马逊拍出年度话题电影《人工智能》，却决定放弃发行？"
+  quote: "亚马逊拍出年度话题电影《人工智能》，却决定放弃发行？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxOaVA0WlFOMmxrN3JxNHBCOEdSaHBpWFZNMEZwWFVmYzVjQnhXZVRrZVlfby13aTlIQzY1aVc2ZmdKVjJjS3c1WUx0LXNqeXlYTjFkMFNRNmNRYTNNQ2NoVFdTNkZKVnlfLXBGcW1xb0FDeXdhSm01bTlFSWQza0NyWWJRQVhWVGVxVFRJS0JTbzJBUQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):放弃发行话题电影，涉OpenAI关系。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-amazon-353
+  date: 2026-12-25
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊首次允许第三方AI智能体接入平台，正考虑与Meta和OpenAI洽谈合作"
+  quote: "亚马逊首次允许第三方AI智能体接入平台，正考虑与Meta和OpenAI洽谈合作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxNWWpNM2x3OGNBMUZwUVItZ052aTFuaGE4TDVzV2t1amQ1ejkteWpwNDdaZXptbDJsNmJmQkZGSXo1Q2FUV05oOGMyLVptRnZMOVlmTEc3Q2xlTkhlemJwM3VUT01Rckx6Ni0yeE1EWVdBM294b2VNQzVlY1Jpd2xCbkdzcl90eGItS21LTDlXMnJ5NlBqQTZqQw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):平台战略开放AI智能体，重大合作动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

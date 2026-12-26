@@ -6972,3 +6972,154 @@
   source_type: media
   note: "LLM 预分类建议(high):官方承认AI冲击网站流量且删文。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-23-google-460
+  date: 2026-12-23
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "How we’re partnering with Japan’s creative community to build AI responsibly"
+  quote: "How we’re partnering with Japan’s creative community to build AI responsibly"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivgFBVV95cUxNR2JlUWJUNTY2RXFaS3JKWHplN3ZJcnlKVV9VVGI0T1VqVnU0OEIxeDhPakF2ZHpEYjZna0JqSzdZMGU0VFY3OXpmbGpHQ0VlVVJxU3NCRnZKeThycFZINGVjNUQ1UEk0Nm5TUDZ5WTltTWZsQTR6ekFJS1BMZVZ1ak1iZ0RTYzNqdU1qS2piczF4ckJKMDNERlBkMy1HUkZTSlU2T0ZQbDRIREJsdmVRUk9PcnBDSF9pTXJjM3NR?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方AI责任合作项目，生态建设。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-461
+  date: 2026-12-23
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "noon comes to YouTube Shopping!"
+  quote: "noon comes to YouTube Shopping!"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiogFBVV95cUxOcHVma0w5MlJtRkR2Y1pwbTlLOENtNUpVa1RoaDN0bVdkYWQ0V0VMRUhFMk0tTjFfYkEwTzZ3NXNpNjVRWWN1aUN6SVJ1Z2ozbllSYWM3OTl1REJPa25vYXRmblNwU1BzbVdKck1oUXVFcmJaejlueWVhMFJ2bE43cFFtQ1d0RG5kRFV3TkpESnVjaWxmei15dlo2S3VBTFpEMUE?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, category]
+  source_type: official
+  note: "LLM 预分类建议(med):YouTube Shopping扩展合作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-462
+  date: 2026-12-23
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌抢HBM，份额直追英伟达"
+  quote: "谷歌抢HBM，份额直追英伟达"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRNElaanJ5TlpoSm1idFJWdmttTkpzdDZNU29vNTVGS1I0MlpTMlpHTVcxdHNVcjdDTXpTdWZRNzZkNTNRb3prREZmbWtKTktaNHMtY3FwZDZVcHV4?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):供应链竞争动态，AI算力投入信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-463
+  date: 2026-12-23
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "突发！谷歌正大规模退订 Gemini 黑五年卡"
+  quote: "突发！谷歌正大规模退订 Gemini 黑五年卡"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5rdFBrZG0xYkhsOUNhR2RiQk5lNHFYWmJmVDNsclp4M1FCMGNwSzhpVG9WV1J3ZzlrVzJTNkptZ0hXMWNTVXB3N1Ywcmloa3V2OUo2dzIyLUxUbi1G?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):大规模取消订阅优惠，涉用户权益。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-google-464
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌Antigravity，终于支持原生中文了！"
+  quote: "谷歌Antigravity，终于支持原生中文了！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1YcGo4Ny02c0FNTkcxVUw1alM0blZHb2M2MkQtRzJwZ2duUFpkTm5oTlJvX0d0dEI4LTVXTkpTVk1OaXBqUVBWU2JBVHNtaHg5Sm5rSUVyUXY2YkJMT21JbHZyZC1EUGhYX0l1THc2LVlMUzYyM0wwcWEtRWxLbkk?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):产品中文支持更新，一般正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-google-465
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google Antigravity桌面客户端正式支持简体中文已重置额度庆祝假期- Google 谷歌"
+  quote: "Google Antigravity桌面客户端正式支持简体中文已重置额度庆祝假期- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMXhNR0lDYkxHWVk3Mm9XSzdqUlB5eG1oeXM0OFVqTHVZUWNzWGhSNzJMbUZIa1hyUUtMTWtPa0JsV2hnWGdURUVObW1ONFVReFlTS0FzNkVpUWRUYnhldQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):客户端中文支持及额度活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-466
+  date: 2026-12-23
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌大规模取消黑五优惠 Google AI Pro 订阅，用户申诉难恢复"
+  quote: "谷歌大规模取消黑五优惠 Google AI Pro 订阅，用户申诉难恢复"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE54RklKOUx1dGRpX0ZPRXRnWXN6Sk5hck1KZ2xxZ1dWX2tTNXZNNVVTSXNjT2lnMDdpS05TWndkVVZJTnluYWt2aTl5amhFV3ZUTGMyT1Jn?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):取消优惠且申诉难，负面显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-google-467
+  date: 2026-12-24
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "意大利竞争与监管局调查谷歌、微软，分别针对Gemini与XBOX Game Pass"
+  quote: "意大利竞争与监管局调查谷歌、微软，分别针对Gemini与XBOX Game Pass"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9aOW85T21teklNVjJ0d2lrcVVQcmswdWFrVEN3NWd6cWtRWExGR1VwalFna1FHd3lyd0JlaVVJaHlGbHZocUdjc3h3MkQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):监管机构调查，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-google-468
+  date: 2026-12-25
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Google或正在研发Googlebook的台式机/迷你电脑变体“Lime”"
+  quote: "Google或正在研发Googlebook的台式机/迷你电脑变体“Lime”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBEM2NHRDI3ZXd2ZWI1VW5ZMEt2RzNuc1dWMWJ2Vl9qV3U0akJNdHc1ZUhLd3RwLTBfdU5SckF5dkFiS1BjRnphS19rU0luY2VXWW1IdDM4WUc1TW5pRnh5cQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):传闻性新品研发消息，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-google-469
+  date: 2026-12-23
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌回应删除AI搜索流量博文：称编辑失误"
+  quote: "谷歌回应删除AI搜索流量博文：称编辑失误"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5KaHR3Ni0xYkFuTjVIY3hqYUxHNTMzbnFOUl9kaWN2YjJLd3JsbUFGdmhIRXFNZFVIV1JEZnFOaUQxdGVrS1NyUmNrUnFEYTdYUXYxanlB?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):官方回应争议性删文，涉透明度质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

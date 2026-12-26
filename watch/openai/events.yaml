@@ -7595,3 +7595,109 @@
   source_type: media
   note: "LLM 预分类建议(med):智能体中文婚礼，趣味品牌曝光。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-23-openai-499
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Animating worlds"
+  quote: "Animating worlds"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE1McF9fMVBqR1ZDZzBiWXpFRmNEaWU3N0s2VW9WcVlqakhWRTlRNG1wSmhJczBYb3MxQVhJTDVrQjhvaEc4YXhPNEZhLXJvS0pmZmpGLQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方产品能力展示，疑似视频模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-openai-500
+  date: 2026-12-23
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "写诗、办“婚礼”、训“女儿”，OpenAI紧急停用实验模型EIM1"
+  quote: "写诗、办“婚礼”、训“女儿”，OpenAI紧急停用实验模型EIM1"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0ydDY3UDFQelhJT3pTMWJqZkdfdkQ1c04yMUhvT2M4Z3hHdm5JVlo1TDZNSWhhemV2Z1NkNU5jTjFncE9fdEppNTk4XzMtOFpEQk83V2k1RTVqQ3ZN?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):实验模型失控被紧急停用，安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-openai-501
+  date: 2026-12-24
+  dim: W8
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "17个智能体办中式婚礼?OpenAI完整报告曝光权限失控细节"
+  quote: "17个智能体办中式婚礼?OpenAI完整报告曝光权限失控细节"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBEQUVGVFZ3N0pIVUw5SXVxendOUzFhRzBtd1N0SV9PZVZwQl9uYjltUGhZU1RTS2VJX0ZQLTNKb1NrZ0k2d0JmLXdDU1ZTbFV2UF9pQW5uUWFlb1py?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):权限失控细节曝光，涉治理风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-openai-502
+  date: 2026-12-26
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "什么信号？OpenAI要办“AI转型学院” 年薪超40万美元招募院长！"
+  quote: "什么信号？OpenAI要办“AI转型学院” 年薪超40万美元招募院长！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE1yRzZhZUVDZU1GOGw4VG16ODN6M1cwaU0wNUpxclNwVTJnVUJRNlRnYURfSDBqc3o3ZlBfUmxFZHd6RFJCZklaQk1YOHY4LWV1cW0tYXoxdkRwanJQS3k5ekhfa21vZ0pUM2JkVi1VSDVmN3prMkxoWWJoTThlUQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):招募院长属人才动作，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-openai-503
+  date: 2026-12-25
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖"
+  quote: "OpenAI失控风险浮出水面！AI用中文写诗、办中式婚礼，还给人类发请帖"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9uWXZzOUQzUTB3RjFicDdOTjdJV3l4RTV1YjJZbmlPdlltUDdlZVBtTXRhc1pnY0lUR3lYNUFIMVJqQVpqclA5VENLSG5ac01SWHlyeFNOVE02dw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI失控风险议题，涉品牌安全叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-openai-504
+  date: 2026-12-25
+  dim: W4
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI医疗布局年度观察：每周超3亿健康咨询，ChatGPT测评领先但临床安全仍存挑战"
+  quote: "OpenAI医疗布局年度观察：每周超3亿健康咨询，ChatGPT测评领先但临床安全仍存挑战"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9IbXE3dHBNdUFRX0FEczFMeGFmSzdGRVh4VUNRX3d1UjRDNk44bmlEdWd0WDQySWYzZVFOQjY5NE9rdzVBRVN0d19aU1g2NlZacXdSRw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):医疗布局年度数据与临床安全挑战。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-openai-505
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI核心产品负责人Tibo称额度二次重置最迟周日8时落地"
+  quote: "OpenAI核心产品负责人Tibo称额度二次重置最迟周日8时落地"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOVWw1OVl3cmtPMXNCWV9aa01Va0RwSS1FUnlEZTdwRUVWVkt2b1FoYktqdnlfeEVWZlpqQ0J4SDhZU2VfenRBZXNnd1JhYjVRWHFRanlFbm9IU1IxSnFjTWJPYmxyRzZwLTgzTW9xTHlWMWtQU1F5eEh1b2pzZ09QbGVjMmVWb2RY?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品额度重置的服务状态信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

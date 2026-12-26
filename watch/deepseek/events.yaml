@@ -4435,3 +4435,34 @@
   source_type: media
   note: "LLM 预分类建议(high):与上条同事件，可作补充入库。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-24-deepseek-291
+  date: 2026-12-24
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "传DeepSeek高薪聘AI晶片设计人才年薪高达...｜即时新闻｜产经｜on.cc东网"
+  quote: "传DeepSeek高薪聘AI晶片设计人才年薪高达...｜即时新闻｜产经｜on.cc东网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxNTDR3ZzAyRl9GOTdZakh2UHBZYlJxTXpfejlteTBCZHNVZ0VnQmZzdXgtNDctQXNtRlg2enhYblU3QkItOXlVbkpGSElHbzQ4NG83QTM1WWN0alhJaWtFbUFxX1MwcW5pUmx6LUF0TmloenphWHN6Y0k1d29PcV8xZllKeDlnM1FKQWdnUUtGSjZUd28?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):高薪芯片人才招聘，显示自研芯片动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-deepseek-292
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "性价比极高的中国AI……成为黑客攻击蔓延的主因"
+  quote: "性价比极高的中国AI……成为黑客攻击蔓延的主因"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiS0FVX3lxTE5xWWZCWndYbXpTczBYdnZvOXJHRWFlUXo3ZFM3MzZUcDJGX0Z3Nm5hN2tUd0l6dW42WWxNN3Vkb3d0bTIxYndMWWVyOA?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉品牌被黑客滥用关联的安全报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

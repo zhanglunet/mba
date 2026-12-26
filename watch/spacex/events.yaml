@@ -6545,3 +6545,124 @@
   source_type: media
   note: "LLM 预分类建议(high):巨额采购芯片，业务扩张显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-25-spacex-431
+  date: 2026-12-25
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX 500亿美元AI数据中心遭抵制，居民索要1.5亿美元“买断或隔音”担保"
+  quote: "SpaceX 500亿美元AI数据中心遭抵制，居民索要1.5亿美元“买断或隔音”担保"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1NMXdoMzc2eXZXLXNaS21oY19WdWU3OGY4cVR0YzI4Y05ta0VKUXgwdTh3bkZzMjFhQjZjOElEWkI0VE1iREtYTzN6VzRfbTVkdk1IdEdRc0RROWZv?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [origin, identity, category]
+  source_type: social
+  note: "LLM 预分类建议(high):重大工程遭社区抵制，实质负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-432
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "又来小作文：报道称SpaceX将在明年采购2500亿美元英伟达芯片"
+  quote: "又来小作文：报道称SpaceX将在明年采购2500亿美元英伟达芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9PbUlfekFiVV9xY2xpZTBtQVlZTkVTUWI3RjRWdW1YQ21oQWVUWGtyWEJfN0RTYnItaEliQU9aU2dqaXplMmNMY29MUUhhTHZCUWNHMlZLRDJxVFo0?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):大额采购传闻，来源存疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-spacex-433
+  date: 2026-12-23
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "星舰22.5小时完成双回收，太空运输成本能降多少？"
+  quote: "星舰22.5小时完成双回收，太空运输成本能降多少？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9jdFZUcEx6MEZDRWR3aVloV2VwYzllV1Z6RGxlbGs4VzlXakdlSWxiVXhoc3hnb1ExNEZYLUkzWGxPRjQwMDBPR3VId0VlQXlJUHdLVTZjU0xnWktZ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰星舰双回收重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-434
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "杰富瑞看好SpaceX：明年将占美国数据中心电力增量近40%份额！"
+  quote: "杰富瑞看好SpaceX：明年将占美国数据中心电力增量近40%份额！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFAzS2xYSkctejlnWmRDLXZwMFdBdExDVVJxakRkRE1rWF9pVUYxanhtMkQ2SHl3bllsSXZHR0IzXzRpaFlqQ3BQcQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):投行看好份额预测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-435
+  date: 2026-12-25
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成"
+  quote: "SpaceX大模型训练按下快进键 马斯克：原本6个多月的任务现在约20天就能完成"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE4xbXpxSXNCWGM4QVVaN2xBMGdkN1BCN2dtdmlUdGNwc1Y3OFZWYld3dGdqVmRGVEE0RnVmbXhkZTdkNFJyMHZ4QlJTNHRZRDM0UUI2WG5mbloyNDRfRXVBQTBSYjVCVmhfRVJON1dNNFo1N0RCREV6Vg?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):大模型训练效率重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-436
+  date: 2026-12-25
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Musk 称 SpaceX 约 20 天即可在22 万块GB300 上完成3.6T looped 模型训练，旧 JAX 栈据称需超6 个月"
+  quote: "Musk 称 SpaceX 约 20 天即可在22 万块GB300 上完成3.6T looped 模型训练，旧 JAX 栈据称需超6 个月"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBoZHVIdjdzUzQ5enp0S1dGYkduUEhycHprLVNITDIxVWV6U2QtYll5OEUxSlI1aEo5NVRQVFhzU2Q2RHlva3JIUQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型训练能力重大进展，转述马斯克言论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-437
+  date: 2026-12-25
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "历时22.5小时，SpaceX星舰返回发射场，首次实现“双回收”！马斯克：人类历史上首次实现了轨道火箭的整体回收；公司股价拉升"
+  quote: "历时22.5小时，SpaceX星舰返回发射场，首次实现“双回收”！马斯克：人类历史上首次实现了轨道火箭的整体回收；公司股价拉升"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFByaFZKNllTY1psMWtnQXdqRndmMDFKeDd2YmZBWm8zQUdaUU1wSjNfWm9yZlZfbkp1d0tjYXdEWENxV1lwdnJmSDdSMjMzUzN2cjhqSVpVLXJ4RzVNcTJhN3RaeHkxUQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [origin, leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):星舰首次整体回收，重大里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-438
+  date: 2026-12-25
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达、SpaceX旗下公司加入前沿模型论坛"
+  quote: "英伟达、SpaceX旗下公司加入前沿模型论坛"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE53eS12aVBRaEhnaGtMdjY4U0RZM0xON2tUMVV6OEFTUURlUFJlZldibHhyQW1QQTVnM183aUNGbURCMDdzcldPWG45NEZKWHdqZWJZT1NQUlphTmg4ZEV6QnpjQ3c?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):加入前沿模型论坛，治理姿态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

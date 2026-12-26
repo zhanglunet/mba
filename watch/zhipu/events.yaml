@@ -1356,3 +1356,34 @@
   source_type: media
   note: "LLM 预分类建议(high):旗舰模型权重开放，重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-24-zhipu-086
+  date: 2026-12-24
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "AI行业动态20261224：智谱发布GLM-5.4 开源权重，7540亿参数Loop Transformer 模型开放下载"
+  quote: "AI行业动态20261224：智谱发布GLM-5.4 开源权重，7540亿参数Loop Transformer 模型开放下载"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zbzZWNkYzSExGaEFuREV0cl9OQTRkYi1INGdmdGxTTThSdTZ4UElsQTlEYV9nSTAxZ0YzQVRnQ20tRldYTDBid3loUEVWT250elljYjRUN2RCYzR5?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, leverage, category]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰模型GLM-5.4发布并开源，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-zhipu-087
+  date: 2026-12-25
+  dim: W1
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "GLM-5.4开源！智谱首款 Loop Transformer 旗舰，支持百万 token 上下文"
+  quote: "GLM-5.4开源！智谱首款 Loop Transformer 旗舰，支持百万 token 上下文"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1FS3V3NGM3RUtUeG1iUThNOEs5dklKdC1PaXJwNmlyWWstM253d3FBOGIzWWFqU2Y2ZE9Pems4eEZpYnNya2pyWEREclByVkNZbmJrMGtBaVRXRjhM?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰模型发布，与i=0同类但保留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
