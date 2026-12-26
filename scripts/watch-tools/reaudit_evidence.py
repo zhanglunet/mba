@@ -198,13 +198,18 @@ def fetch_order(events):
     return sorted(newest, key=lambda e: SEVERITY_ORDER.get(e.get('severity'), 9))
 
 
-def select_leads(evidence, limit=40):
+def known_by(evidence, as_of):
+    """Events dated on or before the review date."""
+    return [e for e in evidence if as_of is None or str(e.get('date')) <= str(as_of)]
+
+
+def select_leads(evidence, limit=40, as_of=None):
     """Unverified leads that judges and reviewers must see but can never score from.
 
     Official-source matching only ever verifies a company's own announcements, so adverse
     events would otherwise be dropped silently. Adverse P0/P1 come first, then other P0. limit=None returns all.
     """
-    pending = [e for e in evidence if e.get('verification') != 'verified']
+    pending = [e for e in known_by(evidence, as_of) if e.get('verification') != 'verified']
     adverse = [e for e in pending if e.get('direction') in ADVERSE and e.get('severity') in ('P0', 'P1')]
     major = [e for e in pending if e.get('direction') not in ADVERSE and e.get('severity') == 'P0']
     result, seen = {'adverse': [], 'major': []}, set()

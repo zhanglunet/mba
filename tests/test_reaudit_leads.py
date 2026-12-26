@@ -48,6 +48,10 @@ class SelectLeadsTest(unittest.TestCase):
                  lead('copy', day='2026-11-21', title='NEW ')]
         self.assertEqual(self.ids(items), ['p0', 'new', 'old'])
 
+    def test_leads_after_review_date_are_excluded(self):
+        items = [lead('past'), lead('future', 'P0', day='2026-11-25')]
+        self.assertEqual(self.ids(items, as_of='2026-11-24'), ['past'])
+
     def test_lead_payload_carries_no_verification_fields(self):
         item = evidence_mod.select_leads([lead('n')])[0]
         self.assertEqual(set(item), {'id', 'date', 'severity', 'direction', 'title', 'lens_map', 'source_type', 'url'})
@@ -106,6 +110,11 @@ class ReportLeadsTest(unittest.TestCase):
         self.assertIn('负面 1 条', text)
         self.assertIn('bad', text)
         self.assertIn(r'Outage \[x\]', text)
+
+    def test_events_after_review_date_are_not_reported(self):
+        text = self.build([verified(), lead('future', 'P0', day='2026-11-25')], signal=9)
+        self.assertNotIn('future', text)
+        self.assertIn('1 条线索中 1 条', text)
 
     def test_discloses_truncated_leads(self):
         text = self.build([verified()] + [lead(f'n{i}') for i in range(45)])
