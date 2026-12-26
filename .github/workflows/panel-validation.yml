@@ -5,6 +5,14 @@ on:
   push:
     branches:
       - main
+  # watch-discover 每日舆情 PR 的合并前门禁复用本 workflow(机器人开的 PR 不会自动触发 pull_request CI)。
+  workflow_call:
+    inputs:
+      ref:
+        description: "要校验的提交;不传则用触发事件的默认 ref"
+        type: string
+        required: false
+        default: ""
 
 jobs:
   validate-panels:
@@ -12,6 +20,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: ${{ inputs.ref }}
           fetch-depth: 0        # 需要历史来 diff 出本 PR 改动的 SKILL.md
       - uses: actions/setup-python@v5
         with:
