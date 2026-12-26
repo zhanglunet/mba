@@ -5887,3 +5887,139 @@
   source_type: media
   note: "LLM 预分类建议(med):销量数据进展，信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-24-tesla-388
+  date: 2026-12-24
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "创历史！特斯拉向个人卖出首辆L4无人车，马斯克发文庆祝"
+  quote: "创历史！特斯拉向个人卖出首辆L4无人车，马斯克发文庆祝"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fVjBPaWpUYUQtRy1JQ0hUTUxaZXUtTm0wRl9aQnBUNnlhOUlraE1ZcnVwdTJpVDhVS0swLTRyb3Q3WTlxMFd5LS1sdEw1MHBhSXQ2NVBaWUhfVlo4?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰L4无人车首次个人交付，里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-tesla-389
+  date: 2026-12-26
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays"
+  quote: "Tesla “Has Not Assumed Product Liability” for Privately Owned Cybercabs, per Jim Chanos. So Who Pays"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi2gFBVV95cUxOSW0xQkVvTVJMZ3JhUnl6WUpReTZpc2dCUW5PSm9DYmZucllaMDVKX3Vxems1NW5tZUk4X1NIemtwZjRtVE5la1Q4UE5HX0dmQlZjT09RWkRjMUNnWUppclFWSHVnckhJTHhxNHVfWXRDTTlYRUdLSXFpNmszZlprYmlkY1lDaHo0YzZUclF6Z284TjIzcGJhUjR6ZWNqbnh5MWtOYWZaZEV2a3dpTktHR3laZVVsXzBGUFV3VnhfYUN6UkxVOENaZ2xFQjEzbUs1Qm5XeVB6b0xnUQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品责任归属质疑，涉核心产品风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-390
+  date: 2026-12-24
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克称特斯拉Cybercab EPA综合能效可达200MPGe，成为美国最节能电动汽车"
+  quote: "马斯克称特斯拉Cybercab EPA综合能效可达200MPGe，成为美国最节能电动汽车"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE5jLTNqZGNwd3Y1X1ZOaGxrc3N5T28zWUhXTHp6SjZIYUVSSDVpUU9FZ1otSEh0MlU1T3dtWncxaUFkR3hWdF9DeVJKNzJ6WTNQMmpB?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):能效数据宣传，正面但非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-tesla-391
+  date: 2026-12-25
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉柏林工厂拟增聘数千员工为Cybercab生产做准备- Tesla 特斯拉"
+  quote: "特斯拉柏林工厂拟增聘数千员工为Cybercab生产做准备- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBJckpKSndxMkkxblZXQWhTTGc2T1JHTFlHMXdMWE41dUw1UjdHUjFvSzZTUU53WEdiUHlMMHN6aldFWk4ycjhqYW1uN0pyeUxqQ3k0dDBrdWxPMkp0TEQ3UA?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):产能扩张招聘，利好生产信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-tesla-392
+  date: 2026-12-25
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉Cybercab首位个人买家体验：家里四个充电桩用不了 低价只是噱头？"
+  quote: "特斯拉Cybercab首位个人买家体验：家里四个充电桩用不了 低价只是噱头？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTWNWLUY3UVdVX3YzVERQSVRDand0R3A0ekJrVnZKRkNjX254SVZlQ0FZaW5hWGFPNFkzWVAzdUdzQkpsQ1Vpc1d1WHdZUWwtY0JSTTQwcnJpU3ppc0tZYw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):首批用户负面体验，充电不便。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-tesla-393
+  date: 2026-12-25
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉Cybercab无车载充电器，仅支持L3快充"
+  quote: "特斯拉Cybercab无车载充电器，仅支持L3快充"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTFB1a3Z6UW8wWkQxczlNclhveTJyaHkzOTI5bHNCdGdxRDA5VmV3dmEyc1ZaN0N6UGRpNldtMDlXV0JlWXVyVUhBUEFoZm9PTnE5Sm1wNVplbm9FUVhQaXp4OUNYSmtxajI5d2dV?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品规格限制信息，中性偏负。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-tesla-394
+  date: 2026-12-23
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉Cybercab将支持屏幕点哪开哪"
+  quote: "特斯拉Cybercab将支持屏幕点哪开哪"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE10VF90MHJ0SjN1MDlMVlFVemVXZ3JfUmp3S1lsX3ZNNE90c2dlU1ZtVmxaV0lRbEt6VmlUZTlQcW8wUHlnWmVXd3E2d0ZBN2d2YmoyTVBoYUM4VTQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):功能介绍，信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-395
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉Cybercab单日增416辆，车队2862辆超Waymo"
+  quote: "特斯拉Cybercab单日增416辆，车队2862辆超Waymo"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MdDVUeEVOWldud3kycGVLSzl0cjVfU0Y1QTdaaUZPRmJ3NklyZW1CU0xELVlXX1A3MEhkZXhKN2FCR2lrWFhMNEpsemFDTVJpN3E1WDJvMm5XZUE?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):车队扩张超竞对，业务里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-396
+  date: 2026-12-24
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉首台 Cybercab 交付私人客户"
+  quote: "特斯拉首台 Cybercab 交付私人客户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HNDRoVlZMYUgzVGFkU2lqS1Bvd19MZkdCWDlXSUR3ZTVLSDl6bUVwMHZFN0lEdGtwRTA4VzhNWmpFTXR1S1I3c1Qzc3lqYzJVdzY4WWh4eVd1bm8?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰产品首次私人交付。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

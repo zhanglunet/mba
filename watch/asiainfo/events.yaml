@@ -330,3 +330,19 @@
   source_type: media
   note: "LLM 预分类建议(high):董事会换届与高管聘任，属治理变动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-24-asiainfo-021
+  date: 2026-12-24
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚信安全：2026年第三次临时股东会决议公告"
+  quote: "亚信安全：2026年第三次临时股东会决议公告"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwwFBVV95cUxPbk1YeURlT3dkTnYxaF9tTllWSFRQanRHb1RWUTZXQ3NsMzM4UFl4V1BpTTdNVmxRTGNoRVVnTmwzOWJ1OFJJd003Qmd6Zmx6cmhBSXE4b0UzYWRVYndmMmc3MjRYdElTOVVHTG5uMlhOT3d1Nk9tR3RMcmRlaGE3XzN1TGJYaDZGRHZjNFRWSWhGdDhveWpvR2NJT245dGpycUpDZXJ1UmRETXIxNU95bGdrWTR3NTZBbFZkVUxBSjkzVE0?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):股东会决议公告，公司治理常规事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

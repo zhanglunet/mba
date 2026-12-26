@@ -1797,3 +1797,19 @@
   source_type: social
   note: "LLM 预分类建议(med):官方新品预告，有一定信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-24-dji-117
+  date: 2026-12-24
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "差距还在拉开！73%份额的大疆，增速是第二名的3.5倍"
+  quote: "差距还在拉开！73%份额的大疆，增速是第二名的3.5倍"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tTHlCWjVxbi1OQ3pmaXhCMTd6dDFUaUoydnZMQ3lsTnRDRzBUTVhITkdCVllXR0RYQlNlS3lHVjhqZ0tzVGZrdEJxMGVweU5JNkNwTmZWNk5SYkZ0?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):市场份额与竞争格局数据性报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

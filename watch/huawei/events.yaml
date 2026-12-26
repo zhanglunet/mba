@@ -5602,3 +5602,109 @@
   source_type: media
   note: "LLM 预分类建议(med):客户案例合作，正面传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-24-huawei-369
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "苹果102，华为74：同一个人的HRV为什么差了28毫秒？"
+  quote: "苹果102，华为74：同一个人的HRV为什么差了28毫秒？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MOG95bUVVRm9td0pUa0hlSUpiWGhnUzN0WnkxalRVanZ2eTVYUlpvVHdLQlYyd1hTanhabmtHZm9rYzEwTGNIcmhJU1hYVzl6ZTVtbXNhd3JYWnh0?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):涉及华为设备测量准确性质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-huawei-370
+  date: 2026-12-23
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "国内五大手机安卓鸿蒙push HMS消息推送深度横评：为什么有人手机锁屏不漏消息，有人永远延迟？"
+  quote: "国内五大手机安卓鸿蒙push HMS消息推送深度横评：为什么有人手机锁屏不漏消息，有人永远延迟？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9SeGNyVU81b1dULS0zamtKOGZZdlNFd3hDNGE2eUI2eHdCbUdwMGRtMEdPVmZkNE5uZkhNWV9wRzVNbEtRb2tjZTYzOVAxekUzT3dJX3BMNU5Vdm9W?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):鸿蒙推送性能横评，含批评对比。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-371
+  date: 2026-12-24
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为与巴林Zain签署五年战略框架协议，携手打造领先5G-A网络"
+  quote: "华为与巴林Zain签署五年战略框架协议，携手打造领先5G-A网络"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE1QVFVrTldQUmJtZ2EzeHBYbmhVQWF2dXdad0hpWnZJYnRXc1ZicjZsam45T2VJOUxnaHdzcFJKZWV2UHFlTVhsVHZua3JYV0VBbDBrckVNeURoV1ZMNWI2NFYwZU1UTmF5UnpSRHJGSnZWanB0?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):重大海外战略合作协议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-huawei-372
+  date: 2026-12-26
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "华为22岁女员工坠楼身亡 家属指控生前遭职场霸凌"
+  quote: "华为22岁女员工坠楼身亡 家属指控生前遭职场霸凌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE1pRVljWGlnRGtxelFSR1EwX25OR3RqMWJZaHNJNVlaWTVzeHFhbXVjaV83VDd2a0oxOVYxSXJVLUZHV21HbFlyNkItN0Z6N3BWSHozMTYzY3dObmRiNllJbWRMUVJ2cnFrdXczWk1JVjdFNUxKTkFPWTR3T0NHUQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):员工坠楼涉职场霸凌指控。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-huawei-373
+  date: 2026-12-25
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "华为Mate X8折痕实测"
+  quote: "华为Mate X8折痕实测"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOem5NbXZFNE5XNHNtQ3VBZ2gzNk9NOTFKUm5vZjQybDRyLU9KOTA5MHdybWRDSjhRR0U0OGc3bGlXdmZTVkh3d0NoM1R1R1ZYMzE3b3U0UGtKa3RsT09OOU51cS05YVl0RUlxYXZOYmIxM3c0U3R1dGdfc3oza0JkOE1B?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰折叠屏产品实测评测。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-374
+  date: 2026-12-24
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "2026 华为鸿蒙智家设计大赛获奖名单- 华为官网"
+  quote: "2026 华为鸿蒙智家设计大赛获奖名单- 华为官网"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTE1iLWZaY05uZDVkZUpNSVl4RzZsbHlLaGwyNnhtaFRBQ094dFo4Q1h3dUViZXdSVndGSHNxRGlwUkRvVG12QWZ1NHBwREVrSTI5NEozZlFCcEdlQklWUnFHS1FKLTdmc0JpRmNJanQ4bGdTQ254clE?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):设计大赛获奖名单，轻度正面品牌活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-375
+  date: 2026-12-24
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "土耳其 İş Bankası × 华为 OceanStor Dorado：全闪加速，构筑稳健金融数据中心 - 华为企业业务"
+  quote: "土耳其 İş Bankası × 华为 OceanStor Dorado：全闪加速，构筑稳健金融数据中心 - 华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMid0FVX3lxTE05a0JRSEtjUDY2LUVlSlpRWjdNQ2RNQ0trY3hVaGRvYmF6dWROeGJKS0l3bWxwa1FNbmpKVjRoVHRLa29neUg1OHk5cU5WdGhEMG5felk3MmJJYmkyaEYwZ0U5Z01GU3o5ZTh0ek1pTFE5TVpWWTRj?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):海外金融客户案例，正面商业信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

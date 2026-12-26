@@ -6297,3 +6297,94 @@
   source_type: media
   note: "LLM 预分类建议(med):Apple Music功能更新，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-23-apple-415
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果 Apple Watch 要变圆了？2027 年三款手表将迎来重新设计"
+  quote: "苹果 Apple Watch 要变圆了？2027 年三款手表将迎来重新设计"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE80S19pOXN2UWt6a1MtZFNQemdQQmVaUW9tQkpIc2lFOU5RLUduaE45a2VVQVVTOW5INmplM3JqVUVkMEY2NDg5R0lPUlVLdDdPUzVwN1VRai01Y0tY?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):产品传闻设计变更，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-apple-416
+  date: 2026-12-25
+  dim: W4
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果iPhone 20 Pro四曲面盖板曝光"
+  quote: "苹果iPhone 20 Pro四曲面盖板曝光"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxPX2NFRFZwYUQ1QjdlVU0tSXFWM2NzUExlNjB6NHZWNVhFOWdGcHhpMkZjTHRMSERrM2hpMGpsY0J4bmNid0duY3FGUjRQR3c5eXhGN19wbzhIWklHUmtYcm5jUjNRR3lDcmJpbnVtektLbmpzRTA0UjZtak96bHNSSGJUZnRCbGs?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):未来产品传闻爆料,轻度信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-apple-417
+  date: 2026-12-25
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "WATCH Air 上手体验：华为替苹果做出了“Apple Watch Air”"
+  quote: "WATCH Air 上手体验：华为替苹果做出了“Apple Watch Air”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE5fSXlINE1ibjlLTzA2Y05ZaVZVaTBJazN0UlpIWm5vRl9xNkRfSENBYTd0ZVFoYmRkYkZnYWJYcU5XVVJidU14ZA?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [origin, category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):华为与苹果对比,涉竞争定位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-apple-418
+  date: 2026-12-23
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果2027年新品大爆发！至少18款：iPhone 20 Pro、第二代折叠屏、AI眼镜都要来"
+  quote: "苹果2027年新品大爆发！至少18款：iPhone 20 Pro、第二代折叠屏、AI眼镜都要来"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUzZPTXZRRXdrVlJOU2ZjWWhWbnpJMVVyWS03VzFDRWJLR19tMlV6ajJRQTlPcVV2VnI4a2lzaVZjTnUxT25hMHFaSWRCazJ2aUI2STV4YzJDcTR5Y1lES1dubnFNREpnVFpCeExLdGNuLXkxZGx3X19SZTZmOUhVLWt0QVExSzhw?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):未来产品线规划传闻,前瞻信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-apple-419
+  date: 2026-12-25
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果账户换区门槛再提高 | 加拿大切回国区要等90天 苹果也没逃过区号绑定"
+  quote: "苹果账户换区门槛再提高 | 加拿大切回国区要等90天 苹果也没逃过区号绑定"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwJBVV95cUxPbDZvOXd4NUtKNFNkdl8xQWNMaGhGcmp6d3RJcl9Xbm8zQ0FMaG82TEh1X1Q1d0REQXhNVHR6VVpVVnFpdFRKVl9Na2lQbkJvUEptNU1iTEFONDR3bGVDTmo1N3Y5RTJSTXNLOXVsbDFKMHJwZERFODQ1SHlpSE5NWFBCenNzTFF1akNXMVd3elRSdlJRNG80WlRYRzBEM21kNjlVTXhDLVRQVmtnMW5nU0hMR1RHelpna1FrR3p5dEF2STB0OEcwRENtZ3E4R1FmRmJtY2c2Y3JobTZ0MDhfcHBmeVpYQlVxNlZCMUNiR3Q5OF9CcWJ0ZmI3UkxsSDZ2MnF3cTZnSQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):账户换区政策变化，轻微用户影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-apple-420
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "MacBook Neo：最便宜的Mac，苹果为了这个价格牺牲了什么？ | Phonegram"
+  quote: "MacBook Neo：最便宜的Mac，苹果为了这个价格牺牲了什么？ | Phonegram"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNSVpubHJPWWh5bHQxYVR3MUtXY1N5ckp2ckxuRGhYbXJiSnRFakF4WlFROUNpQ3F0aXdCbkY4aE1LNmhSWW4zWExNZlhJazd4Rm1VZjdQc1hXOUJFOWR4N1JBTVg5NHhlMDlKSVRlZDF1bWZMM1ZQaW13dVB4YlJQeVBPYzdsY1k1aHB2SFpEY1dPeDlfMmd3TDRaWkhzZlE2dW5ZbXg2djN1MEQzUjhfcGphQ1VzWlllc3RrV1p0a3k?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):低价Mac传闻评析，产品策略讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

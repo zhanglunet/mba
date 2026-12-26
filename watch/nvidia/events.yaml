@@ -6413,3 +6413,109 @@
   source_type: media
   note: "LLM 预分类建议(high):审计机构利益冲突质疑，涉治理风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-23-nvidia-423
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达NOCA开源：83%排第一，实际只做完44%的任务"
+  quote: "英伟达NOCA开源：83%排第一，实际只做完44%的任务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE56SFdyZmlyQi0xcXlqU2NvaUhWbE1hLVdhbFJJa21SdlFDcDVqcXhmWUNtMHhuT3ZJVmFpSkxJUTlnYXF4bndhYWNpMS1LT2hqTk1ncDZsVE8zTjV5?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):NOCA成绩夸大质疑，涉产品声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-424
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "民间反杀官方！RUST重写开源驱动，让RTX 4080在7成项目中跑赢官方驱动"
+  quote: "民间反杀官方！RUST重写开源驱动，让RTX 4080在7成项目中跑赢官方驱动"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EYUdOV3Fua0w1eWEyc3VFMm5sRTNQT1lLbFd2Sk1BNERVbUpjTEhEanlsQ3pvb0FkVXFfaTVxQTJXdmdMNnFBZlptZnJHUXVFV3N0OVh3V2xZSy05?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [category, signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方驱动跑赢官方，产品力受质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-nvidia-425
+  date: 2026-12-25
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "伊朗无人机内发现英伟达Jetson Thor芯片 美媒称经东南亚中间商流入"
+  quote: "伊朗无人机内发现英伟达Jetson Thor芯片 美媒称经东南亚中间商流入"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiyAFBVV95cUxNcXBOTm5URktPeHRMeGtCcXFVZW1KMl9FZGNEeG5kZUdFRUk4b0ZvamFTTGt3VTdLWTNKTU40eEZEcGFqRE1MS1psSTFGRjFUZkRraWJrRENXakV1MFFJOS0zLWhIeXpSZFRRekpSNmdlakI3U2piQ09Ma05xRUJMNkVHRDQ3SVBZQlBKcmJBcW5lMzdKRWNCOWlBYmpOWUtPOGVMT0thZzRmM2xXQl9lQzhJV2ZOU0l0MWpyc01fQ0ZuamxwOW9nQtIByAFBVV95cUxPY3JWVUlZdHBpRjRrVW1uUkJDbGY0TGJxWWg2dFZ6cmpZbjlEM3hia0dMWXU1aXNnOEs3czNTUVBGVHdXdTZNUjhRVDNzLVFwdFNZSU0zVmh5M0MtM0h3bnpOd1RmQ3lxQ25pNlBwQlJ3dmpkeTE3M29iMS1vSmZUQWg5QUltYWlWTGp6TUhtaExzUFpUQ3RFQ1hTMkFyX0ZMbVdyaU9PTTRqa0szNVpENHVxdG4xS1VBLVNvOGU5bVVYWDNKUWRuOA?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):产品流入被制裁实体，涉出口管制风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-nvidia-426
+  date: 2026-12-25
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达GPU开始积压：部分订单被迫取消- nVIDIA"
+  quote: "英伟达GPU开始积压：部分订单被迫取消- nVIDIA"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9yam1GbzNwbHg4WlYtdWp5QUpLeVJDcmFRZHZRUmVxT0k3UkEzMzhZeldYRWRlMjBQcjVpSFp1SUh1S1JMSGRGUmxlRXZRZDRnRl9DNHFZVHE3c2NVRlJXdQ?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):需求疲软订单取消，业务基本面负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-427
+  date: 2026-12-23
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "NVIDIA信息浮窗Bug致CPU高负载与SSD异常写入"
+  quote: "NVIDIA信息浮窗Bug致CPU高负载与SSD异常写入"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBQb0NnOW1qUlZORzYyOS1fVmlja1MyTUJNYzNuV2Q3M0NEYU5BMXFvUlhJLUFiYWJod0cxZ1VEUEhIdTgzdks2elBzaE5MckhpQ2VDN1MxYkl0UHZYeHc?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):软件缺陷致硬件损伤类产品问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-nvidia-428
+  date: 2026-12-25
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "走私NVIDIA AI服务器的新办法：宣称设备已经损坏"
+  quote: "走私NVIDIA AI服务器的新办法：宣称设备已经损坏"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9wWWVoVFdtWG9WM3c5OWVrTUJBYmt3bk1qWG44YzcwS08zM0JhQTVJV3pFLTBxMmhMeVVOVVpLNUNobVdvMExsRFNDY203R1ZZQmc?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):规避出口管制的灰色渠道，合规关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-23-nvidia-429
+  date: 2026-12-23
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "黄仁勋谈Nvidia接班安排：不点名因怕打击其他高管积极性"
+  quote: "黄仁勋谈Nvidia接班安排：不点名因怕打击其他高管积极性"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiRkFVX3lxTE8zdVNNOVN0cVBIODk5ckY2dDlNTHRqWUhRaDB2Rjl2OHRjam44T3lTQXRUdV9UOTROdmpuLXVvTzc3Y2Jxc1E?oc=5
+  fetched_at: "2026-12-26T02:24:32Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO接班人议题涉高管治理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
