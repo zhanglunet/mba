@@ -1,0 +1,235 @@
+{
+  "status": "draft",
+  "brand": "nvidia",
+  "as_of": "2026-12-26",
+  "method": "同一个 Claude 会话依次套用五份评委 SKILL 写成；不是五次独立模型调用，也没有独立复核。",
+  "baseline": {
+    "version": "v4",
+    "scores": {
+      "pmarca": {
+        "origin": 9,
+        "category": 10,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 8
+      },
+      "paulg": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 8
+      },
+      "pthiel": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 7
+      },
+      "naval": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 8
+      },
+      "rhoffman": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 8,
+        "signal": 7
+      }
+    }
+  },
+  "judgments": [
+    {
+      "judge": "pmarca",
+      "as_of": "2026-12-26",
+      "scores": {
+        "origin": 9,
+        "category": 10,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "nvidia-mlperf"
+        ],
+        "leverage": [
+          "nvidia-lease",
+          "nvidia-buyers"
+        ],
+        "identity": [
+          "nvidia-reinstatement",
+          "nvidia-8k-compensation"
+        ],
+        "signal": [
+          "nvidia-fy27q3",
+          "nvidia-buyers",
+          "nvidia-sp-downgrade"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "创始历史没有新证据修正，维持。",
+        "category": "AI 算力仍是大市场，MLPerf 结果是公司自述，只支持维持满分基线。",
+        "leverage": "平台、网络和分发的复利仍在。海外只租不卖增加了摩擦，但没有证据显示客户迁出平台，维持。",
+        "identity": "能掌舵的创始人回来了，v4 扣分的理由因此消失；但公司确认他因违反行为准则和利益冲突政策辞任，产品叙事与领导叙事仍不一致。两者相抵，维持 7。",
+        "signal": "第三财季营收 1,158 亿美元、同比增长 103%，受访买家未改采购计划，是真实需求。内控缺陷和降级不允许上调，维持 8。"
+      },
+      "reason": "能掌舵的创始人回来了，v4 扣分的理由因此消失；但公司确认他因违反行为准则和利益冲突政策辞任，产品叙事与领导叙事仍不一致。两者相抵，维持 7。"
+    },
+    {
+      "judge": "paulg",
+      "as_of": "2026-12-26",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "nvidia-buyers"
+        ],
+        "leverage": [
+          "nvidia-buyers"
+        ],
+        "identity": [
+          "nvidia-reinstatement",
+          "nvidia-8k-compensation"
+        ],
+        "signal": [
+          "nvidia-fy27q3",
+          "nvidia-buyers"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "创始故事没有变化，维持。",
+        "category": "用户仍需要这个产品，现有证据不足以改动。",
+        "leverage": "开发者与 CUDA 的粘性未见反证，维持。",
+        "identity": "创始人模式恢复，但它不能替代问责。产品身份清楚，公司身份受损，维持 7，不因复职回调。",
+        "signal": "看真实使用和增长斜率，需求依旧强劲；五位受访者只是小样本，不足以加分。"
+      },
+      "reason": "创始人模式恢复，但它不能替代问责。产品身份清楚，公司身份受损，维持 7，不因复职回调。"
+    },
+    {
+      "judge": "pthiel",
+      "as_of": "2026-12-26",
+      "scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 6,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "nvidia-mlperf"
+        ],
+        "leverage": [
+          "nvidia-fy27q3",
+          "nvidia-lease"
+        ],
+        "identity": [
+          "nvidia-8k-resignation",
+          "nvidia-reinstatement",
+          "nvidia-8k-compensation"
+        ],
+        "signal": [
+          "nvidia-fy27q3",
+          "nvidia-sp-downgrade"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "创始时的独到判断没有变化，维持。",
+        "category": "品类主导地位未见被取代的证据，维持。",
+        "leverage": "10 → 9。垄断的价值在于自主定价和选择客户。公司展望已不计入中国数据中心计算收入，又改为保留海外系统所有权并承担核查，分发自由度实质收窄。出口法案尚未签署，不计入扣分。",
+        "identity": "7 → 6。CEO 在 12 天内辞任又复任，复任时调查仍未结束，随后公司披露辞任源于违规。这不像一个有明确计划的治理过程。",
+        "signal": "现金流强劲，标普也认为市场地位和财务实力仍强；但出口调查和负面展望延续了原有折价，维持 7。"
+      },
+      "reason": "7 → 6。CEO 在 12 天内辞任又复任，复任时调查仍未结束，随后公司披露辞任源于违规。这不像一个有明确计划的治理过程。"
+    },
+    {
+      "judge": "naval",
+      "as_of": "2026-12-26",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 5,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "nvidia-buyers"
+        ],
+        "leverage": [
+          "nvidia-10q-late",
+          "nvidia-lease"
+        ],
+        "identity": [
+          "nvidia-8k-compensation",
+          "nvidia-10q-late"
+        ],
+        "signal": [
+          "nvidia-fy27q3",
+          "nvidia-10q-late",
+          "nvidia-sp-downgrade"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "专有知识的来源没有变化，维持。",
+        "category": "自然垄断的位置仍在，维持。",
+        "leverage": "10 → 9。杠杆更依赖资产负债表：10-Q 摘要显示应收账款由 385 亿增至 810 亿美元，归因于延长账期；只租不卖又让公司持有会折旧的硬件。CUDA 的低边际成本杠杆未变，所以只减 1 分。",
+        "identity": "7 → 5。长期博弈以诚信为否决项。公司自己确认负责人违反行为准则，管理层又承认高层基调不当，这已是有据可查的信任损害。1 美元年薪和放弃约 1.89 亿美元未归属股权是问责，但不能立即修复信任。",
+        "signal": "8 → 7。营收是强信号，但持久信任也是资产；披露控制无效和信用降级表明这部分正在受损。"
+      },
+      "reason": "7 → 5。长期博弈以诚信为否决项。公司自己确认负责人违反行为准则，管理层又承认高层基调不当，这已是有据可查的信任损害。1 美元年薪和放弃约 1.89 亿美元未归属股权是问责，但不能立即修复信任。"
+    },
+    {
+      "judge": "rhoffman",
+      "as_of": "2026-12-26",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "nvidia-mlperf"
+        ],
+        "leverage": [
+          "nvidia-lease"
+        ],
+        "identity": [
+          "nvidia-reinstatement",
+          "nvidia-10q-late",
+          "nvidia-sp-downgrade"
+        ],
+        "signal": [
+          "nvidia-fy27q3",
+          "nvidia-sp-downgrade"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "对技术浪潮的早期判断没有变化，维持。",
+        "category": "生态和品类位置稳固，维持。",
+        "leverage": "网络效应仍在。海外租赁可能让部分云伙伴不满，但目前主要是分析师判断，维持。",
+        "identity": "8 → 7。规模扩张需要相称的治理。新设国家安全与出口管制委员会、招聘首席合规官是修复动作，但内部问题未能传达给适当高管，说明制度落后于规模。",
+        "signal": "需求曲线向上，治理和出口风险也在上升，维持 7。"
+      },
+      "reason": "8 → 7。规模扩张需要相称的治理。新设国家安全与出口管制委员会、招聘首席合规官是修复动作，但内部问题未能传达给适当高管，说明制度落后于规模。"
+    }
+  ]
+}

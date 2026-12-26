@@ -3,15 +3,15 @@
   "brand_cn": "NVIDIA / 英伟达",
   "brand_en": "NVIDIA",
   "ticker": null,
-  "version": "v4",
-  "audit_date": "2026-11-14",
+  "version": "v5",
+  "audit_date": "2026-12-26",
   "panel": "vc-en",
   "score": {
-    "total": 213,
+    "total": 206,
     "max": 250,
-    "normalized": 8.52
+    "normalized": 8.24
   },
-  "tl_dr": "v4 以已核验的管理层交接、财报和融资合作信息重审。创始历史与既有平台能力维持基线； 品牌身份和信号因交接不确定性下调。213/250（8.52），AI 模拟评审，非人物本人意见。",
+  "tl_dr": "黄仁勋已复任 CEO，v4 的离任前提不再成立；但公司确认其因违反行为准则辞任，并承认披露控制无效。 产品需求强劲，身份、杠杆和信号下调。206/250（8.24），AI 模拟评审，非人物本人意见。",
   "html_url": "/reports/nvidia/",
   "pdf_url": null,
   "api_url": "/api/reports/nvidia.json",

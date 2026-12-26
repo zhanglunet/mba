@@ -476,30 +476,32 @@ reports:
   - slug: nvidia
     card_brand: "NVIDIA · 英伟达"
     card_meta: "vc-en panel · 5 评委（安德森·格雷厄姆·蒂尔·纳瓦尔·霍夫曼）· 雷达图 + 异议热力图 · 黄仁勋是评委但不在本 panel"
-    headline: "v4 EVOLUTION：创始人离任带来品牌身份交接不确定性，213/250 · 8.52；5 位 AI 模拟评委"
+    headline: "v5 EVOLUTION：黄仁勋复任，但公司确认其违规辞任、披露控制无效；需求强劲而信任受损，213→206 · 8.24"
     score_history:
       - { v: v1, score: 8.88 }
       - { v: v2, score: 8.80 }
       - { v: v3, score: 8.80 }
       - { v: v4, score: 8.52 }
+      - { v: v5, score: 8.24 }
     versions:
       - { v: v1, date: 2026-07-16, file: versions/v1_2026-07-16.html }
       - { v: v2, date: 2026-07-18, file: versions/v2_2026-07-18.html }
       - { v: v3, date: 2026-07-20, file: versions/v3_2026-07-20.html }
-      - { v: v4, date: 2026-11-14, current: true }
+      - { v: v4, date: 2026-11-14, file: versions/v4_2026-11-14.html }
+      - { v: v5, date: 2026-12-26, current: true }
     brand_cn: NVIDIA / 英伟达
     brand_en: NVIDIA
     panel: vc-en
     industry: 人工智能
     news_site: blogs.nvidia.com
-    version: v4
-    audit_date: 2026-11-14
-    score_total: 213
+    version: v5
+    audit_date: 2026-12-26
+    score_total: 206
     score_max: 250
-    score_normalized: 8.52
+    score_normalized: 8.24
     tl_dr: >-
-      v4 以已核验的管理层交接、财报和融资合作信息重审。创始历史与既有平台能力维持基线；
-      品牌身份和信号因交接不确定性下调。213/250（8.52），AI 模拟评审，非人物本人意见。
+      黄仁勋已复任 CEO，v4 的离任前提不再成立；但公司确认其因违反行为准则辞任，并承认披露控制无效。
+      产品需求强劲，身份、杠杆和信号下调。206/250（8.24），AI 模拟评审，非人物本人意见。
     has_pdf: false
 
   - slug: apple

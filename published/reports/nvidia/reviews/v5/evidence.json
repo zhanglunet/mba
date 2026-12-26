@@ -1,0 +1,227 @@
+[
+  {
+    "id": "nvidia-8k-resignation",
+    "date": "2026-11-12",
+    "severity": "P0",
+    "direction": "neg",
+    "title": "8-K：董事会接受黄仁勋辞任，Kress 任临时 CEO",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+    "publisher": "NVIDIA 8-K",
+    "lens_map": [
+      "identity"
+    ],
+    "source_kind": "primary",
+    "verification": "verified",
+    "verification_scope": "公司法定披露原文",
+    "verification_source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm",
+    "verification_excerpt": "accepted the resignation of Jen-Hsun Huang",
+    "verification_reason": "2026-12-26 读取来源页面；公司法定披露原文。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-fy27q3",
+    "date": "2026-11-17",
+    "severity": "P0",
+    "direction": "pos",
+    "title": "FY2027 第三财季业绩公告",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm",
+    "publisher": "NVIDIA 8-K 附件",
+    "lens_map": [
+      "signal",
+      "leverage"
+    ],
+    "source_kind": "primary",
+    "verification": "verified",
+    "verification_scope": "公司法定披露原文",
+    "verification_source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm",
+    "verification_excerpt": "NVIDIA is not assuming any Data Center compute revenue from China in its outlook.",
+    "verification_reason": "2026-12-26 读取来源页面；公司法定披露原文。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-mlperf",
+    "date": "2026-11-16",
+    "severity": "P1",
+    "direction": "pos",
+    "title": "NVIDIA 公布 MLPerf Training v6.1 与 Vera Rubin 结果",
+    "url": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
+    "publisher": "NVIDIA 博客",
+    "lens_map": [
+      "category"
+    ],
+    "source_kind": "company-claim",
+    "verification": "verified",
+    "verification_scope": "公司自述，未独立核验",
+    "verification_source": "https://blogs.nvidia.com/blog/mlperf-training-endpoints-vera-rubin/",
+    "verification_excerpt": "swept every MLPerf Training v6.1 benchmark",
+    "verification_reason": "2026-12-26 读取来源页面；公司自述，未独立核验。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-reinstatement",
+    "date": "2026-11-23",
+    "severity": "P0",
+    "direction": "mixed",
+    "title": "董事会公告：黄仁勋复任总裁、CEO 和董事",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+    "publisher": "NVIDIA 8-K 附件",
+    "lens_map": [
+      "identity"
+    ],
+    "source_kind": "primary",
+    "verification": "verified",
+    "verification_scope": "公司法定披露原文",
+    "verification_source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000090/nov23pressrelease.htm",
+    "verification_excerpt": "effective immediately, Jensen Huang has been reinstated as President and Chief Executive Officer",
+    "verification_reason": "2026-12-26 读取来源页面；公司法定披露原文。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-buyers",
+    "date": "2026-12-02",
+    "severity": "P1",
+    "direction": "pos",
+    "title": "TechTarget：五位受访者称采购计划未变",
+    "url": "https://www.techtarget.com/news/huangs-exit-rattled-investors-but-left-nvidia-buyers-unfazed/876160/",
+    "publisher": "TechTarget",
+    "lens_map": [
+      "signal"
+    ],
+    "source_kind": "media",
+    "verification": "verified",
+    "verification_scope": "媒体报道",
+    "verification_source": "https://www.techtarget.com/news/huangs-exit-rattled-investors-but-left-nvidia-buyers-unfazed/876160/",
+    "verification_excerpt": "doesn't look like customers backing away",
+    "verification_reason": "2026-12-26 读取来源页面；媒体报道。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-8k-compensation",
+    "date": "2026-12-09",
+    "severity": "P0",
+    "direction": "neg",
+    "title": "8-K：说明辞任原因，并把黄仁勋年薪降至 1 美元",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm",
+    "publisher": "NVIDIA 8-K",
+    "lens_map": [
+      "identity"
+    ],
+    "source_kind": "primary",
+    "verification": "verified",
+    "verification_scope": "公司法定披露原文",
+    "verification_source": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000100/nvda-20261207.htm",
+    "verification_excerpt": "resigned on November 11, 2026 due to his violations of the Company’s Code of Conduct and Conflict of Interest Policy",
+    "verification_reason": "2026-12-26 读取来源页面；公司法定披露原文。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-10q-late",
+    "date": "2026-12-09",
+    "severity": "P0",
+    "direction": "neg",
+    "title": "延迟提交的 10-Q：披露控制无效",
+    "url": "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026",
+    "publisher": "StockTitan 对 10-Q 的摘要",
+    "lens_map": [
+      "identity",
+      "signal",
+      "leverage"
+    ],
+    "source_kind": "secondary",
+    "verification": "verified",
+    "verification_scope": "二手摘要，未取得原始文件核对",
+    "verification_source": "https://www.stocktitan.net/articles/nvidia-files-delayed-10-q-december-2026",
+    "verification_excerpt": "failed to set an appropriate tone at the top",
+    "verification_reason": "2026-12-26 读取来源页面；二手摘要，未取得原始文件核对。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-lease",
+    "date": "2026-12-13",
+    "severity": "P0",
+    "direction": "mixed",
+    "title": "海外云厂商改为只租不卖",
+    "url": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+    "publisher": "Khaleej Times",
+    "lens_map": [
+      "leverage"
+    ],
+    "source_kind": "media",
+    "verification": "verified",
+    "verification_scope": "媒体报道",
+    "verification_source": "https://www.khaleejtimes.com/business/nvidia-trades-chip-sales-for-rentals-taking-on-risks-of-aging-hardware",
+    "verification_excerpt": "A cloud provider cannot resell systems it does not own",
+    "verification_reason": "2026-12-26 读取来源页面；媒体报道。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-china-pause",
+    "date": "2026-12-15",
+    "severity": "P0",
+    "direction": "neg",
+    "title": "报道：暂停向中国发运四款合规芯片",
+    "url": "https://www.zawya.com/en/special-coverage/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say-2942810",
+    "publisher": "Zawya，两位匿名知情人士",
+    "lens_map": [
+      "leverage",
+      "signal"
+    ],
+    "source_kind": "unconfirmed",
+    "verification": "unverified",
+    "verification_scope": "匿名信源报道，公司未确认",
+    "verification_source": "https://www.zawya.com/en/special-coverage/nvidia-halts-china-shipments-of-several-ai-chips-that-meet-us-export-rules-sources-say-2942810",
+    "verification_excerpt": "did not respond immediately to a request for comment",
+    "verification_reason": "2026-12-26 读取来源页面；匿名信源报道，公司未确认。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-export-bill",
+    "date": "2026-12-22",
+    "severity": "P0",
+    "direction": "neg",
+    "title": "国会通过更严格的芯片出口法案，待总统签署",
+    "url": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+    "publisher": "OPB",
+    "lens_map": [
+      "leverage"
+    ],
+    "source_kind": "media",
+    "verification": "verified",
+    "verification_scope": "媒体报道",
+    "verification_source": "https://www.opb.org/article/2026/12/22/heres-whats-in-the-new-bill-limiting-nvidia-chip-sales-to-china/",
+    "verification_excerpt": "国会通过更严格的芯片出口法案，待总统签署",
+    "verification_reason": "2026-12-26 读取来源页面；媒体报道。摘录为中文转述。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  },
+  {
+    "id": "nvidia-sp-downgrade",
+    "date": "2026-12-22",
+    "severity": "P0",
+    "direction": "neg",
+    "title": "标普将长期信用评级由 AA 下调至 AA-，展望负面",
+    "url": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+    "publisher": "Korea Times 刊载的路透报道",
+    "lens_map": [
+      "identity",
+      "signal"
+    ],
+    "source_kind": "media",
+    "verification": "verified",
+    "verification_scope": "媒体报道",
+    "verification_source": "https://www.koreatimes.co.kr/world/20261223/sp-downgrades-nvidia-by-one-notch-amid-governance-concerns-export-scrutiny",
+    "verification_excerpt": "标普将长期信用评级由 AA 下调至 AA-，展望负面",
+    "verification_reason": "2026-12-26 读取来源页面；媒体报道。摘录为中文转述。",
+    "verified_at": "2026-12-26",
+    "verification_by": "claude-source-review"
+  }
+]
