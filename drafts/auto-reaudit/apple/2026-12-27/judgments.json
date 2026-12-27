@@ -1,0 +1,231 @@
+{
+  "status": "draft",
+  "brand": "apple",
+  "baseline": {
+    "version": "v2",
+    "panel": "vc-en",
+    "scores": {
+      "pmarca": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 7
+      },
+      "paulg": {
+        "origin": 10,
+        "category": 9,
+        "leverage": 8,
+        "identity": 10,
+        "signal": 8
+      },
+      "pthiel": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 10,
+        "identity": 10,
+        "signal": 8
+      },
+      "naval": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 10,
+        "signal": 9
+      },
+      "rhoffman": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 8
+      }
+    },
+    "disclosures": {},
+    "excluded_judges": []
+  },
+  "evidence_sha256": "9997ea149811ee72a5c4ef03eefeaa69fcf105f12081d2fd9e5ed9c7e56be5f7",
+  "judgments": [
+    {
+      "judge": "pmarca",
+      "scores": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-14-apple-354"
+        ],
+        "leverage": [],
+        "identity": [
+          "2026-11-17-apple-198",
+          "2026-12-16-apple-380"
+        ],
+        "signal": [
+          "2026-11-18-apple-213"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence in this round touches the founding narrative (1976 garage / 1985 exile / 1997 return). The unverified Korea 'App Store illegality' lead is mapped to origin by the feed but is unchecked media and cannot be used. Baseline 9 stands.",
+        "category": "The verified Apple Health redesign announcement (2026-12-14) shows continued category investment in health, and the App Store Award finalists (2026-11-18) indicate a still-thriving developer ecosystem. This is routine iteration on existing categories, not a new category moment — no basis to move from 8. The core question from my v2 stance ('is Apple still creating categories or defending them in the AI era?') remains unresolved by verified evidence.",
+        "leverage": "No verified evidence this round bears on the full-stack moat (Apple Silicon, App Store, installed base). The unverified service-outage leads mapped to leverage are unchecked and cannot be scored. Baseline 9 stands.",
+        "identity": "The Keke Palmer Show of the Year (2026-11-17) and Apple Home Collection launch (2026-12-16) are verified official statements showing consistent brand voice across services and new hardware — but these are company announcements confirming publication, not independent proof, and they are routine. Identity at 9 remains the consensus-high watermark; nothing here justifies a move in either direction.",
+        "signal": "Held at 7. My v2 concern was AI-era durability: 'distribution buys time, but it doesn't buy the paradigm.' Media headlines claim Apple Intelligence launched in China and Siri delays settled — all unverified, so I credit none of them. Meanwhile multiple unchecked P0 adverse leads bear directly on signal (Korea App Store admission, repeated service outages, Watch import ban): the absence of verified adverse evidence is mostly Apple's own announcements talking, not good news, so I do not raise Signal while those leads are unresolved."
+      },
+      "as_of": "2026-12-27",
+      "reason": "No score moved. The verified evidence this round is all Apple's own official announcements of routine releases (podcast awards, App Store award finalists, Health app redesign, Home Collection) — official statements confirm publication only, and none demonstrates a new product/market-fit event strong enough to shift any lens. Meanwhile a large set of unresolved adverse unverified leads bears on Signal (Korea App Store admission of illegality 2026-12-22; Watch blood-oxygen import ban 2026-12-15; repeated multi-service outages 2026-11-18 and 2026-12-09; Siri delay settlement 2026-12-21; Apple account region restrictions 2026-12-17/18) and on Category (AI Watch privacy controversy, Watch import ban). Per the rules, I do not treat these as fact, do not cite them, and do not raise Signal while they are unresolved — a human must verify the Korea App Store admission, the outage incidents, and the Siri settlement first before any Signal reassessment. Positive unverified leads (Apple Intelligence China launch with Qwen, iPhone 17e) are likewise uncredited. Conflict note: Apple is not an a16z portfolio position in my material, and per the v2 panel note the prior report carried no judge_self_conflict marker for this panel — none asserted here. Baselines from v2 (Identity 9, Origin 9, Leverage 9, Category 8, Signal 7) stand unchanged."
+    },
+    {
+      "judge": "paulg",
+      "scores": {
+        "origin": 10,
+        "category": 9,
+        "leverage": 8,
+        "identity": 10,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-14-apple-354",
+          "2026-12-16-apple-380"
+        ],
+        "leverage": [],
+        "identity": [
+          "2026-11-17-apple-198",
+          "2026-11-18-apple-213",
+          "2026-11-30-apple-283"
+        ],
+        "signal": [
+          "2026-12-14-apple-354",
+          "2026-12-16-apple-380"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence this period touches the founding narrative. The Jobs exile-and-return arc remains the strongest founder-market-fit story I know; keep the baseline 10. Leadership changes alone never move this lens.",
+        "category": "The Health app redesign and the Home Collection are Apple doing what it does — shipping polished iterations inside categories it already owns, not noticing a new problem nobody else sees. That's craft, not category coinage. Keep 9.",
+        "leverage": "Nothing verified this period adds to or tests the full-stack moat. My 8 already prices in rising regulatory and platform-openness pressure, and I see no verified evidence to move it either way.",
+        "identity": "A Podcasts Show of the Year, App Store Award finalists, and a top-shows year-end list are consistent with the identity — but routine. The brand still does one thing clearly. Keep 10.",
+        "signal": "Two real product releases (Health redesign, Home Collection) are genuine shipping signals, but I won't raise Signal while it carries unresolved major adverse leads — the nationwide outages (2026-11-18, 2026-12-09), the reported Korean App Store violation admission, the Watch import ban, the Siri settlement, and the account-restriction wave all bear directly on real-world signal and are unverified. A company whose users love it doesn't have that many 'services down' headlines even if some prove exaggerated. Keep 8, held down by unverified uncertainty, not by demonstrated damage."
+      },
+      "as_of": "2026-12-27",
+      "reason": "I changed nothing. The verified record this period is routine marketing (podcast awards, App Store award finalists) plus two product launches (Health app redesign, Home Collection) — the kind of steady output that supports an already-strong baseline but doesn't move any lens. Before anyone treats Signal as healthy, a human must check the unverified adverse leads first, in this order: the alleged Korean admission of App Store violations (2026-12-22-apple-404), the reported U.S. nationwide service outages (2026-11-18-apple-207, 2026-12-09-apple-321/334/330), the Apple Watch blood-oxygen import-ban appeal rejection (2026-12-15-apple-358), the Apple Watch AI-listening privacy dispute and reported indefinite delay (2026-12-27-apple-424, 2026-12-14-apple-360), and the China Apple ID / 90-day region-switch restriction wave (2026-12-17 through 2026-12-19 leads). None of these is fact yet; none of them lowered a score. The positive Apple Intelligence China rollout headlines are also unverified media/social leads, so I gave no credit for them either. Apple is not a YC company, so no conflict disclosure applies."
+    },
+    {
+      "judge": "pthiel",
+      "scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 10,
+        "identity": 10,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-14-apple-354"
+        ],
+        "leverage": [],
+        "identity": [
+          "2026-11-17-apple-198",
+          "2026-11-18-apple-213",
+          "2026-12-16-apple-380"
+        ],
+        "signal": [
+          "2026-11-30-apple-283"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence this period touches the founding narrative. The garage (1976) – exile (1985) – return (1997) arc stands; monopoly economics cares more about the moat than the myth, so I keep 8. No change without verified correction.",
+        "category": "The redesigned Health app shipping (verified company announcement) is incremental 1→n polish on an existing category, not a new 0→1 category creation. It neither extends nor damages the historical consecutive-category-creation record that earned my 10. Hold.",
+        "leverage": "Nothing verified this period bears on the ecosystem lock-in: no new moat evidence, no verified erosion. The full-stack integration and billion-device base remain a textbook durable monopoly; 10 stands.",
+        "identity": "Routine marketing cadence (Podcast Show of the Year, App Store Award finalists, Home Collection availability) confirms the identity machine keeps running — consistent, high-craft, unmistakably Apple. But these are maintenance, not reinforcement of the design language's edge. No move.",
+        "signal": "Verified evidence here is soft (Podcasts Replay, an annual chart feature) — marketing signal, not the pricing power or durable cash-flow proof I upgraded on in v2. Meanwhile a cluster of unresolved major adverse leads bears directly on Signal (claimed Korea App Store violation admission, repeated service outages, Siri-delay settlement). I cannot raise Signal while those hang, but unverified headlines are not demonstrated damage either — so I hold at 8 rather than cut. A human must check those leads before any Signal move."
+      },
+      "as_of": "2026-12-27",
+      "reason": "Holding all five lenses at v2 levels. The verified record this period is Apple's own routine announcements — awards, a Health app redesign, a Home Collection, a Podcasts Replay feature — which confirm continuity of the identity and category franchises but add no new evidence of monopoly leverage, category creation, or durable pricing-power signal. Critically, an unusual concentration of P0 adverse unverified leads (Korea App Store violation admission, two waves of App Store/iCloud/Apple Pay outages, Apple Watch import-ban patent loss, Siri-delay settlement, tightened China account restrictions) bears on Signal, Identity, and Category; none is verified, so I treat them as uncertainty, not damage — I neither raise nor cut on them, but no raise is permitted while they are unresolved. The positive China AI-launch leads are likewise unverified and cannot be counted. Recommended first checks for a human: 2026-12-22-apple-404 (Korea admission claim), 2026-11-17/18 and 2026-12-09 outage clusters, 2026-12-15-apple-358 (patent/import ban), 2026-12-21-apple-401 (Siri settlement), and the account-restriction wave (2026-12-17/18). No conflict disclosure exists in the prior report for this judge; none is asserted here."
+    },
+    {
+      "judge": "naval",
+      "as_of": "2026-12-27",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 10,
+        "signal": 9
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-11-18-apple-213",
+          "2026-11-30-apple-283"
+        ],
+        "leverage": [],
+        "identity": [
+          "2026-11-17-apple-198",
+          "2026-12-14-apple-354",
+          "2026-12-16-apple-380"
+        ],
+        "signal": [
+          "2026-12-14-apple-354"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence in this round corrects or extends the founding narrative (Jobs 1976–1985–1997 arc). Leadership and product news alone do not touch Origin. Baseline 9 stands unchanged.",
+        "category": "The App Store Award finalists (2026-11-18) and the Podcasts top-shows/Replay announcement (2026-11-30) are routine ecosystem curation — company statements confirming the App Store and media surfaces are alive, not new category creation. This maintains the 9 but adds nothing; per my lens, Apple's category story is judged by whether it defines the next paradigm, and these are status-theater-adjacent annual rituals, not new games.",
+        "leverage": "No verified evidence this round bears on the leverage stack (ecosystem lock-in, Apple Silicon, App Store economics). The iPhone 17e lead and chip news are unverified leads, not evidence. Baseline 9 unchanged — the billion-device installed base and brand premium remain the compounding, earn-while-you-sleep asset.",
+        "identity": "The Keke Palmer Show of the Year pick, the redesigned Health app (a major first-party software release, company-stated), and the Home Collection launch are consistent, on-brand identity outputs — but they only maintain the already-maximal coherence of the design system. Identity was 10 and routine releases don't raise beyond 10. I also note the unverified privacy-controversy and Siri-delay leads touch Identity; they are unconfirmed and don't lower the score, but a human must check them.",
+        "signal": "The verified items (Health app redesign, Home Collection) are company announcements only — they confirm what Apple says, not durable real-world compounding. Nothing here moves the Signal needle up or down versus my prior reasoning: the ecosystem's compounding durability still rests on brand and install base, not any single release. Meanwhile multiple unresolved P0 adverse leads bear directly on Signal (nationwide service outages, App Store outage recurrence) — unverified, so no demonstrated damage, but I will not raise Signal while they hang open."
+      },
+      "reason": "Holding all baseline scores (9/9/9/10/9). The verified record this round is Apple's own announcements of routine seasonal items — awards lists, a Health app redesign, a Home Collection launch, podcast-year-end features. They confirm the machine keeps running, which is exactly what you'd expect from a brand whose assets compound while it sleeps; nothing in them is new signal about leverage, category creation, or identity beyond what was already priced in. Origin and Leverage have no relevant verified evidence at all. I am deliberately not raising Signal or Category despite the positive-looking leads about Apple Intelligence launching in China with Qwen integration and the iPhone 17e: those are unverified media/social leads, and they sit alongside a pile of unresolved P0/P1 adverse leads that a human must check first — the alleged 50-state U.S. service outage and repeated App Store outages (2026-11-18, 2026-12-09), the Korea App Store compliance admission (2026-12-22), the Apple Watch blood-oxygen import-ban appeal rejection (2026-12-15), the tightened China account-region restrictions (2026-12-17/18), and the Apple Watch AI privacy dispute (2026-12-27). If the outages and the Korea admission verify, Signal takes a real hit — reliability is the quiet half of trust; if the China AI launch verifies broadly, it partially answers the 'late to AI' discount. Until someone checks, I distinguish uncertainty from damage and hold the line: judgment is knowing the long-term consequences of your actions, and the consequence of this round is simply that nothing was proven either way. In-character inference from the published Naval corpus, not the man himself; no known Apple association, so no self-conflict disclosure."
+    },
+    {
+      "judge": "rhoffman",
+      "scores": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-11-18-apple-213",
+          "2026-11-30-apple-283",
+          "2026-12-14-apple-354",
+          "2026-12-16-apple-380"
+        ],
+        "leverage": [],
+        "identity": [
+          "2026-11-17-apple-198",
+          "2026-11-18-apple-213",
+          "2026-11-30-apple-283",
+          "2026-12-14-apple-354",
+          "2026-12-16-apple-380"
+        ],
+        "signal": [
+          "2026-11-17-apple-198",
+          "2026-11-18-apple-213",
+          "2026-11-30-apple-283",
+          "2026-12-14-apple-354",
+          "2026-12-16-apple-380"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Maintained at 9. No verified evidence in this round corrects or extends the founding narrative (garage founding 1976, exile 1985, return 1997); the current watch items are routine product/marketing announcements and contain nothing that touches origin authenticity.",
+        "category": "Maintained at 8. The verified items — App Store Award finalists, top-podcasts list with a new Replay feature, a redesigned Apple Health app, and an Apple Home Collection launch — are real, shipping category participation, but they are incremental ecosystem refinements, not a new category creation. My standing question remains: is Apple still defining the next category, or defending the last one? Nothing verified here answers it in Apple's favor; nothing disproves the historical record either.",
+        "leverage": "Maintained at 9. The verified announcements evidence a dense, functioning services ecosystem (Podcasts, App Store, Health, Home), which is consistent with the network-effects / switching-costs moat I credit in the baseline. But these are company statements confirming the company made them, not independent proof of compounding network value, and no new verified structural leverage (chip, platform, distribution) appeared — so no change.",
+        "identity": "Maintained at 9. The cadence of curated, design-forward official announcements (awards, year-end lists, a Health redesign, a Home Collection) is consistent with Apple's famously consistent identity system, but consistency of PR cadence is not new identity capital. The unverified privacy-controversy leads touching identity (watch AI summaries wiretap allegations) are unchecked and adverse, so I cannot raise this lens.",
+        "signal": "Maintained at 8. All five verified items are routine marketing/feature announcements; an official 'Show of the Year' press release or award-finalist list is a launch-cadence signal, not demand-curve evidence — I don't score adoption spikes or self-congratulation as product-market fit. Meanwhile multiple unresolved major adverse leads bear directly on signal (reported multi-state iCloud/Apple Pay outages, a second large App Store service outage three weeks later, a reported Korean regulator-forced admission of App Store illegality, and a sustained Apple Watch import ban on appeal), plus mixed leads on the China Apple Intelligence rollout. Per protocol, I do not treat the absence of verified adverse evidence as good news and do not move signal while these are unchecked."
+      },
+      "as_of": "2026-12-27",
+      "reason": "No change from my v2 scores. The verified evidence this round is all Apple's own newsroom announcements — awards, year-end lists, a Health app redesign, a Home Collection launch — which confirm routine ecosystem activity but carry no verified performance or forward-looking substance (official_statement scope confirms publication only). That is not enough to move any lens up, and none of it warrants moving down. Critically, the unverified leads include several P0 adverse items on signal that a human must check before any re-scoring: the reported Korea App Store illegality admission (2026-12-22-apple-404), the Apple Watch import ban upheld on appeal (2026-12-15-apple-358), the November multi-state outage and its reported internal-systems-update cause (2026-11-17/18-apple-203/207), and the December App Store service interruptions (2026-12-09-apple-321/330/334), plus the privacy dispute over watch AI summaries (2026-12-27-apple-424) and the China Apple Intelligence rollout leads. If any of these check out, Signal — and possibly Leverage — would come under real pressure. For now, distinguish uncertainty from demonstrated damage: hold the baseline, flag the leads for verification. No conflict disclosure applies: I have no Apple interest to declare."
+    }
+  ]
+}
