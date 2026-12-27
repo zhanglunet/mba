@@ -1,0 +1,238 @@
+{
+  "status": "draft",
+  "brand": "nvidia",
+  "baseline": {
+    "version": "v5",
+    "scores": {
+      "pmarca": {
+        "origin": 9,
+        "category": 10,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 8
+      },
+      "paulg": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 8
+      },
+      "pthiel": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 6,
+        "signal": 7
+      },
+      "naval": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 5,
+        "signal": 7
+      },
+      "rhoffman": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 7
+      }
+    }
+  },
+  "evidence_sha256": "5d8442748ad40b4a1bcd677fa858afe8d919147c601df554deacc9c8ff9175b6",
+  "judgments": [
+    {
+      "judge": "pmarca",
+      "as_of": "2026-12-27",
+      "scores": {
+        "origin": 9,
+        "category": 10,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-01-nvidia-270"
+        ],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-01-nvidia-272",
+          "2026-12-03-nvidia-281"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No new verified evidence corrects the founding narrative; leadership churn (resignation and reinstatement) does not change Origin per my rules. Baseline 9 held. The unverified lead alleging the firing cause (2026-11-22-nvidia-210) touches this lens but is unverified and does not move the score in either direction.",
+        "category": "Market is the only thing that matters, and the verified official releases (GeoNeMo, wireless-networks-as-Physical-AI-platforms, robotics deployments) show NVIDIA still widening the accelerated-computing category into new verticals — that is what a great market looks like from the company's own announcements. Category stays 10. I will not raise above baseline, and I note unresolved P0/P1 leads about HBM competition and export-control legislation (2026-12-23-nvidia-419, 2026-12-22-nvidia-402) that a human must verify before any category re-rating.",
+        "leverage": "The verified evidence is routine ecosystem expansion (Perplexity running on NVIDIA accelerated computing, open models for researchers) — consistent with the platform/network compounding that earns a 10, but nothing here is a step-change that would justify exceeding the baseline, so 10 holds. The big unresolved question is distribution freedom: rental-not-sale model, China shipment halt, and the export bill all sit in unverified leads (2026-12-14-nvidia-344, 2026-12-15-nvidia-352, 2026-12-22-nvidia-402). If confirmed, Leverage drops — a founder who cannot choose his own customers is no longer a monopoly founder. Verify those first.",
+        "identity": "Held at 7, consistent with my v5 position: the founder who can actually run it is back, which removes the succession question, but the company's own 8-K (per prior report) confirmed the resignation followed Code-of-Conduct and conflict-of-interest violations — thesis, product, and leadership narrative still don't point one direction. No new verified evidence this cycle touches identity. The P0 leads on Congressional testimony/apology (2026-12-11-nvidia-331, 2026-12-11-nvidia-332) and the auditor conflict-of-conflict story (2026-12-24-nvidia-422) are unverified; they would cut further if confirmed, but I do not score headlines.",
+        "signal": "Q3 revenue ($115.8B, +103% YoY) remains the felt product/market fit signal — customers are pulling the product out of the company — and routine positive releases (healthcare agents, executive infrastructure commentary) sustain that. But 'Money talks, hype walks': the delayed 10-Q with ineffective disclosure controls and the AA- downgrade (per prior report) are trust signals going the wrong way, and the P0/P1 leads on GPU order cancellations (2026-12-25-nvidia-426) and China-military procurement (2026-12-16-nvidia-361) are unverified and directly bear on this lens. 8 held; no raise while those leads are unresolved."
+      },
+      "reason": "Scores held at baseline (9/10/10/7/8; total 44/50, unchanged from v5). The only verified evidence this cycle is a set of routine NVIDIA blog announcements — ecosystem and platform expansions consistent with the existing category and leverage picture, but none of it is strong enough to push any lens above its baseline, and company self-announcements confirm publication only, not performance truth. The hard constraints on movement: major unresolved adverse leads that a human must verify before any re-rating are (1) the export-control bill and China shipment halt — Leverage/Category impact (2026-12-22-nvidia-402, 2026-12-15-nvidia-352, 2026-12-14-nvidia-344, 2026-12-23-nvidia-421); (2) the Congressional testimony/apology and CEO-status stories — Identity (2026-12-11-nvidia-331, 2026-12-19-nvidia-389, 2026-12-06-nvidia-288); (3) GPU order-cancellation and China-military-procurement reports — Signal (2026-12-25-nvidia-426, 2026-12-16-nvidia-361); (4) the Megaspeed / Iran-drone diversion stories — Origin/Leverage (2026-12-24-nvidia-432, 2026-11-24-nvidia-220, 2026-12-25-nvidia-425). Confirmed export violations or a real demand break would take Leverage and Signal down; completed internal-control remediation would open a path back up on Identity. Judge conflict disclosure: none — NVIDIA is not an a16z portfolio company per supplied data; no conflict marker is present in the prior report and I add none."
+    },
+    {
+      "judge": "paulg",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-01-nvidia-272",
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence this cycle touches the founding narrative. Leadership churn since November is governance, not origin. Keep 9. Would users of the original thing — the CUDA ecosystem — still be here without it? Yes, as far as anything verified shows.",
+        "category": "Maintain 9. December's verified items are routine official announcements of new platform work (GeoNeMo agents, wireless-network physical AI, robotics deployments). These confirm the company still defines what it builds in its category, but they are company statements — publication verified, not independent fact. Nothing verified shows the platform position displaced.",
+        "leverage": "Maintain 9. Open-model releases and partner adoption stories (NeurIPS open models, Perplexity on accelerated computing) are the organic-ecosystem kind of leverage I look for — but all are self-reported, P2/P3 routine items, and none of it reverses the December restrictions already priced into v5 (overseas rental-only model, no China data-center compute in guidance). No case to change.",
+        "identity": "Maintain 7, and I will not raise it. The verified record still shows: CEO resigned for conduct/conflict-of-interest violations, returned 12 days later, and management found disclosure controls ineffective. None of this cycle's verified evidence (routine product blogs) addresses accountability. More importantly, identity carries unresolved P0/P1 adverse leads — the Senate hearing, the auditor conflict-of-interest claim, the security-clearance reports — that nobody has checked. 'No verified bad news' is not good news when the good news is only marketing posts.",
+        "signal": "Maintain 8. The verified December signals are all company self-narrative (executive essays, partnership cases, research programs) — weak signal by my lights, since they're the kind of thing a company says about itself. Strong demand signals (FY27 Q3, 103% growth) predate the leadership events and can't evidence performance after them. Two P1 leads — GPU order-cancellation reports and the chip-in-Iranian-drone story — bear directly on real-world signal and are unverified, so no raise."
+      },
+      "as_of": "2026-12-27",
+      "reason": "No score changes this cycle. The only verified evidence since the v5 review is a set of routine NVIDIA blog posts from December 1–8 (product/tool launches, partner stories, research announcements) — official statements whose publication is confirmed, not independent facts, and none strong enough to move any lens. The heavy news since then sits entirely in unverified leads, several of them severe: (1) the Senate hearing and Huang's testimony/apology (2026-12-11, 2026-12-19); (2) reported halt of China shipments of compliant chips (2026-12-15); (3) the new export-control bill passed by Congress and the 4.6% share drop (2026-12-22/23); (4) reports of PLA procurement via intermediaries and chips found in Iranian drones (2026-12-16, 2026-12-25); (5) the PwC auditor conflict-of-interest claim (2026-12-24); (6) GPU order-cancellation/oversupply reports (2026-12-26) and the S&P downgrade (already cited in v5 but present here as unverified media). A human must check these first — especially the Senate testimony, the China shipment halt, the export bill's signature status, and the order-cancellation reports — before any lens, particularly Identity and Leverage, can be responsibly rescored. Meanwhile the company's own verified December output is marketing-shaped; I don't score a company's praise of itself as user love. Scores stand at v5 levels: strong product and origin, damaged and un-lifted trust."
+    },
+    {
+      "judge": "pthiel",
+      "scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 6,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-01-nvidia-270"
+        ],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305",
+          "2026-12-01-nvidia-272"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "The founding narrative is unchanged since v5. Routine December blog posts (e.g., robotics applications, 2026-12-01-nvidia-270) confirm the platform story continues but correct nothing about the origin. Leadership turmoil — resignation, reinstatement, 8-K on code-of-conduct violations — is governance, not a correction to the founding story. Held at 8.",
+        "category": "The 0→1 position in accelerated computing and the CUDA-anchored ecosystem still shows no verified displacement. December official posts — GeoNeMo geospatial agents (2026-12-01-nvidia-260), wireless networks for physical AI (2026-12-01-nvidia-262), robotics deployments (2026-12-01-nvidia-270) — are the company's own claims of continued category breadth. These are official statements confirming publication only, not independent proof of leadership; they support holding 10, not raising it. Unverified headlines about competitors or chip controls are not evidence.",
+        "leverage": "The moat narrows were already priced into v5's 10→9 (outlook excluding China data-center compute revenue; the rental-not-sale model holding depreciating hardware). New verified evidence since v5 is limited to routine ecosystem and partnership posts (Perplexity on NVIDIA computing, 2026-12-08-nvidia-304; open research models, 2026-12-07-nvidia-305) — continuity, not new leverage. Multiple unresolved adverse leads bear on this lens (new export-control bill status, reported halt of compliant China shipments, Singapore Megaspeed enforcement), so no raise. Held at 9.",
+        "identity": "No new verified evidence since v5. The verified record — CEO resigned for violating the code of conduct and conflict-of-interest policies, resigned and was reinstated within 12 days, an independent investigation unfinished at reinstatement, and ineffective disclosure controls per the secondhand 10-Q summary — remains a demonstrated governance wound, distinct from the founder's return resolving succession uncertainty. Uncertainty (investigation, litigation, grand-jury subpoena) is not yet demonstrated additional damage, so no further cut, but no raise either. Held at 6.",
+        "signal": "Demand signals remain strong (Q3 FY2027 revenue of $115.8bn, +103% y/y, disclosed before the leadership events; company outlook of ~$130bn), while governance and credit signals remain weak — the S&P downgrade to AA- with negative outlook is a media-reported fact I rely on from v5's sourced record, now also reflected in unverified leads. December verified items (healthcare AI agents 2026-12-03-nvidia-281, executive commentary on domestic infrastructure 2026-12-01-nvidia-272) are company claims of ecosystem continuity, not new demand proof. The Q3 results predate the reinstatement and cannot show post-event performance. Multiple adverse unverified leads (GPU order cancellations/accumulation, Senate hearing, stock drop on the export bill) bear on this lens; a human must check them before any change. Held at 7."
+      },
+      "as_of": "2026-12-27",
+      "reason": "No score changed from the v5 baseline. The verified evidence added since the 2026-12-26 report is only routine official NVIDIA blog posts (Dec 1–8) confirming publication, not independent fact — continuity of the ecosystem story, insufficient to move any lens. The v5 findings on governance (code-of-conduct resignation, ineffective disclosure controls), leverage (China compute revenue excluded from guidance, rental model), and demand (Q3 results predating the leadership events) remain the controlling verified record. Several unresolved major adverse leads bear on Leverage and Signal and must be checked by a human before any adjustment: whether the President signed the chip export-control bill passed by Congress (2026-12-22/23), the reported halt of compliant China chip shipments (2026-12-15), the Senate hearing and alleged CEO-tenure risk (2026-12-19), GPU order cancellation/accumulation reports (2026-12-25), Singapore's criminal charges against Megaspeed (2026-12-24), and the auditor conflict-of-interest allegation (2026-12-24). None of these is treated as fact here. Uncertainty from the ongoing independent investigation and litigation is preserved and distinguished from demonstrated damage; no lens is raised while these leads remain unchecked."
+    },
+    {
+      "judge": "naval",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 5,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-03-nvidia-281",
+          "2026-12-07-nvidia-305",
+          "2026-12-08-nvidia-304"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-01-nvidia-272",
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No new verified evidence touches the founding narrative. Leadership and governance events do not rewrite origin. Baseline 9 stands.",
+        "category": "Company's own December announcements (GeoNeMo, wireless-networks-as-physical-AI, robotics) continue to claim platform breadth — official statements only, performance not independently verified. No verified evidence of category displacement. Baseline 9 stands.",
+        "leverage": "Official posts show ecosystem expansion (open models, Perplexity on NVIDIA computing, healthcare agents) consistent with zero-marginal-cost software leverage layered on CUDA. These are company self-claims; no verified evidence of demand or distribution change since v5. Baseline 9 stands.",
+        "identity": "No new verified evidence on the conduct-code resignation, the $1 salary accountability terms, or the unresolved independent investigation. Integrity remains the veto in a long-term game; demonstrated damage stands, no repair shown. Hold 5.",
+        "signal": "Verified evidence this period is routine product/ecosystem announcements, not the compounding-trust assets a Signal lens wants. No verified post-v5 financial or governance signal either direction. Hold 7."
+      },
+      "as_of": "2026-12-27",
+      "reason": "All five scores are held at the v5 baseline (origin 9, category 9, leverage 9, identity 5, signal 7; total 39/50). The only verified evidence since v5 is NVIDIA's own routine product and ecosystem announcements from December 1–8, which confirm publication only, not performance or repair. Unresolved major adverse unverified leads bear directly on Identity (Huang congressional hearing and apology, security clearance revoked, PwC auditor conflict-of-interest claims), Leverage/Signal (export bill passage and stock decline, S&P downgrade follow-through, GPU order cancellations and inventory buildup, China/military procurement reports, Megaspeed/Singapore criminal charges, Iran-drone Jetson chips, Southeast Asia shipment halts, rental-model revenue impact). Per protocol these are unverified and cannot change scores or be cited as evidence, and none of the lenses should be raised while they remain unchecked. A human must first verify: (1) whether the 12-21 export bill was signed and its scope; (2) the 12-19 Senate hearing record and Huang's testimony; (3) the 12-24 PwC auditor-conflict allegations; (4) whether GPU order-cancellation/inventory reports and the ~$24.6B rental-model revenue impact are real; (5) Singapore Megaspeed charges and Iran-drone chip provenance. If export-control violations or auditor-compromise are confirmed, Identity and Leverage should be cut further; if the independent investigation closes without new adverse findings, Identity has recovery headroom."
+    },
+    {
+      "judge": "rhoffman",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-01-nvidia-272",
+          "2026-12-03-nvidia-281"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "维持 9。本轮新证据均为官方技术发布，无任何修正创始叙事的内容，基线不动（黄仁勋复任与违规辞任属领导层与治理事件，不改写创始历史）。",
+        "category": "维持 9。官方生态发布（GeoNeMo 地理智能代理工具、无线网络作为 Physical AI 平台、机器人应用）表明公司仍在定义并拓宽 AI 计算品类的边界；这些是公司自述，仅确认发布事实。未解决的 P0 媒体线索（史上最严出口管制法案、中国业务重创等）尚无人核验，但均未显示平台地位被取代的证据，不足以改分，也不足以升分。",
+        "leverage": "维持 9。官方发布显示生态杠杆仍在累积（Perplexity 采用其加速计算、NeurIPS 开源模型吸引研究者），属于网络与生态复利。但匿名线索称暂停对华合规芯片发运、GPU 积压订单取消、租赁模式压减营收——这些未经核验且方向不利，故不升分。",
+        "identity": "维持 7。本轮无任何与治理/身份相关的新核验证据。此前已确认的事实（CEO 因违反行为准则辞任后复任、披露控制无效）已计入降分。规模扩张需要相称的治理——官方合规动作（新设出口管制委员会、首席合规官）是修复方向但证据未落地。P0 线索包括国会听证围攻、安全许可被撤销、普华永道利益冲突质疑，均未核验，不许升分。需要人工核验后才能判断进一步走向。",
+        "signal": "维持 7。官方发布（Ian Buck 谈国内 SI 基础设施、医疗 AI 代理落地、Perplexity 案例）显示需求信号持续，但均为公司自述。需求侧强信号与治理/信用侧弱信号相抵。P0 线索（股价下跌 4.6%、标普降级、订单积压、伊朗无人机芯片流入）均未核验——不确定不等于损害，但不许升分。"
+      },
+      "as_of": "2026-12-27",
+      "reason": "本轮新核验证据全部为 NVIDIA 官方博客的常规技术与生态发布（GeoNeMo、无线网络 Physical AI、机器人、开源模型、Perplexity 案例、GTC DC 高管访谈），性质为 P2/P3 正面事件，仅确认公司发布了这些声明，不构成改分依据：Hoffman 视角下五维均维持基线（origin 9 / category 9 / leverage 9 / identity 7 / signal 7）。生态扩张与需求叙事继续支撑 category / leverage / signal 的高分；identity 的 7 分反映已确认的治理损害（8-K 披露 CEO 因违反行为准则辞任、10-Q 摘要显示披露控制无效）与修复动作之间的未决状态。重要边界：大量 P0/P1 不利线索仍未核验，人工必须优先核查：(1) 参议院听证与围攻（2026-12-19/12-11，涉及黄仁勋安全许可与道歉）；(2) 出口管制法案签署状态及对华业务影响（2026-12-22/23）；(3) 标普 AA- 降级与 GPU 订单积压（2026-12-22/25）；(4) 暂停对华合规芯片发运（2026-12-15）；(5) Megaspeed 黑名单与新加坡刑事指控（11-24/12-24）。若其中任一被证实，identity 与 leverage 均有进一步下调风险；在核验前，本报告保持分数不变。"
+    }
+  ]
+}
