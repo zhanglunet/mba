@@ -7123,3 +7123,19 @@
   source_type: media
   note: "LLM 预分类建议(high):官方回应争议性删文，涉透明度质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-26-google-470
+  date: 2026-12-26
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌公布安卓新功能 搭飞机用蓝牙耳机更方便"
+  quote: "谷歌公布安卓新功能 搭飞机用蓝牙耳机更方便"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqwJBVV95cUxPS0VOVVNFajRYQmdtTzkxZzRpVUdoWjVBRWE3OTBOdktVSmROWWRkbGRPaUhscEE1YjdYNkFGUzRKWVRTX1RDdjdMWHlPdDVQOENGaGtlTDhKcFZGUW1wRy1UUS1YdlRkQmhveFBTYVRlWGFuaTgtdDRJYWxlTVlEX09fc1hmZWZFVWpWY0xGTlE5Yk1YcmZYTXZ6cmdITFR1UV9CeWRidGVaRE9MQmgycWc0UExNQ252c1BpMWo0MXhydTJxQ1B4NkhCQVZDXzR1YzdQOWlxNUlLSjNPcnFIa09kY3JpbmxBZDU5VmxFWnhRQ2ZKTERhWkZXUlk1RUx2Zk4xS3JvTXAwZklOXzdaZG1XWGVoQVJaVmdLX256ZmI0ZFJDV0hxTUZ3Zw?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌安卓新功能，轻微产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

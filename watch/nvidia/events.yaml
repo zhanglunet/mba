@@ -6519,3 +6519,109 @@
   source_type: media
   note: "LLM 预分类建议(high):CEO接班人议题涉高管治理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-24-nvidia-430
+  date: 2026-12-24
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达薪酬曝光，软件工程师、AI研究员底薪超260万元，法律副总裁基本年薪最高443万元，另有股权激励"
+  quote: "英伟达薪酬曝光，软件工程师、AI研究员底薪超260万元，法律副总裁基本年薪最高443万元，另有股权激励"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5kdTR2X0llUnAxUTF3S0gxeXJGQWNDT0F0NU1sWEt1X0Y5dU5vRXIxMFV1Z2VXcTZ5eUhtZ2ZaRWZjSzVLZDhVVW1BRkR1NlZ4dlJKRDBsb2FhYk83?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):高薪曝光强化雇主品牌吸引力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-nvidia-431
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "AI写的显卡驱动竟然超过英伟达官方？73%的测试成绩领先"
+  quote: "AI写的显卡驱动竟然超过英伟达官方？73%的测试成绩领先"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8yOUVjNWo0V0hVZVluN0JoVFBxd1B0ZnJXU05lMlZGX3pwWHNadGlhaXctenlRNE8teGlDamUtMWR0VF9zUURwd3NHTUxHYl93OHlwSmc5WU5RNzlH?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方AI驱动性能超官方，略损技术领先形象。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-nvidia-432
+  date: 2026-12-24
+  dim: W9
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "新加坡将对涉入英伟达芯片风波的Megaspeed提出刑事指控"
+  quote: "新加坡将对涉入英伟达芯片风波的Megaspeed提出刑事指控"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxQcHI4Zm1mZXJoYThvRkd5d0tDbDFpZU5sSi0yTGhJTlYyZEdVSWtsZDdablZ3NlBCd1NnaFZCSGUtU0FtMUxIRmN1eWIwWi1MdVlvWGFFUGJhdFRpMFRYcFMwMU43M0I2eXNvNGJaNkZRSnQxdVoxQ0MyY250anNuTS1xVDNIcW04M2NQdE51cmEzWlBSTWdSUmE2THdiYzBKOW1BcEZVcjFnd9IBrAFBVV95cUxPakoxMjU5YzVlRXBfcWlxS2JhUFV0aU5TcUFIeWJ3eTRRZ2NFOEVOSzBnTm9QOFcxLWZ3bV9DR2JRRko0Y1RXRmk1bGRxMllvQ21YazgxTXkwTTdodjlOMkVLNm1XRkpQNnM5V3lhYWgzLVNPem50NUp0MjVsbHNhTEFPbjdaenR4ZmtWT3ZQZ0lkOHN1QzNrSXhzX0VHb1NPMVo1UjhTZVlJazJB?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):监管刑事指控涉芯片出口风波，风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-nvidia-433
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元"
+  quote: "号称对标GPT-Ada水平，英伟达开源AI摄制组，但40秒短片就花费至少4519美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxQZUQ3eHRVbjBoamZtMnQwM1hqZm5zTmJ4c1NUcWRsQTZaM2kxWWctTm94WFQxUXJBenEyajNETjlseDFiM3AzRERJdDRMR25ib1NNeE5MWXNxY0VWcE5aVjdSZ1JTSFdsZ29lREwwOE42Vzgyd1hNVnJJWElFeTJjdVpiRXRPck1DRkdVT29UWTZEaTROTlVoSnRXQi11Zw?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):开源AI工具发布但成本高企，褒贬不一。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-nvidia-434
+  date: 2026-12-26
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Nvidia开源新AI智能体，可将代码转化为可编辑的3D场景"
+  quote: "Nvidia开源新AI智能体，可将代码转化为可编辑的3D场景"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEUWxZdDNSeDZqNmdzVVdDTlhZNG14UHhLdVJkNnhxVjFscldxRXNYQ3l3Ym1obzZIYUNjbmctUHJaUUZyQUdMYzRCdnE3YmlVTHpubk1WYmQ2NjJzX1NxTVd4SDg1NEk?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):开源AI智能体工具发布，技术进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-nvidia-435
+  date: 2026-12-24
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美祭史上最严AI晶片管制 英伟达中国业务恐遭重创？"
+  quote: "美祭史上最严AI晶片管制 英伟达中国业务恐遭重创？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE1kZEV3ZFJVdlRZcXZqWFVQTllHeWQ5TUJ4NWRsZVBISzdESzFMXzhFVmFpZ1J0QWdkYURGLXV5aFUyamszSFdTb3psNHEtOFh0eFF3cXZSVXBMdkZ2QVR2MGZfTURhQW8xZnFTTHY2V1RUUQ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):AI芯片管制或重创中国业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-nvidia-436
+  date: 2026-12-26
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Forget Nvidia: Super Micro Has More to Lose From Singapore’s Megaspeed Charges"
+  quote: "Forget Nvidia: Super Micro Has More to Lose From Singapore’s Megaspeed Charges"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZEt6ajc3bElpeGVKUjh3WmNSOVBWLXpjWDZDbktpVmp6LTZMX2dTOXc1UExXOXJYQldnamZaQXc0UkNsNkxRd0xZMnZWaDZKTXVZZ2NkbTR5YkxRM09qNGVqMUNxd1pLaU1jUU5iQU9UclFLU212WDVRX2Uwc0x2TTMtaU1sbUx1elVrWXJjVlIxMzJhZnN5WlZFWURkNWJYM1A2dVE5Z0s?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及渠道合规风险，影响供应链。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

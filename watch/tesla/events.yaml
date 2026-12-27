@@ -6023,3 +6023,109 @@
   source_type: media
   note: "LLM 预分类建议(high):旗舰产品首次私人交付。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-24-tesla-397
+  date: 2026-12-24
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉被点名，强制国标禁止屏幕换挡！"
+  quote: "特斯拉被点名，强制国标禁止屏幕换挡！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB4aUJZdHlpU2d2bW4wQlg0NWl3OE9idXVFTWpJcVRnRUVwcDFsYnBuT1k5b2gzUHA3SGc4OGhKM1ZSY3A0bEFNTWFyMlVZYm1WNXF0NlgtV3NxVkk1?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):监管点名强制国标，涉及换挡设计合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-398
+  date: 2026-12-24
+  dim: W9
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉榜首、小米汽车第二！1-11月份20万元以上品牌销量榜单出炉"
+  quote: "特斯拉榜首、小米汽车第二！1-11月份20万元以上品牌销量榜单出炉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ZcjRIRVZRU2Nhdy1hdng5ODYyVTZWMW80NjJMclIyODlhN2lEcGdScVpUaVdNWDNRMjB5RG12cHR5ckNpLXZNUlpnYTNRYUtoUEFNX2ZfRm9LWkVj?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):销量榜单居榜首，市场表现信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-399
+  date: 2026-12-24
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Failed SpaceX Merger Ruined Tesla's December. Cybercab Looks to Save It. -- Barrons.com"
+  quote: "Failed SpaceX Merger Ruined Tesla's December. Cybercab Looks to Save It. -- Barrons.com"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPZWJxRW1vMVVFUF80UkRQWU9aMnBxZFNfazZPX092cFN2bmxyLTFJMVBVMFVOODZNU2phbWkyN2k3bVRqSEJXTzdVODdYeWU1Q09hVk9nMURWbVBIakxaRTlNMXM2NFpNT3ptQ1dzNHNmaHB3WXhJWUNkUGdBZnZ1OWp5ZzdJRjRwY1E0azM1NThzMVNYYjBudFVKcHZXZERWQWktVQ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):并购失败影响重大，Cybercab展望。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-tesla-400
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "优步创始人大赞特斯拉Cybercab：“已成为我在奥斯汀的日常交通工具”"
+  quote: "优步创始人大赞特斯拉Cybercab：“已成为我在奥斯汀的日常交通工具”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5XSDBYR2NSWjFodWxrUmlYSFRXUFlHbE0xVUVXRkZocWF0cVM5ZTZxUEV0S0hRM2tuUHM3Wjg5eUVtRmxwaEhvMWVIYkNlTWtBbG5ZcWFuNklZWXZKeXdtWA?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):知名人物公开称赞Cybercab。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-tesla-401
+  date: 2026-12-25
+  dim: W2
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉推出全新 Aero Cargo Box，花 1,250 美元即可为 Model Y L 增加 370 升行李空间"
+  quote: "特斯拉推出全新 Aero Cargo Box，花 1,250 美元即可为 Model Y L 增加 370 升行李空间"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmluWkZKZUlHdjVmM0xMb3hQWWZsYXlXN2VLU25xUFBGVm1tZFp0WGlPWXhQLWw4VWNiWXNsblo5bFlfRW83NXUzQk5HMHV1eFd4MlAyZ1VRVURVWHJWanRleFZLTVE1Mzgwem8zblRuV0ZDd3gzUjlwblFkMFdqTVhEUEpOTnczVUE?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):配件产品发布，日常产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-tesla-402
+  date: 2026-12-25
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Musk รุกตลาดอุปกรณ์ต้นน้ำสำหรับหุ่นยนต์: Tesla ได้รับอนุมัติให้ซื้อกิจการผู้ผลิตเครื่องจักรกลอุตสาหก"
+  quote: "Musk รุกตลาดอุปกรณ์ต้นน้ำสำหรับหุ่นยนต์: Tesla ได้รับอนุมัติให้ซื้อกิจการผู้ผลิตเครื่องจักรกลอุตสาหก"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxNUngtNWMxUjVNOXBiXzlfUlMzQWlMT0tFSlhOU3RBdnlnNUNKY1h1QnlYel9TbG1TaTF5OWZyOC1tU01SYlJhcU4tcmJjV05EalhfVU9QZGVsaExsOGR6VkI4dmo0LWs5dWZBNWpNMFNaSXV0d2c5Q3RTT3ZEX0lENVNIOFdvQ3JQbXVCaGhnV0ZaSDJnaW1ydkZvTDNLZ3lfdVlZYW1lRGg3TE16bldWeQ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):收购获批，布局机器人上游。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-tesla-403
+  date: 2026-12-24
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉开启Autopilot撞上卡车致医生身亡，家属起诉"
+  quote: "特斯拉开启Autopilot撞上卡车致医生身亡，家属起诉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxOSjJZd1VhcllIeDlfWVVpMkZURExfLTJlbG5tdnE3b2RJd2JraFBFRjdQbTB0ZHlvRWxTejZnekRGRFBaakNjVThmak1Pc3MtQVFrM1Y0LW9PM1NrUktVUnd0eHEzMklxbU5BNlpsR2gyMkRrdXNrMXlIeHJJRl93WlBlMGxta1gyZGQ3OUhfREFBNW5qV1hNdA?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):致死事故诉讼，涉Autopilot安全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

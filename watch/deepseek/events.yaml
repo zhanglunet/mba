@@ -4466,3 +4466,34 @@
   source_type: media
   note: "LLM 预分类建议(med):涉品牌被黑客滥用关联的安全报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-27-deepseek-293
+  date: 2026-12-27
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
+  quote: "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9ldHg3Nm1STGdieVBZSjhNTGNQeU5vQ2JiSXpIdlh3UkFURFJiM2g4N3AtZ05OaG1rQTFna3ZneFpDLXlwVDViYzEwV2FOODdkN1ZPTjltLUk2c2g5S1hpSGNXejFtXzZuX3U3UlBsWE1fQUlHYW5jbTRpWHh2QlU?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):DeepSeek周边工具版本发布，社区生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-deepseek-294
+  date: 2026-12-25
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "“试图提取、蒸馏AI模型”…美政府对中企“抄袭”亮黄牌"
+  quote: "“试图提取、蒸馏AI模型”…美政府对中企“抄袭”亮黄牌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxOVWJIREk5RGFiMVpkVEhGR3c5S1d6RmIycmFIeVE5azNpUkdLbXYwd25oYXMxOXRhSGg0bFNoZW83dFVTY05QaV95UEp3OE5aRFFSZFU1d21KQWVLTThyZ2hGeE1PNVpvYWxWR0pPaDlFVzhNRmpJZUhneUI5bzJKQ0VPNFNqWUdzaVFVdjZB?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):美政府指中企蒸馏模型，涉品牌声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

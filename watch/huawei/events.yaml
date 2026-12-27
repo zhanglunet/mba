@@ -5708,3 +5708,94 @@
   source_type: media
   note: "LLM 预分类建议(high):海外金融客户案例，正面商业信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-24-huawei-376
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "华为乾崑之外，为什么还要再造一个「星驰」？"
+  quote: "华为乾崑之外，为什么还要再造一个「星驰」？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uejl1TXZrVXdqN3RQVWNzamV3c25yVFFIaWNHWGRLLUp5TUlOZWxvcThtelNnZTJLMTJoY2dEOGxlMW40YmROdlRja2RIQ0tzQWFpOEFrUTBEMWFZ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):华为双智驾品牌战略分析。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-huawei-377
+  date: 2026-12-26
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "12999元一机难求！华为Mate X8系列激活量突破20万台"
+  quote: "12999元一机难求！华为Mate X8系列激活量突破20万台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5fa05HQlhwZE5faHU1aVVXSmxCSm5MTmxjNG90U2xqeEZMb1hNdnF2ei02bUJ6SWpPQnJqYkJpU09GRkNSM3h3bFhzYXY0bkVEQl9ncDBQNU8?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰机型销量里程碑数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-huawei-378
+  date: 2026-12-26
+  dim: W3
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "2026华为悦动三环 · 基普乔格中国行圆满收官"
+  quote: "2026华为悦动三环 · 基普乔格中国行圆满收官"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1xR0JjekdnZnFyQklYR2VMci1ocDJrX25xTW54bHFqZEVob2Jjbm5JbmVrUEhSSjU5M25MRV9IcGhFMXlwX2ZLdENzR1ZtWXlSbjNzRXBsc2E?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌营销活动收官，轻量正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-huawei-379
+  date: 2026-12-24
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "以时间见证真我成长 华为WATCH GT 7合作HELAS发布三款联名表带"
+  quote: "以时间见证真我成长 华为WATCH GT 7合作HELAS发布三款联名表带"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidkFVX3lxTFB4Q3Y2OV9Sa3NnUTcyRzFha3Fha2sxYWNDTDBZd1ItZV93bnppYzFRTWp0dGpCU1d4UE1ab3R6Ykk1UlhjRmlOMTdLYmV5TjBOUGVqVFpoRUZtbGVPc0pVR0VtbmhLUXczQV9XdTMzUVlJRXdJbWc?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):联名配件发布，轻量正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-huawei-380
+  date: 2026-12-26
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "龙岗区城投集团昇腾950DT千卡集群正式点亮- 华为企业业务"
+  quote: "龙岗区城投集团昇腾950DT千卡集群正式点亮- 华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxNTWdkdEU0OGtKUGJYM2hrN2xRV25YU2N4MlpOTVYwLVBZaUxlZ2xfV1ZmbkUzRFZ1dkc3eDZkbm5PckxBb3NSOFE5WUx1djBNY1dTMEN6RlBib0NaU2hsZGpBVVR2Z3ZFcENUZE1icC00V1pHWk1SRGYxRUxuaXllUmNlWU9LcUhLNkNEcHVtbzVJUUN4UldEMlpn?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):昇腾千卡集群点亮，算力落地标志。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-huawei-381
+  date: 2026-12-26
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "一张F5G-A光网托举一座智慧医院：弋矶山医院江北院区的全光实践与破题之道-华为企业业务"
+  quote: "一张F5G-A光网托举一座智慧医院：弋矶山医院江北院区的全光实践与破题之道-华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxPY1NQYlRlTjRuNVdfMWg3blhwNXZWLTVfX21vUGFIaTBKMVdPU05LQndHY3EwOS14TFhSQi1XdVdhQU03ejJsdGlLUWI4ZVVCOTVfVDRYcVZsQVJuTXNRNjVWS3JmRmZMZEI3eHRLdG1DSTVjeGgxWTNxeDZJVnVRTFl5SWVVaEhxcTNjZXlLWWFMMzFMVUdqNW9hQWtET3NqRk1jQVB3?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):行业方案案例，一般正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

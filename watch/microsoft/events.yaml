@@ -5727,3 +5727,79 @@
   source_type: media
   note: "LLM 预分类建议(high):Defender产品存在绕过缺陷，属产品问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-25-microsoft-377
+  date: 2026-12-25
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "微软Copilot接入Claude Opus 5.6与Sonnet 5.6：六个入口同开，数据留存条件分开看"
+  quote: "微软Copilot接入Claude Opus 5.6与Sonnet 5.6：六个入口同开，数据留存条件分开看"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAxemhqV0pzdVVwZ3p5RC1QYWpIc0I5Sk1ZNnYyWnNoZXdsa25TdVpiM2hoOU9Pcmp4dW5hUlB0ZE12S1JzenF3UThKczNuTFIxQ2tmTUNFNUp3SXRS?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Copilot接入竞对模型，生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-microsoft-378
+  date: 2026-12-25
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Windows 的 SMB 签名被绕过了：一个 nonce 用了两次"
+  quote: "Windows 的 SMB 签名被绕过了：一个 nonce 用了两次"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5XaUd4dlVDUTJxelNLUmdxMmFYNUJ2ckRsSWNoYThXRGdOSFNLUnZKc3NkTFhmQ211c0NOTjZlOHVfUDdoRmF5MGpFQkRiRTZIZjVSeUd0bjBmSjZ5?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):Windows安全漏洞被公开。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-microsoft-379
+  date: 2026-12-26
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "连MS也因AI启动结构调整…面向6万人受理自愿离职"
+  quote: "连MS也因AI启动结构调整…面向6万人受理自愿离职"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxQNXBnVk1RdUZ6QXFjdXRnZW1RWmVxTWQ1VW0wMWtUaldqMmpERFRjOW9sSWNfZ21zaVF1WHhkemRRbFpjQzBnWm10MkdBX2VmOE1DTjFoLVVxS1hLc0FSYjNkWUtEel9ZbDdyTWRhbW1VNTV2THRLdk1JNXIyT3NvcHdwd0stckdmTVdJTFRNUW95ZE9mWEpXQ0xmdUN2b1Rl?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):大规模裁员/结构调整触及6万人。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-microsoft-380
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "开源应用无需模拟或 root，即可在 Android 手机上运行 Windows 11 Arm 程序"
+  quote: "开源应用无需模拟或 root，即可在 Android 手机上运行 Windows 11 Arm 程序"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxNNW5yV3NxREpYMmdlWFhmdmpYNHJKM1BoSUE5WVRFU1EtOWdBd0tpcUdxU29hSHNSdWpKcnhRUkZKb0VHSXNtYlg2bHNCb0wxdlVvSTNkYVExTEJNeGY1SDZQTVJRLVVFWEdPOW5nNzV5MS1POG9kVTFEWmhjS1FpUg?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Windows on Arm生态进展，非微软官方事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-microsoft-381
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软预告PowerPoint下月解锁AI新功能PPT可转带解说视频"
+  quote: "微软预告PowerPoint下月解锁AI新功能PPT可转带解说视频"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1EWDN4XzV0ekZUcUx0dnNSX3BZS2d1V1plbEpqTThhUGhyakxaN3FFNGRWZWFTejgyYlV0QW91NGFidWZ6VFpGWUxBblI?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):产品AI功能预告，媒体转述非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -6388,3 +6388,109 @@
   source_type: media
   note: "LLM 预分类建议(med):低价Mac传闻评析，产品策略讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-24-apple-421
+  date: 2026-12-24
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "In the Loop: Apple Health Study with Brigham and Women’s Hospital 2026"
+  quote: "In the Loop: Apple Health Study with Brigham and Women’s Hospital 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirAFBVV95cUxQWHlrbWdkQjJBWDVUN0dfUGF1RzV0NjdoQjFJQTJWYldLTUtxelA1ZGc2Yy1NQldtX3BSSUpYODZuUWN3cGFKaFJEZHFWVGhNNlJwajR4V0ZtMVB6V0VKenVHWE55bHB4a0Q1NGZST29sYV8xRjNiYVlDN1BDQ0ZORHJnY1pVR3N0a0FOSUlVcU4yMGwzYlVHUHNEejdNYkZnX005RWhnUEhVNDBp?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal, identity]
+  source_type: official
+  note: "LLM 预分类建议(med):官方健康研究项目，品牌建设事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-apple-422
+  date: 2026-12-24
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "苹果102，华为74：同一个人的HRV为什么差了28毫秒？"
+  quote: "苹果102，华为74：同一个人的HRV为什么差了28毫秒？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5MOG95bUVVRm9td0pUa0hlSUpiWGhnUzN0WnkxalRVanZ2eTVYUlpvVHdLQlYyd1hTanhabmtHZm9rYzEwTGNIcmhJU1hYVzl6ZTVtbXNhd3JYWnh0?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):健康数据准确性质疑，涉产品口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-apple-423
+  date: 2026-12-26
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【图】新增Apple CarPlay/Master Agent智能体 新款坦克300首次OTA升级"
+  quote: "【图】新增Apple CarPlay/Master Agent智能体 新款坦克300首次OTA升级"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTFBRdVh6YVM1TENIUEJDS1hESm1lczhVejlfaUhSMXV0enJXeU0xc1hnaE93ODRadHp4SVFpdHVVY01raVJDbkZsYTlBLVJ0TmhDODdtV3ZyN3dLX21jMXdvMkl3?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CarPlay生态扩展至新车型。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-apple-424
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果手表AI摘要功能再惹隐私争议：不存录音也可能违反联邦窃听法"
+  quote: "苹果手表AI摘要功能再惹隐私争议：不存录音也可能违反联邦窃听法"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSkUxcjRYbk5md2h4bVJUODVia3VlaF9tUkhKbnJRSkxkMW9Ma2xod2hOcmxSbkV5ODJWSDJRR1dhM2JnZUJ3MjllUkFZOVBzNjBEeFdCdkdUNmJHRlF5TVRpNWFVenFoTjNEWUc0VG1rcnZfWmxzcWJwVy02ZWNsLWhHVHUzc3pC?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):手表AI摘要涉法律隐私争议，负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-apple-425
+  date: 2026-12-25
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "苹果发布圣诞Apple Watch宣传片：‘别向安逸低头’"
+  quote: "苹果发布圣诞Apple Watch宣传片：‘别向安逸低头’"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSUFRvalRxbFo4anJIZFdVUTZMYk1XSElvaS1Ibk5JdVlrcVA3Q2NrS0QycmRuNXF6MWpBaTZ5WXZTMzlQVFdtT2ZzMFdPeFdKWTlKSkFvcG55UldzUUE?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):节日品牌宣传片，营销事件但信息量轻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-apple-426
+  date: 2026-12-24
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Apple TV/Netflix/Hulu 等流媒体平台同日集中取消多部美剧，苹果砍 4 部居首"
+  quote: "Apple TV/Netflix/Hulu 等流媒体平台同日集中取消多部美剧，苹果砍 4 部居首"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9EYnBiaUl3UHI4Y1RzS3hXZkI0LXlScHd2VWZXUmpWbVRwNDl3YkpxS21FRGJCaGJELVdvVU0yLTJFb3RpWi1iSHdfaFlPVWtXenFBMkZ3?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Apple TV+集中砍剧居首，业务收缩信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-apple-427
+  date: 2026-12-24
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI将于2027年1月15日终止对英特尔架构Mac的ChatGPT和Codex 桌面应用的支持"
+  quote: "OpenAI将于2027年1月15日终止对英特尔架构Mac的ChatGPT和Codex 桌面应用的支持"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTE5IT00tRjZYTnQ3VkRuR1loekJxeFV2QzNydWc1amd1bGR6VUNCVmRZZURvZGhqYmt5d1NUTEtxX2t0OFpVcnh5Q0U2cGlNUUVUd29WR1JCYw?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):旧Mac设备生态被第三方放弃，间接负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

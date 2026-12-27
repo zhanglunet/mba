@@ -1813,3 +1813,34 @@
   source_type: social
   note: "LLM 预分类建议(med):市场份额与竞争格局数据性报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-24-dji-118
+  date: 2026-12-24
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DJI大疆斩获手持智能相机三季度全球份额73% 贡献超九成行业增量"
+  quote: "DJI大疆斩获手持智能相机三季度全球份额73% 贡献超九成行业增量"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5CZzh3XzdYN2V4cnhGc0tVTFFTSldSMzhHd2hieHMwOWxKRkp0U1ZMZnMxaTZwV012Qm1tcmRiMmstQ3VEbzBsZUh0VzA?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):官方份额数据，市场主导地位正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-dji-119
+  date: 2026-12-25
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "大疆将于1月7日发布Osmo相机新品"
+  quote: "大疆将于1月7日发布Osmo相机新品"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMidEFVX3lxTE5sMFpRc0ZpUkxocFlxVlBjcHFFWi1BeTZXNGdXZGthcHhrMVh0SFVOOGJteHlhUnRvZldLVFgxVm9JVzQycGdhTm5waF9MVWFOb3JjOVktZzRlY2FVN0tmaS1hdDQ5YURaZWs1Y3BXSndIN193?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新品发布预告，重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

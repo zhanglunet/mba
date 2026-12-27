@@ -2233,3 +2233,49 @@
   source_type: media
   note: "LLM 预分类建议(med):代币化ETF上线涉品牌标的相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-26-meituan-145
+  date: 2026-12-26
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团外卖专项治理不合理打包费，零元口味选项不得再收费"
+  quote: "美团外卖专项治理不合理打包费，零元口味选项不得再收费"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wYU1tYW9GbnZlNjlYNV8teWdRcG5NZDFnV1RhbGtwYzB6SGV3N1FhZlM2QkxaR1Z0bDFULXZHQlRNMlFsVGgzblBPcjNrRVJlM2REQ1YyRll5QQ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方治理举措,涉消费者权益。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-meituan-146
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "王兴为什么把小美放在美团主App之外"
+  quote: "王兴为什么把小美放在美团主App之外"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBnTTJtZ1NJUWo3RmFXRk1kd2RRQndpMkNJMXlseUFfa1lkd1N2R19TV2VzTDVkbWNNNWtBQV9XNXdZWUR2LVR6d0ZYOWVWZw?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI产品布局分析,涉核心高管决策。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-meituan-147
+  date: 2026-12-25
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团“页问”2.0上线，大文件可留在本机处理"
+  quote: "美团“页问”2.0上线，大文件可留在本机处理"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxOR2UzUzlTLXduaU9uM0lDck1jVG5oT0tFeUQ1ai0xcE9MVHRnam5pTkItYUplUy0zZG9sNzM1MUlIbUdWWnBmQVQ2ZTJ5MVE1dEZvdmgzRkc5SDJPSXp4Y1hIenNfNG5aWG1BanRHQnhfX2w1OHoyS1pDM1g1LUZLeFF3VWh1NXlVbzhJ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AI产品功能更新,非旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
