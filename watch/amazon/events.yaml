@@ -5380,3 +5380,109 @@
   source_type: media
   note: "LLM 预分类建议(high):平台战略开放AI智能体，重大合作动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-24-amazon-354
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "re:Invent中国行启幕，多城联动解锁企业级Agent落地实践"
+  quote: "re:Invent中国行启幕，多城联动解锁企业级Agent落地实践"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8ySTQtQS1Vbm5rREUtZThIcXN0SlYwTDdyVk0xNm9SNlRGSGVoTG5VU3JPUEVEaHhDWGlOdkpKa3lLeEMwdFZRU0FrLXlvaUVNOUtLS1Bnc2RqbUJs?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):re:Invent中国活动，品牌正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-amazon-355
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "重磅解读丨re:Invent含金量最高的Agent实操精华都在这了"
+  quote: "重磅解读丨re:Invent含金量最高的Agent实操精华都在这了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBaLWpHZllUSng4bzVrVXlERmxZSzdOamtCRGVkM3FwczliR1N1cEhSTGNIZERUOWNTTkJNdUVOTlRHNFlFdm9VM1VBb1lEM1JTcFNpUk1LTDJGajl1?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):re:Invent Agent内容解读，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-amazon-356
+  date: 2026-12-26
+  dim: W3
+  severity: P3
+  direction: neg
+  direction_by: model-judged
+  title: "又是印度卡车司机！借口仓库掉头，偷偷拉了Amazon一货柜就跑了"
+  quote: "又是印度卡车司机！借口仓库掉头，偷偷拉了Amazon一货柜就跑了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE5lWlB0RW5IV3pocnBSSkFnQjg5WWQ1eV9MYl9MS0dpRVd0VGF1OGFkcEk3TG9KRDFMZWZMb2FXQXZyRm9lS3BsU01yY05HMWgteksxYmNNeEtZcGJHNEdGT1BpTVhlNU1pYlpjSUZZRjlxQQ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):货物被盗负面小事，轻微。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-amazon-357
+  date: 2026-12-26
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊首允许自主机器人接入平台 据报洽与Meta及OpenAI合作"
+  quote: "亚马逊首允许自主机器人接入平台 据报洽与Meta及OpenAI合作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwNBVV95cUxOMXhfV1ZsVDlPaVNOSjhxS1NUZ3JfMzY0bjhpYm92VGxTdFZ5eE5QZXNmLVQ2WlB6cTRERmw5QTZ1SHZaemhnNGRaNEc3b2EtVEttQ0hDLU9MU3lxUldVd1F1Y080Rl9xM2pJQVJZNXY4UnRvOTcxaVlKX3psS0s0VGtVNVpkNmVWc3c4bjVUTUVKMEIxQm5wbXczcUc1Q1lBRjhYV0pRNDBwZ3VwYzZSRXpZemJuRzJCNnhoejF5VG84X1pCVE5VdXozUEE3endhTVNvU0RxMmduNUdZWUczdUV5cGwyVlQxZXo4Q3B4SnpOcUVyekNScGtxS3RFUVZiR3Z3UkhzMWZaSHJnUm5IaXpITEJ2RktUeGg0SUF0MTJvbzVITGwtcXo5ZVdpV2hZSGpxV2IzRktSQ2FKcHVFY21Db3J5NnhkT3JTQndPZFV1OVJVQlkzOHJaNm5FUG9iTVJhQ2Y1OGpQaGlqX20xbVY3cHZ5MElEckhrY1ZTUER1Z0E?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):机器人平台开放及Meta/OpenAI合作传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-amazon-358
+  date: 2026-12-26
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio"
+  quote: "Amazon Is Seth Klarman’s Biggest Position: $933 Million, 18% of His Stock Portfolio"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNZzIxTzg0eTJjV184SXdjQ1ZKSUlJbk1aRF9kU1N3UVE5QVJmTi1Vb1dGUVBYVUxENlFhMGlkdTk3R2lOZWtyMTRGaUt0aDVJeU5scWQzZDYxXzVrODQxX3NQdnRyLUd2bmZCeTZhVExiTGRBc3hkNW8ydjdNZWZLcFZHeDJpUU5DMnc1UVdsMFotRkdCdW1LVmowbVB6S2h5Tm9yOGxCbUhiM3M?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):知名投资人重仓亚马逊，市场信心信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-amazon-359
+  date: 2026-12-24
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算"
+  quote: "等账单告警响起，钱可能早就花出去了：亚马逊云科技给 AI 智能体设硬预算"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBMQUF0RFBTU2ZWSU1JZ2FaZUtJT1N2cU9xSWdrWEY2bkdQemtfd21KM2ZVM043c1hIc3FJNGkxTUVTbFdMUTkwSEpYVFlxVDhzenI4ekhrSHVULVVYYXc?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):AWS智能体预算管控功能，产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-amazon-360
+  date: 2026-12-26
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "纽约新法限制电商管理配送员 亚马逊低成本送货模式受冲击"
+  quote: "纽约新法限制电商管理配送员 亚马逊低成本送货模式受冲击"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE1xWGV1dUtXV1pBbzRJSk9rUzlxTDVKOUVENkxPVFRsZGQzMGQ3bkhMWlJnR0xYYWpCaHItaVc0U3JOazF4UEY4cXNVNGEzRE8xUGxLTFNUekNYTjJOelkwOUwxUnQ0UG15NktJ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):监管新法冲击其配送商业模式。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

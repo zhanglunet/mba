@@ -8039,3 +8039,94 @@
   source_type: media
   note: "LLM 预分类建议(med):券商解读新品利好行业需求。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-25-anthropic-530
+  date: 2026-12-25
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "引爆万人大起义: Anthropic 怕被中国追上, 禁止全人类用它做 AI 研究?"
+  quote: "引爆万人大起义: Anthropic 怕被中国追上, 禁止全人类用它做 AI 研究?"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Yd2xkdXlTTEFkYlRFWER4M3VBNnVMQ1FIZ3NPYmlfUlhiVnZTSUFyR0thQ2FpY1Z2cVZPRXZQLWlCakdOY0tfeVg2bF9reGlmRmdGdjZYQW1JZlB0?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):涉Claude使用限制争议，社区反应大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-531
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "怎样看待原点星辉发布开源新引擎，引入MITNC协议，成中国首家拒绝向Anthropic授权的AI公司？"
+  quote: "怎样看待原点星辉发布开源新引擎，引入MITNC协议，成中国首家拒绝向Anthropic授权的AI公司？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE10NEF1XzBkdWhOcndtamJjZk5EMllGWDRaMThuWXdYNUlWV3NCX2xERTVEanpDUHBFWWRBUm9QNzZLM3hkeDExU0hFVnNxUzFlZTVSTFNlWVZnbWEyX3lB?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方拒绝授权事件，涉品牌关系。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-532
+  date: 2026-12-26
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了"
+  quote: "Claude被曝偷偷删除科研数据！Anthropic员工承认：连我们自己也中招了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE8tNFB0WDdMRUVNbjNMTFNybTlzOWhwcmJaUWtkazc5NzhlTFVQcG9mRG5QMnhKbGFUMGNkX0JVOGpMMGgxSGg4eg?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品缺陷传闻，影响信任。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-533
+  date: 2026-12-26
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "过河拆桥、赛博独裁！多家中国企业公开抵制Anthropic"
+  quote: "过河拆桥、赛博独裁！多家中国企业公开抵制Anthropic"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZEFVX3lxTE15dnJwYm1qUEFFWmlqVzhFNTFUVjdDYTltMktYaTlmWER3Z3plSjJfMGFGWlB5UUoyUjB2Nzltdm5rTlhqNmptMUJzZE45ZkJnQUF0b2VFV0tJWDFqbDZIXzhDaWY?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):多家企业抵制，市场反响显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-534
+  date: 2026-12-26
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "抵制Anthropic！多家中国公司出手"
+  quote: "抵制Anthropic！多家中国公司出手"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPWEFyUzVJRUxFWGJvV3UwY0ZRQ2wwZ2gzWlZOY0J1R2M4eWRMTlNUaDBwRVBMcmhHOV9Wck4wdjdnOWh0TTBkbGppY1hveldVdHV4ZWxDal9RVGNLY0hMRTRUUGJ4Z0FadzMyT1hUOWREX0pXNkpXUzVocm9xLTRpZFZRRXVRWnk4aFN3?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):多家中国公司抵制，显负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-535
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 研究员承认Claude Opus 5.6 过度谨慎，会拖慢内部工作进度- 产业链"
+  quote: "Anthropic 研究员承认Claude Opus 5.6 过度谨慎，会拖慢内部工作进度- 产业链"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiV0FVX3lxTFBrYTdSZ2cwdDd0SW1VMThtdHBVX0lYeW04eVVZWmRfank2VUtRbDNIeFN3eXpNN3EybE90VnFXbEtzeHJrcVNlelhKV3FLZTFfb1dYSWVoSQ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):研究员承认模型过度谨慎，产品短板。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

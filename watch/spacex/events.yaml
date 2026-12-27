@@ -6666,3 +6666,94 @@
   source_type: media
   note: "LLM 预分类建议(med):加入前沿模型论坛，治理姿态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-26-spacex-439
+  date: 2026-12-26
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？"
+  quote: "SpaceX一员工病痛中轻生，其家属称其每周工作80小时无时间接受治疗，哪些信息值得关注？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5zQTY1dzk4eHQ2SzRqNDRuc2d3RkRrOWZDZHlBcDFoOG5tYnprWVBwcVFCS2xrajFHMHEwSkd1VXI4TU1ucFF6RTdhc0xYcjdpX0QxVXcwaWpjQVFfb0dv?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity, category]
+  source_type: social
+  note: "LLM 预分类建议(med):员工过劳轻生事件，涉雇主品牌与劳工争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-spacex-440
+  date: 2026-12-25
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "独占全美近四成算力基建增量！杰富瑞：SpaceX将是明年北美电力板块最重要的公司"
+  quote: "独占全美近四成算力基建增量！杰富瑞：SpaceX将是明年北美电力板块最重要的公司"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE93cjBiMk9QVm1aWk5mY2pSVjB4Wm10NkJxR2xYT19YUG5UMFVMUXU2bDNYZnlpYmxZMWZod041VEpyeXBzVUZYWXdRbkdPTVJpNHJyOVRzWjRYdjNV?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):投行研报认可其算力基建影响力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-24-spacex-441
+  date: 2026-12-24
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "10年投入，20次爆炸，马老板十六射成功了！| 地球知识局"
+  quote: "10年投入，20次爆炸，马老板十六射成功了！| 地球知识局"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzXzJ6clA2NGJVSF91Rm1fbXhaczNnalpFY1NieENtYVJ4YVkzUUd0TFEtaldmeGZWVHh0bzZoQlZ1VTJtRTFEVTZJTzRKeWxHb003ajBHdXVDX2lj?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):星舰第十六次试飞成功，重大技术里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-spacex-442
+  date: 2026-12-26
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX，史上首次“双捕获”火箭1级、2级…大步迈向完整再使用时代"
+  quote: "SpaceX，史上首次“双捕获”火箭1级、2级…大步迈向完整再使用时代"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxQMkxhbnNzQWFZWm5hYjFiUWxFT18wWk01WEVlTzQ4QXZfQkJXRGdsWEplYzNCWm81ajc1UnFhREphSjl4dTBxQ3VVRUt4VkhkTURveFFDWm55cmw2dGgyaFZ3S2hTZVNDa3lrenhXeFVzVzI3T1AwTHAyaUg4VGNoclliblBZUXJ0MW1TQ24xaEJwZw?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):史上首次双捕获，重大技术里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-spacex-443
+  date: 2026-12-26
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI、SpaceX背后金主陷争议！被曝投资AI脱衣软件"
+  quote: "OpenAI、SpaceX背后金主陷争议！被曝投资AI脱衣软件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9IclhJeVZHOGdLSUp5UVRjeHFiX1QxQ2FfZ2xEcXRTSi1wZ1lRWHlGTnFvOGQwQzlydGVUbm5Sbkk5SHRwa2tUWkFkWGlTei11WTAySWpVVVg?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(med):投资方争议，与品牌间接相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-spacex-444
+  date: 2026-12-27
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "12月22日马斯克SpaceX首次完整回收大型火箭上下两节"
+  quote: "12月22日马斯克SpaceX首次完整回收大型火箭上下两节"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTFBFMFZBbUJMZFVBeVYtZFN5RTYzYjRSZmo3TVNyOERaUGh2RkZLVXVnUHl1QzNWOFZ1UFNET2hyM293VERmMENOUDhwY3kzVHBubjhaWkZPUUUwOVZQQmVDUFhtLVpRLS15b2ZnbTJYVDhKYjQ?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):首次完整回收火箭，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

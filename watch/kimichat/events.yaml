@@ -3400,3 +3400,34 @@
   source_type: media
   note: "LLM 预分类建议(med):同上事件报道，软性角度保留一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-25-kimichat-222
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "拓普集团跌超3%，机器人ETF汇添富(159213)指数跌1%！月之暗面组建具身智能研究团队| 界面新闻"
+  quote: "拓普集团跌超3%，机器人ETF汇添富(159213)指数跌1%！月之暗面组建具身智能研究团队| 界面新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1nOExfX3NyVjBqMm1CNXcwbG5kaHhOVTltU3ZncjRHcUkyQjlLaHBDLVVCV2ZpOVZsUHdXejI3eXdyRm9UV3UzWVZ4dkd2ZmVYbnhCUGlaWmY?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):具身智能团队动态但标题以行情为主。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-kimichat-223
+  date: 2026-12-25
+  dim: W4
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "Kimi K3.2 Flash上线OpenRouter 月之暗面首个Flash模型"
+  quote: "Kimi K3.2 Flash上线OpenRouter 月之暗面首个Flash模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBUWWlOQUVfeTE0d3BFd3Q0dGxwY2xyU2ltYXFSOGxvOFpzeW5ETzlVb0RlM0NDLXl3b2JYZk9fbU5RaTlMVmJ4WGI1Tmk?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新Flash模型上线，主力模型发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

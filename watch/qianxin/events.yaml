@@ -237,3 +237,19 @@
   source_type: media
   note: "LLM 预分类建议(med):奇安信威胁情报研究，彰显能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-25-qianxin-016
+  date: 2026-12-25
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "奇安信科技集团股份有限公司投资者关系活动记录表2026-005"
+  quote: "奇安信科技集团股份有限公司投资者关系活动记录表2026-005"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxPRUxTV0FrVGlOODZ1OFdGLW1iOFdfY1VDRmpwQV9RWkhTcS1oVmhDcXFNOU5HZ3BDMU1naW1zV2xwRVk1bVZoeGEzSEdyVElDUDFpb1pNZlhNd1dBbjJ6Z1c1dTFsYmVBV0xzd1RrMWpveFY5dWFHVHRUZXBYWGM2ZUdVQk9UeXRQTlVBeGVRYjdkTTlkOXRFYy1tYW8zZVdCSi0wRmE4WHh4bW5BSGdqSDdIMA?oc=5
+  fetched_at: "2026-12-27T02:25:36Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):投关记录表，一般信息披露。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
