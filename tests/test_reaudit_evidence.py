@@ -92,6 +92,16 @@ class OfficialEvidenceTest(unittest.TestCase):
         self.assertEqual(result['verification'],'verified')
         self.assertEqual(result['verification_scope'],'official_statement')
 
+    def test_typographic_spaces_and_hyphens_do_not_block_a_title_match(self):
+        for quote, title in (('Apple HomeView available today', 'Apple HomeView available\xa0today'),
+                             ('American-made memory', 'American\u2011made memory')):
+            event = {'id': 'e1', 'quote': quote, 'date': '2026-12-16', 'url': 'https://www.apple.com/newsroom/x/', 'source_type': 'official'}
+            source = {'fetch_status': 'ok', 'quote_match': True, 'source_date': '2026-12-16', 'source_title': title, 'final_url': event['url']}
+            self.assertEqual(module.official_statement_evidence(event, source, 'apple')['verification'], 'verified')
+            with self.assertRaises(ValueError):
+                module.official_statement_evidence(event, {**source, 'source_title': title + ' in Houston'}, 'apple')
+            self.assertTrue(module.assess_source(event, title)['quote_match'])
+
     def test_mismatched_date_or_source_cannot_be_promoted(self):
         event={'id':'e1','title':'Launch','quote':'Launch','date':'2026-11-15','url':'https://blogs.nvidia.com/blog/launch/','source_type':'official'}
         for source in [{'fetch_status':'ok','quote_match':True,'source_date':'2026-11-14','final_url':event['url']}, {'fetch_status':'ok','quote_match':True,'source_date':'2026-11-15','final_url':'https://www.reuters.com/a'}]:

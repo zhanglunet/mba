@@ -124,7 +124,9 @@ def validate_judgment(result, judge, evidence, baseline=None):
         links = result.get('lens_evidence')
         reasons = result.get('lens_reasons')
         if not isinstance(links, dict) or set(links) != set(LENSES) or not isinstance(reasons, dict) or set(reasons) != set(LENSES):
-            raise ValueError('lens evidence and reasons required for every lens')
+            missing = {name: sorted(set(LENSES) - set(value)) if isinstance(value, dict) else 'not an object'
+                       for name, value in (('lens_evidence', links), ('lens_reasons', reasons))}
+            raise ValueError(f'lens evidence and reasons required for every lens, and no other keys; missing: {missing}')
         try:
             as_of = date.fromisoformat(result.get('as_of', ''))
         except (TypeError, ValueError):
@@ -152,14 +154,20 @@ def validate_judgment(result, judge, evidence, baseline=None):
     validate_score_evidence(ids, evidence)
 
 
-def call_with_retry(items, provider, system):
+def call_with_retry(items, provider, system, check=None):
+    """Retry output that is not JSON or that check rejects, telling the model what was wrong."""
+    prompt = system
     for attempt in range(3):
         try:
-            return llm.call_llm(items, provider, system=system, max_tokens=6000, timeout=180)
-        except ValueError:
+            reply = llm.call_llm(items, provider, system=prompt, max_tokens=6000, timeout=180)
+            if check:
+                check(reply)
+            return reply
+        except ValueError as exc:
             if attempt == 2:
                 raise
-            print(f'Invalid model output; retry {attempt + 1}/2', flush=True)
+            print(f'Invalid model output ({exc}); retry {attempt + 1}/2', flush=True)
+            prompt = f'{system}\n\nYour previous reply was rejected: {exc}. Return the complete corrected JSON array.'
 
 
 def fresh_evidence(evidence, baseline_date, as_of, baseline_ids=None):
@@ -195,12 +203,15 @@ def generate_judgments(report, evidence, provider, baseline, as_of, judges=JUDGE
                   'lens_evidence (one evidence ID array per lens), lens_reasons (one explanation per lens), as_of (the supplied date), reason. Each changed score needs lens-specific evidence; never present earlier events as occurring after later events. Keep Origin at its baseline unless new verified evidence corrects the founding narrative; leadership changes alone do not. Results or releases predating an event do not show performance after it. unverified_leads are media or social headlines, often adverse, that nobody has checked: never cite their IDs as evidence, never treat them as fact and never change a score because of them. Verified evidence is mostly the company\'s own announcements, so do not read the absence of verified adverse evidence as good news: do not raise a lens while an unresolved major adverse lead bears on it, and name in reason the leads a human must check first. Distinguish uncertainty from demonstrated damage. Preserve existing judge conflict disclosures and do not claim a conflict has been independently checked. Do not invent facts.\n'
                   + perspective)
         items = [{'judge': judge, 'as_of': as_of, 'baseline_scores': baseline[judge], 'prior_conflict_marker': (disclosures or {}).get(judge), 'previous_report': report, 'verified_evidence': verified, 'unverified_leads': list(leads)}]
-        reply = call_with_retry(items, provider, system)
-        if not isinstance(reply, list) or len(reply) != 1:
-            raise ValueError(f'{judge}: expected one judgment')
-        validate_judgment(reply[0], judge, verified, baseline[judge])
-        if reply[0].get("as_of") != as_of:
-            raise ValueError("review date mismatch")
+
+        def check(reply):
+            if not isinstance(reply, list) or len(reply) != 1:
+                raise ValueError(f'{judge}: expected one judgment')
+            validate_judgment(reply[0], judge, verified, baseline[judge])
+            if reply[0].get('as_of') != as_of:
+                raise ValueError(f'review date mismatch: as_of must be {as_of}')
+
+        reply = call_with_retry(items, provider, system, check=check)
         results.append(reply[0])
     return results
 

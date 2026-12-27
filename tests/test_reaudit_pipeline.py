@@ -18,7 +18,7 @@ class PipelineTest(unittest.TestCase):
         evidence=[ev.official_statement_evidence(event,source)]
         baseline={'version':'v4','scores':{judge:dict.fromkeys(judges.LENSES,8) for judge in judges.JUDGES}}
         provider=('openai','fake','https://example.com','model')
-        def simulate(items, provider, system):
+        def simulate(items, provider, system, check=None):
             judge=items[0]['judge']; scores=dict(baseline['scores'][judge]); scores['signal']=7
             return [{'judge':judge,'as_of':'2026-11-16','scores':scores,'reason':'review','lens_evidence':{lens:(['e1'] if lens=='signal' else []) for lens in judges.LENSES},'lens_reasons':dict.fromkeys(judges.LENSES,'explanation')}]
         with patch.object(judges,'call_with_retry',side_effect=simulate):

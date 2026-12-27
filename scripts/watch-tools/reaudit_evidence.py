@@ -26,11 +26,15 @@ def prepare_events(events):
     return result
 
 
+def normalize_text(value):
+    """Fold case, whitespace (incl. non-breaking) and non-breaking hyphens; wording must still match."""
+    return re.sub(r'\s+', ' ', str(value or '')).replace('\u2011', '-').strip().casefold()
+
+
 def assess_source(event, text):
     """A matching quotation confirms provenance only, never the truth of a claim."""
-    normalize = lambda value: re.sub(r"\s+", " ", value).strip().casefold()
-    quote = normalize(str(event.get("quote") or ""))
-    return {"quote_match": bool(quote and quote in normalize(text)), "verification": "unverified"}
+    quote = normalize_text(event.get('quote'))
+    return {"quote_match": bool(quote and quote in normalize_text(text)), "verification": "unverified"}
 
 
 class TextParser(HTMLParser):
@@ -179,7 +183,7 @@ def official_statement_evidence(event, source, brand='nvidia'):
         raise ValueError('event and source publication dates differ')
     quote = str(event.get('quote') or '').strip()
     title = str(source.get('source_title') or '').strip()
-    if not quote or not title or quote.casefold() != title.casefold():
+    if not quote or not title or normalize_text(quote) != normalize_text(title):
         raise ValueError('source title and quote differ')
     return {**event, 'verification': 'verified', 'verification_scope': 'official_statement',
             'verification_source': url, 'verification_excerpt': quote,
