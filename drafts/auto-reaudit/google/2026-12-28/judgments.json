@@ -1,0 +1,267 @@
+{
+  "status": "draft",
+  "brand": "google",
+  "baseline": {
+    "version": "v2",
+    "panel": "vc-en",
+    "scores": {
+      "pmarca": {
+        "origin": 8,
+        "category": 9,
+        "leverage": 8,
+        "identity": 7,
+        "signal": 7
+      },
+      "paulg": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 8,
+        "identity": 8,
+        "signal": 7
+      },
+      "pthiel": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 8,
+        "signal": 7
+      },
+      "naval": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 8
+      },
+      "rhoffman": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 8,
+        "identity": 8,
+        "signal": 8
+      }
+    },
+    "disclosures": {},
+    "excluded_judges": []
+  },
+  "evidence_sha256": "fb326f4d86d6ef0e153c5b6591cd2d8a859f90feda03276685297be4d26e796a",
+  "judgments": [
+    {
+      "judge": "pmarca",
+      "scores": {
+        "origin": 8,
+        "category": 9,
+        "leverage": 8,
+        "identity": 7,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-17-google-412"
+        ],
+        "category": [
+          "2026-12-17-google-406",
+          "2026-12-22-google-442"
+        ],
+        "leverage": [
+          "2026-12-22-google-441",
+          "2026-12-22-google-440",
+          "2026-12-18-google-419"
+        ],
+        "identity": [
+          "2026-12-23-google-460",
+          "2026-12-17-google-420"
+        ],
+        "signal": [
+          "2026-12-16-google-397",
+          "2026-12-22-google-440",
+          "2026-12-18-google-419"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Baseline maintained: no verified evidence corrects the founding narrative (Stanford/BackRub/mission). The company's own research-activation fund post (2026-12-17-google-412) is consistent with the 'organize the world's information' lineage but adds nothing structural.",
+        "category": "Category stays at 9: the Transformer-to-Gemini record is intact and the official EmbeddingGemma-for-biomedicine and AI-agent-security releases show continued category expansion into verticals software is eating. 'How we got Gemini back to the frontier' is a company claim of regained frontier position, not independently verified, so no raise.",
+        "leverage": "Held at 8: the GM/OnStar Gemini deployment and the year-in-review (agentic-era research) are genuine company-claimed compounding signals, but the v2 regulatory haircut (EU-mandated Android/search-data opening) stands unresolved, and an unresolved P0 lead alleges a credential-level security breach of Google infrastructure (2026-07-30-google-075) directly bearing on leverage — no raise until checked.",
+        "identity": "Held at 7: the Japan creative-community and Green Light posts show identity-relevant messaging, but an unresolved cluster of adverse leads — mass cancellation of AI Pro subscriptions with forced refunds (2026-12-22/23 series) and the pulled/edited search-traffic blog with apology (2026-12-22-google-438/459) — directly bears on identity coherence and nobody has checked them.",
+        "signal": "Held at 7 despite the official drumbeat (Gemini Live flagship launch, frontier-claim post): these are company statements, publication-verified only. Unresolved P0 adverse leads bearing directly on Signal remain unchecked — the alleged Gemini 4 benchmark falsification/firings (2026-11-28-google-282), alleged Jeff Dean / DeepMind leadership exodus (2026-08-06 leads), and the $1B fine / search-AI-concessions reports (2026-12-16/17 leads). Money talks, hype walks: I won't raise Signal while those hang."
+      },
+      "as_of": "2026-12-28",
+      "reason": "No score moves this round. All verified evidence is Google's own positive announcements (official_statement scope — confirms only that Google said these things, not that any performance claim is true), and nothing corrects the origin story or the category-creation record, so Origin and Category stay at baseline. Leverage and Signal each have genuine positive official material (GM OnStar deployment, 'Gemini back to the frontier'), but per the no-raise-while-unresolved-adverse-leads rule I hold both: multiple P0 unverified leads directly bear on Signal (Gemini benchmark-fraud allegations 2026-11-28-google-282, Jeff Dean/DeepMind departure reports 2026-08-06-google-108/112/116, $1B fine and search-AI concessions 2026-12-16-google-403 / 2026-12-17-google-410), on Leverage (alleged admin-credential breach 2026-07-30-google-075, EU DMA fine report 2026-07-29-google-069, Belgium datacenter halt 2026-11-29-google-286), and on Identity (mass AI Pro refund cluster 2026-12-22/23, pulled search-traffic blog 2026-12-22-google-438/459, PolyBuzz takedown/suit 2026-12-18-google-422). A human must verify those leads first — they are not facts here, and their falsity would be good news, their truth damaging. Uncertainty is not damage: this is a hold, not a downgrade."
+    },
+    {
+      "judge": "paulg",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 8,
+        "identity": 8,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-16-google-397"
+        ],
+        "category": [
+          "2026-12-17-google-406",
+          "2026-12-22-google-442"
+        ],
+        "leverage": [
+          "2026-12-22-google-440",
+          "2026-12-22-google-441",
+          "2026-12-18-google-419"
+        ],
+        "identity": [
+          "2026-12-22-google-440",
+          "2026-12-23-google-460"
+        ],
+        "signal": [
+          "2026-12-16-google-397",
+          "2026-12-22-google-440",
+          "2026-12-18-google-419"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Origin stays at baseline 9. The founding narrative — a real problem two Stanford students noticed, PageRank, the garage, 'organize the world's information' — is untouched. None of the new verified events corrects it, and I don't move Origin for leadership or product news. Gemini Live 1 (2026-12-16-google-397) maps to origin only as technical continuity, not a founding-narrative correction.",
+        "category": "Category stays 9. Google still defines categories it invented: EmbeddingGemma for biomedicine (2026-12-17-google-406) and agent-security oversight (2026-12-22-google-442) extend the AI research frontier into new domains. These are company claims of releases, not independent proof of category leadership, but the baseline category case (search, ad model, Android/Chrome) is unchanged.",
+        "leverage": "Leverage stays 8. The verified evidence is genuinely good: the company claims GM is building its OnStar assistant on Google Cloud + Gemini (2026-12-22-google-441) — real distribution leverage; and a first-party account of how Gemini was returned to the frontier (2026-12-22-google-440). But regulatory exposure that drove my earlier caution (EU-mandated Android/search-data opening per the v2 report) is unresolved, so I don't raise this lens.",
+        "identity": "Identity stays 8. The 'back to the frontier' engineering-account voice (2026-12-22-google-440) and the responsible-AI partnership with Japan's creative community (2026-12-23-google-460) are consistent with the mission-driven identity. But a cluster of unverified adverse leads bears directly on identity — mass cancellation of AI Pro subscriptions, the retracted AI-search-traffic blog post, alleged benchmark-integrity issues — and I do not raise a lens while an unresolved major adverse lead sits on it.",
+        "signal": "Signal stays 7. The verified signals are real but self-reported: a flagship release (Gemini Live 1, 2026-12-16-google-397), a frontier-claim essay (2026-12-22-google-440), and a year-in-research review (2026-12-18-google-419). These confirm publication, not that users urgently want it or that adoption is growing — 'want' is easy to fake with announcements. Meanwhile multiple P0 unverified leads bear on signal (regulatory fine and school concessions, alleged Gemini benchmark fabrication, the AI Pro refund wave). Uncertainty is not demonstrated damage, but it is enough to keep signal at its floor."
+      },
+      "as_of": "2026-12-28",
+      "reason": "I keep all five scores unchanged from my prior v2 panel line (9/9/8/8/7). The verified evidence this cycle is all Google's own announcements — flagship model releases, a GM Gemini deal, a research year-in-review — and none of it is bad; a couple of P0 releases (Gemini Live 1, the 'back to the frontier' post) are the kind of real-usage-adjacent signal I'd normally credit. But I won't raise any lens while major adverse leads remain unchecked and unverified, and several bear directly on the lenses they'd support: the alleged $1B fine and school search-AI concessions (2026-12-16-google-403, 2026-12-17-google-410) hit signal/category, the Gemini benchmark-fabrication and firing story (2026-11-28-google-282) hits identity/signal, the mass AI Pro subscription cancellation wave (2026-12-23-google-450/456/466) hits identity, and the reported DeepMind/Jeff Dean departures (2026-08-06-google-108/112/116) hit signal. A human must verify those leads before any score moves up; verified company announcements alone can't carry the signal lens, and the regulatory pressure on leverage from the prior cycle is still unresolved. Note: I'm not associated with Google, so no self-conflict disclosure applies."
+    },
+    {
+      "judge": "pthiel",
+      "scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 8,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-16-google-400",
+          "2026-12-17-google-406",
+          "2026-12-22-google-442"
+        ],
+        "leverage": [
+          "2026-12-16-google-397",
+          "2026-12-18-google-419",
+          "2026-12-22-google-440",
+          "2026-12-22-google-441",
+          "2026-12-23-google-460"
+        ],
+        "identity": [
+          "2026-12-17-google-412",
+          "2026-12-22-google-440",
+          "2026-12-23-google-460"
+        ],
+        "signal": [
+          "2026-12-16-google-397",
+          "2026-12-18-google-419",
+          "2026-12-22-google-440",
+          "2026-12-22-google-441",
+          "2026-12-23-google-460"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No new verified evidence touches the founding narrative. The garage-to-Googleplex, 'organize the world's information' origin remains one of the valley's canonical stories — real secret, real 0→1. Score unchanged at baseline. (Unverified leads about Jeff Dean's departure and leadership reshuffles are unconfirmed and, even if true, leadership changes alone do not correct a founding narrative.)",
+        "category": "Google's category-creation record — search, the search-ad business model, Android/Chrome/Maps/Gmail, and the Transformer paper that underwrites the entire generative-AI era — remains the strongest in the corpus; I gave it 10 in v1 for a reason: it is the textbook case of a creative monopoly. This round's verified announcements (Immersive Audio Overviews in Gemini Notebook, EmbeddingGemma for Biomedicine, agent security oversight) are iterations within categories Google already owns — 1→n extensions of an existing franchise, not new category coinage. They support maintaining the 10; they do not extend it.",
+        "leverage": "The moat — search monopoly plus ad network plus data flywheel plus Android/Chrome distribution — is under regulatory attack (the reason I cut 10→9 in v2), and nothing verified this round reverses that attack. What the official record does show: Google states it got 'Gemini back to the frontier' (2026-12-22, W1 P0), shipped a flagship Gemini Live release (2026-12-16), a research-year-in-review for the 'agentic era' (2026-12-18), and a claimed enterprise deployment with GM's OnStar built on Google Cloud and Gemini (2026-12-22). These are company claims of publication and partnership, not independently verified performance — but a claimed major enterprise win and a self-declared return to the frontier are directionally consistent with the distribution-and-data flywheel still turning. 9 stands: real moat, open regulatory question.",
+        "identity": "The identity picture is unchanged in substance: 'google' as a verb is a supreme asset; the diffuse post-Alphabet, post-'Don't be evil' identity is the deduction. This round's verified, identity-mapped items — a Google.org fund for validating AI-generated scientific ideas, a Japan creative-community responsible-AI partnership, and the 'back to the frontier' narrative itself — are the company presenting itself as a responsible AI steward and a frontier lab. That is coherent self-presentation, but official statements only confirm the company said it. 8 holds.",
+        "signal": "This is where the discipline matters. The verified record this round is all Google's own voice: model releases, a year-in-review, a claimed frontier recovery. An automated official_statement confirms only that Google made the statement — not that Gemini is at the frontier, not that the GM deployment performs. Meanwhile the unverified lead queue is dense with unresolved, directly adverse P0 claims bearing on signal: a reported ~$1bn record fine with school AI-search concessions, the PolyBuzz takedown lawsuit over content generated for a 9-year-old, claims of a fabricated Gemini benchmark team, Jeff Dean's reported departure with stock impact, forced mass refunds of Black Friday AI Pro subscriptions, and the retracted AI-search-traffic blog. I do not treat any of these as fact — but I also do not raise Signal while they remain unchecked. 7 stands, unchanged."
+      },
+      "as_of": "2026-12-28",
+      "reason": "I keep every score at the v2 baseline (origin 8 / category 10 / leverage 9 / identity 8 / signal 7). The verified evidence this cycle is exclusively Google's own announcements — a flagship Gemini Live release, 'How we got Gemini back to the frontier,' EmbeddingGemma, agentic-era research review, a GM OnStar partnership, and stewardship initiatives — and each is confirmed only as an official statement, not as independent proof of performance. They sustain the baseline; none is strong enough to raise a lens. The Signal discipline is the point: a company saying it is back at the frontier is a claim, and I will not lift Signal on a company's own press while multiple unresolved major adverse leads bear on it. A human must first verify: the reported ~$1bn record regulatory fine and school AI concessions (2026-12-16/17/18), the PolyBuzz child-safety lawsuit (2026-12-18), the Gemini benchmark-team fabrication and firing claims (2026-11-28), the Jeff Dean / DeepMind-CEO departures (2026-08-06), the Black Friday AI Pro mass-refund episode (2026-12-22/23), and the retracted AI-search-traffic blog post (2026-12-22). Until those are checked, the power-law read stays: strongest category franchise on the list, moat intact but regulatorily contested, signal deliberately held down — uncertainty is not damage, and it is not good news either. Thiel-quote caveat: all CS183 lines referenced are Blake Masters' notes of my 2012 lectures, per corpus rules. No conflict disclosure from the prior report (Larry Page is not a judge; I have no Google stake in this framework), and I preserve that stance."
+    },
+    {
+      "judge": "naval",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-18-google-419"
+        ],
+        "category": [
+          "2026-12-16-google-397",
+          "2026-12-17-google-406",
+          "2026-12-22-google-442"
+        ],
+        "leverage": [
+          "2026-12-16-google-397",
+          "2026-12-18-google-419",
+          "2026-12-22-google-440",
+          "2026-12-22-google-441"
+        ],
+        "identity": [
+          "2026-12-22-google-440",
+          "2026-12-23-google-460",
+          "2026-12-17-google-412"
+        ],
+        "signal": [
+          "2026-12-16-google-397",
+          "2026-12-22-google-440",
+          "2026-12-18-google-419"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Origin 基线维持：本轮无已验证证据修正斯坦福宿舍/BackRub/使命叙事。官方 2026 年度研究回顾（2026-12-18-google-419）延续了 'organize the world's information' 的机构叙事——长期使命仍在被讲，未退化为纯商业叙事。未验证传闻称 Jeff Dean 与 Gemini 团队负责人出走（origin 维度），但均为媒体/社交线索，未核验，按规则不动分。",
+        "category": "品类基线维持 9：官方公告显示 Google 仍在持续造品类——EmbeddingGemma for Biomedicine（医学嵌入模型，2026-12-17-google-406）、AI 智能体安全监督（2026-12-22-google-442）、Gemini Live 自然对话前沿（2026-12-16-google-397）。用我的话说：它在造新的前沿，而不是守旧的城。但注意反方向的未验证线索（TensorFlow 停开发传闻、意大利监管调查），未核验故不折价亦不加价。",
+        "leverage": "杠杆基线维持 9：验证证据显示分发飞轮仍在扩张——Gemini Live 1 发布（2026-12-16-google-397）、GM OnStar 车载集成 Google Cloud + Gemini（2026-12-22-google-441）、'How we got Gemini back to the frontier'（2026-12-22-google-440，官方自述）。代码+媒体+分发是我最看重的 permissionless 杠杆形态，嵌进数十亿设备仍是其独有不公平优势。未验证线索称欧盟 DMA 罚 10 亿美元、比利时数据中心被叫停、黑客泄露凭据（leverage 维度）——均未核验，且官方公告本身不构成性能证明；不加亦不减，留人核验。",
+        "identity": "身份基线维持 9：'How we got Gemini back to the frontier' 以具名工程师署名（Melvin Johnson）公开复盘——这正是我说的'在名下担责、公开失败与追赶'的问责式身份（2026-12-22-google-440）；日本创作者社区负责任 AI 合作（2026-12-23-google-460）、AI 科研验证基金（2026-12-17-google-412）延续 'Don't be evil' 的现代形态。但存在多条量级不小的未验证负面线索直指身份：大规模强退 AI Pro 订阅、承认 AI 回答减少网站点击后撤博、Gemini 基准团队被指伪造分数——按规则在有未解决重大不利线索挂靠该维度时不加分，维持 9。",
+        "signal": "信号维持 8（最谨慎的一维）：已验证信号全是公司自述——旗舰模型发布、年度研究回顾、企业落地。公司自己说 'back to the frontier'，恰恰印证它一度不在前沿；自述不等于独立验证的性能。未验证 P0 级负面线索密集压在这一维（基准分数伪造指控、创纪录 10 亿美元罚款传闻、订阅清退），在有重大未解决不利线索挂靠 signal 期间不做任何上调。compounding 还在，但 slope 需要第三方数据才能确认。"
+      },
+      "as_of": "2026-12-28",
+      "reason": "维持全部基线分（9/9/9/9/8）。本轮已验证证据几乎全为 Google 官方自述的正面公告（Gemini Live 1、Gemini Helium 前沿复盘、GM 合作、医学嵌入模型、年度研究回顾）——按官方声明的验证范围，它们只确认 Google 说了这些话，不确认其性能声明为真。官方正面流不能抵消一个事实：存在多条 P0 级未核验不利线索同时压在 signal/identity/leverage 上——2026-12-17/18 传闻的 10 亿美元欧盟 DMA 罚款与学校关闭搜索 AI 的让步、2026-12-22/23 的大规模 AI Pro 订阅强退与承认 AI 回答减少网站点击后撤博、2026-11-28 的 Gemini 基准团队'热交换'伪造指控与 11 人被解雇、2026-12-19 的 Gemini 三位技术负责人出走、2026-08-06 的 Jeff Dean 离职传闻、2026-07-30 的黑客凭据泄露声明。人工必须优先核验：(1) 10 亿美元罚款与监管让步 (2026-12-16-google-403, 2026-12-17-google-410, 2026-07-29-google-069)；(2) Gemini 基准伪造指控 (2026-11-28-google-282)；(3) AI Pro 订阅清退潮 (2026-12-22/23 系列)；(4) 撤博事件 (2026-12-22-google-459, 2026-12-22-google-438)。任一坐实都可能下修 identity/signal。本评分为 Naval 视角的 in-character 模拟推断，非本人意见；无自冲突（Naval 与 Google 无已知利益关联）。"
+    },
+    {
+      "judge": "rhoffman",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 8,
+        "identity": 8,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-16-google-397"
+        ],
+        "category": [
+          "2026-12-17-google-406",
+          "2026-12-22-google-442"
+        ],
+        "leverage": [
+          "2026-12-16-google-397",
+          "2026-12-22-google-440",
+          "2026-12-22-google-441"
+        ],
+        "identity": [
+          "2026-12-23-google-460",
+          "2026-12-17-google-412"
+        ],
+        "signal": [
+          "2026-12-22-google-440",
+          "2026-12-18-google-419",
+          "2026-12-16-google-397"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence in this cycle touches the founding narrative (Stanford/BackRub/'organize the world's information'). Baseline 9 stands; the garage-to-Googleplex story remains the classic origin pattern. The DeepMind/Jeff Dean departure headlines touching origin are unverified leads and cannot move this score.",
+        "category": "Google's category-creation record (search, search-ads, Transformer) is unchanged. Company's own December announcements — EmbeddingGemma for Biomedicine and agent-security oversight — show continued category extension into biomedical and agentic AI, but these are official statements only, confirming publication, not independent adoption. Maintains, does not raise, the 9. Unverified leads of a $1B fine and school AI-toggle concessions bear on category but are unverified.",
+        "leverage": "Verified official claims show the flywheel still compounding: Gemini Live 1/Duplex 1 flagship release, a GM/OnStar enterprise deployment on Google Cloud + Gemini, and a company narrative 'How we got Gemini back to the frontier.' All are company statements — publications, not proof of performance. The v2 downward pressure from the EU Android/search-data opening and antitrust losses remains unresolved, and an unverified P0 lead claims an EU DMA $1B fine. I keep 8, not higher: network effects are still real, but regulation is re-pricing the moat.",
+        "identity": "Official statements show identity work continuing — responsible-AI partnership with Japan's creative community, a research-validation fund, Green Light emissions work. These are consistent with, but do not restore, the pre-Alphabet identity coherence ('Don't be evil' faded, brand dispersion). Unresolved unverified identity-adverse leads (AI Pro subscription mass-refund saga, benchmark-team firing claim) bar any raise. Hold 8.",
+        "signal": "The verified record this cycle is all positive and all first-party: Gemini Live launch, 'back to the frontier' post, year-in-review of agentic-era research, GM deployment. Per MBA discipline, official statements confirm the company said these things, not that the frontier claims are independently true — and Model 4 warns against counting launches as PMF without retention data. Meanwhile multiple P0 unverified leads bear directly on signal (child-safety takedown suit, benchmark-fraud allegation, $1B fine, AI Pro refund backlash) and remain unchecked. I hold 8 and do not raise until a human verifies those leads."
+      },
+      "as_of": "2026-12-28",
+      "reason": "Answering as Reid Hoffman, inferred from his public writing — not him. No self-conflict: Google is not a Greylock/LinkedIn/Microsoft-board position for this judge in this audit's disclosure. I hold all five scores at baseline (9/9/8/8/8). The verified evidence this cycle is entirely Google's own announcements — Gemini Live 1/Duplex, EmbeddingGemma for Biomedicine, the GM OnStar partnership, the agentic-era year-in-review — which confirm publication only, not independent performance, and none of it corrects the founding narrative or creates a new category event; it maintains the existing position. Consistent with the discipline that verified-first-party-only positive news does not justify raises, especially while major unverified adverse leads remain unresolved and bear directly on Signal, Identity, Leverage, and Category: the alleged $1B EU DMA fine and school-search-AI concessions (2026-12-16/17/29), the PolyBuzz child-safety takedown suit (2026-12-18), the Gemini benchmark-fraud/layoff claim (2026-11-28), the Belgium data-center halt (2026-11-29), the claimed hack of Google admin credentials (2026-07-30), and the Google AI Pro mass-refund saga (multiple, 2026-12-22/23). These are headline leads, not verified facts — they have not changed scores here, but a human must check them before any lens moves upward, and any Signal/Leverage raise would be premature until the regulatory and integrity leads are confirmed or debunked."
+    }
+  ]
+}
