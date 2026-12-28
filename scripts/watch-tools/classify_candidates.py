@@ -134,6 +134,14 @@ def _extract_array(text):
         ) from e
 
 
+def _error_reason(exc):
+    """错误响应体压成一行、截短,便于写进日志。"""
+    try:
+        return " ".join(exc.read(2000).decode("utf-8", errors="replace").split())[:300] or "(空)"
+    except (OSError, ValueError, AttributeError):
+        return "(无法读取)"
+
+
 def call_llm(items, prov, system=None, max_tokens=2000, timeout=90):
     """items → 模型返回的 JSON 数组。按 provider 分派。
 
@@ -166,6 +174,8 @@ def call_llm(items, prov, system=None, max_tokens=2000, timeout=90):
                 body = json.loads(r.read().decode("utf-8"))
             break
         except urllib.error.HTTPError as e:
+            # 供应商把具体原因(并发超限 / 额度用尽等)写在响应体里;不记下来就无从判断该等还是该换套餐。
+            print(f"classify: HTTP {e.code} 原因: {_error_reason(e)}", file=sys.stderr)
             if e.code in (429, 500, 502, 503, 504) and attempt < len(delays):
                 ra = e.headers.get("Retry-After") if hasattr(e, "headers") else None
                 wait = int(ra) if (ra and str(ra).isdigit()) else delays[attempt]
