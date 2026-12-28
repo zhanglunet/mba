@@ -6757,3 +6757,79 @@
   source_type: media
   note: "LLM 预分类建议(high):首次完整回收火箭，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-27-spacex-445
+  date: 2026-12-27
+  dim: W9
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
+  quote: "摩根大通算出AI巨头9300亿美元现金流黑洞，填坑竟要靠SpaceX？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE02SW91QkpueEMtck1HbE8xZnJvNXB1ZVhGNVdYOFlEUld3MGpNX1IyTjg1d0FFRkFhUFcxLTRPb0ViaGxCNzFvTER0SW1QYnBhU2s1MV9CRHZzSkg2?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):机构分析涉SpaceX战略价值。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-spacex-446
+  date: 2026-12-27
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "AI举债建数据中心引偿债担忧，甲骨文与SpaceX违约保险费率创新高"
+  quote: "AI举债建数据中心引偿债担忧，甲骨文与SpaceX违约保险费率创新高"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFAwNHFSZlBZYWYyZWRKMi1SWkp6OWRpR2R0MjVBNTVnQjBQNWhxTjh6VHV6eWhyZHVwMlMwcXowSzFBZ3otWlJfWA?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):违约保险费率上升，财务风险信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-spacex-447
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "$SpaceX (SPCX.US)$预计到2030年，其面向第三方出租的AI算力占比将从目前的30%提升至50%。 更..."
+  quote: "$SpaceX (SPCX.US)$预计到2030年，其面向第三方出租的AI算力占比将从目前的30%提升至50%。 更..."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxOU2ZqZk53NUNhVFRnc3c3bV9NX2dGLWViZWY2QnAwUjZiYWhMbVM2QlRmUTJBUDNsa0FIaXluLTNCdTNWOWVUN2FuZEZKSVdXaTRybVJtZ1U1R0JuVGx4QmZjWVd2S3E0b0dqVGhlVnFEdm5wd3ZGRXR4azVfLS0teE9kcWtKOU9QZ1M4ZFB6Z0h2YzRSTTFULVFlWEhSZ1FsZ29jMnZ5Z1Y0V2Q1ODZ3?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):算力业务预测，涉业务信号但非官方。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-spacex-448
+  date: 2026-12-27
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克称SpaceX和特斯拉所有高性能软件均采用C/C++编写，仅少量场景使用Rust"
+  quote: "马斯克称SpaceX和特斯拉所有高性能软件均采用C/C++编写，仅少量场景使用Rust"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE04ZXpSM0dVUVN4SkgzMVRnRmt4WlhwWXhoUGtqTHVMQ3BWLVdPNEM3aFRuM2pqNU44UWU4VnNySU9MXy1ENndHdl9lTTY?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克谈技术栈，品牌技术形象。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-spacex-449
+  date: 2026-12-28
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "9300亿美元现金流缺口谁来填？小摩预警并直指“关键破局者”：SpaceX！"
+  quote: "9300亿美元现金流缺口谁来填？小摩预警并直指“关键破局者”：SpaceX！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE5vQTRqOEw4cG45QXJfWDItQTk2bmg0Q2RzeGw5RmNuY3VUUHFrZlRyRTF1b0lyNHR1MURhY19rZnpTTVhXTGthUA?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):大摩点名SpaceX为关键破局者。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

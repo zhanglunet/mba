@@ -6494,3 +6494,94 @@
   source_type: media
   note: "LLM 预分类建议(high):旧Mac设备生态被第三方放弃，间接负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-26-apple-428
+  date: 2026-12-26
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "突然更新！苹果发布 iPhone Duo 保养说明"
+  quote: "突然更新！苹果发布 iPhone Duo 保养说明"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0tWFEwUFZOeEJJUmNRZFZSdDlPcnV3Q1JKbVlJRHJEYmxTQkk0Q3hhU0J3c19mRW15Z0pJUWwwVEp0bHpkME9sN1ZtWW93TEhZM3NFN1NpWXJzTlRW?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):新硬件保养说明，轻产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-apple-429
+  date: 2026-12-27
+  dim: W9
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "《鸣潮》走进Apple静安：当苹果开始认真“打游戏”"
+  quote: "《鸣潮》走进Apple静安：当苹果开始认真“打游戏”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFA2WHZXLWNCTzdZMHVISGFNaktoZjU0Wk5UOTBRZUE4N29hRnBKT24tNEtEQnRjVldVblRqc2piNkczd0xtSERsNmNKeWVIQ2FkODVfTDg4UXN2QngwTVRFUUxRTHdkdw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌与游戏文化联动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-apple-430
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果日本新年促销推出达摩造型AirTag保护套盲盒 同时加码赠送11.5万枚限定AirTag"
+  quote: "苹果日本新年促销推出达摩造型AirTag保护套盲盒 同时加码赠送11.5万枚限定AirTag"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zT0ItOVJYZWNKS1dMcTFpVlVTUHlpUl9qRS0yWkZGdFlJS1YzTXA3OFU4NEpNLVpJSmpXSnJDdjBiaFprQ2dtTzBUUkM3NG56TVdLZFJKbi05azdaaWUweQ?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):日本限定营销活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-apple-431
+  date: 2026-12-27
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果发布健康年龄功能，iPhone可估算你的身体年龄"
+  quote: "苹果发布健康年龄功能，iPhone可估算你的身体年龄"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNYS11YU5CTEVVci1BclkzWGw3MUlSaWUxWUJSbnNSS0lTWm5aZEVuZ2IxRHQ1N2lKbUZYSVI1NWo2TnFNaGZBdHBHZEdCM0JodUVWN3BBTlhGUy13YTlDU0ZOVkxvR1ZHMDBwUm9DM1JvakRwQXRVRkdlOXdtZ3ZjWHJSZEJwdUVMMlow?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):健康功能重大更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-apple-432
+  date: 2026-12-25
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "苹果Apple Watch新宣传视频：放弃是安逸的，但别向它低头"
+  quote: "苹果Apple Watch新宣传视频：放弃是安逸的，但别向它低头"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE52bXp3X0pXRXk5aFU2clZfZThlUGVSUWxta0lTZVp6eGtBV2ltNXVoUnNiTU9OTDR6TE1fSUYxM21LRDJUMzlGUnJqVjI4VGFfOHc?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):官方宣传视频投放，品牌营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-apple-433
+  date: 2026-12-27
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "iPhone 16怕冷花屏闪绿线？Apple客服竟教贴暖包 称暂无解决方案"
+  quote: "iPhone 16怕冷花屏闪绿线？Apple客服竟教贴暖包 称暂无解决方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwNBVV95cUxNVUQwcXppZVpLcHdQQlhiVUEtbktNZ3lidlJlMmkxMzFHaVhqa0pXRTBVZXR6MlRMUEpXOEVwWWY1UFVnWlpSSFZRamhXOEozTU80VGR1NjFwaUZxQnhEOWFWOHdISS1hWXB0Y3NzaVp3THplUS1wVnF3a1Raem5GVnFwRVFLYjVVUVRPMURZVGNWS2R3bW9NamRLUXlwZVdhdzVMMGhHVE5yRW8xUEhnSHVNTTlrSTRmajZSVGhSaFJfMkNXZWw5SDgwQklTSFQ5UG1DQTlvRDJ2WFA3SE94TUVtZ3ZaZTFHbTdaZ3l6MDBCOE95RDVqdjd1WVkxZEpkVm1odGZWYm5JWVBFZVU3eXFwYVNBLWhzV3A5eWp2dXRsT0pGYVhvdl9Mb1hjVFRDR2xDNG84R0cxNjFkQUhvRHE4ZWNkRkdvY2RnSXdzVV9OcTFlcGlxZm91ekpTOFNweU1jM0lMUURtUldwY1VRYUptTEoxQk5oU3NON3NlM3RvSy0tSFFWSW01MA?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品缺陷客服回应不当，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

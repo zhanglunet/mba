@@ -2035,3 +2035,34 @@
   source_type: media
   note: "LLM 预分类建议(med):保值榜被Goyard反超，涉及品牌价值信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-27-hermes-132
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "郭晶晶八只爱马仕价格曝光，便宜四五万贵的七八十万"
+  quote: "郭晶晶八只爱马仕价格曝光，便宜四五万贵的七八十万"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE4weHkxbDV2NWYzR2ZUOVNmVFRmNVFoYmg2ai1wdFR0YVZpQkRBWTF1V1JPR3JuaU1hY252RWRfUHcyRnlLRzlGZmNzZGZfR0hLU2VtcHkzOEFWUDVqblhmM3ZYYldFX3htWDZ4Qzd5SFBuMHM?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):名人爱马仕收藏曝光，涉及品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-hermes-133
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "投资者无缘参与奢侈品行业最热门的增长趋势"
+  quote: "投资者无缘参与奢侈品行业最热门的增长趋势"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivgJBVV95cUxQTGgzdU9YZmVlZjZQT3NVSUhFS3NTUnF6emdLUkpaSlAzNElBaEJaVUtIXzlSOE1uWUxaNzN0V0h5eVhrTXYtV0xaQjEtbUNfc2oySkFpVmxxR0FsZDZjN3NoY1hsNjRaM3ZUUEd1aGlBYXdGcUd0Y0dzbDRTTFFmaEdEWEI1all1ZWJjYUJOaUIwRU04MW5PZVZJX29NdWp6ZU10RXNGWjM5ZGZLRGVyZzF6Rm9rcGV5eW1ONWxKelVsRFVrMjVVdHAxOVgzaVZrcHZTbmZGSVFXZFR2RUdYWG03Smp2cXZ0NWdCd0d6N2dMcld2SnNKLXJoaGJYQm9rRFphLXFOZlo4WVVSQkxIcWtLLUY2NnFkSjlESmxTYmRuSW54VWFoNDB4SC1wc1RKYXRtVlR4cUJRdEVTZ1E?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):行业趋势分析涉及品牌定位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

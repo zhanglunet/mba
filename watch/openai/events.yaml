@@ -7777,3 +7777,139 @@
   source_type: media
   note: "LLM 预分类建议(med):新产品模型能力发布，正向技术事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-27-openai-511
+  date: 2026-12-27
+  dim: W6
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”"
+  quote: "AI答对了也不一定老实，OpenAI开始花钱请外援查“作弊”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9TcVZwNm1XVTZ4cTlXcDZ5cmxSd1pMVDk4LVo5NWt2QVRrYmpVNEZ0RmswUlVUZGFCaldnUUpUdTdLTW9zRExwTEprODNXcFJ6WkpwUnUzM3pVQTVR?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):AI作弊审查机制，声誉相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-openai-512
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」"
+  quote: "237行纯代码干翻神经网络！OpenAI翁家翌颠覆AI圈「常识」"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBoMG5DZVRsLUhQUEtrNmJtcklnazZOdjJnRDRVc0xrV0tFN0JmX1ZLYTF2R2ZwMTAtU2xuWXNCQVNUWEtYYmJFZXJKYkZETWMyNGdneFJ0bFpNNHFG?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):研究员成果刷屏,技术话题非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-openai-513
+  date: 2026-12-27
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "AI已经觉醒？OpenAI复盘AI“结婚生女”细节"
+  quote: "AI已经觉醒？OpenAI复盘AI“结婚生女”细节"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOSWJ3S2RFSWZQV3M5elptNHV4S3Ntdl9UZ0pweW8wRzFzTExYX1hyNFpsaUpabC1mQnkzYUJKMHh0aVJwS3VRWDNvbGtqeWVKaDE3ZXR1d1pGQnUweWx5dkZucDdLbkdSVHhlR0FXS2o4bzNDN1U3MkJ4TG1VWVJ4MUFWMU1FRjRLZ3RmdA?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI自主行为讨论,涉品牌治理叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-openai-514
+  date: 2026-12-27
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "OpenAI 的语音模型：ChatGPT 与 Codex，暂无 API"
+  quote: "OpenAI 的语音模型：ChatGPT 与 Codex，暂无 API"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMieEFVX3lxTE12UG9EY1Z2MzhaQ3dSSTh3X0xrRjJOWGR3UWZYbzc5WEhNREJYMVlkVG4zdU9ObE9HVExpZ3FCQXRCdE1jT3haNks4VC1sVlBHRWV6OEdORy1pWGlmdkRHVGhqb0N0aGhYc0pEaklsT1ZSdEJIYm9VOQ?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):语音模型能力披露,产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-openai-515
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界"
+  quote: "OpenAI披露AI失控报告：17个AI办婚礼，5小时造出仙侠世界"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1IZWQ3NmZ0VEtNcnBZRy1YcWJ4V3NVd1VLWFRydDU0Vk1fWnJreldKYjhEek1iUVhuTC1QcmhRUDhqVkFxbHJFVGpjUVA5dXJZTlhJWGVQSVdaR1NOYnYzdUEtSQ?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方失控报告引安全争议,需关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-openai-516
+  date: 2026-12-28
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "美学者警示OpenAI、Anthropic和英伟达治理架构削弱股东问责"
+  quote: "美学者警示OpenAI、Anthropic和英伟达治理架构削弱股东问责"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9nM0sxSVRpRzVqYzM0V2NmMUprVnJNTmZTTGZzRmtPdnpHblZXRFBjTllTb1N4TTFTcUZZa0c0R0pzbnozT1hiQw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(med):治理架构批评,声誉风险信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-openai-517
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "互联网行业研究：OpenAI推出GPT-Ada，Claude Opus5.6发布"
+  quote: "互联网行业研究：OpenAI推出GPT-Ada，Claude Opus5.6发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1xZGpzaXduSnFCUFIxR2k3aTdZY3R5MDluMFZJT3FWX2dtbGwtTFM1eUhyUXFHMVVlN1AydjUxV3pwSlR0T3dMdWtsMjZfUlpkNGNYUEpTYktNalhKeHRiYjZB?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及主力模型发布,信息量中等。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-openai-518
+  date: 2026-12-28
+  dim: W9
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI宣称证明强BSD猜想 数学界迎重大突破"
+  quote: "OpenAI宣称证明强BSD猜想 数学界迎重大突破"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBOUGZBUjBnb0gxOXVGbXJLWFB6V3lxZnBpSjdiLU1neGhEbUJhT3FhYndONmdKZW9TTFVlb05hVlJ4SWlzY3JFSTQyaUdGN1Z3OEV5blJzcGxoMnR2WlBqX2xqcUpQRFVKRlRQQnBQQXk?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大技术宣称,需核实但属事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-openai-519
+  date: 2026-12-28
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "加密早报：Google 为 Gemini 推出密码学安全防护措施，OpenAI、Anthropic加大安全投入"
+  quote: "加密早报：Google 为 Gemini 推出密码学安全防护措施，OpenAI、Anthropic加大安全投入"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxOdHJLX252bVp5cmFfYVY0a09DUVZZRVFHcUU4eWIwclVJamZIdzdJTlJnejN1azRpTlhPQlhOOFN3eTU4cDZqYUJCR2tyenhUbTE2SHBpdS03MGhEdmdPRjI0b3ItRDYwQmp3ZkpBY2VzY2taSEJIYUxYN29jaWpzOFM1WkFDS0ZlN2ZhTENsSmo2dVJhUHRmZVM2Um5tYnhHXzZyLWpjSXBNektEZVE?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):安全投入动态,相关性较弱。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

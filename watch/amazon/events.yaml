@@ -5486,3 +5486,64 @@
   source_type: media
   note: "LLM 预分类建议(high):监管新法冲击其配送商业模式。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-27-amazon-361
+  date: 2026-12-27
+  dim: W2
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat I"
+  quote: "Amazon Reportedly Wants a “Fair Fee” From Meta’s and OpenAI’s Shopping Agents. That Turns a Threat I"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxPQVhUVlBBNUVVMnhMV2tvN0ZvU1JoZkVPck44U2lRQ2NodWNwMEMwTVZCaDItanVoRFBfUWpYcmlIMGo4Q2xhOGl6MjdqZEpsWWkxdmVVMlVzVWVLVklNZEQyZ1BPT1BTWEFjZmlBbDRkbFktX2h1cXlEYjhNSTZvZjBuR0tmWFlVZkxoeXJxTDVvVWFmVmh5M3VqQ2JEN3pWV0hPdV9LdE1vbzJfWllSdGVGbS1MRlJ4WW9rS1RQcUhfcjlJV2wwSFdsNGVHdDA?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):向竞对AI购物代理收费策略,商业博弈。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-amazon-362
+  date: 2026-12-26
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊出人意料地向竞争对手的人工智能聊天机器人敞开了大门。"
+  quote: "亚马逊出人意料地向竞争对手的人工智能聊天机器人敞开了大门。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE1QYnk1X2dPUHc4ZEM0Z3RmbFllc0dHREY5aUJLTGVIREJ3dzlDdlh6aHY1empuc3JJTFhKV0FjZ0NySFVReE9HUEZ2RXM2QTFISmllVE1lOFNjTVgzM3NKNzA1a1FJZkpmV21zTlBMZmRERHozaFNLaW5WeEhodw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):开放竞对AI接入,策略动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-amazon-363
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软、亚马逊和谷歌正在向人工智能领域投入9000 亿美元；那么，驱动人工智能所需的电力从哪里来呢？"
+  quote: "微软、亚马逊和谷歌正在向人工智能领域投入9000 亿美元；那么，驱动人工智能所需的电力从哪里来呢？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxQRlZjTEhnUENxYVBLb3BqWWdlNl9HR2l6NkExWnpENzRQSldGUnhlcHNneE1IUXF4eVVxYTBhaE92Sk9ocnBrcmJyX1JEdjBISE40WnZvRXlMb1Nqa1NaQWliYzdma0FWQ2RaR0E3ZnpKVDFydnVBYldDTUZiOG1CQ3JCTFk3eG5lREpJLXpkNjd5OHBNOERYQnZWekpHOUJ4?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):AI资本开支与电力议题，行业层面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-amazon-364
+  date: 2026-12-25
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "FTC诉亚马逊反垄断案审理聚焦相关市场界定，ITIF主张避免过窄界定数字市场"
+  quote: "FTC诉亚马逊反垄断案审理聚焦相关市场界定，ITIF主张避免过窄界定数字市场"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9nLW8ybXBxa1E1a05EWldRcE5KWVEtSjF0MkNoNTVSZ1laSWE5d1RBTUlhRlBseENMdUZBZ0NtQzR4U1VxSkRNay04MUR6ZUcwQTVTNQ?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):FTC反垄断诉讼进展，但非判决。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

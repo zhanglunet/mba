@@ -5803,3 +5803,79 @@
   source_type: media
   note: "LLM 预分类建议(med):产品AI功能预告，媒体转述非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-27-microsoft-382
+  date: 2026-12-27
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软OneDrive与SharePoint团队开始借助AI智能体编写代码- Microsoft 微软"
+  quote: "微软OneDrive与SharePoint团队开始借助AI智能体编写代码- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5QZlFvdmRyYUFQNnh2TXdkU2Y1NUFEdzAwbklUc1hheDAzOEVzWDlYM19JeXZUYmVkd0NIQW9TM2I1NHBHS3VxUnM0Y3lKZWF4bVFmNldFM2U4SzQtVjNjag?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):微软团队AI编程实际应用，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-microsoft-383
+  date: 2026-12-26
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软GraphRAG:不只定位文档位置,更绘制企业文档间的关联图谱"
+  quote: "微软GraphRAG:不只定位文档位置,更绘制企业文档间的关联图谱"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQN1FySUFnYWdHWWdCbmRFMUE1UzhrWnlTbUY3MVIwZ24tMDJJcUVxNDhtYmVzclhpa1p0U0ZBc2t2bmhqeG5fRHZXWXRMWVFHYkpxNDFqZkdTUjNCdXVxWWJHTWZHbF83dnhiYXZOelFQbUtSZW11TUhVaFZ0eS00S1dvbGlhMU1RLTNMNGJNaTZlZU9pbUlZTUJn?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软GraphRAG技术能力介绍，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-microsoft-384
+  date: 2026-12-27
+  dim: W2
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "WinRust发布0.9.0版本，用Rust重写Windows任务栏和文件资源管理器"
+  quote: "WinRust发布0.9.0版本，用Rust重写Windows任务栏和文件资源管理器"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOTjVFNnRpTlFGNzdQUjFlMVNPbDN4SUk2VGFZRWhHdF93SlE3VVFvM2tZMUlxRWVhSTMzbmE5QkFybHV4OUxiOTItandESy1XR3RyblloQXI4N0ZhNDFyakF4ZThZQXNfZHkyT3FOVGxYeHhtejhiVGFSbzZKSkNpQmhB?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):第三方Rust重写项目，仅生态关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-microsoft-385
+  date: 2026-12-27
+  dim: W1
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "微软为 Windows 11 引入原生 NVMe 驱动程序"
+  quote: "微软为 Windows 11 引入原生 NVMe 驱动程序"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE5zbHNDSUgxT0FiQUNnREs3WHVPcHZEcUtJX2twNmVubnBQX0loeEpfLWtiQ0taMTJYckFVdnB5LTViVy1HU0pFb0VzZzdPNnd3eUp5UlVqRGNia0w3Zks3Zkt4TzFzTXIwaVhycFdsU0ZDZFZoc1pNb2dEdEFFZw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Windows 11驱动更新，常规产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-microsoft-386
+  date: 2026-12-27
+  dim: W5
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "微软回应Windows XP经典壁纸“Bliss”重制版争议：并非AI生成而是热爱Windows的人制作- Windows 个性化"
+  quote: "微软回应Windows XP经典壁纸“Bliss”重制版争议：并非AI生成而是热爱Windows的人制作- Windows 个性化"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TaFcxdkx3NDlMRllwbXE4ODBTUVFRcnB0bTFQOHV2ajlrcGFBZDhtbnFiekFrVDAzMGYzcGhybzFwNTE3di1tMngzVzBtN3JqakRmbTM1QUJVZ0VnWnpDOA?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):官方回应壁纸争议，澄清AI质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

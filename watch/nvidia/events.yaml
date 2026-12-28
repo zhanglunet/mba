@@ -6625,3 +6625,79 @@
   source_type: media
   note: "LLM 预分类建议(med):涉及渠道合规风险，影响供应链。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-26-nvidia-437
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "消费级 N 卡开源 vGPU 提案被拒，英伟达工程师直言受够了 LLM 词藻"
+  quote: "消费级 N 卡开源 vGPU 提案被拒，英伟达工程师直言受够了 LLM 词藻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE54akF6ckJzaGxNS1V2NHVIaDNrcWJCSE5VSExHTWNNUmFZZm42Nl85c3dmQm5TRU9GcE45MllVVmw3eUdVTUZydV8wVktlS19fcHF3RlBOMG9RVWlh?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, origin]
+  source_type: social
+  note: "LLM 预分类建议(med):开源社区冲突，工程师言论涉舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-nvidia-438
+  date: 2026-12-27
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "​黄仁勋：NVIDIA将成为“前沿AI模型公司”"
+  quote: "​黄仁勋：NVIDIA将成为“前沿AI模型公司”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDczc4Y1h4MUdtSzhCY1F4N2xTbUJzang4dk5QZTRQeGR2NmFwOWNzOVlQa2xSZ0cyMXZ0UnVRc01uYXBMVVN1S2Zsdk9oMHlOakVfZzdCMDN0UjU2dzI1Uw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CEO战略宣示，品牌定位重大信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-439
+  date: 2026-12-28
+  dim: W8
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "【2026年10大财经事件】婚外情风暴撼动Nvidia江山 黄仁勋辞职11天戏剧性复职"
+  quote: "【2026年10大财经事件】婚外情风暴撼动Nvidia江山 黄仁勋辞职11天戏剧性复职"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE8tU0EzRUhheUtzWER0cWQ3VVJVTlBBYTZUT3VXVk5DbGtmWHRYdFZyYjNKaUl4ekJiRHhvU29leHo1Z0pBMVp1LWlEdklrOTljV2Yxb29UYlFLYWtNS3BUUHVRNXJhM2lSOW5NdEZueGN6dw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):核心高管变动事件，重大舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-nvidia-440
+  date: 2026-12-26
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Nvidia开源新AI智能体可将代码转化为可编辑的3D场景美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote: "Nvidia开源新AI智能体可将代码转化为可编辑的3D场景美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiigFBVV95cUxNaGhnNHNfekE1QnZ2TERGRFk5eXZnSXVXUDl6RjFtMlk4eWc4ZDlXeHc5Tkd2dkhNa25wMW9iUGREVURxOW10NjlnUlk0OUJCRnVIMkdZaG53dmJUeDZpRlB3Vnp2a2h3RDFMY2dYVmFCVVI0TDRIX0dac3pjYVItQjAwOFZPcFRDWUE?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):开源新品发布，产品动态事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-nvidia-441
+  date: 2026-12-27
+  dim: W7
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "NVIDIA ลงทุนปีละ 70,000 ล้านดอลลาร์ แต่เกณฑ์การจัดหาเงินทุนสำหรับลูกค้า AI กลับสูงขึ้น"
+  quote: "NVIDIA ลงทุนปีละ 70,000 ล้านดอลลาร์ แต่เกณฑ์การจัดหาเงินทุนสำหรับลูกค้า AI กลับสูงขึ้น"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iWFppS09nazlyREFja21Xd3R5d2pveW1ZYk9aR0JHODNOeEg1aWdfT29tYWZXSWlZYlRHR2xCMUNVcEs1cVJQbldyTUplRnhjQjBmOUE3UGhjUQ?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):大额投资计划与客户融资门槛变化，具实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

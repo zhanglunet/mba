@@ -5799,3 +5799,124 @@
   source_type: media
   note: "LLM 预分类建议(med):行业方案案例，一般正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-26-huawei-382
+  date: 2026-12-26
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "数码闲聊站公布华为Nova17处理器信息！麒麟8020、9010S、9015S"
+  quote: "数码闲聊站公布华为Nova17处理器信息！麒麟8020、9010S、9015S"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE96Mk9jVW1ZNV85N24xU1g5dzlUeHBSZVRwRXh4bzJSU0d3REdYVWtUcXd6dzRjcHZLWEdJVzBhdVFhMm5qVFB1dnV0UEJEUmEzaGZRVHNMZmcyZ2gt?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):Nova17芯片爆料，产品相关信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-huawei-383
+  date: 2026-12-25
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为2027首秀定档！首款万级电池手机和nova首款阔直板，都要来了"
+  quote: "华为2027首秀定档！首款万级电池手机和nova首款阔直板，都要来了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5PZHhwZTZ6S1F5RHVBRzY2Y2J1UTVhaHZwQ0NINUR4emZHbmlMa1YtUUpGcXZ3bGVjY3ZoRndaejVVOG9GcFp6cFhGdUlSTVptam9Kd0UxRmtfOG80?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰新品发布预告，产品线信息显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-huawei-384
+  date: 2026-12-27
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "唯一上榜的智能底盘，华为途灵做对了什么"
+  quote: "唯一上榜的智能底盘，华为途灵做对了什么"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XLTM2blV6clVVNFNGT0N4dXFEMVlWbFhTeVpzNVZwU3ZndlJKTnU0WlJDaHpLdGlGR05GcEFEeG92SlUxSVFOVm5VV2RqNmZjZWJvNU9WcmtIMkU?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):途灵底盘技术获认可，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-huawei-385
+  date: 2026-12-28
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为擎云：鸿蒙商用终端已覆盖1000+金融机构"
+  quote: "华为擎云：鸿蒙商用终端已覆盖1000+金融机构"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiuwFBVV95cUxObWloNkV5UjRXY0VZOGZZb3kxUjdGaVQ3MmhENzlDOGtlbVludFNJQ2U0RWNSLTJMakVEOUMzbFdFZktZRVVGZWc2UmNwTlZKcmRTbTZLQW0tV0ZFM0Etb0ZXWU8xTEw0NW9SUFNIcDM0c3hjN3R1cDJFcUZSSDBfMElXRlluRXFqaFBCQXNpSldxMmktX0xKQVM0VHdVX1NpQnBGU3ZGY0lZLVdIU01EODl6N3RsVGhfbXR3?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):鸿蒙商用终端规模里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-huawei-386
+  date: 2026-12-28
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "时代少年团带你 “一握便阔”，华为 nova 17 系列定档1月5日"
+  quote: "时代少年团带你 “一握便阔”，华为 nova 17 系列定档1月5日"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE81TE5ieGlyMjNWSU1TelpWRFA5QndERTk4ajIyYWhPcXdDR29OU2liQzhWcWo0WnNjdGpDWWRfZlhsRUVUS21Dc1pfZEFyMWhZNUpDRWY4MWY?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):nova17系列发布定档，营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-huawei-387
+  date: 2026-12-26
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "鸿蒙7登场：华为视频助手实时答疑、花瓣地图一句话出旅行攻略"
+  quote: "鸿蒙7登场：华为视频助手实时答疑、花瓣地图一句话出旅行攻略"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1zb25CZFdCbi1NZ3FjaDBkTDBtSFA0ckFoUkN4T0ZKM2xpRlJ2X2VCbkxZVThtQ3RlX0lnaFFtbzF1eU1vQ3Bndg?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):鸿蒙7重大版本更新，生态能力升级。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-huawei-388
+  date: 2026-12-28
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "HUAWEI Pura X Max香港突发盲订！早鸟送表兼总值$6,954礼品"
+  quote: "HUAWEI Pura X Max香港突发盲订！早鸟送表兼总值$6,954礼品"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizgJBVV95cUxPNUgwRnhBckdGcGotaExYcHM4WnVhX1A2N25vRlUxeG5TZ2pYNHh2Rkt4enNwaVZpYlhlaThKWFlhb3ZjZVRDdmZ0WlZFc3FhRTNMVUV1OTRIZTU1NDFLQUlsbWx2MkRXNHR0WFF4RzZ6Mm9LX1RzUTFsUlhMQlBJM3FuOU1vM0J6dVB6WGQ1eW9hN3FiNWM3YzRzVjJ0N3JrQ2Fxa1hqYTFIN1N3MFJyejQ2Ni1tTUg5emVQV0N2Z1JxeThtQ3ZxOHVEanJuWHZiYUlHYVd3Mi1JbTlMZmxBZHNRc3FLRDZQeUlsNi1rdUV6dzhlMkpVaTRTSlhYNTFJV0JDMHVCaTNGUUdkWmJheDNicVhpeFN4LXFERHJMZ3hQRnBHNXVrd3BYeVJmN3NlNkRBLTBoZWx5MkpSOUljay11MC1xVk5JcWNwZG9B?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):Pura X Max香港开售，旗舰产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-huawei-389
+  date: 2026-12-27
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "华为第三款宽屏智能手机的发布日期已确定"
+  quote: "华为第三款宽屏智能手机的发布日期已确定"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zaUdBSUpvQmNTUDNqRW5BWU41RDNJaGVkaTJrYkg2VjFMOHBZZW5UNmdIR0tWbi1DLVQ4cm5wYndBRFJ3NVNOOXhFTXFfNk9xQ1NSMS1HMTNPbTg?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):宽屏新机发布日期确定，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

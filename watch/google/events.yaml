@@ -7139,3 +7139,49 @@
   source_type: media
   note: "LLM 预分类建议(med):谷歌安卓新功能，轻微产品更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-27-google-471
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌加强Gemini安全防护 防用户利用AI破解加密技术"
+  quote: "谷歌加强Gemini安全防护 防用户利用AI破解加密技术"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPeUgtQmFDbU5NQVpVbFBJcmRLZlNOeVZ5U2Y2RFc5X09ZWEZxZ3h0d2xXckk4YXNjanRKYzdRQTE4aUJBd0d2dUNuR0dSMEM0REtBR3JvUTFpWDNRRU9JVnJlaHE1TFVUSl9RazlSb0s3Sy1uSU5kLTNfeDZYTExzVHlVQTFzRW13c1diY2tRdjJYTGM3ZTIyUzd2NWhPeHc?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):Gemini安全防护更新，实质产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-google-472
+  date: 2026-12-27
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌Antigravity开放云端部署，所有用户可直接发布应用"
+  quote: "谷歌Antigravity开放云端部署，所有用户可直接发布应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE41U0tmd2c1QlZoRUJkakdtN094SUJpQ2pBZHk0ZURadV83VlhNdnd3V1c1NzdZZ3VrWGZwNzMyTEVseTd0SHJiMEVabnQ?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Antigravity开放部署，产品重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-google-473
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌在 Gemini 4 Carbon 和 Neon 中封锁密码分析"
+  quote: "谷歌在 Gemini 4 Carbon 和 Neon 中封锁密码分析"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPTzVQbTFwcnZyY1R3SXJab1NITjVZdXRsT21DRnFFMThlTjRWSTg1bk80RkVvbmVpdk8wWTJfU0wtRWdsNlRNWnp6ajNyTHVzUlVSMXktTXpLS292QkVvM3VlblZ1OTJ3TWUyQS02YXQ0Tk9Icmhzd0NQMEM2cVU0VnJrZzBUODE5dVFz?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):新模型安全策略调整，与1同类事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
