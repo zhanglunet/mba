@@ -47,6 +47,37 @@ class RetryTest(unittest.TestCase):
             self.assertEqual(mod.call_with_retry([], ('x','key','url','model'), 'system'), [{'ok': True}])
             self.assertEqual(call.call_count, 2)
 
+    def run_with_replies(self, *replies):
+        from unittest.mock import patch
+        baseline = {'naval': dict.fromkeys(mod.LENSES, 8)}
+        evidence = [{'id': 'e1', 'verification': 'verified'}]
+        with patch.object(mod.llm, 'call_llm', side_effect=[[r] for r in replies]) as call:
+            result = mod.generate_judgments('report', evidence, ('x', 'key', 'url', 'model'), baseline, '2026-12-27', judges=('naval',))
+        return result, call
+
+    def reply(self, **changes):
+        return {'judge': 'naval', 'scores': dict.fromkeys(mod.LENSES, 8), 'as_of': '2026-12-27', 'reason': 'r',
+                'lens_evidence': {x: [] for x in mod.LENSES}, 'lens_reasons': dict.fromkeys(mod.LENSES, 'r'), **changes}
+
+    def test_incomplete_judgment_is_retried_with_the_error(self):
+        partial = self.reply(lens_reasons={'origin': 'r'})
+        result, call = self.run_with_replies(partial, self.reply())
+        self.assertEqual(result, [self.reply()])
+        self.assertEqual(call.call_count, 2)
+        self.assertNotIn('rejected', call.call_args_list[0].kwargs['system'])
+        retry = call.call_args_list[1].kwargs['system']
+        self.assertIn('rejected', retry)
+        self.assertIn('lens_reasons', retry)
+        self.assertIn('signal', retry)
+
+    def test_wrong_review_date_is_retried(self):
+        result, _ = self.run_with_replies(self.reply(as_of='2026-12-26'), self.reply())
+        self.assertEqual(result[0]['as_of'], '2026-12-27')
+
+    def test_persistently_invalid_judgment_still_fails(self):
+        with self.assertRaisesRegex(ValueError, 'lens_reasons'):
+            self.run_with_replies(*[self.reply(lens_reasons={})] * 3)
+
 class BaselineConsistencyTest(unittest.TestCase):
     def test_report_and_panel_versions_must_match_baseline(self):
         baseline = {'version':'v3','scores':{name:dict.fromkeys(mod.LENSES, 8) for name in mod.JUDGES}}
@@ -111,7 +142,7 @@ class MultiPanelBaselineTest(unittest.TestCase):
         roster=('zhuxiaohu','zhanglei')
         baseline={j:dict.fromkeys(mod.LENSES,8) for j in roster}
         evidence=[{'id':'e1','date':'2026-11-15','verification':'verified','verification_source':'https://example.com/a','verification_excerpt':'x','verification_reason':'reviewed'}]
-        def model(items, provider, system):
+        def model(items, provider, system, check=None):
             j=items[0]['judge']
             return [{'judge':j,'scores':dict(baseline[j]),'as_of':'2026-11-16','reason':'unchanged','lens_evidence':dict.fromkeys(mod.LENSES,[]),'lens_reasons':dict.fromkeys(mod.LENSES,'unchanged')}]
         with patch.object(mod,'call_with_retry',side_effect=model):
