@@ -4497,3 +4497,64 @@
   source_type: media
   note: "LLM 预分类建议(med):美政府指中企蒸馏模型，涉品牌声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-27-deepseek-295
+  date: 2026-12-27
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美国芯片出口限制下 中国AI企业加快采用华为芯片"
+  quote: "美国芯片出口限制下 中国AI企业加快采用华为芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi3wJBVV95cUxQb0dyelVzR1pQV1pNVjl5YkZub21PdFRfUHFBbjJmTktqcGt5aVNXQW9zcmNYY0kwQzl6UjRBNHhXVTlXdVp6QjliSHEtT2stamNXbk56WVhIamo4a29VT18zZ2h2a2g4YXhUaGh4eWd5eHdzYXF6MHB5UG0wR1JKZzFlUnJ3Uzg5dVB6STZISW9WNEc5RlRBV2xhVzE5X3dET0JZVlRoUGk4dHZtMWgwbmpsSy11S3Rxb3pvNUM1VEdKSVQteHNNdTVXelM5OU1oOHFNT0FWR3ljV0ZQdjA2bVhISk5tR3dZSGVQTXNkaFlyZXJvcTdVbklxWGlCU21vM0lOTHlaUEgyOGQxUUNwREtndmVyZ0tmRHNGdmdSalJSU2pKSEY2QzNUZExidVVXcmk1Rk9JaVpvS1QzNWVOSlZET1o1NW1WZ3ljMGwzR1UwaWpuMEhGOEhjNUtEdms?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及DeepSeek供应链替代动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-deepseek-296
+  date: 2026-12-27
+  dim: W7
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "黄仁勋称DeepSeek若在华为芯片首发将对美国是灾难"
+  quote: "黄仁勋称DeepSeek若在华为芯片首发将对美国是灾难"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1oNnI4OHlRUkZrOE04QU81dlJvXy1CRTl2TTZLVmJSVzJZNnVaNUs5VWR6N0N4bkF1Vm0tbkliYVNqLVc5VldpWTNSamlmbENKUm5POEJjRTNZTU1RT2x4Q1FzZlo1S0R0a18zcmdtdE8?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):黄仁勋重磅言论涉品牌影响力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-deepseek-297
+  date: 2026-12-27
+  dim: W7
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "黄仁勋警告成真 深度求索首发华为昇腾"
+  quote: "黄仁勋警告成真 深度求索首发华为昇腾"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE15dmF0c2dRZkREU0VNMXotNldPcl9NQzd1QUVaUkxlMVduMkRycFNEVkljY3ZRM0pjbkVzb0VWWFBLOTR3NzZkY3oxTGVlQzgyOU9xQW9UcmxsMkVIWXo3d0hXQnlCM3VXLURKZThIX3lZNzg?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型重大首发，涉地缘技术博弈。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-deepseek-298
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "加速脱离辉达！DeepSeek等中国AI纷纷转向…"
+  quote: "加速脱离辉达！DeepSeek等中国AI纷纷转向…"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iWnAyMFpWQkFQT1pfdnRpbk1SZktZaW1EWmU2MEJ1ZTdhSVgtQnhEdGFDcTExLWtSTE45ak9TcE1tSFd4RG1LZ3dTRXF1TURSYzVORGxGclJPMDJTbk9rRjc3VXlHQQ?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):供应链去英伟达化趋势报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

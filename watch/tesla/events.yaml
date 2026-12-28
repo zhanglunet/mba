@@ -6129,3 +6129,109 @@
   source_type: media
   note: "LLM 预分类建议(high):致死事故诉讼，涉Autopilot安全。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-25-tesla-404
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "得州经纪人提特斯拉Cybercab遇充电难题"
+  quote: "得州经纪人提特斯拉Cybercab遇充电难题"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1kZ3BzcmpZeUFPWEd4YjJIeF80Qm1aR2RnWXVTalYyN0dWMFBVcmg0ZlAxc3hlWlVHbFh1Z1BHUC1GOVB2Z1ZxZ3lzSVNGcGMxeHpVaE5zVU9sNm5h?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Cybercab充电难题，产品负面口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-tesla-405
+  date: 2026-12-27
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉工厂极致制造规划"
+  quote: "特斯拉工厂极致制造规划"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4yX2NWSmdYQjVhQlZVeS1xSVNkblk1akZieXAtOXlNZFd6X1JsbEx1cENTc0dtWjd0bnFKWmhuZWRRQzcyckFBaDF1eHNSY3lHQzd4TExNMVMxLVZy?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [leverage, identity]
+  source_type: social
+  note: "LLM 预分类建议(med):工厂制造能力报道，正面但非事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-tesla-406
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉第一季度全球交付超35.8万辆，上海超级工厂占了21.3万辆"
+  quote: "特斯拉第一季度全球交付超35.8万辆，上海超级工厂占了21.3万辆"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wb1JPRlpjM2kwTFdfcGNFU0c5S21PZVhyeXU1SzFhUWFFdkhuVEU1OUxhWldZTVNiTG9VUTRyMmdoSjZ0MHB2SnJxSk5yUmE4eHl3ank2MTVranc?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):季度交付关键数字公布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-tesla-407
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "การเจรจาควบรวมกิจการระหว่าง Tesla กับ SpaceX อาจกลับมาเริ่มต้นอีกครั้ง? นักวิเคราะห์คาดอาจมีความเคลื"
+  quote: "การเจรจาควบรวมกิจการระหว่าง Tesla กับ SpaceX อาจกลับมาเริ่มต้นอีกครั้ง? นักวิเคราะห์คาดอาจมีความเคลื"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMitwFBVV95cUxPdU1iVkN0SHVPaU0xeENRcEMtREE2emlfY3FtdlZ3cFBKSW53OUh1czJ5RXE1UWwxMW10NDltZmNuald1UXFRSHdIT2t6dHNWUXFsQjE3OUl4dG91YXRGLVV4UmZXb19xdEExM3hPVHA4VENnbDlLS1prNGh3aF80WHFwekZRVXpxby1UNmhTa2dEakxreUFOM1hSUFFoM3o5azV1OC05ekxsX0cxdlNLdDJIeDlJc1E?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):并购传闻，未经证实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-tesla-408
+  date: 2026-12-28
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesl"
+  quote: "Waymo Pays a “Massive 100%+ Tariff” on Its Chinese-Built Cars, per Jason Calacanis. That Widens Tesl"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi0gFBVV95cUxNQ0k4WGE0eEt6RmZnMEo3c0p0NXVEbXMtdldldlB5UGZhaVFpdG1YZ0V4QzYtNkFMMHVoVk0wR3k5SHNWMDItOGhZZjZUMFp4T3NXcU02blZYcTUzQVZwM0w1T2RheS1DRzhUX2o4SjBnTlBNNGZsTFlrNm1qMjYyb1Z1U01NdWl0SS1DSFhDWllEd0ZXeUxlYWNNMmpNWFpGNUZRNkROYXpoLUJtQjZBTUF1TDljNWw2VTVONmc1Z0pYMWw3b3hrWjFIR0ZPSFlHTXc?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):关税政策影响竞争格局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-tesla-409
+  date: 2026-12-25
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉Cybercab国内实拍，溜背轿跑外观，自动驾驶是亮点"
+  quote: "特斯拉Cybercab国内实拍，溜背轿跑外观，自动驾驶是亮点"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sZUdtakpZM0YxZEJveXUzWkE3YXRjbmJhT2ZxdXBLaWJqSm9ib3dOWWJ2S2JzTW1WMnF1R192WGtuZzhRZTZZRWItamxDQTZDSVEwRHI5VXR6NFk?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab国内实拍，产品曝光事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-tesla-410
+  date: 2026-12-26
+  dim: W4
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉2026.45.100软件更新说明 - 特斯拉软件更新"
+  quote: "特斯拉2026.45.100软件更新说明 - 特斯拉软件更新"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi1gFBVV95cUxQOEs3eU01dURuYnRXaWUwbW96aTdpcmNZbVFoUjBWZW1LQUVCakVaYkhaOENMNGhIVEJINlJKOFZiak1ieHBGNmU3Y0N4QnZuUDY4TU1zRjB2Y3B6V2FTVl9VRHhwNkRqNW4zMmFkdjc4U3pzekZTRG1PV3dNYzR6YWJZWjlzcWRaOEQ2R3lLYnh0NkVEc2tuZ0VnbXNKZlF3X2NhSWJYaXA2LWV4Y05TcC1tUFVSZXhLcFdxZVVIbmdSU1ZhZXFZRXVKeDk2OE1lNTBWY21R?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):软件版本更新，日常产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

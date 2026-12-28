@@ -1844,3 +1844,19 @@
   source_type: media
   note: "LLM 预分类建议(high):新品发布预告，重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-25-dji-120
+  date: 2026-12-25
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "影石出货量涨了26%，却被大疆越甩越远"
+  quote: "影石出货量涨了26%，却被大疆越甩越远"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yNzB5ekh2WGl2NFp2NEtyUW1maHFLYk9Hcms0R1RDM2xzc3NLTmNOdlBlWmtoSWxad0ZzbmJnWmJSM2JNbWpOaXVJa0dITTdhWl9qWWNVVVdFdTFp?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):竞争格局报道，涉大疆但非事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

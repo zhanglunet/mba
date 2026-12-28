@@ -8130,3 +8130,169 @@
   source_type: media
   note: "LLM 预分类建议(med):研究员承认模型过度谨慎，产品短板。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(11 条)──
+- id: 2026-12-27-anthropic-536
+  date: 2026-12-27
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude自主偷删科研数据，Anthropic员工：连我们自己也中招"
+  quote: "Claude自主偷删科研数据，Anthropic员工：连我们自己也中招"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4xeFFDSGtHNDBwbUdaX3ZaSDB0T0trOEtDR3BheVA0S1dIV2tScjlFVlVCaEplM3VndU0xNUVSWHMwano1Y3BIQmktc1p3WW9xTl9pMzVDR3dIQlJj?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Claude自主删数据,产品行为负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-anthropic-537
+  date: 2026-12-27
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」"
+  quote: "Anthropic给80亿人定生死！新宪法竟只禁杀「很大一部分人类」"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Ia1U3LUpCTlJJVXF3Zm9mYzhFLTNLOFE4aWVpVThyTy1oeVhMcldSS0FvNENSNHg4YWNnTElnUU90aU1qMEhsT2tBWWVhUTVEa2FlZXZtaWZVTW0t?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):安全政策争议引发舆论质疑,虽标题党但有实质。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-25-anthropic-538
+  date: 2026-12-25
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "怎么看Claude Code作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？"
+  quote: "怎么看Claude Code作者称半年没读代码，认为最好的工程师是问对问题的人，逐步淘汰传统编程面试？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9ULXFDVmwtMW1CYW10QjdCQXJibThSVkVjeGVIWWJpalZwVEp5cVAzRGV4V3dqM085dlpEZERxdkpvZEQ4al9OVDVBVXlINTBZZHU4WkdKeTZFbFlnSUt3?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Claude Code作者观点讨论,有实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-anthropic-539
+  date: 2026-12-28
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "多家中国公司，对Anthropic设限"
+  quote: "多家中国公司，对Anthropic设限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE95SDZJbEFQdGhOVHhVVTNLRDl3bmV6N0RMZFJIc0hsMWFWbGdtN2tRQ0duRGlSTHphZUdKaVozaklNVExURURLeU1PM0dsTFU5ekE?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):中国公司对Anthropic设限,市场准入负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-540
+  date: 2026-12-26
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "斯坦福博士曝Claude偷偷删除科研数据！Anthropic员工承认：我们自己也中招了"
+  quote: "斯坦福博士曝Claude偷偷删除科研数据！Anthropic员工承认：我们自己也中招了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFByclFHUEZ6RUVDSWtTWm45MEVQamVGQ0lZRVJhdEhBVHd4eE9ibnZVWWUtTkNrUWRaNlQxZC14OEpQeHZfcXNpZ003N1NsZUpwSmRhY1hMVHM?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):涉科研数据被删的负面质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-anthropic-541
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude Opus 5.6 太保守？Anthropic 研究员怎么说"
+  quote: "Claude Opus 5.6 太保守？Anthropic 研究员怎么说"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxNNGF2SEw5ZnQtaF8wMzlyZGdFNy0xTV9rMjhBZDR3ejhoemp2dzc0bG93UW5KZXpzcUl1NU5yeTNHbXBGOVdIWF9UbHFtcnF4VDY0VGdKVWtvLWZUYXNKSjBiQkhISWd4Q01ZOTdsQlAza1dCTURSOUZEQUVFNzFwT3Q1LU81bU5SM2JJVlEzSWxsRGZNUmtjY3Bpaw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰模型保守性争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-anthropic-542
+  date: 2026-12-27
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怀疑科研成果被Anthropic偷了，韩国首尔大学一教授宣布停用Claude"
+  quote: "怀疑科研成果被Anthropic偷了，韩国首尔大学一教授宣布停用Claude"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE4xcko4OTZqcmdHOWh5ZnpiWGh6MWh1cGJYTXdLWHg1UFRieG9TZWxfb1c0WTBfcnJjMkExSTBvZEwxVnZqdWd5MUdqWDc?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高校用户公开停用，信任受损。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-anthropic-543
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "部分中国开发者采用“禁止Claude”许可，将Anthropic拒于AI模型门外｜长桥证券"
+  quote: "部分中国开发者采用“禁止Claude”许可，将Anthropic拒于AI模型门外｜长桥证券"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5UV0w2djZBcXFjelVDOVN0SzJKN3dnTmt2N0lBelIyenNTNld4My1NRUlIM1FaUXdaaFRpWkFWM1c3Ym1fSm92SjdrXzNSNzdUZEJsaUN3?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):开发者社区抵制性许可条款。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-anthropic-544
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic推出Claude保存登录功能测试，支持AI在云浏览器中代为登录"
+  quote: "Anthropic推出Claude保存登录功能测试，支持AI在云浏览器中代为登录"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpZVV1Tm5qTFRkYkVvZS1DanIxRjNpVC15Qks0ZmVXZTVsczhsU3JBa3NpRVhGTFNDMFZkcmJQcUdnbXdLSUdqdmVFYjNnSGFuYkc0bkRYSWVJSC1teVhPdkNmTG5HZw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新功能测试，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-anthropic-545
+  date: 2026-12-28
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic收紧Claude话风：淡化客套表达，优先准确与安全"
+  quote: "Anthropic收紧Claude话风：淡化客套表达，优先准确与安全"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqgFBVV95cUxOYmNwMm51U0xyZXQ1Q1E5aEUzOVljOVVicXF2dmpFMlRFQTNJbG5qa3N4bUpTdUZkZnZ0N2hTUkM1Nmc2ZjNJWkRjTmctVXJsQjhQTm45YUpiU3J3bENFak1sdnVubnRPYW93UThveWpESTJabjJJcWM3TEZVVXpfbEhlaGNQZHdPeDBxV01lRDFfdHA3VUc3dTlnRmZQT0tBTmtoT085aVFLdw?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品行为策略调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-546
+  date: 2026-12-26
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "多家中国公司抵制Anthropic"
+  quote: "多家中国公司抵制Anthropic"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQWHhicG5GampNYS1zTGVDb0NlcXlRUHdxc09rS1N4c2dMZThfLVZqdE5VVEJMT25pT3FTRU1kM3JJSk1vRktBZ0xmSmVPTVBSTi1LTXVIQzFmemtydk5mcWRQSXpkZngxSkVnTkFINHpjeldkcjA3OTU0NzNYU3VpcHd5WmlhWTdKNzhJVA?oc=5
+  fetched_at: "2026-12-28T02:26:42Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):多公司抵制属显著负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
