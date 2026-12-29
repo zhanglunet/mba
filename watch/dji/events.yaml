@@ -1860,3 +1860,19 @@
   source_type: social
   note: "LLM 预分类建议(med):竞争格局报道，涉大疆但非事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-28-dji-121
+  date: 2026-12-28
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "大疆天空之城 12 周年影像大赛重磅启幕：首设“新生代影像奖” 超180万奖池邀你“看见，遇见”"
+  quote: "大疆天空之城 12 周年影像大赛重磅启幕：首设“新生代影像奖” 超180万奖池邀你“看见，遇见”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTNWhVbXhUS21sVjFEdGg4b0c4UDJNNkZjZml6WFJ4UTNpR1MtVkw2cnh3REtBeE5kaGs4TTYtN3gzWVNPQm0wQU1yWlZWa2F4aFcyOExpeHo?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):周年影像大赛，正面品牌活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

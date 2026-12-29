@@ -7913,3 +7913,139 @@
   source_type: media
   note: "LLM 预分类建议(med):安全投入动态,相关性较弱。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-28-openai-520
+  date: 2026-12-28
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AIR 7 日谈｜Figure 让 400 台机器人集体洗碗，OpenAI 推出 GPT-Ada，月之暗面组建具身团队"
+  quote: "AIR 7 日谈｜Figure 让 400 台机器人集体洗碗，OpenAI 推出 GPT-Ada，月之暗面组建具身团队"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9WcXFzY3VJcXRWdXlTVE9YXzJqeUEya19GaklqdlZDMldCaV9XVXltX2NBTjhWOC1IMWszOUJKZjY4ZjZiX0tMV19lS0s1OUFqT2wwazRvUTlMVEJU?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):疑似新模型发布，汇总含品牌动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-openai-521
+  date: 2026-12-29
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI让iPhone用户造App，苹果审核员要头大了"
+  quote: "OpenAI让iPhone用户造App，苹果审核员要头大了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUEFVX3lxTFBBVlBTejN2NjM1dXN1S2VSclkyb0tMYi1pakRGQ09lMnd2cEZQZU9jZHdobU93OFhGd0dUWGJBY2VucE9TRnpuR3FFeEQxeTZk?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):App生成功能引发苹果审核争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-openai-522
+  date: 2026-12-28
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布"
+  quote: "法庭文件披露：OpenAI、Anthropic前员工指控公司降低AI安全标准以加快产品发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1wQl82dXpiVl83dXh1OURqdV9QOVpVZ0hYS1BHR0p2VUZKNjN4Tkpfc2pRdHpnaHNsSjM5OWUxaHFJUWNVem0tcW5jU3FmRjQ5dzZJWGItRUpPNnFaa0Fmb2xKaw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):安全标准指控涉声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-openai-523
+  date: 2026-12-28
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI急着赚钱了！计划明年出售自研芯片：广告收入目标覆盖免费用户成本"
+  quote: "OpenAI急着赚钱了！计划明年出售自研芯片：广告收入目标覆盖免费用户成本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE8wNnJ0OUdtZTJtekxmZWhRTVFZU2ExdENLeFhadnRkSUtSTVQ1Ul9TWU5xTG5lVWJGc3A0aUk5ODF4cXQ5T3ZGTTNkdVpYWVVrODN2cHY2S0U?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):商业变现新动向，但属传闻计划。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-openai-524
+  date: 2026-12-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "传OpenAI第四季度营收未达内部目标2027年IPO前变现压力加大_滚动新闻_财经"
+  quote: "传OpenAI第四季度营收未达内部目标2027年IPO前变现压力加大_滚动新闻_财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1mUVJqUzhMdnpoWnBQeGt3NS1vN2VpQUpJZ2xYY0xkWER3Ym5jTGhKd29CTE10ME5hRkxkMXRGeDZKZHl1QTN4NUJYS1VubnoyTkZFZXN4cWxGV2xQQnRiTg?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):营收未达目标，变现压力报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-openai-525
+  date: 2026-12-29
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "苹果诉OpenAI窃取商业秘密案新进展：法院要求OpenAI提交相关文件，苹果需缩小取证范围"
+  quote: "苹果诉OpenAI窃取商业秘密案新进展：法院要求OpenAI提交相关文件，苹果需缩小取证范围"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1sbzVsdUxCcG81Rkk4UE5EcHJMUTZhZ2Jhd2pITWQ1VWFhNEhTczhzMHRpTlg0SEo1TnRRQlBOWE9nX084TWFGV1RLdG4?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):商业秘密诉讼程序进展，未判决。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-openai-526
+  date: 2026-12-28
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "七位AI研究员指OpenAI等未如应有般重视安全"
+  quote: "七位AI研究员指OpenAI等未如应有般重视安全"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE4wVFN0U2tmQ1ItRzM4al93Z2JKdU1RUVNYbmJGX3ctTDVFbC1wbXYtQ1MyOWd3V3ozajMyOVhxaHpIZ3h2RkxwRVVadjRCZw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):研究员安全批评，声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-openai-527
+  date: 2026-12-29
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "收入缺口440亿美元！OpenAI增长放缓，万亿美元IPO面临考验"
+  quote: "收入缺口440亿美元！OpenAI增长放缓，万亿美元IPO面临考验"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQTnV3SWtGVUtkcVZTNTljaUtZOGxNNFpXNkg0a2RpNkNMcThuMk5NSUZfaHIzZFI2RTY2TS0zdnREc0xMRTV3QnBEblRvbVBZTUJHeFNVNlZSMmcyaHVpbE9ObkNoZGxOcUNmUWpLTnhxTGdtUGlpbUZUM3BuUHZTMlJzV20zVWxx?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):收入缺口与IPO前景质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-openai-528
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI与Anthropic前员工指责公司下调安全标准美国四州寻求叫停新模型发布- AI 人工智能"
+  quote: "OpenAI与Anthropic前员工指责公司下调安全标准美国四州寻求叫停新模型发布- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBxNEk4cmd1cnZlSEs0NGVMdEVmMTRCMUNsT0FvZnNmWk92bGFid1BmQno4bmlTMzBoNkMxQXNmY2NoQnhyMG1tMkdTT0ZHR2dYWnJTUkVOcHV1VkJPWlQwQQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):安全争议叠加监管叫停企图。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

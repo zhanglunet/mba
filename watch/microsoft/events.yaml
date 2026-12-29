@@ -5879,3 +5879,64 @@
   source_type: media
   note: "LLM 预分类建议(high):官方回应壁纸争议，澄清AI质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-28-microsoft-387
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软 CEO：后人眼中的 AI 黄金时代，对当下的人未必是好时代"
+  quote: "微软 CEO：后人眼中的 AI 黄金时代，对当下的人未必是好时代"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxNRjQtdTZNRWVNbjJhcFd6bG1QQmE1QTdGb2lBRUM3ZkhVZTJyV2N6b0lHQ3hBYXRQb2NlOVFGZDBDX0RZOEdCSlU4U2Q3cTVuRWo4TWRjSDk2Z09WbVdWMTR5TlM4dHItU0lTTUhUeXJaMjZMYUkyUUt3YjgtcHlfVEtQOVBLQ084c18tR0ZXZw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):CEO对AI时代的公开观点，轻度相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-microsoft-388
+  date: 2026-12-28
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "恶魔饼干AiTM钓鱼工具包针对Microsoft 365"
+  quote: "恶魔饼干AiTM钓鱼工具包针对Microsoft 365"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxOMnF2YTRoQWQyaHJpT2lFVFZrSlNXOVBPV1BkZjV1X3dnZVhVLXBiQTJnVVlwMDNlTHFCNnBtN0JMVkVWekpqdFMycHlOVFBwS3BINXhWZ215cDMtQ3lFR3FQa0ZlNkQ3aFhfQ2R2M1p1b0o5SE5NM2tEbXNjam1Sa1p3dTNWX3RvUU1hMkNxZlR1M0JnUlotUTkxNmVhSVgtR0REWGFXWWgxRmhwVlhZ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):针对M365的钓鱼攻击安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-microsoft-389
+  date: 2026-12-28
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Windows 11限制记事本和画图的AI功能，仅限Microsoft 365订阅用户"
+  quote: "Windows 11限制记事本和画图的AI功能，仅限Microsoft 365订阅用户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxPU1dIeV8yclM1UWdQald0TWFXb3BEMVhTUnlhMXZCY3ZodmNNNzlMOUs2NnJVMnJKa01seG5QQ1FnbjFhc0FvaUpHdTZYZTRzTjJkcUlkWjZZWmpodjJsdnFLTDBjdk8yd3dLT19sTUpkNDZ2b3JsaE11X3dJV0dJMXdLdXVLTHhvVTB6Q3hR?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):AI功能付费墙策略，引发用户争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-microsoft-390
+  date: 2026-12-26
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "用户反馈Win11自带“图形工具”导致KB5143899更新失败，卸载后恢复正常"
+  quote: "用户反馈Win11自带“图形工具”导致KB5143899更新失败，卸载后恢复正常"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE9RMlpBTXhLT0JGLVlKR3FUN2pRT1BEVk85b1ZLQWlEMENoSHY5RFFVSjFPbjhweVE2OGZFWnJ5LXNaT09xa0RpYVB4dnluaHhFTGc?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Win11更新失败用户反馈，产品质量问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -6235,3 +6235,94 @@
   source_type: media
   note: "LLM 预分类建议(high):软件版本更新，日常产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-28-tesla-411
+  date: 2026-12-28
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "【视频】特斯拉Cybercab国内亮相，没有方向盘的无人车#Cybercab"
+  quote: "【视频】特斯拉Cybercab国内亮相，没有方向盘的无人车#Cybercab"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1pU3N4ZWxaV2xTT2Y4TS1CdktqUkhvWnJEbVVMQ0IxZkx6VmY1UzVUNkYycGVYcTlMbFl3alVheVUyRnVndXRDb2tNQkd5aE5WWHhxU25qTDNLbTg?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰无人车国内首次亮相，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-tesla-412
+  date: 2026-12-28
+  dim: W5
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "Tesla正式推出 Assisted Driving——每月99欧元"
+  quote: "Tesla正式推出 Assisted Driving——每月99欧元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinwFBVV95cUxPaHZiemhLX2FHVEpvLWYxcEhrNUNNT3Y0SE05a0xVVkljRmFyV0h4Rkc4VmUxSUNBWHdoeHVaZ0FNZjNBR2NtRHpGSlhfTEoyM1hic19reElSWDUzZzlsWTVqa2NJdEtyLUNiYlNkNlBMb0R0b0ZxRW5JVWwtazhuWmRSamdTZU9TUnhkM3FZSW9iMGxpUEM4WERlVzFrd2M?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):正式推出辅助驾驶订阅，重大产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-tesla-413
+  date: 2026-12-28
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "【视频】没有方向盘的车量产了！特斯拉Cybercab首次亮相中国内地"
+  quote: "【视频】没有方向盘的车量产了！特斯拉Cybercab首次亮相中国内地"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBnN2dfNUpObEdnaWEtMjZpU0pIVGhKQWItZzRuWi1QRFFMQno5VVlRWmtzX1hxZjZzQ0ZmVUdSbWIxakxUUmIyeGhBSGNoTjBOQ1hnS0d2dzZhRnc?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab中国首秀，与i2同类事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-tesla-414
+  date: 2026-12-27
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD v15.2北美推送，支持点选停车位及通过Grok语音启动辅助驾驶"
+  quote: "特斯拉FSD v15.2北美推送，支持点选停车位及通过Grok语音启动辅助驾驶"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9RYXY0LUI4bmRfNGZHWmZzaXJRb1YtT0hwWmhKTU5qWDgxU2dpV0FFU1hRdG5hZG4ycHgwQ0tUYWozZ1Zkd0ZVYWxfQlo?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD重大版本更新，P0判则适用。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-tesla-415
+  date: 2026-12-27
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "女司机实测特斯拉FSD V15.2 一句话开车回家- Tesla 特斯拉"
+  quote: "女司机实测特斯拉FSD V15.2 一句话开车回家- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE44YlJIRnBia0Y1Z1FLZXdvVjF6QTdqVG9UUDg4eFdTTTExa1daNWxzT3BGSDJCcDZRdTkzUnJFLXNpZEQzSkNDOXZJdXlZQy1peGoxMzJKU2wxSjVUVXJhSA?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD新版本实测，产品口碑传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-tesla-416
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "网友称被开启FSD的特斯拉撞车：喊话马斯克索要行车日志- Tesla 特斯拉"
+  quote: "网友称被开启FSD的特斯拉撞车：喊话马斯克索要行车日志- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFB0RXFCYmRkMzdyNHZSeDFUU1JmdmppQzk1cHJobTZuZ09BODFCd1UzMG9Zbkh5SmNyYXZnYWVOQ1NMOEVpS3NQZTkyOFBWaUlnb0g2SXZHQkdnaDVPY2g3aw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FSD涉事故纠纷，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -7185,3 +7185,94 @@
   source_type: media
   note: "LLM 预分类建议(high):新模型安全策略调整，与1同类事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-28-google-474
+  date: 2026-12-28
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看谷歌也开始限制Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？"
+  quote: "怎么看谷歌也开始限制Gemini 进行部分数学研究，类似 P=NP 这样的千禧年难题不允许再研究？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE5ZS21jU2ZKZGNLclpLWDFOckFzcGR3b0daOC13TFRvT3hqNGdCRHdPSWNQeFRPUTRqZFM2U01CUGVVMkhyUXZValA4WXVVMEVoRDlPT3FjdUJjX21uRjU4?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):Gemini限制敏感数学研究引争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-google-475
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Google Gemini或将推出自己的“恐龙跑酷”小游戏- Google 谷歌"
+  quote: "Google Gemini或将推出自己的“恐龙跑酷”小游戏- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9neV9zNks5UE9GQjltMUdLYXdtYkROWWF1SkxHeGhoZ2tQc0hhOTk0X0dKR01MUWlURzF2aVlMQ0VBSWZwM2Z5MkREakthOThzd2JuckxUZ29xQ1BLV3QyWQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini小游戏传闻，轻量产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-google-476
+  date: 2026-12-28
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "字节留不住谷歌三王牌冲上热搜，网友为“大力出奇迹”吵翻"
+  quote: "字节留不住谷歌三王牌冲上热搜，网友为“大力出奇迹”吵翻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxPRjN3MUF2N19UTTVLQXFubGlsNGpxWmZBX25mTDMtNEx6NGV5cEt2eVoxTnltdnk0c3pvMlE0cWI2UG9hbW4yelo1OFo0NEsyM1FHNncyQzBDWnVFSElFYnpveE5tZG5uUm01S202SDBTdWNZV0ZBM0Y2OVQwWC1IWlBSVEo3UFVVYnBfbQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌人才流失话题上热搜。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-google-477
+  date: 2026-12-26
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ"
+  quote: "谷歌联手通用汽车打造新一代 OnStar 助手：基于 Gemini，首发 2027 款凯迪拉克 LYRIQ"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5qbDhPX1BNMFdYX2NHS2sya0dSMlNMUzg5VVlsSmxsOFBkYnJkZGkwWjR3R1IyajdneXlPLXlaMlhaaFNUcjAwMGRZVkdCXzd2QlFYc3hoMDNfcnJEMVZCNW9FaHRTekJvSkFIaGxlTTA4cS1BbmFNUlhPbWlMbTA?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Gemini落地车企重要合作，但非旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-google-478
+  date: 2026-12-27
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google为Gemini新增密码分析防护措施防止AI破解加密系统- Google 谷歌"
+  quote: "Google为Gemini新增密码分析防护措施防止AI破解加密系统- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFByNnoxQlZLX05fTnVUT0FmT1NMMnVHclBRME5pMjltVF9YM0lMc0d3QXZvaHhybDZOcUh0UU1nX2hSQVhUaTNTeFBURU9zMDlFWklNRzI1UjdoNldRNGdjNw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini安全能力更新，实质产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-google-479
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用- Google 谷歌"
+  quote: "Google反重力现已支持将应用部署到GCP 符合条件的用户可免费上线10个应用- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5mS0tPdHJpQjVTQ0FsVGlNQkR6V0d1M056bWt6YmIxREJXYmJ2eF9lRjZvZF9jc3AxN3VHcHBDWDJEaS01NDJYMEppV2RqbnlQRGlCMWQ0djBoUDlkakpOVg?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):反重力平台功能扩展，非重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

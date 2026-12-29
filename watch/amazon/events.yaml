@@ -5547,3 +5547,79 @@
   source_type: media
   note: "LLM 预分类建议(high):FTC反垄断诉讼进展，但非判决。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-27-amazon-365
+  date: 2026-12-27
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊 Ergo 1.0 对比 D3.1 Nano：1.1T 的写作者 vs 2B 的评分者"
+  quote: "亚马逊 Ergo 1.0 对比 D3.1 Nano：1.1T 的写作者 vs 2B 的评分者"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE93OVFOZGNtOXRnYkxXX1NYUnJmVnJLOUFzZjJrUVRtazJuSVZ0N1lMQm5pbW8zcHFjcE5vZUxjNG5MRGZIel82Y25QTkFMMkdqOGpIZnNVMzdCWUtja1VERW9VV0VTLWVVX1lPSWN4VkhuYXM?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):Ergo模型对比评测，模型相关但非发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-amazon-366
+  date: 2026-12-28
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "自家AI强化企业营运 亚马逊反加大招聘？"
+  quote: "自家AI强化企业营运 亚马逊反加大招聘？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTFB6VHR1eGRsZ25SVE9jSHpNWW8yQjQ3cFlTaFhLSm5yNHBibXg1aTgyeTAyWkJ3bG10N1RmQ2JsOGlOUTBzbHlqX3NvSjAySllWQXl6bkRzRE5BbVhna2hlb2dBbm1hYkNROTZGYzBMbGNYQQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):AI提升营运且加大招聘，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-amazon-367
+  date: 2026-12-28
+  dim: W6
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "H-1B簽證獲批數最多的十家公司 亞馬遜居首"
+  quote: "H-1B簽證獲批數最多的十家公司 亞馬遜居首"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTFBtbC1nTlhNZlQyd19jNTNidXNTNTktdDFCc1dub0Y2dHp6VzdtRHFaOGZGdW9zdDFaQklRaFZ6bHBwOExEZ0psaUFzSGFYQ3F2RGZSU0dnYmhHZ9IBUkFVX3lxTE55TUExZU9IVkJRLXczdEVMejhHa1pCdkNUNTBEdjBGOTRWbi0xME1lQWRtbGJYM094WEZaYWRPbjlfUjZoNmp6akVyWV9VczRqcVE?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(med):H-1B居首，人事数据非重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-amazon-368
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "市场传闻：亚马逊首次允许人工智能购物助手入驻平台"
+  quote: "市场传闻：亚马逊首次允许人工智能购物助手入驻平台"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiugFBVV95cUxQdEY2S0FlM2dZS0pSU09CalplaTYzRkpqZ21XUFNUMkhQLTlhWF9lZUs4SGs3TTNaN3pCWGl2VzRTVUFZU25tRXlRSFlDLV9vWTdsbDZyMzhobUt0NTIwUXFvcGlBSWx0VFB2Y1FFb3BWTW1tdTViUElGRzdacEhqNE4yTlZESmFkRk1XRGhhd0paY1YzbkxzLXBPS0lsODBxaW1KcnNlenpiR0lmNjVGZ3EtbkpZS3dLRkE?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):平台开放AI助手，战略动向但为传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-amazon-369
+  date: 2026-12-28
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷"
+  quote: "安全公司称亚马逊AI健康助手在测试中泄露内部信息，还列出了自身潜在代码缺陷"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxPNDJ6a2Z5b2xBSTd2UHlNWF9sVmFMRF92c1Y0RlI0T3lLdU0xdVRGVWJWcFRtTXhTRmZoUmZWaGJLT3NqZkdmaWRDaXJtaXBKR3p3N0dNTk12SGYzazBYWUlXTXZkTWpaX3JOaWpwQjBWSTRoaDB1VTdjbFVXRTJUT2U5TjI1a29XYlMxNGo0bWw5S1hqVzVVOWU4ZWg?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AI助手泄露内部信息，安全负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -1387,3 +1387,19 @@
   source_type: social
   note: "LLM 预分类建议(high):旗舰模型发布，与i=0同类但保留。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-28-zhipu-088
+  date: 2026-12-28
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "南向资金追踪｜净卖出超4亿港元 抛售智谱及阿里回流小米集团"
+  quote: "南向资金追踪｜净卖出超4亿港元 抛售智谱及阿里回流小米集团"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxQb1NJMHpoSlE4TWs2dkd1eTU1bFpLajhxSExFdFZuRUFuRXFyWS1hem9aclRzMHJsUmlibXdEZ1hOODA5dGNJQTIwWmpXcmFvazhfdm4xT05CT2FGdWJqc1FOcElTTWpCSmlQUFJUNHEyOUZXTS1WTGxZenBsNmdMVmZRX3pOTzNzcVZYSzQtS2pqVFhpRTUydnEwcjY0UlM3b2gwODMtWQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):资金净卖出4亿港元，涉及品牌股价负面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

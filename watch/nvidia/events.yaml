@@ -6701,3 +6701,169 @@
   source_type: media
   note: "LLM 预分类建议(med):大额投资计划与客户融资门槛变化，具实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(11 条)──
+- id: 2026-12-27-nvidia-442
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Narcissus：面向智能体“Sim-2-Real”演进的“任意视频、任意机器人” Real-to-Sim 方案"
+  quote: "Narcissus：面向智能体“Sim-2-Real”演进的“任意视频、任意机器人” Real-to-Sim 方案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE92MG5qYnJtMnhnWnplWjM2MDd6NFg1bUtEb2lILVNnQWkyemFORWhnbUtjTWJ2Y25ibjQ1c2EyVjNwTmFFai1UV2hTcWpqbXdfaVBYN3JMQWRhSG9y?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):具身智能技术方案展示，社区传播。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-nvidia-443
+  date: 2026-12-27
+  dim: W8
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达“半银行化”争议：3900亿供应商锁单，需求泡沫还是战略远见？"
+  quote: "英伟达“半银行化”争议：3900亿供应商锁单，需求泡沫还是战略远见？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Saks4cEtURU9RZGwzTVloN3RiTkktSk1MRXVHRms0UkFZVWZYczJBeDJHR050QlFsU3VMZVRuVUh4TEpFV0hRV2hwYWtadFdRa2tCeFBNTk40LUtN?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):供应商锁单争议，涉战略与泡沫质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-nvidia-444
+  date: 2026-12-26
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "当 6 万张国产卡跑通万亿模型：DeepSeek V4 背后的算力迁移逻辑"
+  quote: "当 6 万张国产卡跑通万亿模型：DeepSeek V4 背后的算力迁移逻辑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE41b2JJWmdVUTAtOVZpN24xb0RQc3p6YWRaQlhXbzB4aHBHVnY2MGNScnlzaVd4Vy1XRWpzTnJSTmZhUzB6dnd2U0h0REdPS0JLNC01MUlTZm0xTlh6?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):国产替代算力迁移，威胁英伟达需求。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-445
+  date: 2026-12-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "新加坡指控英伟达前客户超速国际涉嫌非法获利，金额超1.62亿美元"
+  quote: "新加坡指控英伟达前客户超速国际涉嫌非法获利，金额超1.62亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi4AFBVV95cUxOM2hFMzdpZ2xXWDhEYlpTWTZMakFRNzRWdjhBTURsUDM4Ti1LUFRSOWUwd1RURlQxcGdOdWhHbnV0RllGRVJVd1Jra1VlZXBDaFIyMVNMbFJadEZYR3NYOUIwbmwxanhDU3FLOTI2QWxmMW5lZzdndWVMUE43TEdpaFI5aUl2Tk5MQ0lQVzFrTzBHSzdyaFhnVEtvSXFUMFFDUC1oTzJZOGdCU29QY0RVXzREZ0hMcG5JOTNsa0tfcVExcHlnbjF5Ukp4cDNicnZic2FwX0FEUjdRN0MwVVNIM9IB4wFBVV95cUxPNUFqcS1TYTZNVE1iYzBFSzh0MTN0N3RxWmR0TFRnV3V2OEJkU0prMHA3dVlFNkZ1SkFSczNZdGtHdGdFNjQ2aUQ0dHNLTGN3RVJqbTBKaXgteV9TQU5hSE9HejZvbm52dzN4aE5UNGJGT3hmZG9IdzNkVGhaRnlkMjA2R0QtenlVTlAtdW4talY2OEJZVS1QanFsZFdpZnlQM1VwVlVHVWJoVDBzYURqV05TNzBVNXkzY292ZFNBem1tb29YV19UVzJxcDZHS1g3Tloxcmd4WlgzZkFiRmxoTFpqQQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):新加坡刑事指控走私获利，涉监管风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-446
+  date: 2026-12-28
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia 晶片丑闻与 Megaspeed：新加坡率先提刑事起诉"
+  quote: "Nvidia 晶片丑闻与 Megaspeed：新加坡率先提刑事起诉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE85RGczRGh6VXVrN0duSS1zNVZmYUFtbTkyd2UtMjNZN00yc2tYdF9oUVhaR1JxSk9QT1BLYnBWVEx4Y00zbmpTNHZyVkJ2dW41T21ndklRaHZVUm1qdnZCUmZTTWVfRzTSAWxBVV95cUxQSkJIMnpfRkU1UEhwZ0Q4dnBvMGNNNzFGbkhjbkFEMVF4cHJIYkN3NlhxeTAyVGdjZWJKaTFpMTQwSjJsZEd0MmszMndYaTlxMFJsZGNnRm9vMFU2a1dHVFRhdFFsb0tKa0NoQjM?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):新加坡刑事起诉芯片走私丑闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-nvidia-447
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达最古老的盟友如何成为中国芯片走私的后门"
+  quote: "英伟达最古老的盟友如何成为中国芯片走私的后门"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxOOG1TczhrTkVfQUVBOWJhVDdsX2M4U2FXYnYxOUVtaTc1cVhhUEFaSlNFZDI5UldrTFBvanJxeVI5OHV4VlZTTkdpQ3BlaXl0cW0tS2ttNzcwMmZZY25rYllfMjJuWTg5NTFvT29PMXJTWkdPUmdETGZZM0MtRFlxV1hR?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):盟友成走私后门，出口管制负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-448
+  date: 2026-12-28
+  dim: W9
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Wedbush称，SpaceX的芯片建设将推动英伟达2027年的上行空间"
+  quote: "Wedbush称，SpaceX的芯片建设将推动英伟达2027年的上行空间"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNLTJEZlJhenQ0T2FMSjRSekRjOFA4WW56ZU9EUHp6Q2xmaldZeHpFWHFkQVRfbXI3cXlsN1B0SEF6Q3UzS1JuTEdSVXBzRU5LX29UQ01QMlVMRmsxejN6MHVjNjRkR2VPMmY0Rm9XV0V3cThINXM4b3dmVnBwbEltSmpqVlZfTGsxbU5Rbk1PYV9rb05aMHVJY1dyVWl6WnE0bUlZbHI0MzVyUEE?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):券商正面预期，非重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-449
+  date: 2026-12-28
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达进军芯片定制业务 挑战博通！"
+  quote: "英伟达进军芯片定制业务 挑战博通！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE03ZDlmZUpEWjVHTkx3ZlVXdDZCYTV0d3ViQlBYSThEY1hPcG01eXlLT2Z4d3pnOEw0MzFwSXNwTXVnTmFOVUc2S2VaQ3R5b21kdUE?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):英伟达拓展定制芯片业务，战略级动向但非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-450
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "斗山机器人携手英伟达（NVIDIA），发布“自主打磨机器人”"
+  quote: "斗山机器人携手英伟达（NVIDIA），发布“自主打磨机器人”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE9nUWd0Sm1QWGNOa01TSEszdW1PeEtYckVRdmpZSUJ4QUJpcGNQMU9ScFJuVkFQcjZoY1R6Vkx4ZzIwQTdYaUhrdFZtYmw1dTFMTk40?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):合作发布机器人产品，正面但影响一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-451
+  date: 2026-12-28
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Super Micro Is the Real Loser as Nvidia Takes On Its Biggest Customer, SpaceX"
+  quote: "Super Micro Is the Real Loser as Nvidia Takes On Its Biggest Customer, SpaceX"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxPNUJhbXFwYjFsS1dfQU41TGFVUHpWSFZzUFlLenExNGJubHNmVUwxVHpMOWdieHhkdm91Tm5OWEZWbXdtOFN5dXEzbWJYdktXU0hXUjhTVHRfNWREbmlKVmw1OUN0Ul9JcUdjYUtxVzh3bjJmWllyajZwZy1DWkR5aG13SnRodTg0T2hxc0dvUlBRTXRYS3hMWHZDcDk3UkhXSk81RmZyNTQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):英伟达与SpaceX直接竞争引发客户关系担忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-nvidia-452
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达开源新AI智能体 代码生成可编辑三维场景 - nVIDIA"
+  quote: "英伟达开源新AI智能体 代码生成可编辑三维场景 - nVIDIA"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5CRmtPY2dPWEFxUFdlWGhjak1tenNMci1zM1E1bXJhZWJqSW9DaVNzcXhqRGs3dEVIVjFadm5ZREl3bjdrSzY5N1pWUFRYa3VNM25pTVpsN0NTSW5OSXkyRQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):开源新AI智能体，技术进展正面但量级一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

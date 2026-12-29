@@ -253,3 +253,19 @@
   source_type: media
   note: "LLM 预分类建议(med):投关记录表，一般信息披露。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-28-qianxin-017
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "奇安信上线「AI 攻击风险雷达」，以AI攻击情报应对智能体自动化攻击时代"
+  quote: "奇安信上线「AI 攻击风险雷达」，以AI攻击情报应对智能体自动化攻击时代"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxOZFF2aWxsbFNvU09qZURBaW5DMTBNbHFHelhsdHJVNWUyWmVmeTFEX0N0VHo5WUpjRU5VYnE3VzNqYTg3SXFwWTFwN1RvUkNYUWxYMTM3WUthMXdqb2g2QWtaeFcwOGt6Z19LaVNubjRpeWdNZGplcG4tUGJURm5wVmRrTDR3Q2pIb2FwZw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):新产品上线，属实质产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

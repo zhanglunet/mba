@@ -3447,3 +3447,19 @@
   source_type: media
   note: "LLM 预分类建议(med):Kimi Flash新品实测，产品动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-27-kimichat-225
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Kimi K3.2 Flash 基准测试：AA 得分 44，每任务 $1.64"
+  quote: "Kimi K3.2 Flash 基准测试：AA 得分 44，每任务 $1.64"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTFBtakUwRGw0NGxDMUszU01OTlZ3VE5vNGRvM3pkLUlQRXBEZGtvbXZyampBeEtUX25TMV9KdDB1TVNpYUtfRW1oNU95TGFMRFdNSmF4R0hsclFSMkdySWVjZVJ4STFIVEpCRmRiRUpMdw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):第三方基准测试，一般信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
