@@ -4558,3 +4558,79 @@
   source_type: media
   note: "LLM 预分类建议(med):供应链去英伟达化趋势报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-27-deepseek-299
+  date: 2026-12-27
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "DeepSeek 太内耗？聊聊它的缺点、搭配与平替"
+  quote: "DeepSeek 太内耗？聊聊它的缺点、搭配与平替"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE80RURWajRXVzNIU3lWSE44ZjFURlBzWTU1STVVM3ItRVd0bXpEUUIzTXgzYnhUNGNtVlRpNnBjWGJyMHdUV3M2TkpMUGExdDlDbm41NEY2YlprUzNH?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):讨论产品缺点与平替，产品口碑负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-deepseek-300
+  date: 2026-12-28
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "中国AI民间逆袭传奇/邱立本"
+  quote: "中国AI民间逆袭传奇/邱立本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE5PS3FvNDQ0dE01V0E5R1Y4UnZPUks5ZW1aUVlyU3VOVFFqOHViWFN5TGZGajJnNnhPYnA3am5ia2hUMkM2S2k4UkpBUDk2ejBzUE0yUkV5ZDBUc29kQUplaHVBRkNxekthUE5j?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体正面叙事品牌影响力，观点性较强。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-deepseek-301
+  date: 2026-12-26
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Deepseek Harness 0.4.0-rc.1发布：新增会话全文搜索、辅助模型配置等功能-yeeyi"
+  quote: "Deepseek Harness 0.4.0-rc.1发布：新增会话全文搜索、辅助模型配置等功能-yeeyi"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE1BRHNBWTB0ZVMzZ0NmZE13cVQ5blZtWmppalMtSjhQRXNwMG90dHBsN1VXcXpnX25RV2ttRGtpSG9qLTNzaU9NOWpKdzN3ZFFnQ3NEdW13?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):工具版本更新，功能性进展一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-deepseek-302
+  date: 2026-12-28
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "DeepSeek首用华为芯片训练AI 中国企业寻求降低对英伟达依赖"
+  quote: "DeepSeek首用华为芯片训练AI 中国企业寻求降低对英伟达依赖"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5rQVRIcjdIWHFrdm1uR3kxYWdDb1BTeWRJdi1DQ19mRElKV1lhajBlR0xDa1poMmFleEh3XzFHOEVqY1ZrcEFxNXVfdU1rY1U5QkJIYi1yV2k3eUtUV1lhV2p0aTlGY1Q0YW5EOFM4b0lzVExiU3Y1QU5lSm9hU3M?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):供应链重大转向，国产芯片训练标志事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-deepseek-303
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek研究员自曝将失业 但仍努力教AI写程式"
+  quote: "DeepSeek研究员自曝将失业 但仍努力教AI写程式"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiREFVX3lxTE5KcWZwTEJveG1lYmN6ZXJ1VnFSTDhhOTlyYXo3U3hfWjBCVThpMlpIekw2NEktUzZfX2xhYzJYeEVKTXcx?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):员工观点性报道，反映AI人才冲击话题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

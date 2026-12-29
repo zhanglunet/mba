@@ -2066,3 +2066,19 @@
   source_type: media
   note: "LLM 预分类建议(med):行业趋势分析涉及品牌定位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-28-hermes-134
+  date: 2026-12-28
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "向太买包向佐爸爸陪同，爱马仕不舍撕膜，袁咏仪羡慕包柜"
+  quote: "向太买包向佐爸爸陪同，爱马仕不舍撕膜，袁咏仪羡慕包柜"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1Zd21BQjVFOUxOVDBQRlJNMkhlaU5TQ01FODIyMmZ1UnVhQkluWlp5aXNjR1RYV3EwUmtxOC1sWmxaakhXNDJ3akp6c1lpM01qeWJIN1daa3BxcEdWZVVHMFhvSExrQkpHOFV3YXJZZ0tQS3M?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):名人购包曝光品牌稀缺性话题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

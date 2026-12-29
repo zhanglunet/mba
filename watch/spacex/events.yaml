@@ -6833,3 +6833,79 @@
   source_type: media
   note: "LLM 预分类建议(med):大摩点名SpaceX为关键破局者。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-28-spacex-450
+  date: 2026-12-28
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "星舰实现全回收，中国商业航天还在算另一笔账"
+  quote: "星舰实现全回收，中国商业航天还在算另一笔账"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBLdUZDbGpCVzZYNEFFSkNYdERTZ3hHamZBZUNpYWNLeWFybi1qSkgxeVJZNXBvQ3pHTVR2WmdOaDlWU2RiaFVpc0J2ZU03Wi1fZ0t2Q3dkZHllN3k3?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [origin, leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):星舰全回收重大技术里程碑，影响行业格局。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-spacex-451
+  date: 2026-12-26
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "空叉的成功，乱了NASA的大计了吗？"
+  quote: "空叉的成功，乱了NASA的大计了吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqM2ExcUlRb3dMM1lTdkllX3dwR1ctQXNPeS1hMmIwa2dGcHVEYzdPOGl2WHg1VFg4bmlPdzU2SkM1a1Q4QUpGZjN3MlNjd0pUOTJRcnFnVVl3M1Ew?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):评论SpaceX对NASA计划的冲击，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-spacex-452
+  date: 2026-12-28
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "贝森特：马斯克与SpaceX将向新增400万个特朗普账户存入SpaceX股票"
+  quote: "贝森特：马斯克与SpaceX将向新增400万个特朗普账户存入SpaceX股票"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE1VUTg0T3FrV2JhODZoaHhFUDM4dEtaa3EwT3l4YTk4NUQyeExkOW5RNDg4TE1PRFNRZkxnTkp0bXlKb3VUb2ZzV0pvTjlGaDI5RXhyTlVMM0RHenhQUV9SRFd3aw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):SpaceX股票注入特朗普账户，涉政治关联。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-spacex-453
+  date: 2026-12-29
+  dim: W2
+  severity: P3
+  direction: neutral
+  direction_by: model-judged
+  title: "澳洲工程师喊话SpaceX砍掉筷子改用AGRS"
+  quote: "澳洲工程师喊话SpaceX砍掉筷子改用AGRS"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE5xS0ZyZDNPeENTQ1dKYmd2Vkl5bXAtZllseTk5WXc5aWo5S09fdVF2blZlcWJEMW9zdUtUTF8ydjY4YWlZSFlXR2VoUm9jX0haOUlCOGR5NUZvcldWQ2RSYjk4bTdkcl9UQ19ENlNTaHhMYmc?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):外部技术建议，轻微提及品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-spacex-454
+  date: 2026-12-29
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克的“AI捷径”：英伟达(NVDA.US)折扣与优先供货，SpaceX(SPCX.US)算力竞速抢占先机提供者智通财经"
+  quote: "马斯克的“AI捷径”：英伟达(NVDA.US)折扣与优先供货，SpaceX(SPCX.US)算力竞速抢占先机提供者智通财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE11Mjc1Uk5mWkFBOExNejU1WktaQVhfOGdTRmg0c2NmQUdZdHBFWmN4dldnT2t3QkRwaHdab2xUTmNrUE5neGRtUVJ2bGh3YjR2dkYzRHNNVWdpejNGZlpUbHUwWXk0V0l6Y1J6NFVzU04?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):算力采购传闻，涉战略布局但未经证实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

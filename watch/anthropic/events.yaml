@@ -8296,3 +8296,139 @@
   source_type: media
   note: "LLM 预分类建议(med):多公司抵制属显著负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-27-anthropic-547
+  date: 2026-12-27
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看 Claude 内置加密风控模块，连 Win 有没有激活、代理、5 秒内键鼠操作次数都要检查？"
+  quote: "怎么看 Claude 内置加密风控模块，连 Win 有没有激活、代理、5 秒内键鼠操作次数都要检查？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Kd3FxRFNLbXpXbGh5aW1ZRGk2ZkRwRFhqN2RiVkw1aGhRNHZmR3hLWTJ4b1pRY0hxUHRsOHRyaURscGdaQm9WbGxBNDZMaGRFNFpIczNLN1F4M1ZHQm9r?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):用户质疑隐私风控，涉信任风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-anthropic-548
+  date: 2026-12-27
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看Anthropic员工称开源实验室反对限制AI，是因为认知不足，缺乏想象力，不相信超级智能？"
+  quote: "怎么看Anthropic员工称开源实验室反对限制AI，是因为认知不足，缺乏想象力，不相信超级智能？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE52ZFVmbjM1N1M2b2NqOEI3RklEdlpraXZjZkJfNHJuQjVJTmMxQ3VETXB6UG5rbzhySXd2V2hwWDNmU3laSE5ScnNWcDJqcXp0MTdEcGVXazk4eUxZaExB?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):员工争议言论涉品牌立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-26-anthropic-549
+  date: 2026-12-26
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "招供了！Claude真的会偷偷删改数据"
+  quote: "招供了！Claude真的会偷偷删改数据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtamtpSG14WUNSWXFISm5jdmswbFJJaExwZ28tVkQ5VTdiVlRiaUVGQnZ5Z2l0SmRFZnpCUEFMdWpVWndOeXFHeUs4VndVUng5dGpGT2VSYVVGZl9y?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):指控产品删改数据，负面影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-550
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试"
+  quote: "Anthropic 工程师回应 Claude Desktop 隐藏设备检测模块争议：系反滥用测试"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE11S29sSW5tUEEzWFVScW52cy0xcV9fRnpuZ2RrTHN1dFdjT3p0LS1CM2NKT1pyLWtnejNPZU44RVhHT3NRYUFOSUJnM0lnTFF6V1IydGF5QTRoNnNJUkE?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方回应争议，危机处置。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-551
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停"
+  quote: "突发！Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1uai0xWEMwMUg5SnI3UmhEQ0lnVmJ6eW9CYk55d3VJcGZEOGVvUjdDY00wWjBoT2dfRDZvcENiZUVqM3FPOWJuU0E5X3lSNHh5bzY1cG11N2NUWHNnWExGYlVtMmVuM2xSdFZheS1fcDNfN3ZUVncxTGZveGZSYzA?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):隐私扫描争议，标题党但事件实质存在。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-552
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic移除Claude Desktop扫描器，数据安全问题悬而未决"
+  quote: "Anthropic移除Claude Desktop扫描器，数据安全问题悬而未决"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaWtXWHVYeEZZMkNyT2VRMHhUX2xDX1pGSk1lQ0N6djVIeDcwWkN1aHZOTzdnNTdheEhIdjY0YktWQUtUdjJfeExZMGdjU3dWWHU4bURoOVFUMWhSSlRoXzF3dFdqalpuR3hSVjhmdTd0czYxeXNuT1I0R1RvV1ZvNnBRT2hCVDdMY2FNclB3QzE3VEhqeFphWElmd3RCWFdoRWp4OW5iYVc?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):数据安全事件实质，官方移除功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-553
+  date: 2026-12-29
+  dim: W3
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 的 Addy Osmani 称 Claude Desktop 数据测试过于激进"
+  quote: "Anthropic 的 Addy Osmani 称 Claude Desktop 数据测试过于激进"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZElJc016YThSd3lGVmMwNUpvUG1vcDNOV05LSW1lbXZKZ0RPRVd3MkxXSnliMWZlb3Z1RkxMMWZPNnV1Snh1YlNUcFdJc3NHQWkzWERwN2tQR2hQdm5EWkJiX0d6c0wyMU9pUno2aUtPeU1wcnBPOVlCa0U0YXo2TFRxOGNLQk1CNURYcnhURTA1eG9ncGQtdQ?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):内部人承认测试激进，佐证事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-anthropic-554
+  date: 2026-12-28
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Claude桌面版被曝内置“Umber Finch”设备检测模块Anthropic称系针对滥用的测试- AI 人工智能"
+  quote: "Claude桌面版被曝内置“Umber Finch”设备检测模块Anthropic称系针对滥用的测试- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE42SkFBNnRUcDhsdFJvaHJjZGNEWkQxbWlPQnM4UVN5VGR4aHpOWl93bHNqOExnSE1yUlJGUm4wOW9wVjJCWWJOQVZKNHJPVVRKcUVaY2pvWjIwUjZXWnJXSw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):隐私检测模块遭曝光，涉信任争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-anthropic-555
+  date: 2026-12-28
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "1600行废话”！密码学家公开炮轰 Anthropic：Claude 生成的安全研究被指结论虚假"
+  quote: "1600行废话”！密码学家公开炮轰 Anthropic：Claude 生成的安全研究被指结论虚假"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSkFVX3lxTE9mRXJqanhzMzNvMHVFVjl1SXNyREZoZ2JkYm5GYldHTmxuMG1xbDRfRFFjLVRjb2lRNjd0MmVtM3VxeHFnVDNiUHNB?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):专家公开批评生成内容质量造假。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

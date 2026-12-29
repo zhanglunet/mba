@@ -6585,3 +6585,64 @@
   source_type: media
   note: "LLM 预分类建议(high):产品缺陷客服回应不当，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-28-apple-434
+  date: 2026-12-28
+  dim: W5
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "新款坦克300首次OTA升级 新增Apple CarPlay"
+  quote: "新款坦克300首次OTA升级 新增Apple CarPlay"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE56TVBTSVNJU1JJV190ZDdWMVpxVTNxLVBaaUNwOU5lam5jbktObFU4U1dqcllocGNGakNtUk9BZVJnSjYwZnN3Y0NJOGVlakNEYWgxNXRYX0otdWtqYmFGMkRGREJkRm5YREVVT05OblNhcFRRRnlWaktsOUhFdw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):CarPlay生态扩展至坦克300。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-apple-435
+  date: 2026-12-28
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "苹果iPhone 18、18e、Air 2有望3月齐发- Apple iPhone"
+  quote: "苹果iPhone 18、18e、Air 2有望3月齐发- Apple iPhone"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1vaERMZnAtdzlNeE5UaXN6T3haaXAtMWFnd0ZHcXdwak4talMtazlBVEw2YW9DM2dlYkEzbkJ1eTQ0WjRVLTNtR3c0eXFUZXY2RWFSRFhld3BmdFNMa05BRA?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):iPhone新品发布节奏传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-apple-436
+  date: 2026-12-28
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Apple公布2027年日本新年初售，最高赠4.8万日元礼品卡，购iPhone送达摩AirTag"
+  quote: "Apple公布2027年日本新年初售，最高赠4.8万日元礼品卡，购iPhone送达摩AirTag"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxQcm9aa25XRDByTUN5dWxnMmRDWURMeWVTQkFWRzRhWWdOSV9rUGZvT00xQ2lWWmlIeTYydWhjZEE4aFJ2TXJqRWZXUThLLVlPczZVZ1E2S0d2TUxPbE9wa1BIcjZEdzlWdDVFUzdlcVFvOUllUDU1aEFRMDRudkpfaFFIZUJNTjB0TnZjNnJWTWJuX3Q1ckFaZXBodWc?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Apple日本促销活动官宣。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-apple-437
+  date: 2026-12-28
+  dim: W4
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "蘋果收緊Apple帳戶跨區 切換中國增90天限制"
+  quote: "蘋果收緊Apple帳戶跨區 切換中國增90天限制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiakFVX3lxTFBVVl9UaUFOeU5nWFlvelVmeVI5aUNBVjNfemhEYm1CaTVodmFVYlNIckd5ckp3Nkw0WU5xVVNLNlUzMHZ6MGkzem9NRzdScngxZkVKTWxuM2tORXFrUGVzU1g0TGFKQnc4YUHSAWdBVV95cUxQaFloRUtyZm1Sa0FqblozRE1TVTZoVkdZclludk56RnJuNzF0czdxUG9mWURWZzNWZnhhRFZVamdVS3V5WVhyZHlUNk5kdEhxLUx5cTZMRTNuTGtjT3QzU19IeExJcmtv?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [identity, leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):帐户跨区收紧政策影响用户体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -5920,3 +5920,64 @@
   source_type: media
   note: "LLM 预分类建议(med):宽屏新机发布日期确定，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-28-huawei-390
+  date: 2026-12-28
+  dim: W2
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "有线无线都能打，华为星芒 O1 Pro 快充实测：大电池也有高效率"
+  quote: "有线无线都能打，华为星芒 O1 Pro 快充实测：大电池也有高效率"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBTaTBvRFdGWURicHJQY2dsZFRFejFCZWlnYkdsdGVfeWJpWm5RekVqN0h3Vm5Wb1I1RHJYbTZNYmc4ZW9pWnpiTlBJRGc2QWIxejNIQ1g5b2k2TGJS?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):产品实测软文，正面口碑但信息量低。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-huawei-391
+  date: 2026-12-28
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为OceanStor Dorado全闪存存储获得2026年Gartner® Peer Insights™ 主存储平台 “客户之选” - 华为"
+  quote: "华为OceanStor Dorado全闪存存储获得2026年Gartner® Peer Insights™ 主存储平台 “客户之选” - 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE9OVVgxWHI4cG9TRXJsbkh6bWZqNUh4MHFZc3pITVRtMTRVYnRMem5ZSnEtZExwNE4zaWM0bUd0N2lZbTVwX0xVallaVnhYTXJTQlBNblFXOTNkSFhqZEtMZkZXQUdabjFrNVAw?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):获Gartner客户之选，第三方权威认可。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-huawei-392
+  date: 2026-12-28
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为专利曝光应对美国限制的“备用方案”：不依赖浸没式光刻也有望冲击1.4纳米级芯片- Huawei 华为"
+  quote: "华为专利曝光应对美国限制的“备用方案”：不依赖浸没式光刻也有望冲击1.4纳米级芯片- Huawei 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBsb3RmT05NQVpnX2htdTZrcnU1VWh3WW82Rm9uYlZ4SXRKYTlLeFl5Q2MybVIxT0w3SThQWTEzT2dGWFRDb1ByNjIwWUdKT3lZc0VoUVI1OGdKN1NjMnRSWA?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):技术专利突破，涉制裁应对，显著正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-huawei-393
+  date: 2026-12-27
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为途灵平台入选工信部装备中心2026年度汽车技术"
+  quote: "华为途灵平台入选工信部装备中心2026年度汽车技术"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5Tb21jTWRCRksyeTBydmVmaGZEZGZSWVI0cEJyci0wVzYwSGZHUnpua3hVQmVDaHpZVWpfdmxNSG1LQlBISzIxdUZUbFZ4eDRzVTAwNEhzYzNUdEU?oc=5
+  fetched_at: "2026-12-29T02:39:24Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方机构技术认可，一般正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
