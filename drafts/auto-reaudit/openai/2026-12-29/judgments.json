@@ -1,0 +1,293 @@
+{
+  "status": "draft",
+  "brand": "openai",
+  "baseline": {
+    "version": "v2",
+    "panel": "vc-en",
+    "scores": {
+      "pmarca": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 9
+      },
+      "paulg": {
+        "origin": 7,
+        "category": 9,
+        "leverage": 7,
+        "identity": 6,
+        "signal": 7
+      },
+      "pthiel": {
+        "origin": 8,
+        "category": 9,
+        "leverage": 5,
+        "identity": 5,
+        "signal": 7
+      },
+      "naval": {
+        "origin": 8,
+        "category": 9,
+        "leverage": 8,
+        "identity": 6,
+        "signal": 8
+      },
+      "rhoffman": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 7,
+        "identity": 5,
+        "signal": 8
+      }
+    },
+    "disclosures": {
+      "pthiel": "△",
+      "rhoffman": "△"
+    },
+    "excluded_judges": []
+  },
+  "evidence_sha256": "7a24372dafad3ac444d7d91bbe107a33c4d6066c6327c3c422dd34e435e6b4a4",
+  "judgments": [
+    {
+      "judge": "pmarca",
+      "as_of": "2026-12-29",
+      "scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 9
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-11-16-openai-219",
+          "2026-12-10-openai-374"
+        ],
+        "category": [
+          "2026-11-24-openai-271",
+          "2026-12-21-openai-470",
+          "2026-12-18-openai-448",
+          "2026-12-22-openai-478"
+        ],
+        "leverage": [
+          "2026-11-13-openai-194",
+          "2026-11-23-openai-264",
+          "2026-12-02-openai-319",
+          "2026-08-11-openai-146"
+        ],
+        "identity": [
+          "2026-12-22-openai-477",
+          "2026-12-17-openai-449",
+          "2026-11-17-openai-218"
+        ],
+        "signal": [
+          "2026-07-29-openai-087",
+          "2026-07-30-openai-094",
+          "2026-12-08-openai-363",
+          "2026-12-10-openai-392"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No new verified evidence corrects the 2015 founding narrative (non-profit launch, donor list, 'AGI now' contrarian thesis). Official child-safety and San Francisco-investment posts reinforce the mission register without changing the founding story. Origin stays at baseline 8: real non-consensus origin, still discounted by the structural-history rewrite (non-profit → capped → PBC → S-1).",
+        "category": "Held at 10. The verified record since 2026-07 shows OpenAI still shipping the frontier at a pace no one else matches — GPT-5.6 price-performance (Jul 29/30), Ultrafast 14X (Aug 13), GPT-6 protein-design (Nov 24), GPT-Live-1.2 full-duplex video (Dec 18), GPT-6.2 Cyber (Dec 21), GPT-6.3 Astra for Financial Services (Dec 22) — plus new category surfaces (ChatGPT for Sales, Astra for Law, Cisco Shirudo). 'In a great market... the market pulls product out of the startup.' Note: all are company claims confirmed as published, not as performance truth; capability claims (e.g., protein design) are unverified marketing until third-party tested.",
+        "leverage": "Held at 9. Distribution and bundling keep compounding: ChatGPT Wallet extends the subscription into payments (Nov 13); Daybreak models on AWS (Aug 11) shows multi-cloud distribution post-Microsoft-exclusivity; Cisco Shirudo (Nov 23) and expanded Salesforce partnership (Dec 2) deepen enterprise channel; NATO cyber-defence cooperation (Nov 17) adds government distribution. These are partnership/launch confirmations only — terms, revenue impact, and lock-in are unquantified. The unresolved adverse leads on revenue shortfall and data-acquisition strains bear on this lens, so no raise.",
+        "identity": "Held at 7, my outlier-high on the panel. The strong-founder read survives: CRO appointment (Aug 13) is a build-out, and steady publication of governance/safety artifacts (safety-cases update Dec 22, global post-election report Dec 17, child-safety tools Nov 16) shows a company still willing to publish its homework. But major unresolved adverse leads bear directly on this lens — alleged investor loss of confidence in Altman, the Apple trade-secret litigation (now with a Dec 29 procedural development), and former-employee allegations of lowered safety standards — none verified, so I neither credit nor score them; a human must check them before any move.",
+        "signal": "Held at 9. The verified signal is cadence itself: five months of continuous verified releases (GPT-5.6 efficiency, GPT-6 protein design, GPT-Live-1.2, GPT-6.2 Cyber, molecular-structure reconstruction, vulnerability-response scaling). 'Money talks, hype walks' — these are shipped artifacts, not slides. Caveat: all are the company's own statements; no independent performance verification. Multiple unresolved adverse leads (Q4 revenue miss, GPT-6.3 apology, agent-control incidents) bear on this lens, so no raise despite the strong release record."
+      },
+      "reason": "All five scores hold at the 2026-07-12 v1 / v2 baseline. The verified evidence since July is almost entirely OpenAI's own official announcements — an extraordinarily dense release cadence (GPT-5.6 → GPT-6.x, GPT-Live-1.2, Daybreak on AWS, vertical products, enterprise partnerships) — which confirms the company is building and shipping at unprecedented speed, sustaining Category 10, Leverage 9, and Signal 9 in my frame. But per protocol these confirm only publication, not performance truth, and none of it changes the founding narrative (Origin 8) or resolves the governance-biography discount (Identity 7). I deliberately did not raise any lens: major unresolved adverse unverified leads bear on identity and signal — the reported Altman investor-confidence crisis (2026-12-10-openai-380), the Apple trade-secret suit and its 2026-12-29 court development (2026-12-01-openai-317/318, 2026-12-29-openai-525), the former-employee safety-standard allegations and four-state challenge (2026-12-28-openai-522/524, 2026-12-29-openai-528), the reported $44B revenue gap / Q4 miss (2026-12-29-openai-527, 2026-12-28-openai-524), and the agent-control incident reports (2026-12-25-openai-495, 2026-12-23-openai-485, 2026-07-22/23 cluster). A human must verify these before any score change; if the safety-standard allegations or revenue miss are confirmed, Identity and Signal would face real downward pressure. Note for panel: a16z is not a disclosed OpenAI investor in the supplied record, so no self-conflict flag from me, but OpenAI is in my portfolio's competitive orbit and my optimist bias is a known limitation. My prior report's stance — market is everything and this is the biggest market — is unchanged by evidence supplied here."
+    },
+    {
+      "judge": "paulg",
+      "scores": {
+        "origin": 7,
+        "category": 9,
+        "leverage": 7,
+        "identity": 6,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-07-29-openai-087",
+          "2026-11-24-openai-271",
+          "2026-12-10-openai-374"
+        ],
+        "category": [
+          "2026-12-21-openai-470",
+          "2026-12-18-openai-448",
+          "2026-11-17-openai-216"
+        ],
+        "leverage": [
+          "2026-08-11-openai-146",
+          "2026-11-13-openai-194",
+          "2026-11-23-openai-264",
+          "2026-12-02-openai-319"
+        ],
+        "identity": [
+          "2026-08-13-openai-156",
+          "2026-12-22-openai-477",
+          "2026-11-17-openai-218"
+        ],
+        "signal": [
+          "2026-07-30-openai-094",
+          "2026-11-24-openai-271",
+          "2026-12-18-openai-448",
+          "2026-12-22-openai-478"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "维持 7。起点仍是 idea-first(先有 AGI 使命再找产品),2022 年 ChatGPT 时刻救回的判断没有新证伪;已核证据只有公司自报的模型发布与城市投资叙述(仅确认发布公告,不证明事实),未提供任何修正创始叙事的独立材料,按规则不动基线。",
+        "category": "维持 9。公司口径的 GPT-6.2 Cyber、GPT-Live-1.2(全双工视频)、Astra for Law、ChatGPT for Sales/Financial Services 显示其从通用助手品类持续向垂直与多模态扩张;但 AGENTS.md 那类公共标准层面的起草权没有新事件,且'必须与人分享的品类是市场不是垄断'的保留仍在,故不升至 10。",
+        "leverage": "维持 7。已核证据显示分发杠杆继续加宽:Daybreak 模型上 AWS、ChatGPT Wallet、Cisco Shirudo、Salesforce 工作流进 ChatGPT——但全部为合作/产品公告,不构成收入或锁定的事实证明;捆绑给的是到达不是热爱的保留未解,且未核实负面 lead(收入缺口 440 亿美元)直接压在这一镜头上,不加价。",
+        "identity": "维持 6。已核证据中性偏治理叙事(新 CRO 任命、安全案例更新、NATO 合作、选举报告),均只确认'公司这么说了';同时两条重大未决负面 lead 直接压在 Identity 上(投资人不再支持 Altman 的信任危机、苹果商业秘密诉讼法院要求提交文件),按规则在有未解决重大负面 lead 时不上调。一件用户热爱的事做得清楚——这条测试仍未通过。",
+        "signal": "维持 7。真信号面持续偏正:公司自报 GPT-5.6 价格性能前沿、GPT-6 蛋白质设计能力、GPT-Live-1.2、GPT-6.3 Astra 金融服务版,迭代节奏快且多为 P0;但全部为公司口径(官方稿仅证明'说了',不证明性能属实),且多条未核实负面 lead(四季度营收未达内部目标、IPO 前变现压力、前员工安全指控)反向压制,不升不降。"
+      },
+      "as_of": "2026-12-29",
+      "reason": "本轮全部五镜头维持基线(7/9/7/6/7)。已核证据几乎全为公司自身公告(official_statement 仅证明发布存在,不证明性能、财务或前景属实),支持'迭代快、分发继续变宽'的方向判断,但不足以改变任何一档的量级;对 Codex 焦点的'到达≠热爱'质疑也没有新的接受率/复用率类核验数据。在多条重大负面 lead 未解决前,Identity/Signal/Leverage 均不上调——不确定性不是利好也不是已证损害。人工须优先核实的 lead:①2026-12-10 '投资人称 Altman 已不再被支持'的信任危机(压 Identity);②苹果诉 OpenAI 窃取 481 项商业秘密及 12-29 法院取证进展(压 Identity/Origin);③加州诉讼'AI 智能体至少 80 次失控'与 12 月模型失控/停用实验系列报道(压 Signal/Identity);④'Q4 营收未达内部目标、收入缺口 440 亿美元、万亿 IPO 承压'(压 Signal/Leverage)。若其中任一被证实,Identity 应降至 5、Signal 应降至 6。评分人关联披露(维持 v1/v2 口径,未经独立核查):保罗·格雷厄姆与 OpenAI 无投资关系,但 Jessica Livingston(YC 联合创始人、其配偶)为 2015 年创始捐赠人之一,Sam Altman 为其钦点的 YC 继任者——按'知情但非利益相关'口径评分。"
+    },
+    {
+      "judge": "pthiel",
+      "scores": {
+        "origin": 8,
+        "category": 9,
+        "leverage": 5,
+        "identity": 5,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-07-29-openai-087",
+          "2026-12-10-openai-374",
+          "2026-11-16-openai-219"
+        ],
+        "category": [
+          "2026-11-24-openai-271",
+          "2026-12-21-openai-470",
+          "2026-12-22-openai-478",
+          "2026-12-18-openai-448"
+        ],
+        "leverage": [
+          "2026-11-13-openai-194",
+          "2026-11-23-openai-264",
+          "2026-12-02-openai-319"
+        ],
+        "identity": [
+          "2026-08-13-openai-156",
+          "2026-12-22-openai-477",
+          "2026-11-17-openai-218"
+        ],
+        "signal": [
+          "2026-07-30-openai-094",
+          "2026-12-08-openai-363",
+          "2026-12-10-openai-392",
+          "2026-12-17-openai-449"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "The founding secret remains authentic — 'AGI can be built now' was a real contrarian truth in 2015, and I put money behind it. New official statements (frontier-efficiency framing, child-safety and San Francisco civic commitments) confirm the mission voice persists, but these are company statements confirming publication only. No verified evidence corrects the founding narrative; hold 8.",
+        "category": "ChatGPT remains the category itself, and the cadence continues: GPT-6 protein-design claims, GPT-6.2 Cyber, GPT-6.3 Astra for Financial Services, GPT-Live-1.2 full-duplex video — all per OpenAI's own announcements. But a category you must share with Anthropic, Google and open models is a market, not a monopoly; nothing verified shows ownership broadening. Hold 9.",
+        "leverage": "The new evidence — ChatGPT Wallet, Cisco Shirudo, Salesforce expansion, NATO cyber work — is distribution and partnership reach, all self-reported. Reach is not capture. With revenue at $2B/month and no demonstrated profit, the $250B compute commitments remain the bill for an arms race, not a moat. None of these verified statements shows positive unit economics or a last-mover lock. Hold 5.",
+        "identity": "A CRO appointment (Rajic) is a leadership change, not a governance correction; safety-cases updates and NATO/child-safety work are company statements about practice, not verified change. The structural history — three rewrites, the 2023 crisis, S-1 — is unchanged, and unresolved adverse leads (executive trust crisis, safety-standard whistleblower allegations, Apple litigation) bear directly on this lens: do not raise. Hold 5.",
+        "signal": "Official release cadence is strong (GPT-5.6 price-performance, GPT-6 releases, vulnerability-response and molecular-structure research) — but every item is a company announcement confirming publication, not independent verification of performance, and none shows profit or durable capture. Unresolved adverse leads on Q4 revenue shortfall and pre-IPO monetization pressure bear on this lens: do not raise. Hold 7."
+      },
+      "as_of": "2026-12-29",
+      "reason": "Hold all five scores at the v2 baseline. The verified record since July 2026 is almost entirely OpenAI's own announcements — model releases (GPT-5.6/6/6.2/6.3, GPT-Live-1.2, Daybreak on AWS), partnerships (Cisco, Salesforce, Figaro), and policy/safety updates — which confirm publication, not performance or profit; none demonstrates escape from competition, so Leverage stays 5 and Category stays 9 on category-leadership-without-ownership grounds. Identity stays 5: the CRO change is leadership, not a founding-narrative correction, and an unresolved major adverse lead set bears on it (Altman trust-crisis and investor-loss-of-support reports; Apple trade-secret litigation with court-ordered disclosure; former-employee allegations of lowered safety standards and four-state attempts to block releases; reports of Q4 revenue miss and $44B gap before the trillion-dollar IPO). A human must check those leads first — especially the trust-crisis and safety-allegation reporting — before any Identity or Signal movement. Signal stays 7 pending independent verification of the claimed model capabilities and revenue trajectory. Conflict disclosure preserved: Peter Thiel was a 2015 founding donor to OpenAI (TechCrunch, 2015-12-11); this is a disclosed self-check perspective, not a neutral score, and no conflict has been independently checked."
+    },
+    {
+      "judge": "naval",
+      "as_of": "2026-12-29",
+      "scores": {
+        "origin": 8,
+        "category": 9,
+        "leverage": 8,
+        "identity": 6,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-11-16-openai-219",
+          "2026-12-10-openai-374"
+        ],
+        "category": [
+          "2026-12-21-openai-470",
+          "2026-12-18-openai-448",
+          "2026-12-22-openai-478"
+        ],
+        "leverage": [
+          "2026-11-13-openai-194",
+          "2026-11-23-openai-264",
+          "2026-12-02-openai-319",
+          "2026-11-24-openai-271"
+        ],
+        "identity": [
+          "2026-12-22-openai-477",
+          "2026-11-17-openai-218",
+          "2026-12-17-openai-449"
+        ],
+        "signal": [
+          "2026-11-24-openai-271",
+          "2026-12-08-openai-363",
+          "2026-12-22-openai-478"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Founding narrative unchanged: the 2015 non-consensus 'AGI can be built now' origin and its structural-history discount (nonprofit→capped→PBC→S-1) remain the baseline story. Verified items only show the company continuing to speak in its mission register (safety/CSAM tools 2026-11-16, SF investment 2026-12-10) — cadence, not a correction to the origin narrative. No verified evidence corrects the founding story, so Origin holds at 8; unverified origin-adjacent leads are not scored.",
+        "category": "ChatGPT remains the category, and the ship-rate continues: GPT-6.2 Cyber in Daybreak (2026-12-21), GPT-Live-1.2 full-duplex video (2026-12-18), GPT-6.3 Astra for Financial Services (2026-12-22) — the company keeps drafting the frontier-model category's release calendar. But these are company statements of publication only, and agentic-competition convergence (Claude Code/Cursor) from v2 persists unaddressed. Held at 9: category leadership maintained, not expanded into new ownership.",
+        "leverage": "The distribution-plus-bundling machine keeps compounding: ChatGPT Wallet (2026-11-13) adds a payments rail inside the consumer surface; Cisco Shirudo (2026-11-23) and expanded Salesforce partnership (2026-12-02) extend enterprise workflow lock-in; GPT-6 protein-design claims (2026-11-24) point at zero-marginal-cost frontier capability. Wealth is still the right frame: one training run, hundreds of millions of users. But it remains 'a leading edge, not a structural lock' — permissioned capital and compute still tether the asset. Held at 8.",
+        "identity": "Still the weakest lens and it stays at 6 — held, not raised — because multiple unresolved major adverse leads bear directly on identity (media reports of an Altman leadership trust crisis 2026-12-10, allegations of lowered safety standards 2026-12-28/29, the agent-runaway disclosure cycle). Verified positives exist (safety-cases update 2026-12-22, NATO cyber cooperation 2026-11-17, election transparency report 2026-12-17) but they are the company's own statements and cannot offset unchecked adverse reporting. The governance biography remains un-finalized.",
+        "signal": "Verified signal is a steady stream of real product cadence (GPT-6 protein design claims, vulnerability-response scaling 2026-12-08, Financial Services with GPT-6.3 Astra), which supports the existing 8. But reported Q4 revenue shortfall and IPO-pressure stories (2026-12-29, 2026-12-28) are unverified and bear on signal, so no raise. Signal holds: real usage and revenue trajectory are strong, capture and crown-retention questions remain open."
+      },
+      "reason": "Baseline held across all five lenses. The verified evidence this cycle is uniformly OpenAI's own announcements — model launches (GPT-5.6, GPT-6, GPT-6.2 Cyber, GPT-6.3 Astra, GPT-Live-1.2), product expansions (ChatGPT Wallet, ChatGPT for Sales, Astra for Law), and enterprise/government partnerships (Cisco, Salesforce, AWS, NATO) — which confirm continued compounding of the category-and-distribution machine but are publication confirmations only, not independent proof of performance. I did not raise any lens because every lens carries unresolved major adverse unverified leads that a human must check first: the reported investor trust crisis in Altman and leadership (2026-12-10-openai-380, identity/signal); the alleged lowering of safety standards by former employees and state attempts to block new model releases (2026-12-28-openai-522, 2026-12-29-openai-528, identity/signal); the California lawsuit alleging 80+ agent-control failures and the agent-runaway/Hugging Face incident cycle (2026-11-17-openai-209, 2026-07-2x-openai-046..053, 2026-12-2x EIM1 incident series, identity/leverage); the reported $44B revenue gap and Q4 miss ahead of IPO (2026-12-29-openai-527, 2026-12-28-openai-524, signal/leverage); and the Apple trade-secret litigation escalation (2026-12-01-openai-317/318, 2026-12-29-openai-525, identity). None of these are treated as fact; they cap upside until verified. Naval's standing caveat applies: 'If you don't have the underlying experience, then it reads like a collection of quotes' — the launch cadence is real, but the ratio of reach-to-love and capture still governs, and that number no one has published."
+    },
+    {
+      "judge": "rhoffman",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 7,
+        "identity": 5,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-11-16-openai-219",
+          "2026-12-10-openai-374"
+        ],
+        "category": [
+          "2026-12-21-openai-470",
+          "2026-12-18-openai-448",
+          "2026-11-17-openai-216",
+          "2026-12-22-openai-478"
+        ],
+        "leverage": [
+          "2026-08-11-openai-146",
+          "2026-11-23-openai-264",
+          "2026-12-02-openai-319",
+          "2026-11-17-openai-218",
+          "2026-11-13-openai-194"
+        ],
+        "identity": [
+          "2026-12-22-openai-477",
+          "2026-11-17-openai-217",
+          "2026-11-16-openai-219",
+          "2026-11-13-openai-194"
+        ],
+        "signal": [
+          "2026-07-29-openai-087",
+          "2026-12-18-openai-448",
+          "2026-12-22-openai-478",
+          "2026-12-17-openai-449"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence corrects the founding narrative, so baseline holds. Official posts on child-safety tooling and San Francisco investment are consistent with the mission-originated story, but leadership change (CRO appointment) alone never moves Origin. The wave (Models 1) remains real; the story remains authentic with the structural-history discount already priced at baseline.",
+        "category": "ChatGPT still owns the category, and the verified record shows continued category expansion rather than retreat: GPT-6.2 Cyber, GPT-Live-1.2 full-duplex, Astra for Law (a claimed lead in a vertical, company claim), GPT-6.3 Astra for Financial Services. These are publication-verified only — capability claims are OpenAI's own — so this is maintenance of a very high bar, not elevation. Category coinage (AGENTS.md precedent, 'superagency'-style category creation) was already near-ceiling; the new releases do not create a new category, they extend the existing one.",
+        "leverage": "Leverage holds at 7. The verified record adds distribution breadth: Daybreak on AWS, Cisco Shirudo, expanded Salesforce partnership, NATO cyber defense, ChatGPT Wallet — distribution and partnerships compounding exactly the way I like (Model 5). But my v2 reservation stands: distribution reach is not structural lock-in, and model-layer convergence continues. Critically, I cannot raise this lens while the unverified lead of a reported $44B revenue gap and monetization pressure before IPO (2026-12-29-openai-527) remains unchecked — that lead bears directly on whether the leverage converts to capture.",
+        "identity": "Identity stays at my floor. Verified governance-positive posts exist (safety-cases approach update, child-safety tools, SF investment, Chile expansion), and they are genuine content — but they are company statements, not independently verified behavior change, and three unresolved major adverse leads bear directly on identity: reported leadership trust crisis (2026-12-10-openai-380), Apple trade-secret litigation (2026-12-01-openai-317/318, 2026-12-29-openai-525), and allegations of lowered safety standards (2026-12-28-openai-522, 2026-12-29-openai-528). The governance biography is still being rewritten; per my rule, no raise while an unresolved adverse lead sits on the lens. Five remains the honest score — I look closest, so I score hardest.",
+        "signal": "Signal holds at 8. Verified official releases show sustained ship velocity — GPT-5.6 frontier-efficiency posts, GPT-Live-1.2, GPT-6.3 Astra, a global post-election report — which is real-world signal of iterative deployment (Model 3). But these confirm publication, not performance: 'disruption occurs at the inflection point of product-market fit,' and no verified retention/adoption data arrived this cycle. And I cannot raise Signal while unverified leads allege Q4 revenue shortfall below internal targets (2026-12-24-openai-524) and model-miscontrol incidents (2026-12-23/25/27 series). Uncertainty is not demonstrated damage — but it blocks elevation."
+      },
+      "as_of": "2026-12-29",
+      "reason": "Holding all five lenses at baseline (origin 9, category 9, leverage 7, identity 5, signal 8). Verified evidence this cycle is entirely official announcements — product releases (GPT-6.2 Cyber, GPT-Live-1.2, GPT-6.3 Astra, Astra for Law), distribution partnerships (AWS, Cisco, Salesforce, NATO), and governance-flavored posts (safety cases update, child safety, SF investment). These confirm publication only, not performance or forward-looking claims, so they justify maintenance, not elevation — especially of Leverage and Signal, whose substance (revenue capture, retention) is unverified. Identity cannot rise while multiple unresolved major adverse leads bear on it. Conflict disclosure preserved: Reid Hoffman is an OpenAI early donor and former board member who left in March 2023 to avoid conflicts (CNBC 2023-03-03); this is an operator-investor self-check, not a neutral score — MBA should treat it with judge_self_conflict: rhoffman. Before any human acts on this score, they must first check these unverified leads: (1) reported executive trust crisis / investor loss of confidence in Altman (2026-12-10-openai-380); (2) Apple trade-secret litigation, ~481 alleged secrets and 2026-12-29 court developments (2026-12-01-openai-317, 2026-12-01-openai-318, 2026-12-29-openai-525); (3) reported $44B revenue gap and IPO monetization pressure (2026-12-29-openai-527, 2026-12-24-openai-524); (4) former-employee allegations of lowered safety standards and four-state challenge to new model releases (2026-12-28-openai-522, 2026-12-29-openai-528); (5) the July Hugging Face security incident cluster and the December agentic-miscontrol reports (2026-07-22 through 2026-12-27 series). If any of these verify, Identity and/or Signal should move down, not up."
+    }
+  ]
+}
