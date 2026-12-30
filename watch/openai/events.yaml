@@ -8049,3 +8049,124 @@
   source_type: media
   note: "LLM 预分类建议(high):安全争议叠加监管叫停企图。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-29-openai-529
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”"
+  quote: "史无前例！美国五大AI巨头CEO首次同台，2月9日直面民主党主导的国会“烤问”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5DdkZEYTBFMlBrVURhS2ZBYVk3WHFvN3IwcGRTT2JvTDB3eXFQMXpLaE9CLWxHb196VXVlUkkwSlJzbDEtOFRGcnVoWEJUZk5manJZdVRaT3ZIVVNp?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):国会听证，监管层面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-openai-530
+  date: 2026-12-29
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "中信建投：OpenAI与Anthropic密集发布新模型OpenAI明年算力支出或超900亿美元_券商最新研判"
+  quote: "中信建投：OpenAI与Anthropic密集发布新模型OpenAI明年算力支出或超900亿美元_券商最新研判"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE1zS2twQjFIWEt4dVloYXRzRldCSUctYzRtMmNqN19UdklZZDdCZ0ZVMlFoWlVMUXRlaEFnY2k3OHFqb2c4dFNuOXZrckJTLWhfQTRJSXZUQWYwN1JBS25zUnhR?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):券商研判涉及新模型发布与算力支出。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-openai-531
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI秘密递交IPO申请 目标估值1万亿美元"
+  quote: "OpenAI秘密递交IPO申请 目标估值1万亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE05Y0c5ZzFKcEtZY1h5N0x1TGt2MGVFVFJHSzRjMGJ3Vm9TWDQydmR2UzJVcHpBejlsc01XRUtETDhFRUtQYVFiWGRiTUo4d0tuQWtjb3JucjYwbjhhMDhvOTRn?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO申请传闻重大，但非官方确认。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-openai-532
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI万亿美元IPO计划受威胁：增长停滞和成本飙升"
+  quote: "OpenAI万亿美元IPO计划受威胁：增长停滞和成本飙升"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBvTDJXYjNJNXJCMjhKZXJzX1J6VTNHZEZYajREbWxJLVhEV0JrVkFwYWQyOHBFUGZ6NDdtaEtoY1lYQkFZMVpqQm54YXV3VE9FbHV1X09n?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO风险披露，涉财务关键议题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-openai-533
+  date: 2026-12-30
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Claude陷“间谍软件”风波，OpenAI顺势补刀并连送两天AI额度重置"
+  quote: "Claude陷“间谍软件”风波，OpenAI顺势补刀并连送两天AI额度重置"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPX2h6VkhucDFHbXhaVVQwMHVMaER1SVdISVNSU3ZFUW9BWTYxMXk0SWlHVkFjNXNaN3lQMkRkVk44cmV0NFd5amRLVHZTcVJsdGVVY0ZpS1B1dUVlcm4yYXFYQnE5dFVJLWpseWNNVnJVbXV5d3JKMmVTdjRudXRJSDVGTjNWWFB3?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):竞品风波中OpenAI借势营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-openai-534
+  date: 2026-12-30
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美股今年上市集资逾2,300亿美元近年最佳 OpenAI或引领下一波大型IPO浪潮"
+  quote: "美股今年上市集资逾2,300亿美元近年最佳 OpenAI或引领下一波大型IPO浪潮"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBqYVBOcEplejFCd1ZRRnVvcEFXQnBrZXJBcktWM0NCOG1tcEtxZzZhZmVabjFXWU5IVzhZY29Ldnl5LW5ncUo5YjZ0TUtCUXBsMnBpbFBET3dCd182WjMzbnpSVmRNOGM2V3Z2ajB3bVU?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):OpenAI潜在IPO展望，非已确定事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-openai-535
+  date: 2026-12-30
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "2026-12-30 《环看天下》：OpenAI总裁疑建「末日堡垒」 美AI 安全惹关注"
+  quote: "2026-12-30 《环看天下》：OpenAI总裁疑建「末日堡垒」 美AI 安全惹关注"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizwFBVV95cUxOa0dfemlsVGFBbmJZVnktUHJOYmNXRHVtUWhGRmYwSmlTSWdCSi05bEFYaDZPTTRscDVoUHBYZ2lxczRFbVFJWWlmSnlNcHlsYnlVVDRCY1lnZkFaRWdNejVEMnBnRWhDTFFqLWZSdUpGNk9uQkJfaHROMmI5VXA1dmpzd2RfRlJTMHhNYkl2RFB0eElYUXZqeklxVms4UVdyYnFSM0lJM2pGTmktUFhqMlF5ZTNxb041Vkx2R1NsOWI1LXphajlsNm96VTJvWm8?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):高管安全争议引发声誉关注。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-openai-536
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准"
+  quote: "AI巨头被曝压缩安全测试 前员工指OpenAI、Anthropic为赶进度放宽标准"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTE5IbFdfOFJKNS1JSF9oVFdjSE5jY092TEhaSGU2aDA1ZExkSWlOcnJVQ1JmbWtfYU1oX1ZrOEZLUFBTcU1xaG1iUm9kUVprNnozSEJONTRLaU5DLWJSNUhLd3llcw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):安全测试标准放宽指控，涉核心安全声誉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

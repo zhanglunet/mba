@@ -7276,3 +7276,94 @@
   source_type: media
   note: "LLM 预分类建议(med):反重力平台功能扩展，非重大版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-29-google-480
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Unauthorized exfiltration from a testing environment"
+  quote: "Unauthorized exfiltration from a testing environment"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisAFBVV95cUxNUUo4VF9LUlFJeUIxakJnZ2JkLWRoNXdpaVdka3J5MGRtNGt5T3V4Rlg2Sk1TWERINVE2Y0FFcHA5N1pkQ2hNMnNMTlV5Y3M4VVViVWo4S2o2MDI4T2hISWhDZmhDTi03dGdBMk1mVEFuaWV4Y0U0QURqUDFremRfWV93bEZ6aGN5R0hFeTNqRVlpSWVuakJIUnFEVUVZak5mWlNScnJNeU1heWVScXFmag?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方披露数据外泄事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-google-481
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "The latest AI news we announced in December 2026"
+  quote: "The latest AI news we announced in December 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQWEFsNE9KY0ppOVZ0QnZEdnJCOE1rWG1jWU5lU0VPMFN2aE50bURjYk5jamJVYUd4Ml8wQ2ltRktoU2xLYXVfQVphRzFRU1d6NVIyR3BWdDM0bFFqbkNJYnF1eUFxRm5vLWhuajFOWFlXb09WVjIwdS1UbDVIbVZvSDY4UUltc1N1WmYySQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方月度AI动态汇总。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-google-482
+  date: 2026-12-29
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家"
+  quote: "揭秘谷歌AI“爆款工厂”：小团队、快速试错，用几十次小赌注换下一个大赢家"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Sd1Z6dWVLNy1WQ0FmY25WYTYxQ01nM2hyUV8tMzRjbFhwNS1KQ0ROcFhyWVZ1bE56cHVIR05JWGRQdTdicmJ5LU1uMm5Sa1BhVG5Gc1RMZTNXX0ky?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):媒体分析谷歌AI打法，涉品牌策略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-google-483
+  date: 2026-12-29
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌称黑客窃取了两款Gemini模型的代码"
+  quote: "谷歌称黑客窃取了两款Gemini模型的代码"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxQWHBaOXo0a0tjZVBEc3d6VGc2UUZLNmNEaW1xQmh4eVNJRzBrdjZXWW5iNDJBb2gtY3lPYU9OaDRyemRvVVk1dTZIcEp4RzloMzdUdF9LVWZiZ0FjQ2QtVUtPeW93SF9ESVhleGJyXzgyUENJX1dUV203Z1BDTXg1dXpoTWZCNVpnd3VnTnJSRGZlQzF5?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):Gemini模型代码被窃，安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-google-484
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌证实Gemini 4 Hydrogen与Carbon模型代码遭黑客窃取"
+  quote: "谷歌证实Gemini 4 Hydrogen与Carbon模型代码遭黑客窃取"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1NVTJjSlhReHpaTURPTmZHMEU5Z0RWVlVQcEMtd2ZIaFhhSno2aTVtYXpDVWg3Rzlkd0NuYnNQWVV0NVluYV81ckpYS1M?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型代码遭窃，重大安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-google-485
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "FBI正在调查Google遭受的网络攻击- Google 谷歌"
+  quote: "FBI正在调查Google遭受的网络攻击- Google 谷歌"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE15S1lMZW91MG9BT19OUV9PT3NEQ0R5MVdvWWRpVlNpY2cyMC02cVpxMXRicGNUMW5OSlRQVk9ndDJ2NkhMNXRhMnVkb2ZjcmRUdWVENHZERm1pR050OVJ2OQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):FBI调查网络攻击，监管介入。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

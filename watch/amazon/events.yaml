@@ -5623,3 +5623,64 @@
   source_type: media
   note: "LLM 预分类建议(high):AI助手泄露内部信息，安全负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-28-amazon-370
+  date: 2026-12-28
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "敦煌网基于Amazon Bedrock AgentCore，建设可复用的数字员工能力"
+  quote: "敦煌网基于Amazon Bedrock AgentCore，建设可复用的数字员工能力"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9EQ2ZyN0hJdTZzYWx4eGFKWXlhWkdFbUR1c0dfelJJaG1nQlhyYjFHeGJERXBZT0ZMVWJFcF93Sm92ZXo4bWt0UGdNWVpYSjd2YnpMVF9lRDVwa1RF?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):客户落地Bedrock案例，生态信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-amazon-371
+  date: 2026-12-28
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Leo欲追赶星链却深陷“火箭荒”！亚马逊反成SpaceX(SPCX.US)商业航天护城河助推器"
+  quote: "Leo欲追赶星链却深陷“火箭荒”！亚马逊反成SpaceX(SPCX.US)商业航天护城河助推器"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBJNUJ5N2c5azM3S1Vwa2NSZmh5LWtYNld1QzY4SFB4NUFVWGhRaXFkR1B0QV9Pd3R5ZVpON1IzUmpHemVDTDk0QS1YdFc?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Kuiper进展牵涉亚马逊战略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-27-amazon-372
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "亚马逊AI健康助手被诱导列出自身代码缺陷，安全漏洞曝光"
+  quote: "亚马逊AI健康助手被诱导列出自身代码缺陷，安全漏洞曝光"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi9AFBVV95cUxQazRsbk96eW1SZVhPWk5PV1NKb2tMVXBSQkVaT1BJTU5IMUZ6X0QxSTdHVWxEb2NYa29obnpqRDAwY0xrRUp2V0pOemRvd2FxVWNxekZTSkpaU21GQXdseXdHQzFGeTMwejhCM3RRcUtzR01BY1NsaU1zWDY3TFdSbTRKeXowYkV5RENneVZHa19qNTRJc0tzZlJONExPb2FEdHdWWEM1bEFVclRRRUdTMUJJUEtTa3AtRkQ5UzE4VWpKeVVObW9oU3BLakRxWk5kel9MdDQybUVCdUNicHZ5d0RwRVh3SFktWlI4Qmx5SU9rRFdi?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AI产品安全漏洞曝光。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-amazon-373
+  date: 2026-12-28
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据"
+  quote: "亚马逊云科技推出 Assurance 服务，可跨账户与 AI 智能体自动生成审计证据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTFBISC1Gd3JHZHpiSnExS2F5a0tIX0V3bUtaeDVNN1Mtb1RLdXpsRDdES0ttVVdGdk9DT3dIUUxEN0EyVDI0NDhvdDlIZlBTcVJfbVFFVXNqZUxhOThyWGc?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AWS新服务发布，合规AI功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

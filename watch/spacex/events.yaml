@@ -6909,3 +6909,109 @@
   source_type: media
   note: "LLM 预分类建议(med):算力采购传闻，涉战略布局但未经证实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-27-spacex-455
+  date: 2026-12-27
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "迟到的娃也有份！马斯克补发SpaceX股票，48小时炸出230万账户"
+  quote: "迟到的娃也有份！马斯克补发SpaceX股票，48小时炸出230万账户"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBpdmtLeGF3Q1VRc0FBRFhGZnl5WmdBajVkMGRYNmpQOVROQV96aXpnWDNObXpISUJfOXRNSGg5d003WE5Ca0FKSmgwTG1Qd0xpX1hOMHpwRUE0YmJ2?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):股票补发涉230万账户，规模显著正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-456
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX“月球版星链”计划：拟部署605颗卫星"
+  quote: "SpaceX“月球版星链”计划：拟部署605颗卫星"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE01TXFJM2JIUG1GNE5QM19KdjIzbmZOOGhHNVhubEJQb1Y3Si02Ykp4V0NlTEtVRzVKTkdpRDVidjdQckNNZTZlVk5pRk5ZVkpHSGdrd1NnaG81YUFmc2JBb0J6aDZhZw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):月球星链重大计划，但与多条重复留一条。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-457
+  date: 2026-12-30
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "英伟达被传低价供货SpaceX 马斯克澄清：与其他买家同价"
+  quote: "英伟达被传低价供货SpaceX 马斯克澄清：与其他买家同价"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1aVTJYTVdOS055ZHVkNGw2VjY2WUtyaW9BVVNFVFZXSW9hTzJtQU1kOEVxZFNmTmRCZWFheDZ2UW90S3ZoUkNqUTBqdjBkV1pnX0plV2w1eHA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):传闻澄清类舆情，马斯克回应价格质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-spacex-458
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "马斯克和SpaceX将向400万个新增“特朗普账户”赠股"
+  quote: "马斯克和SpaceX将向400万个新增“特朗普账户”赠股"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiggFBVV95cUxPeHRNeWJUUFlYYkJueEdBLWF4ZGk1VWxhdGJSejlwYjhaOTJ6OC1uSDZqbF9XeHhYajRtWTBHZXZWTFJPVzQzSHBHRDcxem0yWGNkdUtRdkVpY1ZxMnFjaHBDSUFTNVhNU2RGWmN4MXhuWkl2TDI5RGVOVzNWdWNqUGFR?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):赠股政治关联事件，或涉利益争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-spacex-459
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX官宣月链计划：拟部署605颗卫星构建地月通信网络"
+  quote: "SpaceX官宣月链计划：拟部署605颗卫星构建地月通信网络"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTFBPWHN0a0poOVZGb0xOQWRlaGdrczFyV0llODB1VXdrdUhYS05jYnROWUwxUmxEWXRDUHc4N1VYVGg0XzlMREF1TA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官宣月链计划，主力业务重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-460
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克旗下SpaceX申请建月球版“星链”：在月球表面及地月空间提供通信、定位、导航等服务，可实时拍摄月表图像！计划最早2028年载人登月"
+  quote: "马斯克旗下SpaceX申请建月球版“星链”：在月球表面及地月空间提供通信、定位、导航等服务，可实时拍摄月表图像！计划最早2028年载人登月"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR0ltNzRiZFNZdUFidFlOQTdQOE9aLU9tdFMwME9Zd1hHQTJxUWVMR29MXzdjemc2dWlNV0xTelkwb2lSRWQ4Tkt5ZjlTZDVOcmFjYWJFWXF0R294OWxMbHU4TldmcVN3c0Z1cTZIZ0UtOHh3c0s0T0pvWFBmMUNmM25tVVdKR29k?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):月球星链重大计划，战略事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-461
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX申请发射605颗卫星，拟在月球轨道及地月空间建立通信网络"
+  quote: "SpaceX申请发射605颗卫星，拟在月球轨道及地月空间建立通信网络"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE5Md2JUYXlLUTFWUHkyWFVDQjNPUmhabGFTYWdhdDloUzV2TTF6Q0VPTU0yQmo1NnkyenVrMHg4blpVdGJyR3RZWXZ4bDBLUE5WSjdQRlh3?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):605颗卫星申请，实质计划信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

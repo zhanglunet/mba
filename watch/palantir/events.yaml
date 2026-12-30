@@ -690,3 +690,19 @@
   source_type: media
   note: "LLM 预分类建议(med):涉军AI地缘话题，与品牌关联较间接。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-28-palantir-045
+  date: 2026-12-28
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "从反恐利器到AI战场， 揭秘帕兰提尔的信念、布局与雄心"
+  quote: "从反恐利器到AI战场， 揭秘帕兰提尔的信念、布局与雄心"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Ba1pzWUZXYi1lVld4Z3M4Y1JHMXJIbTdtbTN3MFJsRVVaRlE1eXYxUF9INTlkRVd1X0hidjYwYXVwVEhVV0xWSHpOVVViQQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌深度介绍，形象相关但软性。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

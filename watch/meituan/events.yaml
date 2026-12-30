@@ -2279,3 +2279,19 @@
   source_type: media
   note: "LLM 预分类建议(high):AI产品功能更新,非旗舰发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-29-meituan-148
+  date: 2026-12-29
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团宣布加大社保补贴为骑手参保减负，今年将发放超100万笔补贴"
+  quote: "美团宣布加大社保补贴为骑手参保减负，今年将发放超100万笔补贴"
+  quote_type: title
+  url: https://about.meituan.com/news#NN261229201008930
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, origin, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方政策利好骑手社保，正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

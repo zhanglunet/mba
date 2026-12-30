@@ -2309,3 +2309,64 @@
   source_type: media
   note: "LLM 预分类建议(med):联想发布AI行动指南，属战略事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-29-lenovo-150
+  date: 2026-12-29
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Lenovo Receives Continued Recognition for Corporate Governance and ESG Excellence"
+  quote: "Lenovo Receives Continued Recognition for Corporate Governance and ESG Excellence"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiywFBVV95cUxNcVFrSThyQ2x5YXQxSkU1bkVIcTluckVxMU5KaGJVTzl6V0loMWxEaGJIQlAtdC1GQVNkMFVvZ2c2NC1xQ21qT2ZOSk96ZTJTUExnaW1iRUR0TjlwbGhOV0kxRE11aTR4Umh0Z3FzYTg1ZzNraWx4Nk5KdzRpZjVjTU4tOWRGeWZZV2NIenozbHhKVlVNOGtRcnRqMlVXZDBJQi1pZDRualR5a2M2RjlReXJvUC1DYVFhV2dSdE9YWHlDMUN0RjRSY3piSQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方ESG治理获奖，正面但非重大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-lenovo-151
+  date: 2026-12-29
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "海外主动基金加仓中国 联想集团半年吸金约8.12亿美元"
+  quote: "海外主动基金加仓中国 联想集团半年吸金约8.12亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirwFBVV95cUxQZXV4QUc0Y2k5RzRONlFNQzRBcFRxWS1NY0ZnRVZISVRWZmhMb01kNDFTWEZGbFF0ZG1FQ2VqYXZ0eEV3eXlxNU8wczZud3pac1E0dk1NWFdlX0tvOFFGU0VFcjNScGZsT0NkZ0NUbVlrdkdKV0RXRVhnQ1JoWm4yTTVpUU9KazVTQWZtTzQxbGFpcFV4a004Rkp4V0t5VlViM3loU3RwWWtNUkNTMGtV?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):基金持仓流入，反映资本认可。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-lenovo-152
+  date: 2026-12-29
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "联想集团股价上涨，明年x86服务器支出增速反超非x86，联想出货量增速第一"
+  quote: "联想集团股价上涨，明年x86服务器支出增速反超非x86，联想出货量增速第一"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxOaDZvSGtkdUpDc01LdzQ4UGhNUm5xMWE4MHFWUnRBNERqVXdCQklFd1dtdDEzbkhUcElGODRQOTRMVDlyWWxJazY2ZkxwcFB4NjZRRVV1RDU3a2swaGhSYUh4R3RGcWdIOWhocUh5RC1kTDIwVHQ3UUVKbWFaaGZxc1JfSDBSZThRSlZweTVDeTFxR2s?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):服务器出货量增速第一，含实质业绩信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-lenovo-153
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "联想万全（酒泉）混合词元工厂发布"
+  quote: "联想万全（酒泉）混合词元工厂发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxQTGpFUVZOQ1dGaGJKSkNkN0lybk50R2R2VDZwTGx4M1VLLXdRVy1raDdEMDlseXhfSlU5MWZrXzVYSkxyeWo0V1FGbm9uQmVqdlNqRGxtZTFnU0VFUWtsTVdPY3NJUDlubWxTbl9iTEs1Sm1aNTdJV1pEQWhtY1IybFBmU3lvcnRIVDg2NG94YzdJRG9kd2RHb0l3?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):混合词元工厂正式发布，重大举措。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
