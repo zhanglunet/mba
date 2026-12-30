@@ -5981,3 +5981,109 @@
   source_type: media
   note: "LLM 预分类建议(high):官方机构技术认可，一般正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-28-huawei-394
+  date: 2026-12-28
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Huawei Now a Fifth-Time Customer's Choice in the 2026 Gartner® Peer Insights™ Voice of the Customer "
+  quote: "Huawei Now a Fifth-Time Customer's Choice in the 2026 Gartner® Peer Insights™ Voice of the Customer "
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMia0FVX3lxTE04djFXZ2hXYnZTejhWV2Frd3hEZDludHpXWlVYWFhBc3pKQTlwVnZaNktFRGJWYTFxaFBpNy1IRzdLazktUFJCdHdNWTcySmpnRFBQclBKR2ctRUJxZTkwNDFtUVNlWHBCMHRz?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(high):官方获奖认可，品牌声誉正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-huawei-395
+  date: 2026-12-28
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AI行业动态20261228：DeepSeek首次将华为昇腾芯片用于旗舰模型训练"
+  quote: "AI行业动态20261228：DeepSeek首次将华为昇腾芯片用于旗舰模型训练"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rd3lFLTlUdC1YT3hJWmZiTjZXQ0dRanhkZ2Z0TXdlRjhGZ1RGTDVZTm8yVDhkQldHZXk4WUdBUGlLSkdsdHQ5eEtSUGVZekpPRzdrbExDVXRIYVFT?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):昇腾芯片用于旗舰模型训练，生态突破。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-huawei-396
+  date: 2026-12-28
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "华为入选IDC中国IT教育与培训市场代表供应商，助力AI时代数智人才培养- 华为"
+  quote: "华为入选IDC中国IT教育与培训市场代表供应商，助力AI时代数智人才培养- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1nNEt1MmRVZExnbUQ2YVNmbFc4TmNxdklRNkNhS0I4blFiZjAtODRpWVVTeExKYkFjYmstN2NPQ01wWWRLRjJzbWV4cWphRDhGbG5LWXJIT2lRY2x5SWJQQ2ZJc3FnZk1xSUJpRndxY3VnSlE?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):入选IDC代表供应商，正面影响力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-huawei-397
+  date: 2026-12-30
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "阿维塔T09核心技术公布，包括：太行架构 3.0 × HUAWEI XMC 3.0"
+  quote: "阿维塔T09核心技术公布，包括：太行架构 3.0 × HUAWEI XMC 3.0"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFA4bS1Jang5UUMzYVl6MzBERVg4NlcxZ1pjbHZjSjhOa0ZuckIyTndGblBVc3NISEdHVlVwdTdoWHZUWDYydU5SbWl0aDYxdGtScWpMRzhOeXN3OTg?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):华为技术赋能车企核心架构发布，非华为官方主力产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-huawei-398
+  date: 2026-12-29
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "杰科（GIEC）与HUAWEI HiPlay 达成合作 Q30 黑金版正式搭载HUAWEI HiPlay"
+  quote: "杰科（GIEC）与HUAWEI HiPlay 达成合作 Q30 黑金版正式搭载HUAWEI HiPlay"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9SSi1TSmYxRDhvcVR4OVQtQVIweUFUYk05Vk5XV2hheVRPMXlDVnBRSURMd0lIVHpQUmtEMU50ajFienllbnloLTVZOEFsYTU3S3ZtYzdpVDM?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):华为技术生态合作扩展，非重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-huawei-399
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "中国AI企业抱团华为半导体：DeepSeek训练用昇腾 中芯国际开工率97%"
+  quote: "中国AI企业抱团华为半导体：DeepSeek训练用昇腾 中芯国际开工率97%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zQk1UckEwVzBwMm5WMEs1d3RKcGVxUTRhdW8tSlhlZWJNUDRnZi02QlBKQkpEWjBxeG1MNnNDcld4eW9Nc0NBMjBleHB0ZmVpak16T1ZmaS1VQ3NTaGd0QQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):昇腾生态获AI企业采用，实质利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-huawei-400
+  date: 2026-12-30
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "阿维塔T09开启盲订 纯电续航超400km配华为ADS5"
+  quote: "阿维塔T09开启盲订 纯电续航超400km配华为ADS5"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LRXNmblYwREhqMFhIV0Z0SS1tWHRZdm1UYWRBWXh1NnJyS3gzX2ZaUDlKYm5kYTZtdzlPbDJ5VlJOX2xYVFY1dWJpNTgzLWNCWjV1TFhtX1YxcDg?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):新车盲订配ADS5，产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

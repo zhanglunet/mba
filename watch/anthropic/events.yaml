@@ -8432,3 +8432,154 @@
   source_type: media
   note: "LLM 预分类建议(high):专家公开批评生成内容质量造假。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-29-anthropic-556
+  date: 2026-12-29
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "AlphaFold2共同作者再度炮轰Anthropic！实验室将弃用Claude"
+  quote: "AlphaFold2共同作者再度炮轰Anthropic！实验室将弃用Claude"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4NDQ0OFlDOXhDbURsNlpyRllhRG81REV3blNjaTQwMUczY0pZTWlSVVRIWjhabnRsVmZFSWswV01HbDlOM18wY1d3OWg4NGpBVGZvQkdLWUJzNGFo?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):知名科学家公开弃用Claude，声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-557
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "突发，Claude被全网抵制！暗藏扫描器监控用户，Anthropic承认了"
+  quote: "突发，Claude被全网抵制！暗藏扫描器监控用户，Anthropic承认了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mSWIwSGY1RGJVYUdXdnhxT2hmV2VJSHNobHNVWmIzSkUwSWlUenl5aEV4VkVlREZvMDZFSkdnMUhSeU9jMGNyTUkteG8yaEpWMHlHQXNJZmNMVUxG?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):监控争议并获官方承认，隐私舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-558
+  date: 2026-12-29
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "中国开发者逆向报告称Claude桌面版含Umber Finch设备检查模块，Anthropic承认测试超范围并关闭"
+  quote: "中国开发者逆向报告称Claude桌面版含Umber Finch设备检查模块，Anthropic承认测试超范围并关闭"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE9YRl9ycTdkWHBwUW1GMGxqenRnYUYtaVpqUkhrTmF5Z0ltOUYycm90eE14STJ3VWZ5cHZ5MGJQd0xJNmQ3akxjREFQTm0xS1o2eGVBZw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认越界测试并关闭，隐私争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-anthropic-559
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Anthropic发布Claude办公套件：对话当作素材源，提示词触发格式转换"
+  quote: "Anthropic发布Claude办公套件：对话当作素材源，提示词触发格式转换"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9tczdLcFlXTkxyeGFXT2RCMmdsWUxzdHpKM256c2tuWndFSXVrc0FfS0dHZF9MSlJHWElGLWU2WHh3elk1dDBWdFdfMy1VQQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):产品发布，但非旗舰模型，P1。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-anthropic-560
+  date: 2026-12-30
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic吃百家饭砸百家锅 NO CLAUDE抵制潮"
+  quote: "Anthropic吃百家饭砸百家锅 NO CLAUDE抵制潮"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE1CeklwcGRoSUtUbTBCdDdGRFdsMFJEbGk4TXJQZWFxWllHSDU0SGhfTUVVcjZvQ1RNZ2plLVRVMXFZenJOTWhaSGFjM2VjdFl5cGYzX2hYdXZ1eEhtY3A4TjdxZ0dDRDJZQkpFcHZYV0g?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):用户抵制潮，社区情绪事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-561
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic工程师就Claude桌面版“越界”防欺诈测试致歉：大家完全有理由生气"
+  quote: "Anthropic工程师就Claude桌面版“越界”防欺诈测试致歉：大家完全有理由生气"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QdDIzYWVIa0sxR0RrV1hYazFablJYUW1sZHpVRktQdXdQNVdSSnptMG9oTjhOREk0NkEwbThJN3dwZzAwT3ZwSnJQOU4?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):工程师就越界测试致歉。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-562
+  date: 2026-12-29
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "数据采集范围波及移动端 Anthropic承认Claude移动版曾收集用户数据"
+  quote: "数据采集范围波及移动端 Anthropic承认Claude移动版曾收集用户数据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9CSFFEYnVPa1RWQ0Z0RjczanE3WWk4MmJZRFZzZzhCRTE5bEE0U2hlRGtIOFpkOF9sNHR4RnhmYjZvazVzZ2F2OGVNM2tidkFTYmdSZlByY1RmMS1yUjRYN3A3ck1zdw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认移动版收集用户数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-563
+  date: 2026-12-29
+  dim: W2
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic(ANT.US)因数据隐私担忧撤回Claude反欺诈测试承诺删除测试期间收集信息_全球市场_财经"
+  quote: "Anthropic(ANT.US)因数据隐私担忧撤回Claude反欺诈测试承诺删除测试期间收集信息_全球市场_财经"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE14bUZEUGw3blhqaGdfbzFxb01LaUp3U09NSXhTVFJ5TVlZbW9iLXc2eHVJMV9ES3ZRVm1iM2NST0pCYTRObnl5NHVFcjJyeVFsWHZZLVBtdFJQX01PNjJmUA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):隐私争议回撤承诺，涉信任但影响有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-564
+  date: 2026-12-29
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic收紧版权限制 要求Claude拒绝复刻游戏及协助非官方PC移植"
+  quote: "Anthropic收紧版权限制 要求Claude拒绝复刻游戏及协助非官方PC移植"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nV1Z0SjEtRkUzUHhYa0o1THEyci1GNjYzZzdHZm5kc0diQ2tFSVVTcWlBX2FOQW1ZSjBGTnRBSi1BcjR2UURKVXc4OXF2S2g2ZHFIY0QwZFVVLXQyZGhOTA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):版权政策收紧，产品合规调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-565
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude被指“偷窥”用户电脑数据 Anthropic称其为“测试”"
+  quote: "Claude被指“偷窥”用户电脑数据 Anthropic称其为“测试”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9FMEZGdUMwdmNyb29PcHJmdEJWaGJqS0tOYXhVUE9ickdWTlVtNF9PVW41NVZuNEJEVk5BU3YwUnZaTlRfWjdHQ1pmVmhGbkYxcmM1WjdNaXVDTjZiZ2hDaFc1NXRjRzA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):用户数据被采集指控，隐私舆情显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

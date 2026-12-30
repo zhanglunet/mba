@@ -6646,3 +6646,34 @@
   source_type: media
   note: "LLM 预分类建议(high):帐户跨区收紧政策影响用户体验。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-29-apple-438
+  date: 2026-12-29
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "国行 Apple 智能上线：我的 iPhone 能用哪些 AI 功能，要不要升"
+  quote: "国行 Apple 智能上线：我的 iPhone 能用哪些 AI 功能，要不要升"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBqSkZOWGp2ZVVZSUNjdHhXME94cTYwZjBhQ1JMOU1lclZhZlZNS1Z4U1MwNmk2NzBHZ0RIZGJLUXZRQUxpUks3eHV3R0pwRjNWanVEaDRNN2d2Vm5Z?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):国行Apple智能上线，AI功能落地。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-apple-439
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果调整美国加州地区 Apple 账户注册机制：需确认年龄才能下载 18+ 应用"
+  quote: "苹果调整美国加州地区 Apple 账户注册机制：需确认年龄才能下载 18+ 应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1ZVzZLcjNKejU0d0FVMWczUVZtYjJtaGdNRmZLMFpBbHZENFk0SEJFb3pEb3F4MGpKdGQ1a1ZtV2Ztby1NTWNvR2pva1RtNHE5LXBFbHhiQlVIYVB4Mjl1R2FSNUgtbDlLeGdpV2MySWV1RUZGNUZRYVJHeUw0NEE?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):账户年龄验证政策调整，合规相关显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -6867,3 +6867,109 @@
   source_type: media
   note: "LLM 预分类建议(high):开源新AI智能体，技术进展正面但量级一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-28-nvidia-453
+  date: 2026-12-28
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "AI行业动态20261228：DeepSeek首次将华为昇腾芯片用于旗舰模型训练"
+  quote: "AI行业动态20261228：DeepSeek首次将华为昇腾芯片用于旗舰模型训练"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1rd3lFLTlUdC1YT3hJWmZiTjZXQ0dRanhkZ2Z0TXdlRjhGZ1RGTDVZTm8yVDhkQldHZXk4WUdBUGlLSkdsdHQ5eEtSUGVZekpPRzdrbExDVXRIYVFT?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):DeepSeek改用昇腾训练，对英伟达构成竞争信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-nvidia-454
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特朗普放任对华芯片法案自动成法，新加坡正式起诉Megaspeed 576台H800走私案"
+  quote: "特朗普放任对华芯片法案自动成法，新加坡正式起诉Megaspeed 576台H800走私案"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE94UkVsVWE2UXNIMUpKS3hTRmtxM0hZXzVFOG56ZDY1VjFEYldRSG4xNjlmMFYwYTNRWHMxQnowMUlmUnkwUmhFQzg2LVQzVkZ2WlFGTlFIV3A5cjhv?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):走私案涉H800，品牌关联监管事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-nvidia-455
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "สถานะผู้นำตลาดชิป AI ของ NVIDIA กำลังเผชิญความท้าทาย! Google และ AMD เร่งแย่งชิงส่วนแบ่งตลาด ขณะที่ล"
+  quote: "สถานะผู้นำตลาดชิป AI ของ NVIDIA กำลังเผชิญความท้าทาย! Google และ AMD เร่งแย่งชิงส่วนแบ่งตลาด ขณะที่ล"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQXNZQ1ZkQ3JFME53NS1GaThuT3NoUjI4V3VTOTM5NGt0UF96eHNDcFVROVptRDByUkx5R0ZtcFBZYUFBbVM5d0FPeU9XLU9yU28wejdPTy1Xc081c1lOMGQ4YUYwZEtfdWNPNFAyT0Q3M2RRTGpDd1pwRE5QSGlLZFp3TTNVN25PNm40TkxNT3ZTbnVjbHR0b01GcWFuT25rakUyVG5NT3k?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):竞争威胁市场份额，媒体转述。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-nvidia-456
+  date: 2026-12-28
+  dim: W2
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Lutnick在参议院谈Nvidia芯片案，预计Alice Huang很快被起诉"
+  quote: "Lutnick在参议院谈Nvidia芯片案，预计Alice Huang很快被起诉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxPc0pQQ1l3WEhjZkVfWGpyLUl6MEZRTXkxbE0zSFNxQXBqMUgtV09rM1N0ZUFoakgyamdqa1F5eWhibzhINThIa0ctc2tHSnVkLVFacGhyRElxeG9XbFlHbDFMZzNIcHhrU2t3TmcxS2tGb2htb09aLUNCTHlZVFlSQ3RpejZZWVJFUDJMMURLWGkzYm1SQ3oxRWN3?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):官方谈芯片案起诉预期，监管相关。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-457
+  date: 2026-12-30
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达成AI基建关键风险？“大空头”：泡沫已破，但部分股票仍有望创新高！"
+  quote: "英伟达成AI基建关键风险？“大空头”：泡沫已破，但部分股票仍有望创新高！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxNMXlfcHV0NllMMXV5LXhrR2g1QWtRUGtDM1ZpR3gzaEE0c3B0cDJnX1NiWFZPa2xCTk9Zd0JVdkdHU0hnWnBnd3I0WXFGX1hITE1mRVRaVWdKc2pUTzJqZ3NOaml2b0JaNmVRSXJEZ28yZWFOTGtFSDkySnJGREYyXzlMeXpYNUNtdHNhRzhvOFYzUWc?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):大空头唱空AI基建，声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-nvidia-458
+  date: 2026-12-29
+  dim: W1
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "马斯克否认英伟达给SpaceX折扣 纽时称明年采购2500亿美元"
+  quote: "马斯克否认英伟达给SpaceX折扣 纽时称明年采购2500亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiRkFVX3lxTFB0Nk41SDlvQW1WaWZjM1BDTThIOWt4aHdSY3FCZFNvNVY5cG81NU5jYm4yNlZCaW5UR19VeVZwQzg5VXRpLWc?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克否认折扣传闻，涉及大额采购传言。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-459
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia晶片主导地位面临挑战 客户寻求Google或AMD产品替代"
+  quote: "Nvidia晶片主导地位面临挑战 客户寻求Google或AMD产品替代"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi5gJBVV95cUxPQTlNY2JpMlAtc2RxcDRTR3VHeTVrSkVzTGlHTG5nTnVDRDlhNWUySjRYVENnTkwzTU1hOGxiaVBnZHBkU2JpUW5OaTY3ZGszN3diMjM3X2ZlbU9PcnN2ekVOOHRTVUVlWlI0V2JSMXZIR215YUoyRUVMMG9BZjZkNGgtTFB5ZVFsdENiSklPVHVHdFRCUF9kYlRlQlVWYnE0OXBSbmRLUWlzSnpqNFo0SGhpMFEwSUhnZVBWaGlRdWJFNzBhckMzYlpkSWRtcm1PdnVCeExWYWJoU0k4ZHU2ZEFhMXZyODZ5bmVldVZYSTFzVTNZMUJKTzJzZ1cxOExIWDBLakRjUXRKTlA4X3M5UjNueUZsS19jVXpUM05VRmlwY1E4R3lmYUN6T2xYd2hGTXl6MW5nYXIyZFpoUjlENlY1ZnFnWTJXQTBqUWdSQXJwZUtjWDBFZzVIbXd5YWd0RmpKTnZR?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):客户寻求替代品，挑战主导地位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

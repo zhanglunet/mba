@@ -4634,3 +4634,94 @@
   source_type: media
   note: "LLM 预分类建议(med):员工观点性报道，反映AI人才冲击话题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-29-deepseek-304
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "硅基流动上线高速版 DeepSeek V4.1 Flash 1214"
+  quote: "硅基流动上线高速版 DeepSeek V4.1 Flash 1214"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RUzZTSm8xZGNXYTV2amtjejhONTBkcTZBbUxmZnloVnJsMUF6RnZfc0J4Q1paV2ZEYWd6M3Y1b2VJTW5EU2JESU5Pbi1QWk1NSkdkTFZMb2pNc2ZE?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):第三方平台上线模型服务，与品牌关系较间接。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-deepseek-305
+  date: 2026-12-29
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "MiniMax 接入 DeepSeek 后，我们让 M4 和 DeepSeek 1214 各造了一辆特斯拉"
+  quote: "MiniMax 接入 DeepSeek 后，我们让 M4 和 DeepSeek 1214 各造了一辆特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9kWEZMbzZZTXUxMy1yTVVHU3JoV1RodzlYdDJXamVBaUZfazM3VmNudEprUWNmV3BaUGpYcTNTbzJjMEtJbG13MGptN3R3ZGNVYjBlcGxMRkliNzdh?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal]
+  source_type: social
+  note: "LLM 预分类建议(med):用户评测对比，信息量一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-deepseek-306
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "2026年底大模型横评——GPT-6.2、Claude Fable 5.2、Gemini 4、DeepSeek V4.1，你的钱包该交给谁？"
+  quote: "2026年底大模型横评——GPT-6.2、Claude Fable 5.2、Gemini 4、DeepSeek V4.1，你的钱包该交给谁？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4wRnBCVFpheW12SFVCSFNDZjk3Y3FvdDRIbnk2LTV4SmM5SEVBMlNJWTNTSjFlUGpqOEVUTTFFY0g3UjA1UG9pMEc0THJxUk9USUc2elN0S2JvVjR0?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):横向评测涉及品牌竞争力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-deepseek-307
+  date: 2026-12-28
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "估值1.67万亿？DeepSeek背后的“宁波资本”"
+  quote: "估值1.67万亿？DeepSeek背后的“宁波资本”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxQaVgzdEtGNFlaNnk3OFRIUWJXdWcxT0ZvSE9Ia1dlR3RBM1drYTBuQnRiOHdLbFJ4Z2RjbnVYTEx4STV1aHJ5Y1NGVTJWc1dtNHpxUDV0Tk1tZHJnVHQyaC1xRE9yaFZCQTZPZUpXWUVVSTJDdWJHQTBWV0dRLTZJRGpFRVNzSURYMVl0elFOZjJabEU?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):估值传闻与资本背景，涉品牌。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-deepseek-308
+  date: 2026-12-28
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "深度求索V4.1用华为芯片训练，昇腾出货超百万片"
+  quote: "深度求索V4.1用华为芯片训练，昇腾出货超百万片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxNZjkwVVNmYm1uajktV295UEppRzdWNXhrSER1amNlNHcxVjBzcUxPeTdjN2JsdllNbG9WWW1hekhBZmNhY0NxdVMtUnVkaHlMYnp6dTdNYjkwQ2JOVC1aV2VPMGhCVExmNDYtSnlDUnI4SFdWNV9nUVlkZmdNTC1ta24xSEg5THM?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):V4.1用华为芯片训练，重大供应链信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-deepseek-309
+  date: 2026-12-28
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "加速脱离辉达!DeepSeek等中国AI纷纷转向…"
+  quote: "加速脱离辉达!DeepSeek等中国AI纷纷转向…"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiqwJBVV95cUxOZ0hBWEFDcTdQZTlubUtTUVZKOW5oVDJFTjgtUTVMMWd3a2o2NFBkTWo1X1ZmeVVYbFRBYVQtcnlXRnZCNVdzRnRHcE5Xcks2SzNtV1ppQ0xoa051cDJScTdDRnFwNGo3TDYtUExwbWt3bWR0ekhUdE9xMVNncHRHdFVNWGdRbzFJNmhjVW43Y0NoMUVJTG9YUTJMd1NIREktQVg4elZzbVBPajVULXA4Ynd1MzNSc0c2T05lMURmTlktM2NyeWhiNmY0aVg1V0ZBbGtHMFp1YTI0OF9jUXNJTkYtWXh1S2JhZTBJYWNpTmYxN1JMcEtWdXZWamJ3bE0zVHp1Z0ZDX2s3cHNLa2FHbmxieFZTSWN2MWx6dEJfMnpiRkRBcS05T3FHZw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):去英伟达化供应链转向，行业级事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

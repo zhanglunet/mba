@@ -6326,3 +6326,124 @@
   source_type: media
   note: "LLM 预分类建议(med):FSD涉事故纠纷，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-29-tesla-417
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Q4 2026 Delivery Consensus"
+  quote: "Q4 2026 Delivery Consensus"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTFBJNzhBMkh0OUpueHZBTTZtem03SlF2SUVIdDRnM3h0RVVXeVU3YkpyYk9aRC1TclRUeGl4VHlERFozNWttX2tod2Z1ZXE3YlB1dnowZWJUcHk2QTh2RUJ0VlY3UHBsc1JPT3hxdHBJc24zQ2FtSXhkb0lUOXBSdw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方交付预期数据，财报类。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-418
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉 Cybercab 这种危险变道放在国内的舆论环境，应该会被全网骂死的吧？"
+  quote: "特斯拉 Cybercab 这种危险变道放在国内的舆论环境，应该会被全网骂死的吧？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE1LTkVMWWUzNjZha0pqQjJhSlowNTNPbDBURkoxbmZUeFA0RmQ0b2l3QW5CdWlGNDhGdFROUWxLc2dEaFlkbkZNeU5xbEhPQnA0ZVdxNDduLTVfSTc2dmZmaldaNGYyUFRPN3M3UC1BOTVmSmM?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab自动驾驶行为争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-419
+  date: 2026-12-29
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【视频】特斯拉Cybercab 湖北首秀登陆武汉"
+  quote: "【视频】特斯拉Cybercab 湖北首秀登陆武汉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE5EWkVXTGIxU3lxbE1DSEJXcWV6Y1ZuZ1VSbWg2bzV0N1Z2SEFxRWJRalVLZWtEZm41QlFHT1BHT2I5VXdfUHJTQ2xSZkZJYWxFVjM0eTVOeGhoMU0?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab武汉首秀，区域营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-420
+  date: 2026-12-29
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美国监管部门升级特斯拉电子门把手调查涉约370万辆车- Tesla 特斯拉"
+  quote: "美国监管部门升级特斯拉电子门把手调查涉约370万辆车- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1JejJsQ1FCNDVNdGd2LW9IUmt5WGhvM2xnVnZRdTZCMlZLcHUtWG92SGZJUGw4X01Na1lERmMxS1Q4eTJZS21rVmlXdkY5ZnpsdmVRUHJOa0pHSkRpamsycQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):NHTSA升级调查涉370万辆车。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-421
+  date: 2026-12-29
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Tesla因电子车门把手故障面临NHTSA工程调查美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote: "Tesla因电子车门把手故障面临NHTSA工程调查美股US Stocks Quote - 外围新闻内容Golbal News Content"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNMk9FQVNnZ1lwaEZzWXRSamc4NkFEU21QM0FCNGNNQXBHSmNLWDVIck14X2JVZnl1R2xRckxCbFVQaXotWEZNVEVfUy1wLUExQXdaQ003cmRPUFotbzl4OWRYbzNCeGd5ZVU2YU90STZob3Z5XzBDdmhyYVlLRzlxQjhUZmc4OU5vcFBv?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):NHTSA工程调查，与上条同源重复可酌情去重。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-422
+  date: 2026-12-29
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "美联邦法官关闭马斯克与特斯拉4000万美元和解赔偿基金- Tesla 特斯拉"
+  quote: "美联邦法官关闭马斯克与特斯拉4000万美元和解赔偿基金- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sTHRERzNlVW9oQ1Fuem84eEtoWUhyaEUxWjlyQVFfZnVCZ3hEYkJ6ZHNQalFxUU0ycU94VDRET1Jsc1doRDlmSTZncXB3R29nMlI0eFgxMC1SRzdEbjRGdQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):法官关闭和解基金，涉马斯克负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-423
+  date: 2026-12-29
+  dim: W8
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉FSD加速全球扩张：瑞典上线推送，沙特即将成为中东首个落地国"
+  quote: "特斯拉FSD加速全球扩张：瑞典上线推送，沙特即将成为中东首个落地国"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTFBTSEpqTlc2NlhUem10amtqdWxVbkd6dHdhRzZlMnZfbDcwdHAzdDFFMlh6Y2N2c0tERmVab2tmck1wbmhENE5EZ0JWbWJQSENsV1JOYXpzYVFSTWtxUndvVm0xY3VOQmVvMzlldE1TZGh2M09aRVBtZFBjNzk?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD全球扩张重大业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-424
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉自动驾驶安全兜底专利曝光 HW3需要两颗芯片共同运行FSD"
+  quote: "特斯拉自动驾驶安全兜底专利曝光 HW3需要两颗芯片共同运行FSD"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5Y211VFByQnVaUWwzeFFyMG1GNkRXeExUa0R4TkFFVUNZR0w4M0RXcGRZY2ZsdjhUOUV2bWpRYUZ5aXhpM2V1WHh4VU9jcDMxaWdBbFlpR3U2Z3pkdkM5UA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):安全专利曝光，技术正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

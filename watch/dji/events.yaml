@@ -1876,3 +1876,19 @@
   source_type: media
   note: "LLM 预分类建议(high):周年影像大赛，正面品牌活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-29-dji-122
+  date: 2026-12-29
+  dim: W3
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "大疆穿戴相机上市一年拿下全球59%市场份额，Osmo Nano 2将于1月7日发布"
+  quote: "大疆穿戴相机上市一年拿下全球59%市场份额，Osmo Nano 2将于1月7日发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE8zZnl2ZGM4YktrdnJseG5hN3hPZ1ktNm5sODd6M25uRlRfdUhoemhLWWF1SnZXclhnMXhEZHU1R0s4S2JLR3lfamVVaWI3eWdha2pJZ0E4S2w4aGE4QkxyS0czRmlkTklod01sbXhKaThHYVdRdUxNNUpRMzFRdw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):旗舰新品发布加市占数据，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

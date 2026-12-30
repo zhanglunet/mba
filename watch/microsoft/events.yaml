@@ -5940,3 +5940,94 @@
   source_type: media
   note: "LLM 预分类建议(med):Win11更新失败用户反馈，产品质量问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-30-microsoft-391
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "微软更新Copilot Cowork模型清单：自家MAI缺席"
+  quote: "微软更新Copilot Cowork模型清单：自家MAI缺席"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifkFVX3lxTE00MTUzRW1yT2pQRGd5aTM2VHg1T3ZsUFBDRE1veGdvVFMxSE5DTWNHOTFlRTRDUldiYm9iWmZPbnk4TW85REwyQ3BrYmRiNWJXVlpTSjA2cUV3WWpKa0FZamRNenlXYnhiUldzcGF2Yk0xdDFqQTNLNV93SGsydw?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Copilot模型清单更新，自研MAI缺席。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-microsoft-392
+  date: 2026-12-29
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软拟在英国南安普敦建36.5米光纤拉制塔打造空芯光纤研发中心- Microsoft 微软"
+  quote: "微软拟在英国南安普敦建36.5米光纤拉制塔打造空芯光纤研发中心- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBwYkloTERwWUtzMkFBSkRwOU1vR1lmY2JqcXQ2enZBV0NyOFNnbllCem44em52ZVo5NzFJeXZXdW95NGQxTkhJenF5SkxScUN5ZVNSN0FLWUJOS3Y1WVFkeQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):微软空芯光纤研发中心建设。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-microsoft-393
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软：30 美元的 AI 智能体攻击活动命中 25 个金融主机名"
+  quote: "微软：30 美元的 AI 智能体攻击活动命中 25 个金融主机名"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxQT09SWlM0cGMyakgzTTBDdF9YRG1WS1ppMnhXS3dFNDVZNkZqNk1BQU1NSndoOXNFSVM2Ym82SkdvZmlYbWc1ZzZBek5WTm5TUTVuNWNMT0VBYW83V1pOSEtpcDl0M0IzbHRtMFM3c3V1ZjlueFF3S1ZFamZjTzhfMHRydm9pcWxQUm4yVXNHNA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软披露AI智能体攻击活动。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-microsoft-394
+  date: 2026-12-29
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "怀俄明州夏延市议会批准微软20年数据中心协议- Microsoft 微软"
+  quote: "怀俄明州夏延市议会批准微软20年数据中心协议- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9vd1JvcUJlSjliY0hCUUpsSFM3VzhkVU1uNUZlYXdSNHJrbXo4S0tpRFp3Q2JiNlhIMlNjblpjaF9zMjlHOWZrOFVGLXNydVFhQ0FPRzQwNnphUVhnRnVqQQ?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):地方数据中心协议，基础设施扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-microsoft-395
+  date: 2026-12-29
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "下一版 Windows 11 将阻止传统 BIOS 启动"
+  quote: "下一版 Windows 11 将阻止传统 BIOS 启动"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikwFBVV95cUxPR3hvOG1rWmk0Qkh0SUxKLUwxUlR6SlhTSHRKbUI0TEE4OEU5MDA3eUNaMmxxTkc4T0F3ME1YR3MwcUpmNXN0LVM4MktqdEZVVDJNZTMtT21Dci1sWlJENTAyclNYS3dyX2VMbjZHR0JoNVJ0eUFkcTJVM1NnRUdfR0ZwTWVGbFBHdW9Ec3pMU1Y1VjA?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Windows重大兼容性政策变更。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-microsoft-396
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "德意志银行预计，到2028年，Anthropic在全球IT支出中的份额将达到微软的一半。这对微软来说是个大问题。"
+  quote: "德意志银行预计，到2028年，Anthropic在全球IT支出中的份额将达到微软的一半。这对微软来说是个大问题。"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi6wFBVV95cUxPLUJBTTEwVGNsQlB4dWhVMnd5OFQyT3RUMnU1TWtDbmJZUTRIQXhDa2IzVEItZjRIcWJNampBSUJkaEV5ZHlnT1YteVQ4UEN3RHJDOFNOamV5cjBWaXpLdnBaZW1ydzJMeG5USTFjYWJKaFc2ck1WdmhhRE1JTWFmcnR6ZnlsWHZNU2QyZ2l2VlltUFhQcnBMTnRTa2tPaHY3b2hBVHhEVEZLMmFjcVM3MlNNem9zVnRFNkoxMUhvVTc5NnVFTWZWdEs1ZFZtWlg3RTNXakFQZ29yT0ZhZV9qbGNtVUFxaVY4Ui1B?oc=5
+  fetched_at: "2026-12-30T02:25:57Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):投行看空竞争格局，实质利空。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
