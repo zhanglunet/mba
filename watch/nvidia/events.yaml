@@ -6973,3 +6973,109 @@
   source_type: media
   note: "LLM 预分类建议(high):客户寻求替代品，挑战主导地位。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-31-nvidia-460
+  date: 2026-12-31
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "The NVIDIA AI Security Brief: Open Research That Helps Defenders Stay Ahead"
+  quote: "The NVIDIA AI Security Brief: Open Research That Helps Defenders Stay Ahead"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE9DbkhZU0hVLWo5a3h0aHBQMVZGMWhLc1pCcUFBUU5KOFJkU0d3UFl4RVFTcVR0WFl1Y1VBSHZhck9yakQ1aDUteHBzYmNHQQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方安全研究简报，日常技术内容。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-461
+  date: 2026-12-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "智源TALK413期｜Code as Action，面向开放世界实时机器人操作的27B开源智能体，北京大学&英伟达"
+  quote: "智源TALK413期｜Code as Action，面向开放世界实时机器人操作的27B开源智能体，北京大学&英伟达"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBFNnpiMnhVa0lkWEpjSkZCT1pmcjQxSndCX211VmREWEtWTGtFcnBsUTFjM3VRMi0zdW8ySjEtaGd5aFFQaWloN2hoQWg0elh5SjYzR0J0RzliaGpj?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):北大英伟达合作开源智能体发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-462
+  date: 2026-12-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "英伟达团队本月密集释放成果，聊聊 RUA 一线焦点"
+  quote: "英伟达团队本月密集释放成果，聊聊 RUA 一线焦点"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE15dnVMNzU3N3F1QXlRUGh2Y1pLdEREZkw5R1hzX0laNm5yLXVlMWlacXYtQzZGRUlXZTJtSlJIcWR5bUJCOG9iZ2FsSWtSNGF6bDRNMUZCcWpSeW5m?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):英伟达团队密集释放成果，产品信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-463
+  date: 2026-12-30
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达AI芯片市场主导地位松动黄仁勋政治麻烦缠身- nVIDIA"
+  quote: "英伟达AI芯片市场主导地位松动黄仁勋政治麻烦缠身- nVIDIA"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9pWWhvSElVMFFaMGxVdGtELWtOay04YUxrNXg1dUowMXB4S19hVGdobnJYYWg5OHpVZXl6NzNGcFV5ck1tUEdzU3piVTd5OF9ZMjFDTURtaTBGZXdlMk5lUQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):市场地位松动加政治风险，负面显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-464
+  date: 2026-12-30
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "据报Nvidia(NVDA.US)面临更激烈竞争 客户愿意加大采用谷歌及AMD晶片"
+  quote: "据报Nvidia(NVDA.US)面临更激烈竞争 客户愿意加大采用谷歌及AMD晶片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiwFBVV95cUxPMW1RUU9oTVdtclNwRThlT1lFNnJYbzE2UHRnYTdaQlNCR2hnSTg4QUc1U2pwQ3JEazlLdVF2ZFQxc1dzWUpjU0JsT2t6M1VaUVpfaDVOZjhFOUJvdnhlUzVPcmtIZXB5c0tLcUJhTEgzd3RGRG1LMDAzY2QxNmRkSmFMWXNFRC01bTdz?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):竞争加剧，客户转向对手芯片。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-465
+  date: 2026-12-30
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Google AI 芯片产能将追平 Nvidia，Meta 大规模租赁 TPU 算力 ｜#AI资讯# #Google与Nvidia# #算力市场格局#"
+  quote: "Google AI 芯片产能将追平 Nvidia，Meta 大规模租赁 TPU 算力 ｜#AI资讯# #Google与Nvidia# #算力市场格局#"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxONl8xbTFwdlhNajN5R0g3b0NfeWIySmswd042YXo1MFJDMnVUX09FRGw1MDFnaXBtNFVlZmFfc1UyZndUZkVFcFlKNFJuVTZxUk5zSnBVdjhCbkpab0xmWEVmQUV1TDJfdGdEMlBNVFZPZzA5d3BoMmxkU25QYXpkVVlqeUVsS3J4QjlDcA?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):谷歌TPU追平产能，Meta租算力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-466
+  date: 2026-12-30
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Nvidia Faces “Tens of Billions of Dollars” in Legal Costs, per Jim Lebenthal. Its Cash Flow Can Abso"
+  quote: "Nvidia Faces “Tens of Billions of Dollars” in Legal Costs, per Jim Lebenthal. Its Cash Flow Can Abso"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMizAFBVV95cUxOcUdleEx4SG15aG03OExJdVE3OGtJV0dkUkFRRUlMSHlUdVU3aEY4T2pmcDRBdnZFQnFpSUhEUmQ0ZHdrdVhzVG9oNG9IZldTbTYtc3pTb0tTOVg5bnlndE85Ym5LSjBWclRiZThSeEM5VUdoak9jdThPM2llcVpla1BjQ0l4TUV2Q2RfdVF1QjRHNW5Zd3gxdW5HdmFpX29fU1ZQRktlbHgzc2RXcTR0MDVwa2RYUV9DMTBwNkVLeE5XenIxblN1NXBsVno?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):潜在巨额法律成本，风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

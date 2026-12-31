@@ -1892,3 +1892,34 @@
   source_type: media
   note: "LLM 预分类建议(med):旗舰新品发布加市占数据，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-28-dji-123
+  date: 2026-12-28
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "大疆前员工跳槽拓竹引发竞业纠纷，拓竹称承担违约金，这笔账双方是怎么算的？新东家替员工付违约金常见吗？"
+  quote: "大疆前员工跳槽拓竹引发竞业纠纷，拓竹称承担违约金，这笔账双方是怎么算的？新东家替员工付违约金常见吗？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE53ZjQ0ZEZoYVhBaS1JR2JHUGk4ME1qT2lDV3JwVllVTWNjMk05SnZCVUpqNUkzMWlDM0FXUWJYaXZ3V3Y1MGdoQ3A3R3oyMVZ3VlhVRDBDb3BLbE1mVVZ3?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, category]
+  source_type: social
+  note: "LLM 预分类建议(high):竞业纠纷涉品牌人才与商业竞争。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-dji-124
+  date: 2026-12-30
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "大疆的证据，拓竹的情绪"
+  quote: "大疆的证据，拓竹的情绪"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9XZTUyLVd3Wi0zVWttbFRoSjRqVkdhRlBDd2NxTHJUSnI2SldvNkdYbkNlYnQxRnB0OXl4TDkxZnJhVllxODNUbFpBWEJ1T3hNR0gtcjJvWXEybzZu?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):舆论倾向明显，评价大疆vs拓竹之争。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

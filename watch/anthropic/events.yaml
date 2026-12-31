@@ -8583,3 +8583,139 @@
   source_type: media
   note: "LLM 预分类建议(high):用户数据被采集指控，隐私舆情显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-30-anthropic-566
+  date: 2026-12-30
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统？"
+  quote: "怎么看 Anthropic 刚道歉下架数据收集，Claude 又被曝藏有两套设备指纹采集系统？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9qakhHUGFkS0VTOHNnODRtYWpnbE1scy0ydWczVi1WWFBpVXRNT2luUkxUdkRkblZJYldmNEM5ZjVmb3oyWmNDNm1JQUprUnpiY2xDQ0JQSlhwSTROSC1Z?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):隐私采集争议升级，与道歉事件叠加。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-567
+  date: 2026-12-29
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 终于道歉！一家以 AI 安全立身的公司，栽在了自己的安全机制上"
+  quote: "Anthropic 终于道歉！一家以 AI 安全立身的公司，栽在了自己的安全机制上"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE05RWpsVGtmanZGSzRxUTB0UGJUcFFhMWlqSHhhMWtDdG5LZzdabi1qMmgxOXl3M1BhWmotUnVNd3lscE5FUXNZa3FwTUREOTNTaklxTFlhYWhoS0JY?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity]
+  source_type: social
+  note: "LLM 预分类建议(med):官方道歉+安全信任危机，显著舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-anthropic-568
+  date: 2026-12-30
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "185项扫描、三大系统、全程不告知——Anthropic在Claude桌面端“偷看”了什么"
+  quote: "185项扫描、三大系统、全程不告知——Anthropic在Claude桌面端“偷看”了什么"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5lZW1vUlphWU1xNDBIMVFKbnRVZllVS3NSSWRFZENtTW5ZSF9xTXBERUxZdm5PTkIyLWlzUFZXRXVxZnpqeTRQSUJQaDBZd3otOFlDSmo5LXVzSWF2?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, category]
+  source_type: social
+  note: "LLM 预分类建议(med):详细曝光隐私扫描，技术性负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-anthropic-569
+  date: 2026-12-30
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic遭全球开发者社区抵制"
+  quote: "Anthropic遭全球开发者社区抵制"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE1nOGpaUVFzZE5RNklWRlBHblRjN0pwaUZTWjR2cFN2amVBYWhfS3RpdHlLVWVnSUpoYXk2aDIxTEZRSGt0MFV6N0RiLUk3YnpHU2ZQSWZpV0RqVlBjbEtFWFFrQTFRUXViamphRGVveHRJUQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):开发者社区抵制，生态层面显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-anthropic-570
+  date: 2026-12-30
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "“间谍软件”被曝光后引强烈不满，Anthropic这才移除"
+  quote: "“间谍软件”被曝光后引强烈不满，Anthropic这才移除"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTE5fLUFlLXNLbFl1MGw5d00wSUZ2Z3Z4NDRlbDJFdFRrcHZaVEQ5MFNoMDVKZkVVX1ZrblgxMWtnN3FKMUs3LXFBcm5EWnlPYlM5bWtWZ1preGMySGJqVzEtRHFnb2JCc0hfcHZUN09KbDY?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):间谍软件争议，品牌信任受损。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-anthropic-571
+  date: 2026-12-30
+  dim: W6
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "SpaceX被指用Claude训练Grok，Anthropic提异议并切断访问权限"
+  quote: "SpaceX被指用Claude训练Grok，Anthropic提异议并切断访问权限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBvYlBmeUhxNHhaVU16OXAtQmZ3WFNjZTRaMU02ZlNaLXlfQXJlQ1BFcEZURGJ4Uk9NVEJGdkVtMS1lejFRUjVXRVdHYmQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):切断SpaceX访问，保护数据权益。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-anthropic-572
+  date: 2026-12-30
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic被曝秘密收集Claude桌面用户数据后终止测试部分用户取消订阅- AI 人工智能"
+  quote: "Anthropic被曝秘密收集Claude桌面用户数据后终止测试部分用户取消订阅- AI 人工智能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBpbjRLU0dWYko3WHdpNzJWSVVXRjZtWTc4OEZCUmtvVzJqRXpYLThyVFZtam5HdkJtMkh5Vjl0YW41OUpQMU5hNTFlVU5FLTN4anRtTTRCQVI4dzhhcXczTg?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, category]
+  source_type: media
+  note: "LLM 预分类建议(high):秘密收集用户数据，隐私危机。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-573
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic承认Claude Desktop曾运行Umber Finch设备检查模块，称已关闭测试并删除数据"
+  quote: "Anthropic承认Claude Desktop曾运行Umber Finch设备检查模块，称已关闭测试并删除数据"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxbkE5NmppYXVCWkhnbUVEdWFqVmk1clFKZk13Uk5LXzh1bkQ0MWJEZDFVd0hMQW5aLUxJTTVKclp0d3N1ZUtUeHpuMURwVFNKYVJPVA?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认并整改，仍有舆情影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-anthropic-574
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停"
+  quote: "Claude被扒出暗中扫描用户电脑，Anthropic紧急叫停"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTE5QZE4xbnNwbEhKVXFwQ1IyT3lRN3VOTHZVNUpsTDFqRnJzMzFza3Qxa1Z1R2Qzc3VQbU1HaGRHZUJfS19BVGJEUk43czRZZw?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):隐私扫描争议并紧急叫停，显著负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

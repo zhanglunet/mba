@@ -6677,3 +6677,49 @@
   source_type: media
   note: "LLM 预分类建议(high):账户年龄验证政策调整，合规相关显著事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-30-apple-440
+  date: 2026-12-30
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果在加州实施新Apple账户年龄验证规则"
+  quote: "苹果在加州实施新Apple账户年龄验证规则"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE9feGM1X2xCRkp6elNhZ1U0Y204WG1BRHZaWlQtOTJQRGp4aGNkUVBRLTdyRkxQWUdfU1g2TVhXNmVDV05sY2M2RjA2VGtrMFJXY2pNdWY0bHc2WGJ0Y3c?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):苹果账户年龄验证新规，涉合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-apple-441
+  date: 2026-12-30
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Apple更新过时产品名单 两款经典iPhone确定淘汰 官方停止维修"
+  quote: "Apple更新过时产品名单 两款经典iPhone确定淘汰 官方停止维修"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi-wJBVV95cUxOdkxJbzJqS3RoRHhYRDJtaG80UVJiQnpBMlpPOV85MXowZUJfREdBZklWZFkzYkZaWlJRVV9fakNRb1hQS1pZemJ1QXFYTmRsbG5oZk5hNGNoZkVuckt1akVGVmt4UGFzTVZvcmRraHFOZENaR3FxcVc1RG4yazRBcG5jNFpqWnNLWlBreE5uUW5ubjFYTXVacW9VWG1oVnJQb2ZRUWdySnFDUHdLZUUyTlE1QlVyQUI4ZEdUTkNuNDBrb0FyS3FzelpjT3RPZzZSRy1QaXhBQzVhMEJsQ3BSUGNCSjU5MmNCYlJzWlYzcVpBYk9mYzFVVzhkbUtTMGZzWF9ib0VlS0tldzU0M0NObVZiUHFCOUljOFNZdHE5TGxOY0ZmQlRCa1A2c0l0NVBEZFZrYjR0NUxHekVVbUV2N2xwOGY0SUhmMFg5cXFldW9idGFBOWZTYUVyek94ZzI1Wmd6U01TaUxoYTQ0OWdnb013azlWb3VNbWZN?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方淘汰旧机型停维修，影响存量用户。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-apple-442
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "曝苹果iOS 28酝酿多任务与通知系统大改 Siri将迎自主智能体"
+  quote: "曝苹果iOS 28酝酿多任务与通知系统大改 Siri将迎自主智能体"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE9zNXE0d3pVcVV0am8zSVdqR1BScTBVRjhMdWFMcjBxSnhNZUx1eFl2RHJYcnpUMzJldU1oMjZCUVRaeXRrOHFOTVp5Qno?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):iOS 28与Siri智能体重大改版前瞻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

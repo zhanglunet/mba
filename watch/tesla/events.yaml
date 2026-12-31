@@ -6447,3 +6447,154 @@
   source_type: media
   note: "LLM 预分类建议(med):安全专利曝光，技术正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(10 条)──
+- id: 2026-12-29-tesla-425
+  date: 2026-12-29
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "单日充电54.4万次新高，特斯拉超充排队仅0.44%"
+  quote: "单日充电54.4万次新高，特斯拉超充排队仅0.44%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBPOUJOOFFKdjBVWXpSbUl3T3MyYmZUWFlJMkpJZXFKRTkxNnZvbDhxM2w3M1E4VTJSVTExOWNaTHltcVFrM1BPdS1rN1dtQ3B3ODFWcjA2YW1VRHdu?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, category]
+  source_type: social
+  note: "LLM 预分类建议(med):超充运营数据新，服务能力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-tesla-426
+  date: 2026-12-29
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "说一句，车自己开走？特斯拉FSD v15.2来了"
+  quote: "说一句，车自己开走？特斯拉FSD v15.2来了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9DQlNFdzljbTlheldrT21ETURFQlFIa3ZrNU9UaEpnQkphYkhVaGotSzlKbHRKeGZJYll0MDlNaktVRTZYNHVBdUhQcjFsMVg4N29CcTVQQkRvaXN3?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):FSD重大版本更新，旗舰产品。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-tesla-427
+  date: 2026-12-31
+  dim: W5
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "特斯拉Cybercab售29990美元 禁二手交易且强制回购"
+  quote: "特斯拉Cybercab售29990美元 禁二手交易且强制回购"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRNDRWMFg2QmwzbUo3ZVhxREE3VDhSLVJCaVNjZ1plWWN4RVB4emFEcEw2ZTk2UW1EN0dJSGVrTGFsYkE2U0locTBPbVU5NXhnQ0lsVlFjYTdwcms?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰产品定价与销售政策，重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-tesla-428
+  date: 2026-12-31
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克称与Anthropic争端已解决 特斯拉签署长期合作协议"
+  quote: "马斯克称与Anthropic争端已解决 特斯拉签署长期合作协议"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMihwFBVV95cUxQU1kyeVphblpzaGtOdVVrNXhwQmNVQV8zS0FDbFgwX0xuMFJ2UmdDdVFMVVdDaHlGSEJ2R0w5cG1uWUtvcDQwY1dyYTJlekU1OGpJNFktMW5kV2N6STI4cFRYeEVtbzRYWFRnNjl2NXVjVEhDTFRvWHIxOTBQTkxqaWxQTEZpZjQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):重大合作与争端解决，涉高管声明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-tesla-429
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉上海超级工厂2026年第100万辆整车下线，首次实现年度里程碑"
+  quote: "特斯拉上海超级工厂2026年第100万辆整车下线，首次实现年度里程碑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxPWFdiVVFOTVZ2am05eFcteXNLWTF1UVlZZEhBTW5rSHNoOThDTEFzRVRkQ25CempnanAwdHl6LS0zM2ktNUJ5ZlNLRnRmeXZ5RllFWkN2X2ExQXhzU1llZHVGQUo4SHd2TVNHdkUzQmNpek4wUm00ZERUNWtnYnExUWxzQmZVYWVfMUQ2X0VmQll3YUJQbWE5ZWZsWDJuUQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, leverage, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):工厂产能里程碑，关键运营数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-tesla-430
+  date: 2026-12-30
+  dim: W7
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "特斯拉2026年交付预计约180万辆欧洲反弹中美销量或下滑- Tesla 特斯拉"
+  quote: "特斯拉2026年交付预计约180万辆欧洲反弹中美销量或下滑- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1DVE1lYS1Yc2xhekpWR01QeExjVGNsS2dXZWhpcktMNm9Wai1WT1pMTnprOXREX1p1SndwaEprN3ZmY3ZRbXdnUHczc1JhWDVrQkxJV1ZKVEdmMXVxMXFoRQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):年度交付预测关键数据。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-tesla-431
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "The SpaceX 'Safety Net' Is Gone. Now Tesla Has to Turn Hype Into Reality."
+  quote: "The SpaceX 'Safety Net' Is Gone. Now Tesla Has to Turn Hype Into Reality."
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimwFBVV95cUxQeUpFS0UwamNwdmpaNWl5bnd6VHNwOVJaaWxtYkNzRHBpTFdNZVVTRkRDNmtWVVRvTWcyZlJWQ29BbFVnOGphX0lMbUkzM0toaHE3ejR1Mk5wa0QtQnhVck5RTExhMVZoVEV5cnlzc2piRlpJMm56QTZSSlRCOW5felNZQ09qQmNmclYtUEZDTjVZbFlNVUxGdE52NA?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):媒体深度评论，涉品牌战略质疑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-tesla-432
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "【视频】体验特斯拉Cybercab,只有两座完全为了续航，个人买家条件苛刻"
+  quote: "【视频】体验特斯拉Cybercab,只有两座完全为了续航，个人买家条件苛刻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HMW9YOHBfSUp6U3A2S0NSdnprcy1GYXlNcW42a3FVeERzLURoNklWWWEzMTVVMFlrZUFsMkp0TjZzc2ZGRHVKR0FOZG04RVlwamhxbDNxQllybk0?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab体验报道，含产品限制批评。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-tesla-433
+  date: 2026-12-30
+  dim: W5
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "真不把车主当回事，特斯拉CyberCab不能随便卖，否则赔5万美元"
+  quote: "真不把车主当回事，特斯拉CyberCab不能随便卖，否则赔5万美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5RMkVaSk9ERGhIcFc4ME5RVzVfeW9iRTVJeXhnRWNQc0MtX3JoQVh0S180UHVxOEduM2E0Z2VCdWlJZktoOU0zeXJ1VmNNMlJOVzI2eWZBOG9wNVB0?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab转售条款争议，负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-tesla-434
+  date: 2026-12-30
+  dim: W7
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉推出Model Y限时购车优惠：4000元尾款立减、8000元车漆福利，首付最低3.99万元起- Tesla 特斯拉"
+  quote: "特斯拉推出Model Y限时购车优惠：4000元尾款立减、8000元车漆福利，首付最低3.99万元起- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ycHZBSHN3THdMSEhka0NjWEFfMGxvN2x0NU9xTXh5SUppempRVDZoclN4dTJ3bHlwRS1NaG9CV2YzWnR3dHV5SDlfZ0ZtMG0zWk9pelNBVi1BM3NLSGlWVQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Model Y促销信息，营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
