@@ -2295,3 +2295,109 @@
   source_type: official
   note: "LLM 预分类建议(high):官方政策利好骑手社保，正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-30-meituan-149
+  date: 2026-12-30
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "美团外卖、淘宝闪购擅自修改商家价格、上架活动被罚200万，平台为何干预商家经营？普通消费者会受何影响？"
+  quote: "美团外卖、淘宝闪购擅自修改商家价格、上架活动被罚200万，平台为何干预商家经营？普通消费者会受何影响？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE10ci1ESC1UT1ZrTW5PNWdFaVAwTURNYXhMTnJkODFOZEhfYmh4cG95Z0YtSGZUeWJydDk1aDJiVzVXdHRkMFhoOTFDLVgxV3NQeEtYWkhaZUJVbXV3ZVEw?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, category]
+  source_type: social
+  note: "LLM 预分类建议(high):监管处罚已下达，罚款200万。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-meituan-150
+  date: 2026-12-30
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "美团坚决落实京沪市场监管部门整改要求"
+  quote: "美团坚决落实京沪市场监管部门整改要求"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE5lZGgxSXN1Q1dYWWkxMDJkWXpSVUJrd2o3V1B6YW9HX0JPU09ZNUdMazVNRWpwbktoVENFNXB0UENVZGNDQUJheWE1ZV9LNi1GUGpvblN0eE9lZw?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):响应监管整改，官方表态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-meituan-151
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "三大外卖平台集体表态"
+  quote: "三大外卖平台集体表态"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVkctRHhLWFVxc3NXR3d1REJaR2g0andsZUdSLVdEODlZYl9ianFHdUlYeFBtd3pyRFBKYnlzcmdYcFJtNzd0RFU3amp1eHlGQ3UwUklEb2VCS0doUVowWHdn?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):平台集体表态涉监管背景。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-meituan-152
+  date: 2026-12-30
+  dim: W1
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "美团：坚决落实《外卖平台补贴行为规范十条》"
+  quote: "美团：坚决落实《外卖平台补贴行为规范十条》"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1nRWo3U3JOUENBZnJCaDB4MWVlQVo4d2xRaU1XdXY4Rk5iRGk4TFd0MWdLTTFHOS1XQnpQTDFpcUFwTWx3SHZvZVJ4dzdGT3pIWGxNcWx0NVBZNGpJMURiMg?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):落实监管规范，合规承诺。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-meituan-153
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团坚决落实《外卖平台补贴行为规范十条》"
+  quote: "美团坚决落实《外卖平台补贴行为规范十条》"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxNSXBmblpjUzk1YU9MZkJfNDcxV1J4ZTVlZzhZdnU2RkkySmpXcG9WZzNLTHl0THNBU05IZm1td1VMSnpyandseHVSLTRDSUE2V0NhNXMwZG1CNTFRQVRkRXl1VHYxVXBrVDZQaFhFOGpOUnlvN3pwNmxUVDNNTUUyTkU2OHdvdDZTbE13Zm5BTUx6clpNTFZHZXJoa29tbEt6Mm44WDdlNVloYmlHZHVWN3Z3?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):落实监管规范，合规姿态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-meituan-154
+  date: 2026-12-29
+  dim: W7
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团：2027年继续加大骑手社保补贴"
+  quote: "美团：2027年继续加大骑手社保补贴"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YUXM1RGlOVEhtWlVxV29nZExxcHVqU05ja09uRzF0QjN3RktDb1ZfVW0ySEZta0c3NDRFd09HeW50ZXBEMEZaNHZXU2hiSkI1Y2doUTh1RGZpbDc3aUlVTA?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):骑手社保投入，雇主形象。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-meituan-155
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "美团上调外卖骑手养老金补贴：3690能否重拾动能？"
+  quote: "美团上调外卖骑手养老金补贴：3690能否重拾动能？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxQeDV2WGFxODl2SlhuVVh6YkwtY3NIWlctWVRUZV9UYm14cU4wczZYai1ubmhZTjdaTzluQTFsU1hseTk4b3NLODZZSHIxN2NCRk1VUTU1R050cnhGamkybnRXQlJYS0FQbDdrSHZlRUFZOVk5cDduVTI0RU54cEJZT0xQS1FHQU9ybS1zT1F3TW1uSWFZbGM0Yw?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):补贴上调但带质疑标题党。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

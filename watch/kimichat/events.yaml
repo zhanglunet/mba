@@ -3463,3 +3463,49 @@
   source_type: media
   note: "LLM 预分类建议(med):第三方基准测试，一般信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-29-kimichat-226
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "都在担心国模掉队，一款Flash却杀回全球前端编程前五"
+  quote: "都在担心国模掉队，一款Flash却杀回全球前端编程前五"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB1eUNROUg0cmkxSUZnc2xFRnJwcEl4UlVHbXVOekZiQXJYb016ZG8yV3J2OHUyWGR0LXl2dTdUa1hacDlLUlA2V0FJYWk0VG93R3BVZ2pXT05pUmNs?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):Kimi Flash编程能力上榜，疑似正面产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-kimichat-227
+  date: 2026-12-30
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面推出 Kimi 生命科学套件，集成超 10 个生物医药数据库 ｜#AI资讯# #MoonshotAI# #科研提效#"
+  quote: "月之暗面推出 Kimi 生命科学套件，集成超 10 个生物医药数据库 ｜#AI资讯# #MoonshotAI# #科研提效#"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNeWlZOWdadjNjbWsxOFZtMmtwTWNPaURNM1RpTjZYQ20yQV94dEJYMjNGSzNHU0dXQS1mZDM5dDdIbkE5VDBFeXZaN3FRVkJiYVQ1dGFIdHc1ZVFyY2tkcU43djlTSjR5MFZSVVYyLUN3MUdGRW0xRUFMLS04OTZDQ2d0UC1JdU9GQ2NYeg?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):品牌正式发布新品套件，重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-kimichat-228
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "月之暗面Kimi上线K3.2 Flash 主打更快更省的轻量大模型"
+  quote: "月之暗面Kimi上线K3.2 Flash 主打更快更省的轻量大模型"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMib0FVX3lxTFBrM2xCTXNlMTdHdlNnVUxFb2tfLWN4QlBJWlBiX08wU3cwY1BTR2IxZWNUYnlGbDFYUVZIOEUzM2VKQkdEQ1hidFpKeTk3T3hVbUdsM2owZThBY2tZcEgxVXRtMDFfTUUtbDlhOGVDbw?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):主力模型版本更新，媒体转述P1。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

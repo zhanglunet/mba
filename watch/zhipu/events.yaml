@@ -1419,3 +1419,49 @@
   source_type: media
   note: "LLM 预分类建议(med):GLM-4.6开源技术与生态解析。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-30-zhipu-090
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "被曝招聘爱玩乙女游戏的实习生，智谱打的什么算盘？"
+  quote: "被曝招聘爱玩乙女游戏的实习生，智谱打的什么算盘？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE96cXcyR3MxX3JIeFZycVlfTEtjbnlVMFJab0F0R3BKOVRUQmZhQUpKVEZMSkk2OVJuMXBvOE9hNlhlNnVqbFRkMGp3bk9rY2w4VHZRZWYtSDRkSGZVTVRUMTdWbDdIQQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):招聘策略透露产品方向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-zhipu-091
+  date: 2026-12-30
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "智谱GLM-5.4许可证营收门槛4小时内由100亿美元降至10亿美元"
+  quote: "智谱GLM-5.4许可证营收门槛4小时内由100亿美元降至10亿美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVEFVX3lxTE0xaFNmVWF4cGNkX3JwdHpOWUZ5WFhlT0EzRnlzdHJWay02NG91dnh5cnNJMGdzUlM4Z1d6Zm4yeWlZbHRWLV9XMzRieC1TaDAwWTc2Yg?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):许可政策重大调整。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-zhipu-092
+  date: 2026-12-30
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布"
+  quote: "玉渊谭天：智谱等国产大模型企业正在推进国产芯片适配工作，近期就会有好消息发布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipgFBVV95cUxQUTloT0RIbjNlUTdRWXBBcWd5X1ZaNTZ1N0xxWmdTMDF6UTlxdFBsY2wtem9nQ216alVkMW8wS1Rfa3d2Rjl6ZmNZaE5Zc21CLW5sNktfV3dtdlRVTG51MG11RG14cC1rWF96RnV5bFlJeDR4V3dTRDJLNnZjbmVSN0FVYmF4Q0NOczJ2bEFXaWhqaXB3cUlSSzhSdHBiY3dFalhfWWpB?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, origin]
+  source_type: media
+  note: "LLM 预分类建议(high):国产芯片适配进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

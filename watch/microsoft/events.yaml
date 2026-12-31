@@ -6031,3 +6031,79 @@
   source_type: media
   note: "LLM 预分类建议(med):投行看空竞争格局，实质利空。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-30-microsoft-397
+  date: 2026-12-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软AI负责人苏莱曼发布2027年预测：智能爆发、自我维持型AI智能体与劳动税改革- Microsoft 微软"
+  quote: "微软AI负责人苏莱曼发布2027年预测：智能爆发、自我维持型AI智能体与劳动税改革- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE95NlNGM3RYX25taFVHT05mUUVFckt0SHhrQTRFbkVxSFNUdG1xR1YwcGFnVXdhaXRKX0VpQlZYNkNkR2l3TFhLZUlwY3d6bTNfRUNjeUxNT1pwUUtTTWpIZg?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):高管观点预测，影响品牌形象。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-microsoft-398
+  date: 2026-12-30
+  dim: W3
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "微软预警Mac版Office明年2月起旧版组件无法安装更新"
+  quote: "微软预警Mac版Office明年2月起旧版组件无法安装更新"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE4wYkpLMUlQZWdsdDc4ejBmdEl0LURDeTE5eDREeWx2SDRCWV9yYWQxbzAwdkwyZXZIa2V2dGJTN1dLVUZmU1hkWTVXcnI?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品兼容性变更预警，影响用户。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-microsoft-399
+  date: 2026-12-30
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软客服被指用盗版激活脚本激活Windows 11许可证- Microsoft Error"
+  quote: "微软客服被指用盗版激活脚本激活Windows 11许可证- Microsoft Error"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1QNzBCS21sbjJ6RlFjNmFwNmNVaUFLcFg5ekVZU1VuUVdWNExmalBJYkE0c2dEWFd1QzYyODgzNDRwYWpjd2k0RVBSMGl3UlhEZ2pCWUdRMTZlYThIMEZaQw?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉嫌盗版激活，负面信任风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-microsoft-400
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the C"
+  quote: "CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the C"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiywFBVV95cUxQeHJHX0oyaDU1QTNxSmY5Z0RUWFpiVVpZYnlaSU5qajRXVjJjUEhLQ050eUwwWkZRdWdPMlEzNDRPUDIwdE93R2ZwamctYzRTNmNWUnpWSTU2UVhKNGc1Z2FYQ01pTXEzMEFXZEtzbjZhamhJWXFSVnAwdjJsb0wyWThqQlpBcUxITzItN1l3MnN0Z3h5dmxoZzNqM2pXNUZZeUVrcVhpOTFJd3BpaURTamFmNFVneUx6MzVCZks2T1dOSnliMkExeVJNWQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):潜在并购传闻，未经证实。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-microsoft-401
+  date: 2026-12-28
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软揭晓，Windows 11照片应用图库界面主要由AI代理编写"
+  quote: "微软揭晓，Windows 11照片应用图库界面主要由AI代理编写"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxOODdvVXNxTEdfMEQtS3RZQ19KM21ldmdWSDhQRVVxWHh1REFoRmt4X3Z2ckV2eVNGaEFQV2EwUndQQktReTk5TmpzcmFLODJnWWJSWGtobFl1Z01aS3JPVmNoZFRqZnNvMnJYVS1MS3BtaGt4bENnU25PRE12c2JnRnRzUlVSZGR4cFYzZjUxSmROcXBfS0thS2ktc1lmQTZncFJJ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):AI代理开发成果展示，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

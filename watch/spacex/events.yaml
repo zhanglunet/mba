@@ -7015,3 +7015,139 @@
   source_type: media
   note: "LLM 预分类建议(high):605颗卫星申请，实质计划信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-29-spacex-462
+  date: 2026-12-29
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX 提交 Lunarlink 月球卫星通信系统部署申请，该方案落地存在哪些技术难点？"
+  quote: "SpaceX 提交 Lunarlink 月球卫星通信系统部署申请，该方案落地存在哪些技术难点？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1DS1gwS2d5Sy1SUmdpV3k3cUstQUxnSk9GQWpkMC1SQXRERTNsRDZQSnZ1RE5Sc2dQc2ZtODRqRGhJNWM2bUxwcWVjaUFtU2hDWFJuamZfV2xXdjJpelZj?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):SpaceX新卫星系统申请，业务扩展信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-463
+  date: 2026-12-30
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX工程师秘密利用Anthropic人工智能模型训练Grok"
+  quote: "SpaceX工程师秘密利用Anthropic人工智能模型训练Grok"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMi0AJBVV95cUxNVjR2OC1QYXVoWkZ6TEhUMWRQYlZ3QnhKQlVybFc2ZzFKWmxYSllyVXNyck9mT2s3UzlNZzU1M2N6eHlJUzJmTlpqVDh3eE50M0xCSkdZR2QxeFJJZXlKTDkzLUMxNGF5RlY1THB0V1pkTmVYbUhQQmFXdi1uTExPalNTSnFVVzdqMURuZEpQLXE5SGFtcDktZGI4Uk14eW1qUFJrUEZmZzZUbUNRSzFMSGcxMjNtaGhBZV90MEp6UWViQmNJYXNHbDdzMHpRNWlsaGdLWE1wclAzemZEWWxEdkE5aldkOFU1TjBRVWx3TVl0N0ZUZTJlSERhMk4zOWxrd3RJVUpmVFJlSnYzNU9Nc1A4a0lKejRQOFVVWHlwcE1RNjl5ZFBRcDEyNE9vZEQwT2xvU1p2WVVtMnFVSklPczM5NzJDakhzZmN3ZXhiT3o?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉AI伦理争议指控，声誉风险事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-464
+  date: 2026-12-31
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX 被指剽窃 Anthropic，马斯克：垃圾媒体胡说八道"
+  quote: "SpaceX 被指剽窃 Anthropic，马斯克：垃圾媒体胡说八道"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMickFVX3lxTE1hc1pvOU45Z0M3V2FhUWRkcEZPbXVjcjAyU2UwWDNwT0R3THRwQldUelZZX2RrLTh3cmhPUUlXN1lzSl85R1VTdFN4Uk5xQnk3UkR0d05OaWRkQjV3VXVER2tzOGtPdC1zZU1MOFdOeVZvZw?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(high):剽窃指控及马斯克回应，舆情冲突事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-465
+  date: 2026-12-31
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX蒸馏Claude 算力大客户与模型授权方互为对手"
+  quote: "SpaceX蒸馏Claude 算力大客户与模型授权方互为对手"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBOdkk2R2lOcjZkQ1h5aTBodVFpSk5DYjh6VnNrTUF3c0RtODZtUDJlOUNTR2hEa3lMaHRfSjJQeE45Qnl3ajN5bnJJRlNydFI5MHNsZ0w3eDBjcE9PU25WOA?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):蒸馏风波涉竞争伦理,负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-466
+  date: 2026-12-31
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX与特斯拉遭切断Claude访问 盘中跌3%"
+  quote: "SpaceX与特斯拉遭切断Claude访问 盘中跌3%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYkFVX3lxTE4tTW14eHk2eHQ2ZThrX1B0el9iWEpQN2RKaUxOczRBckwtdXZGS2xFWEhoempEVTJxZnppUlc2NjlkRmdJUTh6NTQ1dk1OajAxakhIUGwzQWh3LXIxZWVaVGp3?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):访问被切断叠加股价波动,实质影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-467
+  date: 2026-12-31
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX拟打造月球通信卫星网络"
+  quote: "SpaceX拟打造月球通信卫星网络"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE80aHEyM3ZWWG1vU0NxR2wtRzBHd1N6SGNhMWljTGlWTWc3RDU0MGFPWU1tSUw0NEhLODhYWUVLM19xTzY4eGVZRDgwOVJQd3RFcThCaGlUWUZfT2hvRl9VN1NfNVNfaWhmMWJBamdCRFluakU?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):新业务扩张计划,正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-468
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "一边卖算力一边“偷师”？SpaceX被曝用Claude训练Grok"
+  quote: "一边卖算力一边“偷师”？SpaceX被曝用Claude训练Grok"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE1xeVN6dTc1cERLTERtZWNUOFd5V1FpSlgzWXpZUkVqSWgwV3NRWGdvb1g0eU5kbXE4WlMxZ01TRllIZUc1MExZUllfcUFyamVUYWF0Rk9hbFVidllQV3hYZExtMWRXUQ?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):被曝蒸馏训练对手模型,争议事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-469
+  date: 2026-12-30
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克称SpaceX已有逾120万枚英伟达Blackwell芯片投入运行"
+  quote: "马斯克称SpaceX已有逾120万枚英伟达Blackwell芯片投入运行"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivgJBVV95cUxQVEItT29udDBuWVRtN3NSXzhlaXAtcTUxcEduOEtEWWJiNFcxNE1Jc19GazdkcldkN3dudG9xdDdmSEN3OVVOa2NzbEpadkpYSnNkQTNpTmhJRVlaRW9EOE00a1dBWEd5ak9lWkQyYk1RLWdCeThndVljWS1jOE1UWXVhSVhYTDF0VjQxWHVBMFM5aHYyWllKU2V1d2IzRGpzd1dZR3Q2Qm10SnR3c3FkRlpUSGFBd0QzZXJhdk9JXzdiNXlBNEk0eDdVRHB4Z0oxOE9ienV1RDRUMFNGV1RXTlUwVU9WbzZZaWFQaDFuUVl4eWlURmQtc2JaNVgzcnp2QkZsellkLVVaX3lwaUY4XzhXZUwycXVGSTdZWWJHbzJJRlBEekgwcU9jUzlCXzZ1cFB1TGx4bUoxTGVoRmc?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):算力规模披露,实力信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-spacex-470
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Claude封了马斯克SpaceX的号！Grok被曝偷用Claude训练，马斯克回应：是我封的他们"
+  quote: "Claude封了马斯克SpaceX的号！Grok被曝偷用Claude训练，马斯克回应：是我封的他们"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRjNGUjhvNXB2ek5mYmJWUC1DSzBnZkZ2S0xGVnBDNEFxTDduZzU1ck40Y3QwSHhHa2UzbGxNX1pHWkVGWHVQOG1veTFDT0ZlYlY4aDVSb0R3NV8zMnQ0bWFPRkFaQVJHZ1BpRGxBWGlCTmFpdWEtdHA5SXB1R2tvSkJ0QXc4c21r?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Grok被曝用Claude数据训练，涉竞争伦理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

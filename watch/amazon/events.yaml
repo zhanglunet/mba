@@ -5684,3 +5684,79 @@
   source_type: media
   note: "LLM 预分类建议(high):AWS新服务发布，合规AI功能。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-30-amazon-374
+  date: 2026-12-30
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "小红书携手亚马逊云科技，让推荐模型自我迭代"
+  quote: "小红书携手亚马逊云科技，让推荐模型自我迭代"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5FYWx3WHBLZ0VKaWMxRm1JUF94LXNfVjV3SU9vUlM2V3dZRlQxRjZBcFRQUUs3bGpTWk4zTW52VkRRbGRXWE1yZlp5azlTQTNiNno2b0RHX0hrNGVY?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):AWS客户合作案例，技术影响力正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-amazon-375
+  date: 2026-12-29
+  dim: W4
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "自行车车架外观专利维权！4家亚马逊店铺涉案！"
+  quote: "自行车车架外观专利维权！4家亚马逊店铺涉案！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsNTNTakllZ0p5WWQtV3JrbThsOHM1MTdPdjZfemhGRU1GYnI4WElqY0pmX0NhcWhMUV9FXzYwSmNFZHFsemVZNkJGUmpfQmotbnExNzJjVTExNmR4?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category]
+  source_type: social
+  note: "LLM 预分类建议(med):亚马逊平台专利维权纠纷，涉合规。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-amazon-376
+  date: 2026-12-30
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "亚马逊宣布与初创公司Instinct达成合作"
+  quote: "亚马逊宣布与初创公司Instinct达成合作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1RbDUxYkpJY1o3ZEpueVoyQ2UxUnF5bGVhWGZ0T0VfMFkwUVExQW1TUTJkRjNsbllMLUJYTDVpaHZ4RndMNEtYS1Q1WEJpXzVWOU0zTy1uVTRiQVVvS0E?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):新合作公告，但金额细节不明。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-28-amazon-377
+  date: 2026-12-28
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "一辆车都不持有，亚马逊把35个品牌的近20万辆车摆上货架"
+  quote: "一辆车都不持有，亚马逊把35个品牌的近20万辆车摆上货架"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTE9jVEZYYnB6ZGRWTjQ5Y1V6OWVJbEw2MldncF9Ga3RwTG81anByU0VfUHBiYldkcVo5QWRTa1cxYnBSTG5EdzdHN2NyWV9ZZV9KY3NMQml3?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):不持车售车商业模式创新，轻量正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-amazon-378
+  date: 2026-12-30
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "“微软”与“亚马逊”签署特朗普“人工智能宣言”，以应对激增的网络安全威胁"
+  quote: "“微软”与“亚马逊”签署特朗普“人工智能宣言”，以应对激增的网络安全威胁"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYMEJSUXpITWh0N3VOZjQzLTh0MzBWcEY2LU9pOUZXUW4xVEQ2alpBOUpoWkVXcnVSSy1hWU9PMmdSRG84ZGhYbFREY1dFYUc2MWYwdTl3?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):签署AI宣言应对安全威胁，合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

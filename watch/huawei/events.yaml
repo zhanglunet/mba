@@ -6087,3 +6087,79 @@
   source_type: media
   note: "LLM 预分类建议(med):新车盲订配ADS5，产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-30-huawei-401
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "阿维塔T09核心技术发布 盲订政策同步公布"
+  quote: "阿维塔T09核心技术发布 盲订政策同步公布"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBIdkdpYnROT01DSkxwMjM5a2pHMHdMSFJ2LVhfb1JQc2lKQl9SRlkxMlhLSTFSZkl6Y0Y3N2tVRU5yQUcyOTZEb1VPcWVkbTNneUg3TWNYVkZiemJR?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):旗舰车型盲订事件，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-huawei-402
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "聚长安汽车、华为、宁德时代巅峰之力，阿维塔T09开启盲订"
+  quote: "聚长安汽车、华为、宁德时代巅峰之力，阿维塔T09开启盲订"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ka0dsWm40YVdobG9zMTJXVFBqYmR6T25EVHpIYlpiQnpBTW1kbG43SUtoVDl5SU82VjFKQ3RsclZtajJxS3YtNy16VWdMOUQ5dG5YMXVZZWtmeDg?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):三家联合旗舰，代表首个版本。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-huawei-403
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "华为徐直军：2026年销售收入预计超1万亿元创历史新高- Huawei 华为"
+  quote: "华为徐直军：2026年销售收入预计超1万亿元创历史新高- Huawei 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE54NDFUWWVYZjZXczloRlNUdFcwcWVNNHRER0ZGRkZSTF9nZUU3MG9zZldodGtVZ0lsaTk0eURQcVZVb0cxalBhMEpMTjVMUFI0NFZtYi1wTG4zNUN3MF90dA?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高管披露关键营收预测，创历史新高。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-huawei-404
+  date: 2026-12-30
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "长安+华为+宁德时代三方共创，阿维塔T09凭什么对标50万级？"
+  quote: "长安+华为+宁德时代三方共创，阿维塔T09凭什么对标50万级？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE42aDlBNFgtQzNrX2F0ZDRoV1VKa05tVTd1bzk3cWdUQVY4ZHJqOTZ3T1MzQXlNVExnOUZkNlNYaEJtVHU3WFNXcjBPcGk?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(med):华为参与三方合作车型，生态事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-huawei-405
+  date: 2026-12-30
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "埃塞Siinqee银行联合华为开创非洲普惠移动金融服务-华为企业业务"
+  quote: "埃塞Siinqee银行联合华为开创非洲普惠移动金融服务-华为企业业务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNY1NOc256MkY4S0I1eV9IX1BUcVRLNDZOSUIzN1NlWFVqWnZOUmd4anNJZEdoeC1lRHZBS0ZSekM3X3NzUE5OSnNxcUVvRnA2cWJSX3VIR2w2Zkxuenp3V2VjMlBnbjdsQWQ2UW1nbGtGNmx1TTIzaG1ZMlJtSldDQ3NQa3R4bkV6OUg2cg?oc=5
+  fetched_at: "2026-12-31T02:26:08Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):海外金融合作案例，出海信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
