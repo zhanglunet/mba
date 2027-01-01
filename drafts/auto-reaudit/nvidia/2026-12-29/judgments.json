@@ -1,0 +1,246 @@
+{
+  "status": "draft",
+  "brand": "nvidia",
+  "baseline": {
+    "version": "v5",
+    "scores": {
+      "pmarca": {
+        "origin": 9,
+        "category": 10,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 8
+      },
+      "paulg": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 8
+      },
+      "pthiel": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 6,
+        "signal": 7
+      },
+      "naval": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 5,
+        "signal": 7
+      },
+      "rhoffman": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 7
+      }
+    }
+  },
+  "evidence_sha256": "355a8ba032cce1187db7b1166df0108b8171b9d148ad794f1bcda9911fa952d2",
+  "judgments": [
+    {
+      "judge": "pmarca",
+      "as_of": "2026-12-29",
+      "scores": {
+        "origin": 9,
+        "category": 10,
+        "leverage": 10,
+        "identity": 7,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-01-nvidia-272"
+        ],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-07-nvidia-305",
+          "2026-12-08-nvidia-304"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "维持 9。创始叙事不因辞任/复任改写；本周期仅有常规官方发布，无改写基线的已验证证据。",
+        "category": "维持 10。官方博客持续展示加速计算平台向地理空间、无线网络、机器人等多垂直扩展（公司自述，仅证明发布，不证明市场地位）。未见已验证的平台地位受损证据，但该分仍是基线判断，非本周期新增证据支撑。",
+        "leverage": "维持 10。开源模型与合作伙伴案例（公司自述）显示 CUDA 生态杠杆仍在延伸。未验证线索（对华出口受限、只租不卖、订单积压）若属实将下调，现按规则未采纳为事实。",
+        "identity": "维持 7。本周期无已验证的治理修复或恶化证据；v5 已依据 8-K 确认的违规辞任扣分。P0 未验证线索（听证会道歉、安全许可撤销、审计师利益冲突等）多数直指 Identity，任何人上调此镜头前必须先核实这些线索。",
+        "signal": "维持 8。已验证证据仅为官方发布（发布本身不代表事实真伪），无独立业绩或客户信号更新；P0 未验证线索含出口法案致股价下跌 4.6%、GPU 订单积压等，未核实前不改分。"
+      },
+      "reason": "我是安德森视角的推演，非本人。本轮已验证证据只有 12 月 1–8 日的 NVIDIA 官方博客发布（GeoNeMo、无线网络、机器人、开源模型、Perplexity 案例），均为公司自述、验证仅确认发布本身。这类证据不足以改变任何镜头。基线（9/10/10/7/8，合计 44）与 v5 一致：产品与平台叙事未受损，身份与信任叙事仍因公司自己确认的违规辞任和披露控制缺陷而受损。存在多条直指 identity/signal/leverage/origin 的 P0 级未验证负面线索（国会听证与道歉、安全许可撤销、中国军方采购、暂停对华/东南亚发运、订单积压、股价下跌 4.6%、审计师利益冲突、Megaspeed 刑事指控），未核实前一律不改分；人工复核时应优先核验这些线索及出口法案是否已签署，再决定 Identity/Signal/Leverage 是否下调。未验证线索 ID 不得用作证据。"
+    },
+    {
+      "judge": "paulg",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-01-nvidia-272",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No new verified evidence touches the founding narrative; leadership events do not rewrite it. Baseline stays 9.",
+        "category": "Official blog releases (GeoNeMo, wireless/physical AI, robotics use cases) show continued category breadth across geospatial, wireless, robotics — company self-statements, publication-verified only. Continuity, not a step change; hold 9.",
+        "leverage": "Ecosystem leverage continues (healthcare AI agents, Perplexity deployment on NVIDIA accelerated computing, open models for researchers). These confirm the ecosystem engine still runs but add nothing that raises the score above the v5 level of 9, where the transition to rentals and distribution constraints were already priced in.",
+        "identity": "No verified evidence since the v5 baseline. The company-confirmed resignation-for-policy-violations, reinstatement, and disclosure-control findings from v5 remain unresolved; several major unverified adverse leads bear directly on identity and must be checked before any move. Hold 7.",
+        "signal": "Verified items are routine official announcements — real usage signals in the thin sense of continued deployments, but company-authored and not independent evidence of user love. Demand (Q3 +103% y/y, pre-dating leadership events) was already scored. Cannot raise while major unverified adverse leads on demand and trust remain unchecked; hold 8."
+      },
+      "as_of": "2026-12-29",
+      "reason": "I keep all five lenses at the v5 baseline (9/9/9/7/8). The new verified evidence since 2026-12-26 is only routine NVIDIA blog announcements — product releases and partnership stories that confirm the platform still ships, none strong enough to move a score, and all publication-verified only (official_statements), not independent fact. None of the v5 governance facts has been resolved: the independent directors' investigation, the internal-control remediation, and the export-bill aftermath all remain open. Meanwhile a stack of unverified P0/P1 leads bears directly on the weaker lenses and must be human-verified before any change: 2026-12-28-nvidia-439 (affair/resignation narrative), 2026-12-23-nvidia-421 and 2026-12-22-nvidia-405 (export bill and stock drop), 2026-12-19-nvidia-389 (Senate hearing, CEO seat 'in doubt'), 2026-12-11-nvidia-331/332 (congressional apology and control measures), 2026-12-15-nvidia-352/355 and 2026-12-16-nvidia-361 (China chip procurement/smuggling), 2026-12-26-nvidia-426 (order cancellations, signal), 2026-12-28-nvidia-445/446 and 2026-12-24-nvidia-432 (Singapore Megaspeed charges), 2026-12-24-nvidia-422 (auditor conflict). Per instructions I do not treat these as fact or score on them — but their presence means I will not raise Identity or Signal until a human checks the China-export, hearing, and order-cancellation leads first. Uncertainty is not demonstrated damage, and demonstrated demand is not demonstrated trust: the product is fine; the company's word is the thing still broken."
+    },
+    {
+      "judge": "pthiel",
+      "as_of": "2026-12-29",
+      "baseline_scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 6,
+        "signal": 7
+      },
+      "scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 9,
+        "identity": 6,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-01-nvidia-272",
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "维持 8。新增已验证证据均为常规官方技术发布，无一触及创始叙事；未验证的媒体头条（个人关系、走私后门指控）不足以改写创始人故事本身，不作证据使用。",
+        "category": "维持 10。零到一的判断未变：加速计算 + CUDA 生态仍是它定义并可垄断的品类。新增官方发布（GeoNeMo、无线网络平台、机器人案例）显示品类仍在扩张，但均为公司自述，只确认发布存在，不构成独立验证；无已验证证据显示平台地位被取代。",
+        "leverage": "维持 9。官方生态动作（医疗代理、Perplexity 合作案例、开源模型）与既往口径一致，证明护城河的宽度，但不恢复自主选择客户与定价的分发自由——v5 已因出口限制与只租不卖模式扣至 9，本批证据不含任何改变该约束的已验证信息。海外发货暂停、营收损失等传闻全部未经验证，不计入。",
+        "identity": "维持 6。无新的已验证证据触及治理与信任问题：12 月 9 日的 8-K 与 10-Q 摘要（辞任源于违规、披露控制无效）仍是最新既定事实。国会议员围攻、道歉听证、审计师利益冲突等均为未验证媒体/社交头条，在有人核查之前不得作为事实调整分数，也不允许我在其悬置期间上调 Identity。",
+        "signal": "维持 7。官方发布流（基建言论、合作案例、开源模型）延续强产品信号，但均为公司自述，且第三财季业绩早于 12 月的事件，不能证明领导层风波之后的业绩表现。需求积压、订单取消、走私调查等负面信号全部未验证。在信用降级与内控缺陷未解决、且存在多条指向 Signal/信任的重大未验证负面线索时，不抬高该分数。"
+      },
+      "reason": "无变化。新增的已验证证据仅是 NVIDIA 官方博客的常规产品发布，只能确认公司发布了这些声明，不能验证任何性能或领先性主张；没有一条触及创始叙事、治理事实或分发约束，故五个镜头分数与 v5 完全一致。真正的信号都在未验证线索里，必须先由人工核查：国会听证与道歉（2026-12-11-nvidia-331/332）、对华暂停发货与出口新法（2026-12-15-nvidia-352、2026-12-22-nvidia-405）、新加坡 Megaspeed 刑事指控（2026-12-24-nvidia-432 等）、GPU 订单取消传闻（2026-12-25-nvidia-426）、审计师利益冲突质疑（2026-12-24-nvidia-422）、黄仁勋安全许可传闻（2026-12-06-nvidia-288）。这些若被证实，Identity 与 Leverage 均有继续下调风险；在核查前，我区分'不确定'与'已证实的损害'，只按公司自己的法定披露计分。",
+      "conflict_disclosure": null
+    },
+    {
+      "judge": "naval",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 5,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305",
+          "2026-12-03-nvidia-281"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-01-nvidia-272",
+          "2026-12-03-nvidia-281",
+          "2026-12-07-nvidia-305"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "创始历史不因辞任/复任或任何新证据而改写，v5 的 9 分维持。本轮仅有常规产品发布，与起源叙事无关，无需引用证据即可维持基线。",
+        "category": "官方博客显示公司仍在扩展物理 AI、无线网络与机器人等品类叙事（GeoNeMo、无线网络平台、机器人案例），均为公司自述且只是确认发布本身。品类定义未受损也无新突破，维持 9。",
+        "leverage": "生态杠杆的迹象仍在：开源模型发布、Perplexity 合作案例、医疗 AI 代理均指向 CUDA/加速计算生态的持续复用。但这些是 P2/P3 级常规公司公告，不足以上调。同时存在多个指向出口限制与分销受限的未核验负面线索（对华停运、只租不卖营收减少），在有人核验之前不上调 Leverage，维持 9。",
+        "identity": "本轮无任何与诚信、治理或问责相关的核验证据。基线 5 分反映 v5 已确认的信任损害（违规辞任、披露控制无效）。存在多条未核验负面线索（国会听证与道歉、安全许可被撤销传闻、审计师利益冲突质疑），在核查前不得据此改分，也不可能上调。维持 5。",
+        "signal": "官方渠道的常规技术与合作发布是持续运营的弱信号（MLPerf 等仍是公司自述）。需求面强但信任面弱的结构未变；GPU 积压订单、股价下跌等均为未核验线索，不计入。维持 7。"
+      },
+      "as_of": "2026-12-29",
+      "reason": "本轮核验证据全部为 NVIDIA 官方博客的常规产品与合作发布（GeoNeMo、无线网络、机器人、开源模型、Perplexity 案例），仅确认公司发布了这些声明，不足以改变任何镜头分数，五项分数与 v5 基线一致。维持不变不等于利好：Identity=5 与 Leverage/Signal 的压制状态持续，因为多条重大未核验负面线索仍未由任何人核查——尤其需要人工优先核验：(1) 2026-12-11 黄仁勋国会问询道歉与经营方式重大调整（2026-12-11-nvidia-331/332）；(2) 2026-12-06 安全许可被撤销的传闻（2026-12-28-nvidia-288 姊妹线索）；(3) 2026-12-19 参议院听证与 CEO 宝座变数（2026-12-12-nvidia-389/2026-12-19-nvidia-389）；(4) 2026-12-15 对华合规芯片停运与 Megaspeed 走私/刑事指控链条（2026-12-15-nvidia-352、新加坡指控系列）；(5) 2026-12-22 出口法案签署状态及股价下跌。若其中任一被证实，Identity 与 Leverage 均可能进一步下调；若均被证伪，才有回升讨论空间。"
+    },
+    {
+      "judge": "rhoffman",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 7,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-12-01-nvidia-260",
+          "2026-12-01-nvidia-262",
+          "2026-12-01-nvidia-270"
+        ],
+        "leverage": [
+          "2026-12-07-nvidia-305",
+          "2026-12-08-nvidia-304",
+          "2026-12-03-nvidia-281"
+        ],
+        "identity": [],
+        "signal": [
+          "2026-12-03-nvidia-281",
+          "2026-12-08-nvidia-304",
+          "2026-12-07-nvidia-305"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "维持 9。本轮新证据中没有能修正创始叙事的材料（新闻均为运营层面），v5 已确认的事实（CEO 违规辞任后复任）属于治理与信任问题，不改写创始人历史与技术起源的真实性。起源故事本身仍然成立。",
+        "category": "维持 9。官方公告显示品类扩张仍在推进：GeoNeMo、无线网络与机器人案例（2026-12-01）说明公司仍在把加速计算平台扩展到物理 AI 与垂直领域。这些都是公司自述、仅证实发布存在；品类领先地位未被取代的证据仍不足以下调。多数负面品类质疑（MLCommons 核验、出口法案冲击、生态壁垒侵蚀）仅出现在未经核验的媒体报道中，不据此改分。",
+        "leverage": "维持 9。开源模型研究邀请（2026-12-07）和 Perplexity 合作案例（2026-12-08）显示生态杠杆仍在滚动扩展——网络效应靠节点增加而非一次性销售。但同分数下有保留：出口管制收紧、海外转租模式的传闻均未获公司确认或核验，无法据此调低或调高；维持 9 是在不确定性未解决前提下的持平，而非确认无忧。",
+        "identity": "维持 7。本轮没有任何已核验证据显示治理修复取得进展或进一步恶化。v5 确认的问题（违规辞任、披露控制无效、独立调查未结束）没有新结论。多个 P0 级未核验传闻直接指向身份与诚信（国会听证、安全许可被撤、审计师利益冲突等），在有人核验之前，这些既不能当作事实也不能当作好消息，因此不上调；也未出现新的已核验恶化证据，因此也不下调。",
+        "signal": "维持 7。官方公告（医疗 AI 代理、Perplexity 部署、开源模型研究采用）是真实的需求信号，但均为公司自述、常规量级。而未核验的 P0 传闻指向相反方向（GPU 积压、订单取消、国产替代、营收损失约 246 亿美元）。两组信号互相矛盾且都无法定案，按“不确定不等于损害、也不等于利好”的原则维持 7。"
+      },
+      "as_of": "2026-12-29",
+      "reason": "本轮无已核验的重大新事实：已核验证据只有七条 NVIDIA 官方博客公告（产品扩展、生态合作），仅证明公司发布了这些声明，不能证明其中任何性能或市场声称为真。五项评分均维持 v5 基线。风险在于未核验线索高度密集且方向一致偏负面：出口新法案签署情况、GPU 订货/积压传闻、国会听证与安全许可传闻、审计师利益冲突、Megaspeed 刑事指控、DeepSeek 国产替代、黄仁勋个人行为报道——这些都同时触及 identity / leverage / signal 三个镜头，在人工核验之前本评委不上调任何镜头，也不将其视为既成损害。需优先核验：出口法案是否已签署生效、独立调查结论是否发布、第四财季实际营收与应收账款变化。"
+    }
+  ]
+}
