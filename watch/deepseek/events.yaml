@@ -4725,3 +4725,49 @@
   source_type: media
   note: "LLM 预分类建议(high):去英伟达化供应链转向，行业级事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-30-deepseek-310
+  date: 2026-12-30
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓"
+  quote: "向实·智行致远——「AI中国」机器之心2026年度榜单正式揭晓"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRRGNDdWlSODY5MGs5eUR1RVVSMU9oRkFfZ2ZmdlpNUW1LaF9CcFg0MHpaeXltMTJqaEQ3OGl0UzZZQVdWNnBQOXJpbEVMbm5GWXpFZHM4aUpkcllV?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):年度榜单上榜，品牌荣誉事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-deepseek-311
+  date: 2026-12-31
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek关联公司经营范围变更_商业资讯"
+  quote: "DeepSeek关联公司经营范围变更_商业资讯"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBlbzB2bDM2VW5CYzNyY1VweTVfZGxuTmdwblcyQW0zOW9lMllROW16aTN3Z1pSLTdSTGYxTFdORUpqcVc0LWhYcWtVN2tBWUVjd2lLbjR5X3pKNW91eWNTXw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):关联公司经营范围变更，实质企业动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-deepseek-312
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek与豆包悄然完成营业执照变更 业务范围暗藏新布局"
+  quote: "DeepSeek与豆包悄然完成营业执照变更 业务范围暗藏新布局"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzVFFDbmV0Q1dxUVhhdUpNcmhTRkE4YW1qTk1Zd0JRcWZNRUk3T2g4VVJBUVBrQVhXU29UZF9DYm1PNzBBVGtvVUYzS2NaQ0pPd2hJ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):执照变更含业务布局，实质动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

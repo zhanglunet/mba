@@ -8291,3 +8291,109 @@
   source_type: media
   note: "LLM 预分类建议(high):旗舰模型重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-31-openai-545
+  date: 2026-12-31
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "刚刚，OpenAI封号禁令跨年更新了！Tibo送上27年首波重置"
+  quote: "刚刚，OpenAI封号禁令跨年更新了！Tibo送上27年首波重置"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFB5SC1NYlU0VE1vM2RqLVhIMFAyYnpNdXJyQlg3OE1ieDZhSzMycUJybUpvM2NncHRTMVVWeW1kcGxobXRvaUpOWkRLbHRxQUN2V254Ym5nalVmZ0w5?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):封号禁令涉平台治理舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-openai-546
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？"
+  quote: "ChatGPT桌面版被曝偷传本地代码！OpenAI致歉并紧急修复，网友：为何还没被告破产？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE9KVzJkSUpqRGRXSkZlR1NqVnFiM1dNcmJLVFNTSWVXUXV3OGdQMEthNlZqcVNRVkRwTElycFJBclE0dDR4UHBIbTV5TVAwSTR4VWpQUEk5Z09iSjNDWGp3VmpvZXZiUndEemJTblRBejlzZU1kM3NWam1ILXFxM1k?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):产品隐私缺陷曝光并致歉，显著负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-openai-547
+  date: 2027-01-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI公布55篇AI生成论文：有论文称爱因斯坦方程难定唯一未来"
+  quote: "OpenAI公布55篇AI生成论文：有论文称爱因斯坦方程难定唯一未来"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE5Wak45WkNxQ2ZsQ2d1MDhydkExd3kwZlRfWlhFY2tHUk9WMV9QeVBtc21wY0NPTlZNUXo2MmQ1N2QtRFZaM2dOcUl5VGc?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):官方研究展示，品牌正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-openai-548
+  date: 2026-12-31
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI异议停在表态 Anthropic为何能按项目组收回权限"
+  quote: "OpenAI异议停在表态 Anthropic为何能按项目组收回权限"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBhMEhlVTRuWUt1NllSRzRiTUZ4VEd5ZG00U21ZdzNDc2U1TXdRTnh0MU40UUc3OU5nZ3NtNVR3THJTb25kZkVTOFU3azNvNi1sUHN3VFlpODVEOS04RGlkdg?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):治理表态被对比质疑，轻负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-openai-549
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "OpenAI 在 Git 差异上传后停用 Codex 分析功能"
+  quote: "OpenAI 在 Git 差异上传后停用 Codex 分析功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxQemhEd2hwWDNRWHV3bnJJRDlkVk94RkZSWnQ3aEdhaVZyb1dTTmc0d21jQVdHWks0WmczMlhfT0JRVlB1cFpFR0ZZVmZvaDBSY2hRWXp0SUlCdzFRQWkzaUp3YklaMjlnd1ZwS2MxM3ZTcFAtQlJHUDl6V2RTQkkyRTZIdzlYTXE4NXdvdnNhVVBoOXlK?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):功能停用应对隐私风险，一般事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-openai-550
+  date: 2026-12-31
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务"
+  quote: "家用人形机器人落地“+1”：OpenAI投资的1X交付首批产品 可靠自身算力完成任务"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE9nbjdIZUdCcF9JTHJ3cVY4ZTZKOGV4dGFQRDU3M0xYSWpLUEZzeWkxeXdNZGI5OEhHMV9QZlVJSmVKY3VWMDB4amNvVHFjNmw0LUNTemFpbEk5bXhqOXhvWThCRmNxQQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):投资公司产品落地，间接利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-openai-551
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI的Jalapeño芯片正在成为现实"
+  quote: "OpenAI的Jalapeño芯片正在成为现实"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQUlgzcXFmQmN2aWY5aE0tUHEwY3FyOEs5M0F4RDhvRUJYcW5wZnQ3am5OTzlRRVN3NEJXLUc5bmVkQk5RbzNzZkNsOGkyZzdudk0wNk9JRG55QS1salFoeW5pYVlzdEpEQXNZQzc5UDROTXN1MndJNmc0dnZWUktyclI1WkZRNHNCZm5ESA?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):自研芯片进展传闻，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

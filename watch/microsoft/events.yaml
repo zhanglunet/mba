@@ -6107,3 +6107,79 @@
   source_type: media
   note: "LLM 预分类建议(med):AI代理开发成果展示，正面信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-31-microsoft-402
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软Office负责人称AI办公对手是“玩具”：Word、Excel和PowerPoint不会被冲击- Microsoft Office"
+  quote: "微软Office负责人称AI办公对手是“玩具”：Word、Excel和PowerPoint不会被冲击- Microsoft Office"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE8yc3VRdTZxN2Vvd2xTNjNwQ1BfaDhESldCZVdPV3YyNTFEckhEbUxUVUt5bi1OVVRWZTFRakxoZDNMYTN3SkRaVkFoUktHY3UwSDBRMHRWZ0MzaVpGbnpMVw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):高管竞品言论，涉品牌竞争态度。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-microsoft-403
+  date: 2026-12-29
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "微软联合高校提出AI智能体自主组队框架 编程测试中模型调用成本降逾四成"
+  quote: "微软联合高校提出AI智能体自主组队框架 编程测试中模型调用成本降逾四成"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiswFBVV95cUxQWmFObm1YZFJzeUMxWjJlSXhhNmxlUlA2amhmdGQxYVNlRzJNNGZHV0V4STgweGRieDdfMnJOQXFiRFlFQ2hDMVEzcGVmVmxFZWxmeWhFSWNINUJjS0xNWEJrMEE4YUdyUUZyZzJsaFRTeHAwZGtRVUVsT3RhamszYTVIampSZncxcG90eUVZVTJQdURTWS1keEkwUklPQWVZVnBrclN1YWNPZW01cnhrMUFmNA?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):微软AI研究成果，正面技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-microsoft-404
+  date: 2026-12-31
+  dim: W6
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "微软AI负责人预测2027年可能发生重大失控事件医疗领域也将迎来突破性进展- Microsoft 微软"
+  quote: "微软AI负责人预测2027年可能发生重大失控事件医疗领域也将迎来突破性进展- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5KR3QxSUZxZWY0VHlEQkdZakNFNi0teWZySzdnazJPREd0NUZxZFloblBnbTlnc2xZMHIxVjFsT3FMQ01oUHJKSkU3bDFSNXVzaUJVbmtOSFZRSW10QnNGcQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):AI负责人失控预测，涉AI风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-microsoft-405
+  date: 2026-12-31
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "微軟主管預測2027年AI將嚴重失控"
+  quote: "微軟主管預測2027年AI將嚴重失控"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE9RZEtlQklRODVNYm05TWxucGYtRHdqaDhaaUFFZXo3TTUtanN1ZVVJcHA2Zmo0UHcxam1WSGdBR3MwZHhzVjIwaC01a2JqRWFVZzRVRi1qYkd1QdIBVEFVX3lxTE5kRGxvVHlGdE5YMURlX09BLTIwUEZWdlFtWWpneVA3Y3hlRDdxNFZwb0c0RW5LTW42WlhRSEEwaVFWeE5VQ3J3Mzk4ZHJubkc2ajJxTQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):微软高管预测AI失控，引发品牌形象担忧。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-microsoft-406
+  date: 2026-12-30
+  dim: W8
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "“微软”与“亚马逊”签署特朗普“人工智能宣言”，以应对激增的网络安全威胁"
+  quote: "“微软”与“亚马逊”签署特朗普“人工智能宣言”，以应对激增的网络安全威胁"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiVkFVX3lxTFBYMEJSUXpITWh0N3VOZjQzLTh0MzBWcEY2LU9pOUZXUW4xVEQ2alpBOUpoWkVXcnVSSy1hWU9PMmdSRG84ZGhYbFREY1dFYUc2MWYwdTl3?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):微软签署AI宣言，涉政策立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

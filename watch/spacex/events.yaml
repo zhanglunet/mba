@@ -7151,3 +7151,94 @@
   source_type: media
   note: "LLM 预分类建议(med):Grok被曝用Claude数据训练，涉竞争伦理。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-30-spacex-471
+  date: 2026-12-30
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "SpaceX被曝盗用Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约"
+  quote: "SpaceX被曝盗用Claude训练Grok、一度遭“断供”，马斯克反驳、自曝特斯拉上周与Anthropic签长约"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zU0ZzR2VLcnAtbGVhb2R4ZmNLb2hYNGNVaDN6QkY5LU9RVUNXVWdrYmlaUEdXOGpMNThiLW5RX1pkY0hVS3UxSlZ1bGlQb3RmLXFFNWdWWF8wVS1Q?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):被曝盗用竞对模型数据，涉伦理争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-spacex-472
+  date: 2026-12-29
+  dim: W7
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克要把“星链”搬上月球！SpaceX申请部署605颗卫星，打造地月高速通信网络"
+  quote: "马斯克要把“星链”搬上月球！SpaceX申请部署605颗卫星，打造地月高速通信网络"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE8xUWNpQ2ZickJDNDhpWDdJY0gzRWlFcnptdHpuWGdwVHZDWjF6ZTR2d0tQVlRzaHEwaUhXRG51R2Fhd3liQmRCMVN1bzZZSGx2MGF0TGNJNEQ0azNJ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):星链月球部署计划，业务扩张信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-473
+  date: 2026-12-31
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX 2026年完成136次猎鹰发射 一枚猎鹰9号一级火箭第37次复用"
+  quote: "SpaceX 2026年完成136次猎鹰发射 一枚猎鹰9号一级火箭第37次复用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE1vTjhsbFJsa0k4dU1OQzFNdFN6YVFnZzZPdnEzRjFENmY5NDRSQ1RRQXM5dzgyTUdCVXY3eV9SaUFmQmt5S3lQbA?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):SpaceX发射里程碑与火箭复用纪录。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-spacex-474
+  date: 2027-01-01
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "全球“AI御四家”成形？22万颗英伟达GPU仅用11天炼出Grok 5！SpaceX(SPCX.US)跻身AI第一梯队"
+  quote: "全球“AI御四家”成形？22万颗英伟达GPU仅用11天炼出Grok 5！SpaceX(SPCX.US)跻身AI第一梯队"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9GZlk2dWJQS3ZBMHh4clV4Q0d4SDlxRWxCQ291a2VmdWlDTTg4R3V5NURWeDNPcjljNnJiTi1QR2lXdUNrSUNBSW8xcmowYzRmUmZjeTVDVFljaXNnSjRtNw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Grok 5主力大模型发布，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-475
+  date: 2026-12-31
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX Super Intelligence 推出 Grok 5 测试版，API 价格优惠 50%"
+  quote: "SpaceX Super Intelligence 推出 Grok 5 测试版，API 价格优惠 50%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxOVm9LMFFwVE5VcXFiSUxCOHFIN1ptYjlWR1E0OWh3OGhaS2dGRmRBNkNnaHFTVUR6bzY4OEJsOVNMMy1BUC05VmgwMzMyR3RwRlF0cGI1SzVsWXJxRm9nMFphUVgyeU45VF8wcEVJNGYzOWRtZUtvRmdhQUl4Zlh1SDJ3REZfSnA4Z1N6NDJhek5wdERFUU81RA?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Grok 5测试版发布叠加API降价。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-476
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "马斯克再推重磅太空基建计划 申报月球版“星链”"
+  quote: "马斯克再推重磅太空基建计划 申报月球版“星链”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigwFBVV95cUxOZXZoMkV2QnhqX2gtZ1B4elpoNWtzYjJJUGluNWc3MGtSb1VwTTBMaXJaUUdfZ2IyZnpCSXF2dG4zU2V4YnV3ZWdXOVZGVDF1RWM4dXg4U3h2ZVg2aDRTZGVjVzZnSF9felF2TlBDQ21pM3hIenJfXzFBTERITEd5bXNJOA?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):月球星链仅为申报计划阶段。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

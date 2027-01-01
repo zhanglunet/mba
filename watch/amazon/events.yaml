@@ -5760,3 +5760,49 @@
   source_type: media
   note: "LLM 预分类建议(med):签署AI宣言应对安全威胁，合作事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-29-amazon-379
+  date: 2026-12-29
+  dim: W3
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "首次开源即超越闭源的Opus，亚马逊终于想明白该怎么做大模型了"
+  quote: "首次开源即超越闭源的Opus，亚马逊终于想明白该怎么做大模型了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE90dk03aTNvRnNFSmh4VGc2aUl2X0xEeWI1amJBR2pFYlhQT2NPb25feS1YYk01MWVKWTk0M3Iyci04OV9VY2luLVBmenc4YWNCUnpEWWx3aUEzQ3Jy?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):开源大模型超Opus，AI模型竞争事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-amazon-380
+  date: 2026-12-30
+  dim: W6
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "美股讯号 | 亚马逊等五大科技巨头资本支出预计达1.2万亿美元 ｜#美股资讯# #亚马逊# #行业竞争#"
+  quote: "美股讯号 | 亚马逊等五大科技巨头资本支出预计达1.2万亿美元 ｜#美股资讯# #亚马逊# #行业竞争#"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxNd1hMaklPWDR2WlVKM0xCMFJxRHFUSVRaY3NvcG1QUzJKTjhZX0tmZDktcDU4RFlkVnYwMDNGTGRmSlNDcURIYk1YZXdUNlBhTmhVbFFULUV5NUVvTTMxd19FYkJRUE9mcFFoM3ZiOWQyMFpYNWRGNE0zWTQxUVY1VmRhczJtRm5QXzN1SQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(med):资本支出重大预测，涉行业竞争。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-amazon-381
+  date: 2026-12-31
+  dim: W2
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet"
+  quote: "Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxNempTZ0RSYTRISWVSanVDLXF6U0d5eE83RXMzMFpBR0xia0VHd2hwVGhxQzZkeFQxYXhFZHMzRXRhSS1DNEN3WXVZYkJoN0Y0eTZKMWgzdWx2T0xJVVdnT0dVbVJHUTMxNlZfdU0wQ0JmUGtIRWlUZzNLejdTYURqZ2xrXzJwODRnUVdndmR5Y2w5SlJTaFdjT0E1MVgzenk5eGc1M05Dbw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):云GPU定价动向涉AWS算力业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

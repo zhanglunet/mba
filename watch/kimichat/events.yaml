@@ -3509,3 +3509,19 @@
   source_type: media
   note: "LLM 预分类建议(med):主力模型版本更新，媒体转述P1。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-30-kimichat-229
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "从文献检索到蛋白设计，Kimi 这次想进实验室搭把手|月之暗面|Kimi|生命科学套件_新浪新闻"
+  quote: "从文献检索到蛋白设计，Kimi 这次想进实验室搭把手|月之暗面|Kimi|生命科学套件_新浪新闻"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiY0FVX3lxTFBnQWd1dXNZZHBmYUtKUThTYS1UNmxibnhWTDJHNlgxWW5oSW1IODNTaXFDQ0ozdUczTHF2VUhpUTZ5QUlGMHBKR2JCaXZRTThiakpjRlNBZ2RNS25ZTVhTa0dGWQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Kimi生命科学套件新产品发布，显著正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

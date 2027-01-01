@@ -7413,3 +7413,109 @@
   source_type: media
   note: "LLM 预分类建议(high):Gemini模型代码失窃，安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-29-google-489
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "60 of our biggest announcements in 2026"
+  quote: "60 of our biggest announcements in 2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijAFBVV95cUxQOEt2QWNEYlFhcGZrTDdjbjc1Snd3UzVwYTFqY0UzNW1KZmJtZ3BNX0VqRFBVRlpUZ3VDQVctckI4WnZWLUU3WWxUVU41eE1qVXMzdU1mQWJPdnUzSVJycVhrWUJ3dXY1TE9wUEFWMFFFWFFGMk1aeXlsZ24zZkJ0TGpxdEhFQ1FzbGl2eA?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: official
+  note: "LLM 预分类建议(med):官方年度盘点，信息量大但非单一事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-google-490
+  date: 2026-12-29
+  dim: W6
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆"
+  quote: "突发，谷歌承认两款Gemini最强模型代码被盗！AI格局恐遭黑客颠覆"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBxZEtScDJXa0Z2WUFJeF96LXNwdFR4WTZnLWlqQnh0RkhNUk9ITHF3T09UQUcwN01Nd2NkV2toaGVXZmxkZE9yWDlEb0p4cmliR1gtM091QS1CM0h4?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):重大安全事故，前沿模型代码外流。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-google-491
+  date: 2026-12-30
+  dim: W1
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌两款超级智能模型在圣诞期间遭黑客入侵"
+  quote: "谷歌两款超级智能模型在圣诞期间遭黑客入侵"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMisgFBVV95cUxPX3VSdmlaVklZeTdEWDUzOGlmYmVWd2EtRkctSWJJbVZwREdVQ01DTlBPN01LcmxobXJKZ0dUNUFVbnk5RlNoYTZUVVVUWGVlSmhHTW9kZGxrU3R3VWcxa1IybWZxRXUwNDJUMUx0VnUyVXotejJaVG1PUTBTZEZhbklDc2lxS3h0VGIzYzRkVFJ3c1ctMWM5TmlEMzRKVkJScVhPeFAydVhOMFlBYzY5dWtR0gG0AUFVX3lxTE9iMVZsUHNDNHBxNktOQXFkeWRVeFVqZ2dKV3FMd0xpd3BqNGxSNUFydmJONG5GNHZyYWtKTi1hZDE4My0yWjVxUFV5WjFMZGR6ZHAwOU1PQUJ3RGtGWE5uRDA1azd3N0Yyd3BzSFpwN1NSWjMzUDJKSGNYSTBjNmxQTXgzQ3RmZ0NXdnBMRS1MclVINlJTWUhtV2dHYzVoRjBDMkd3dWZhMXRTdnd1T0RyX3JRSQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):旗舰模型被黑，重大安全事故。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-google-492
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "Google或为Gemini Live添加实时操作功能 可在对话中直接代用户点按Android应用"
+  quote: "Google或为Gemini Live添加实时操作功能 可在对话中直接代用户点按Android应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yNkRZcWwxSHRxcWs0RGMyZjFVUVIwRHlJT3N1MFFlc19UVVVtSEZoYlZhamE0NUI2RlNOa0pKdHR2ZEsxVGJ2TW92MFc2OXFheUhLdXU0NjVKUTRkeFFLSQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Gemini功能升级传闻，未正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-google-493
+  date: 2026-12-31
+  dim: W8
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "JCB与谷歌云探索AI代理支付 借Google Wallet扩卡"
+  quote: "JCB与谷歌云探索AI代理支付 借Google Wallet扩卡"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiT0FVX3lxTFBPMUllUWJuRkN0V1NfSjMxLXYwcVY3bzV4MWY4OFpIeFBkbi1GOVMzN3gyNEJuNTZ2YjhmZWhJZG9XOW9SenBMY3RQb25FTlk?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌云支付生态合作扩展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-google-494
+  date: 2026-12-31
+  dim: W7
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "黑客盯上的不止谷歌？Anthropic被曝遭遇类似网络攻击未遂"
+  quote: "黑客盯上的不止谷歌？Anthropic被曝遭遇类似网络攻击未遂"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMivAFBVV95cUxQWW5nNW5vMjZobll0SkFHY0ROQUd1RklXRGhqS1ZfQzRXUXhMaXNCQktsUklGdTNwdHpHYkdQRVlSTDJmb0tMdlFRU0RBNlo2UUZTMUlTVC1GV0lZLWhjRTBVTGZUUjhQeTdmSlMyMmlESUxLcEFaQ19BZUdYdm5zdW00T2xfZmhKTTlwYWNnVFZYT1VOeDY3bEduY1lZQmxHcnNBRE1Qd1NySk1JN2ZIam9KWXdGTUFkVFJtNw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉谷歌黑客攻击延伸报道，非品牌直接事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-google-495
+  date: 2026-12-29
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌：近期推出两款AI模型软件代码遭黑客盗取"
+  quote: "谷歌：近期推出两款AI模型软件代码遭黑客盗取"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilAFBVV95cUxPcVNwOU1sd0tjYkwzN19pb3FLNDA5Mlh3d3FLWndzN3B0bUJZU2c4R2w1dnAyenpBU2JUWXQxN2FuWlFBZlJsU0lfcTdiRDdZZ0pqSEI0SWgzWF82alpITzBPZ0NoOXh4Q295VmZyeG13SHJZcWZ1eXB5OU9iNkNSM3JqSDkzNlZyRTJuOW14dTVkTTFI?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):谷歌自曝AI模型代码被盗，安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

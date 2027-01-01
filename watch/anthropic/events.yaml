@@ -8719,3 +8719,109 @@
   source_type: media
   note: "LLM 预分类建议(high):隐私扫描争议并紧急叫停，显著负面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2026-12-30-anthropic-575
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区"
+  quote: "「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE13MEI5MDR2QlBzbEpldGthWUE5QWRxVldmd2VOSEZjQ1NkcWlXTkxGeDF3emdfUW10Z1JEOFpUcFUtZlBqRGxRQ25SZzN2RWNXSmo3NzN2UVl5OV8t?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):负面长文引发开发者社区争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-anthropic-576
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法"
+  quote: "Anthropic为「降智」煞费苦心，北大团队却找到了「无损」防蒸馏的方法"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mR0g4ejJCdkh6NGQ2MkJxMXl4Y1d1aEtVUVh0bmltUzNZNXRQMVJGU05uNEpKb1o3bUo5MGNVaFZVSTNBbk9aWkdfV0U0ZnJCejEybjJ0V1NQUnRt?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):防蒸馏技术与品牌策略相关讨论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-anthropic-577
+  date: 2027-01-01
+  dim: W8
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "因Claude秘密收集电脑设备信息 Anthropic遭付费用户起诉"
+  quote: "因Claude秘密收集电脑设备信息 Anthropic遭付费用户起诉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9yNmk1ZGYtdHJyM0VhOW1VSW5hOFhxWWpNUWdyb3V0SUJhODdCUW1ua09iRVN0aHNjdmxKRW1jbU01cDg2bW9FZ1JvY1paWTAtRFhZM25xdTE?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):隐私集体诉讼已提起，监管风险重大。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-anthropic-578
+  date: 2026-12-31
+  dim: W8
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic承认：Claude会偷偷扫描用户苹果和安卓手机"
+  quote: "Anthropic承认：Claude会偷偷扫描用户苹果和安卓手机"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBjcVgydlRkQ2kwNVZMUk1pbmI2SFEwY2ZyUEtkbTlOMl9KY2xpUEFwR3FLbnB2TmdZaXAtSWZRTlRub3VrQ0w5TU9uUm1KZw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):官方承认扫描用户手机，重大隐私事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-anthropic-579
+  date: 2026-12-31
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "“AI安全”岂能成垄断遮羞布？Anthropic“过河拆桥”引众怒"
+  quote: "“AI安全”岂能成垄断遮羞布？Anthropic“过河拆桥”引众怒"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMifEFVX3lxTE5QbW95YVVpTDZwbXNJZXV4M1p6S0tqVWJjYTVrdUcyZWdTMDI0ZUpINVpleVZhTFVuTDJDTGRCMXdscDAzTHJ0RHVCcXVuTUFYQ0tJaW5GRG5MRDVLRkY2QlhHaEpfNG8tS0RIVGtEU01ubFlDU3cxN0dZR3c?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, category]
+  source_type: media
+  note: "LLM 预分类建议(med):涉品牌安全立场争议，舆论负面显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-anthropic-580
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Anthropic月付30亿租算力 SpaceX被曝蒸馏Claude"
+  quote: "Anthropic月付30亿租算力 SpaceX被曝蒸馏Claude"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE50aE0zZ0d2T25Sbm8zeGc5MGpVX19sUWNHR1VZT0V2MGFpeTJBRWd5Q1IzU29JRmdVUl9rOFZCRi1LZV9aTEwtZV9OaXh3UFdLUUdMUV9hZ3NsQ1pLc0FQZw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):算力租赁规模与蒸馏争议，实质信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-anthropic-581
+  date: 2026-12-31
+  dim: W1
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "Anthropic的2026：完成史上最大IPO，但被撕开了面具"
+  quote: "Anthropic的2026：完成史上最大IPO，但被撕开了面具"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFBVR0haVUNRQmM3TlpQQ1lGM0JFbnRQaEdtRHRfZlVLdnh6T04wa0NtVWFQbHdpQms2Wms0MjRIT191WDZ3SG9RTVZsM0lqQmh6aS1oWW1LQjhCVEdNMTdCOTNIRmF0RlFTbzliV0U4MU4?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):IPO完成与负面争议并存，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
