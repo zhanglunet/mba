@@ -7079,3 +7079,124 @@
   source_type: media
   note: "LLM 预分类建议(med):潜在巨额法律成本，风险显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2026-12-29-nvidia-467
+  date: 2026-12-29
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "太疯狂了！马斯克梭哈1.6万亿，豪“赌”英伟达AI芯片"
+  quote: "太疯狂了！马斯克梭哈1.6万亿，豪“赌”英伟达AI芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1Sc1ZsYWRnMFFwVkMxT1FJX3BkZ1hTaENvVFA3VGFIeVgwWHROTDNIQld0c1gzWkc2MVY2SlRRbi1rZ19ucmdRaDRZcnF3Ml9rN3ZtRjhNSGc3cktK?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):马斯克巨额押注英伟达芯片，需求侧利好。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-468
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "2027年AI芯片展望：谷歌产量或追平英伟达，OpenAI迎来百亿美元采购计划"
+  quote: "2027年AI芯片展望：谷歌产量或追平英伟达，OpenAI迎来百亿美元采购计划"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBKSVg4RHJpeEY4dnZZcmplT0wyVHlxQzYyVlkteVZwdzA0WkZtSk1Tbnp5QmM4Z2s5UF9talRiZXJwVm15Z2phd053UHJfU05zZGdDejdSZHByRWtq?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):竞争格局展望，谷歌追平构成潜在威胁。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-469
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "报道：英伟达拟投68亿美元支持三星电机建厂，加码AI芯片先进封装基板产能"
+  quote: "报道：英伟达拟投68亿美元支持三星电机建厂，加码AI芯片先进封装基板产能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxQdHRvYUNReWFDYmNpV0pyd1NnRkdnQlQ2dGhGSEJmdW9OclNQNWExZGdZcDYyTElFTm9NQThCLXdrYV9zbTFsc0hOQl9sUm95REVZZFI2NDVFbmR0Z2V1RkxYRHhPSlZaWEgxNWEwZmZkXzdhVjlLaE1GX1ZNQnhIcFV5YWJacTNPdElPYmZfb2hwYXlWRk1v?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):68亿美元供应链投资，产能布局实质动作。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-470
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "GPU视频解码不再靠第三方补丁！英伟达自研VA-API开源落地：跨厂商可用"
+  quote: "GPU视频解码不再靠第三方补丁！英伟达自研VA-API开源落地：跨厂商可用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0TE5oRWJsa0RudkJjS18zalBaMGJ6dzdmVUw5VWZ0eUs5OXh3VWRhbE1qbWRQT0lXYkNaT015WnNMYXZjcXA0TWotS0tZbGdROFRxNGduMmU?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):自研VA-API开源落地，技术生态进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-nvidia-471
+  date: 2026-12-29
+  dim: W5
+  severity: P3
+  direction: mixed
+  direction_by: model-judged
+  title: "英伟达前员工谈英伟达在机器人领域的竞争地位及替代方案的潜力："
+  quote: "英伟达前员工谈英伟达在机器人领域的竞争地位及替代方案的潜力："
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE0tTlhrWTZUSU53NG11d3p0MlNQWW55c0JHb0Yyc09XQ0pPOXU4cnNPLWZwN2J0STZVdDM5ajVDNUF2VnBybk43RUZLNDhJY0staXJDWUVwbnNjRXBES1VvUQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):前员工观点，涉竞争地位但个人评论。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-472
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克证实：SpaceX已投入使用超过120万颗英伟达GPU！"
+  quote: "马斯克证实：SpaceX已投入使用超过120万颗英伟达GPU！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxQRi01bnhza3RRLURBUV90dURFS3JoSkVUbTctY2g3SVhxVDlraFpYYUM0ZThuamphX2J1ZHUxQWZRSmxXTEVjcEZwckNRdFlqUkduSTdCVVJyZWotbmFtZG1YT2x2Y2NUc2pWVWxjQlUzY2JzX0lrNTNGM0NlQmFwM1pEeXVzU0RERVE4eW9sWjBxSFNyaXFrRFp5WDlJdw?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):马斯克证实120万GPU部署，重大客户信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-nvidia-473
+  date: 2026-12-30
+  dim: W2
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达 CFO：资本成本上升影响云客户扩张计划"
+  quote: "英伟达 CFO：资本成本上升影响云客户扩张计划"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE5tQWQ3WlBkeTJWT2FjSGV5Y21fb2ZsS21ucmRBNVB3QnpTTkJZWnFlM2p1U0FWZEpFRnJsNEVuaTJCUWpPckN5SGtLTElwTUtDcm5pSmx5bFI?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):CFO称资本成本影响云客户扩张，需求风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-474
+  date: 2026-12-31
+  dim: W2
+  severity: P1
+  direction: mixed
+  direction_by: model-judged
+  title: "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Es"
+  quote: "SpaceX Is “the Largest Single Customer of NVIDIA,” per David Faber. One Buyer Now Swings Nvidia’s Es"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiywFBVV95cUxNR3RaSnN2N1lESlQ0X3BmanNEcDc0Y3E4UG9rWEJfdWFlVVdva2Jha3pzYlNxMndYNXBYN01mQ3I0UlZ3dTFGYzRlZmdfVkhueXdLYm9QMzROSnQ1ZlVVV1U0a1pWV2FPTlI2bFZ4eVZVYjlzNVJTNDlDVjVFRmQwc1BRaEV4OURaOXl0TkJqR1dfSDVhT3Vlb0l3dnpCM2xSRmVfaVpNQ24zYWt2V1JDbmptUktBbDVnLWVQcTRvazFuejBtM19KNGhOUQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):大客户集中度风险，涉经营依赖。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

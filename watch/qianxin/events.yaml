@@ -269,3 +269,19 @@
   source_type: media
   note: "LLM 预分类建议(high):新产品上线，属实质产品发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-30-qianxin-018
+  date: 2026-12-30
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "AI大潮奔涌，安全可控为堤——奇安信的2026"
+  quote: "AI大潮奔涌，安全可控为堤——奇安信的2026"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XNzB2bndqYjlHRV83NlgxUEJXSmZGYUZmU2UwemNzMEFfemtDQnZCVzdiNGR2VkVyVmp2M1AzeXQ5VVpoQzVkSzJTamRSb3NQRV9QWF9WNVpHbDJpRUE?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, signal]
+  source_type: official
+  note: "LLM 预分类建议(med):官方年度总结，品牌定位宣传。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

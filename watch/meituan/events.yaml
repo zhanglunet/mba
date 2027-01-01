@@ -2401,3 +2401,79 @@
   source_type: media
   note: "LLM 预分类建议(med):补贴上调但带质疑标题党。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(5 条)──
+- id: 2026-12-30-meituan-156
+  date: 2026-12-30
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团表态：坚决落实《外卖平台补贴行为规范十条》"
+  quote: "美团表态：坚决落实《外卖平台补贴行为规范十条》"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxPZ3QzX1pxazhZa3FZenNMRXdrWmx2NVRwY3dBMmJZdDFGUEFockw5eUVpRGY4RE5ONjA3N2hHeTZVXzNSYWl4OGZ5dzJWdTRkUnpjcUlfR0xXNGFaY2F1TFhnZDRGT1AxSnM3Tmk0VnRsTWxlbkx6Zy1HMkJYNHYwcGcyY2hlNUV3X1NpUkNJUlpsclh2YVdvbmE2cW9MM1d2bGZqZXltb3BvUDJoUlE?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [origin, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):监管合规表态，品牌治理信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-meituan-157
+  date: 2026-12-31
+  dim: W2
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "美团王兴说到做到，大批骑手拿到社保补贴"
+  quote: "美团王兴说到做到，大批骑手拿到社保补贴"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBLMUQyRFExTmpxcXV2TTkzYlI2cXd5SUI1VGZ6ajFoU0R3Y19KaG5mVkgtakVucDRmNmlheWJXbldtNXVOUWRpVnBONkI1alRTZ0ItUEVlM2w4bjEzMkZjVg?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):骑手社保落地，履责类正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-meituan-158
+  date: 2026-12-31
+  dim: W1
+  severity: P0
+  direction: neutral
+  direction_by: model-judged
+  title: "美团-W(03690)：穆荣均辞任执行董事"
+  quote: "美团-W(03690)：穆荣均辞任执行董事"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxOemFMODlKWnFyNFVZS2hsLVBSaS1qcEVCT3lhdlVfcTZlODlXYUl5aHdpcl9taUp1UDVkV0hQN0NBaVI5TEloMTlsSFBpb0pfTWF1OGVXdmo1TnpYS1k0Mm5qYUxlZ1ZOM2lVaC1pNXFQNVR3Y05FMHo0blRFQmhLWWdzcEpJYzFnR0xEZUh0YTVsNlpuZkozWlhBVHM?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(med):核心高管变动，属P0判则。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-meituan-159
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "美团无人机2026年累计完成约130万单商业订单"
+  quote: "美团无人机2026年累计完成约130万单商业订单"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxOblppTlY3cGg4NENWUVhpTVJjZmFKRzNYVWRKeWJJRmUtWUVUNktkOEd5QTRKemhuUWtiU2RvSEI2WmlxbzdJa0FKQjhrbmdEdHp5R2ZiYkdVdWdYbnNvVy1mejNuYTNPS2xtLWF4dG4zX1FRVlNKNUJhZnNRX3RHTFhVeHBaS0hJbHMyMDAxeURNV0pjYmFWajV0c014VHNLMDl5OFUtUQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):无人机业务里程碑数据,正面经营信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-meituan-160
+  date: 2026-12-31
+  dim: W7
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "中国祭10条外卖补贴新规 严禁平台强迫商家参与促销活动、转嫁成本"
+  quote: "中国祭10条外卖补贴新规 严禁平台强迫商家参与促销活动、转嫁成本"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE1Pa2JoM1hRUElqOUc1OE9hQW14NjB6RGNuWm10dlRQbkZ2R2R0aVlPY1M3UE50TEdma1VfbDk1b01ZZk8weDFpZ1lscFF6UnNhLXk5UU80RmNMX25fSmkxZ0ltYmswM0xrT1pNMlZseU1heExUTENvTlJwc2d2alU?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):监管新规,涉及平台补贴合规,负面影响。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

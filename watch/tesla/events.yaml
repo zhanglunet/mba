@@ -6598,3 +6598,94 @@
   source_type: media
   note: "LLM 预分类建议(high):Model Y促销信息，营销事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-31-tesla-435
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？"
+  quote: "怎么看《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克爆粗回应？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1MYnM5SUJ5MHJNbzU1QzZKU1JCeVZIN2Q4WmdQNmJLazRyLUJkVU5hQ1RIS0h0MDNZd0pCN1hVNEt5MlEtWHBfTWxyVXBQUDRmMDJLbmRxNkxQdzZBb2VV?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):xAI涉嫌违规蒸馏Claude，涉合规与竞争争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-tesla-436
+  date: 2027-01-01
+  dim: W1
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "市场料Tesla去年全年交付量有望突破180万辆"
+  quote: "市场料Tesla去年全年交付量有望突破180万辆"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgJBVV95cUxOWXh3aWltc0ZWUWFqNkdZUHYtSkgyRlRFS1FaVlFKNkM1Rl9QekJjWmk2OE9lT1JuekpXMTJEald1a3g2SjEtc01tOG9SZ2FnT2duSzRRdGlNR2VqR0g1ZkcxSld5cGM3dERJb0tFbWZDZ2lfZTd1RnNReHhMSDNjRnVjTnFyb1ZWcnpmWjFwRFc4ZnA2Nm5nQWc3bjBfazlsVmZaZDlRMWhKSXVkNWdOZHNQTm03NzBTZ1VGT2lTSWV2TV9ZNXdMNjlwR19tc0FadUFWWVVWa0lMV3ZVaXhSU0djV3ZVTTNPU0FOWm1GVmtwYmxiYlRJaWRwVTUyandVa2xNNm9penJVRWJ2NDktNnJR?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):全年交付量预测，销售业绩信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-tesla-437
+  date: 2026-12-31
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "【视频】特斯拉首辆个人Cybercab交付！车自己开到家，还能帮你赚钱！"
+  quote: "【视频】特斯拉首辆个人Cybercab交付！车自己开到家，还能帮你赚钱！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1CZjlLZ05jVlgwdnE2YkdsUTlPTzAyT09WVXR6YmJ6dHRhOXM4T210ajRyOFNHVjVWOFo1cEVIYzdjTDRJTjNNemQ3emxreUVVeHgxSUIxeUVoR2c?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab首次个人交付，里程碑事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-tesla-438
+  date: 2026-12-31
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉北美推送FSD监督版v15.2.1更新，优化车速和泊车不顺畅问题"
+  quote: "特斯拉北美推送FSD监督版v15.2.1更新，优化车速和泊车不顺畅问题"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxNVUFWTnUzLW44UmJRM0xxM1FxZUhSLS1oWWlLNzB5WFBWT1dkaGZnWnlYWnpyNlRhZnZ2WGhpLVZZVEowaVBBTUY2RDBmVUNVc01ZZFdzZUlLR3ZtU3ZTZERDbGptUk42RGU0b08wNkhzdTVJV2txdzZrZWhyaWhWZGF0XzdjX2ZoYml1R1pmRDQxUQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):FSD版本更新，产品迭代。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-tesla-439
+  date: 2026-12-31
+  dim: W8
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "【视频】特斯拉Cybercab车主不能随便卖车：擅自转手赔5万美元"
+  quote: "【视频】特斯拉Cybercab车主不能随便卖车：擅自转手赔5万美元"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9jVmNpMllEa0FIWUhDLUU0NUN5a2J6dXUxMmJJT0FlQ3N6eW5lOURiWXNWSU8xUTZNR0prbVNZY2JId3ZhZzlKc1FkR1ItV0VvazBaXzNBelktSU0?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):转售限制引发用户权益争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-tesla-440
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉 Robotaxi 商业化落地提速"
+  quote: "特斯拉 Robotaxi 商业化落地提速"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTbU1Gem1FbC0tYUVjaThneHJmMEc0MjBwNV9jS1RQN0x6Wm1Ra2FPZGhTTnczRUphR1pyODlsc3d0WGdYaWNEMjkxYW1jeGxGTDFrektHREx6NHM?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Robotaxi商业化进展，重要但非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

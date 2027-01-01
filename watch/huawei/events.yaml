@@ -6163,3 +6163,49 @@
   source_type: media
   note: "LLM 预分类建议(med):海外金融合作案例，出海信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-31-huawei-406
+  date: 2026-12-31
+  dim: W9
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "以智能为核心，驱动铁路互联互通- 华为"
+  quote: "以智能为核心，驱动铁路互联互通- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipAFBVV95cUxPeVhqQ3p4Q1JlREtWbkdwdkowZk1oNndIank5UXhUNW5leFUwdzdPbWs2NEtiM2ViSW11LXozV2UwMEpXSUJLUmJNenFDVTZ1WUF3dXJwLU1MaFZjcS05MHlMVi10eWM4d2syQTNHaktYY2dXdkpVamNCWUVPdlNsQTJ5RnMzRU9IMl9VbElpbV9pbERuMGxfR3g4YWtVdkVLUDl3SQ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):华为智能铁路方案推广，正面软性内容。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-29-huawei-407
+  date: 2026-12-29
+  dim: W6
+  severity: P3
+  direction: pos
+  direction_by: model-judged
+  title: "杰科（GIEC）与HUAWEI HiPlay 达成合作，Q30 黑金版正式搭载HUAWEI HiPlay"
+  quote: "杰科（GIEC）与HUAWEI HiPlay 达成合作，Q30 黑金版正式搭载HUAWEI HiPlay"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE80OGFkQUNXeGhWa1RkN081R29EMThmU0dzb09RNm51ZTBjVG50ZVdzQi12ck5XNUJ5MmZpWl9IT3dmSEtPOW0xcA?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [leverage, category]
+  source_type: media
+  note: "LLM 预分类建议(high):鸿蒙生态合作扩展，轻度正面事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-huawei-408
+  date: 2026-12-31
+  dim: W3
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "中国智能高铁开启世界智能铁路新篇章- 华为"
+  quote: "中国智能高铁开启世界智能铁路新篇章- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilwFBVV95cUxNUG12dU5INVJIYW44eV85Rm5UbjVCRkxocFRPdVpoMmhwa2swZjR0REppQlc5UTNqa1V3Nms4YVljdFZfeTI5Y0ZDRzMzc3M3M3ZxVEJlREdZVG9rQi1JTFV6cks4MWpodjBldHdZZG1LOWFPcjV4WXRzbHA2bXd6WjNsZ2RNZjdBTWp5ZDFOcTl6c3Z2WEFz?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):华为高铁智能化合作案例，正面品牌实力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

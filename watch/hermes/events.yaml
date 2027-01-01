@@ -2113,3 +2113,34 @@
   source_type: media
   note: "LLM 预分类建议(high):常规产品上新,轻微信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(2 条)──
+- id: 2026-12-30-hermes-137
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "爱马仕大跳水！华尔街罕见看空，欧洲奢侈品巨头市值一年蒸发2.6万亿……"
+  quote: "爱马仕大跳水！华尔街罕见看空，欧洲奢侈品巨头市值一年蒸发2.6万亿……"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBsZEtMcVdZdU1iYWc0RlNibG5DUngweVdDQmlUX0FNR0lPc1hHclozMTNRR2xDeWtrNmIwSGxfcUttTDlhbHFQLTdKRWZITGczcE9HRjhNWmN3TzJZ?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):市值大跌与看空报告，重大负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-hermes-138
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "LVMH 與 Hermès 繼承人 Nicolas Puech 就遺失股份爭議達成和解"
+  quote: "LVMH 與 Hermès 繼承人 Nicolas Puech 就遺失股份爭議達成和解"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijgFBVV95cUxORHloa0dVRVFFTnkzaW1MbDREUk96Yy1BWVQ0YVJzR3psSUJ5d2RYRDBNSERqQlVLT3RJeGdtNHMtZ2E0VnNvQ1hTcmhCYUp6dnFTQnBHWW1HUnAxd2ZYWWpQN2xlWFByNmpBRHE4dVpDdVVKVFJpYmZnTElfR2RmR3lqc00xTjRzdk9XbW53?oc=5
+  fetched_at: "2027-01-01T02:26:11Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):豪门股权纠纷达成和解，涉品牌控制权。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
