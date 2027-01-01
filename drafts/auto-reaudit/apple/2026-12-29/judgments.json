@@ -1,0 +1,256 @@
+{
+  "status": "draft",
+  "brand": "apple",
+  "baseline": {
+    "version": "v2",
+    "panel": "vc-en",
+    "scores": {
+      "pmarca": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 7
+      },
+      "paulg": {
+        "origin": 10,
+        "category": 9,
+        "leverage": 8,
+        "identity": 10,
+        "signal": 8
+      },
+      "pthiel": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 10,
+        "identity": 10,
+        "signal": 8
+      },
+      "naval": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 10,
+        "signal": 9
+      },
+      "rhoffman": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 8
+      }
+    },
+    "disclosures": {},
+    "excluded_judges": []
+  },
+  "evidence_sha256": "e2220ce63018dfdc07139edd6c926ad7f9dfe814b61da6a9b6f49f2f36de6e77",
+  "judgments": [
+    {
+      "judge": "pmarca",
+      "scores": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 7
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-15-apple-362"
+        ],
+        "category": [
+          "2026-11-13-apple-176",
+          "2026-12-16-apple-380",
+          "2026-12-14-apple-354"
+        ],
+        "leverage": [
+          "2026-12-16-apple-370",
+          "2026-12-15-apple-362"
+        ],
+        "identity": [
+          "2026-12-14-apple-354",
+          "2026-11-18-apple-213",
+          "2026-12-03-apple-293"
+        ],
+        "signal": [
+          "2026-11-13-apple-176",
+          "2026-12-14-apple-354",
+          "2026-11-19-apple-212"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Baseline 9 stands. The founding narrative (1976 garage, 1985 exile, 1997 return) is untouched; no verified evidence corrects it. Mac mini Houston assembly (2026-12-15-apple-362, company claim) shows the 'It's time to build' register — reshoring manufacturing is real building, not narrative — but per my rules, operational moves don't move Origin, and I don't retroject it onto the Jobs arc.",
+        "category": "Baseline 8 stands. HomeView, Home Collection and the redesigned Health app (2026-11-13, 2026-12-16, 2026-12-14) are official launch statements — Apple still shipping into adjacent categories — but they are iterations on an installed ecosystem, not the felt product/market-fit signal of a new category being pulled out of the company. The unresolved question from v1 — has Apple defined a new category in the AI generation — is not answered by a smart-home accessory and a Health redesign. 'Eventually' can be a decade early; I can't score timing from press releases.",
+        "leverage": "Baseline 9 stands. The Micron memory partnership and Houston assembly (2026-12-16, 2026-12-15) deepen vertical integration and de-risk the supply chain — company statements, consistent with the full-stack moat thesis. It maintains leverage rather than expanding it; no basis to go to 10 on announcements alone.",
+        "identity": "Baseline 9 stands. App Store Awards, year-end Podcasts charts and the Health redesign (2026-11-18, 2026-12-03, 2026-12-30-adjacent events) are the annual ritual of the ecosystem brand — consistent identity, high coherence. Also per my conflict rule: unverified Watch AI privacy-controversy leads bear on identity but are unchecked, so I will not raise this lens while that lead is open.",
+        "signal": "Baseline 7 stands, deliberately. Money talks, hype walks. The verified evidence is Apple's own announcements — releases, awards, marketing — which is not the felt PMF signal I score. And the unverified leads on this lens are exactly the ones a human must check first: repeated multi-service outages (2026-11-17/18, 2026-12-09 leads), the Korea App Store legal admission claim (2026-12-22), the Apple Watch import ban patent case (2026-12-15), and the Siri-delay settlement (2026-12-21). I do not treat any of these as fact — but I also do not read the absence of verified adverse evidence as good news, so Signal stays at 7 while those P0 leads are unresolved."
+      },
+      "as_of": "2026-12-29",
+      "reason": "Held all five lenses at baseline. Verified evidence this cycle is Apple's own official newsroom announcements — a cadence of product releases, awards shows and supply-chain statements. Per the official_statement verification scope, these confirm only that Apple said these things, not that any market or performance claim behind them is true; they maintain the moat and the identity but none of them demonstrates new product/market fit or a new category definition, so Category and Signal don't move. Origin is untouched by anything here. Leverage is reinforced, not expanded, by Micron/Houston (company claims). Critically, Signal stays at 7 — my 'weakest' lens, unchanged from v1 — because the unverified lead set is dominated by adverse P0 items bearing directly on it: the Korea App Store legal admission, the Watch import-ban patent ruling, repeated App Store/iCloud/Apple Pay outages, and the Siri-delay settlement. None of these is checked or citable, and I do not score absence-of-verified-bad-news as good. A human must verify those five lead clusters first; if the outage and Korea items check out, Signal belongs at 6, and if Apple Intelligence's China rollout (multiple pos leads, unverified) checks out with real usage signal, Signal could hold or recover. Until then: baseline, with the one true question unchanged — is the installed base a distribution moat that buys the next paradigm, or only time before it? No conflict disclosure applies; Apple is not an a16z portfolio company per supplied material."
+    },
+    {
+      "judge": "paulg",
+      "scores": {
+        "origin": 10,
+        "category": 9,
+        "leverage": 8,
+        "identity": 10,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-15-apple-362"
+        ],
+        "category": [
+          "2026-11-13-apple-176",
+          "2026-12-14-apple-354"
+        ],
+        "leverage": [
+          "2026-12-16-apple-370"
+        ],
+        "identity": [
+          "2026-12-16-apple-370",
+          "2026-12-16-apple-380"
+        ],
+        "signal": [
+          "2026-11-13-apple-176",
+          "2026-11-19-apple-212"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "The founding narrative is unchanged: garage 1976, exile, return. The only new verified origin-adjacent item is Mac mini final assembly beginning in Houston (2026-12-15-apple-362) — a supply-chain/geography fact that corroborates operational evolution, not a correction to the founding story. Per my rules, Origin stays at baseline 10.",
+        "category": "Verified evidence shows continued category-extension activity — HomeView shipping (2026-11-13-apple-176, P0 product launch) and a redesigned Apple Health app (2026-12-14-apple-354) — plus service-side expansion (F1 ACADEMY on Apple TV). But these are official announcements of launches, not verified evidence of user uptake or a new defining category. Routine releases don't move the needle on 'defining the next category'. Hold at 9.",
+        "leverage": "The Micron partnership for American-made memory (2026-12-16-apple-370) is a verified supply-chain deepening — it maintains the vertical-integration moat rather than expanding it into a new leverage class. My prior concern (regulatory/platform-openness pressure on the ecosystem) is unresolved, and several unverified adverse leads (Korea App Store legal admission, account-region restrictions) bear on the same lock-in mechanisms. Keep at 8.",
+        "identity": "Identity remains the strongest asset: consistent design language, Home Collection launch (2026-12-16-apple-380), App Store Awards (2026-11-18-apple-213, 2026-12-03-apple-293) reinforcing the ecosystem's identity rituals. An unverified P1 privacy lead (Apple Watch AI summary feature) bears on identity, but it is unverified and I do not score on it. No verified evidence justifies moving from 10.",
+        "signal": "Verified evidence this cycle is official launch/announcement activity (HomeView, F1 ACADEMY rights, App Store Awards) — statements, not demonstrated user-love or growth data. Meanwhile multiple unresolved P0 adverse leads bear directly on signal: repeated multi-service outages (2026-11-17/18, 2026-12-09), a claimed Korean App Store legal admission (2026-12-22), and a claimed Apple Watch import-ban affirmation (2026-12-15). Under my rules I cannot raise Signal while these are unverified, and absent verified damage I do not lower it either. Hold at 8."
+      },
+      "as_of": "2026-12-29",
+      "reason": "All five lenses hold at baseline. The verified evidence this cycle is routine company announcements (product launches, awards, content rights, supply-chain expansion) that confirm Apple's ongoing operations but show no new category-defining or growth evidence; per verification rules these confirm statements were made, not that outcomes follow. Signal cannot be raised while major unverified adverse leads bear on it — a human must first verify: the claimed Korean App Store illegality admission (2026-12-22-apple-404), the Apple Watch blood-oxygen import-ban appeal dismissal (2026-12-15-apple-358), and the repeated App Store/iCloud/Apple Pay outages (2026-11-18-apple-207, 2026-12-09-apple-321/334) — as these would indicate demonstrated service-reliability and legal damage if true. The China Apple Intelligence rollout leads (2026-12-16-apple-373 etc.) are media reports, also unverified. Conflict check: Apple is not a YC portfolio company and I have no Apple association; no self-conflict applies."
+    },
+    {
+      "judge": "pthiel",
+      "scores": {
+        "origin": 8,
+        "category": 10,
+        "leverage": 10,
+        "identity": 10,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [],
+        "category": [
+          "2026-11-13-apple-176",
+          "2026-12-15-apple-361",
+          "2026-12-16-apple-380"
+        ],
+        "leverage": [
+          "2026-12-16-apple-370"
+        ],
+        "identity": [
+          "2026-11-18-apple-213",
+          "2026-12-14-apple-354",
+          "2026-12-15-apple-362",
+          "2026-11-30-apple-283"
+        ],
+        "signal": [
+          "2026-11-19-apple-212",
+          "2026-12-03-apple-293"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "No verified evidence in this round corrects the founding narrative. The exile-and-return arc (1976 garage, 1985 ouster, 1997 return) remains intact; leadership changes and routine announcements do not move Origin. Holds at baseline 8: strong origin, but for a monopolist the moat — not the story — is what I price.",
+        "category": "A cadence of official releases (HomeView available today, 2026-11-13; Selfie Sing, 2026-12-15; Home Collection, 2026-12-16) shows continued category extension into the home, but these are iterative 1→n ecosystem plays on the Apple blueprint, not a new 0→1 category monopoly. Already at 10; the announcements confirm operation of the category machine, so I hold rather than raise.",
+        "leverage": "The Micron American-made memory partnership expansion (2026-12-16, company statement only) deepens supply-chain integration — company claim, not verified performance. The full-stack lock-in remains textbook; no verified evidence weakens the moat, so leverage stays at 10.",
+        "identity": "Routine identity-consistent official output — the redesigned Apple Health app shipping (2026-12-14), Mac mini Houston assembly announcement (2026-12-15), App Store Awards (2026-11-18, 2026-12-03), Podcasts Replay (2026-11-30) — confirms the design-and-taste system operating at full coherence. Already at 10; nothing here warrants an 11.",
+        "signal": "The verified evidence this round is mostly ceremonial (awards, year-end lists, an F1 ACADEMY rights announcement) — pleasant, but it is not the durable cash-flow or category-ownership evidence that moves a Signal score. More importantly, several unresolved major adverse unverified leads bear directly on Signal (repeated multi-service outages, a reported Siri-delay class-action settlement, a reported Apple Watch import ban upheld). I do not raise Signal while those remain unchecked; uncertainty is not demonstrated damage, but it is not good news either. Holds at 8."
+      },
+      "as_of": "2026-12-29",
+      "reason": "All five lenses hold at the v2 baseline. This round's verified evidence is Apple's own announcements of routine releases, awards, and content partnerships — they confirm the machine is running, but none is independently verified performance, and none corrects the origin narrative or establishes a new 0→1 category. The prior draft wrongly cited 2026-12-14-apple-355 (Siri AI 27.3 expansion), which sits in unverified_leads with no verification record; it is excluded from evidence entirely. A human must check these unverified leads before any Signal or Category move: the repeated App Store / iCloud / Apple Pay outage reports (2026-11-17/18, 2026-12-09 clusters), the Siri-delay settlement report (2026-12-21), the Apple Watch blood-oxygen import ban report (2026-12-15), the Korea App Store admission report (2026-12-22), and the Apple Watch AI privacy dispute (2026-12-27). Note also: the Apple Intelligence China launch and pricing-power items appear only as unverified leads here, so I cannot credit them as Signal evidence in this round. Apple remains what I called a last mover with a captured ecosystem — the question is durability, and that question stays open until the adverse leads are verified or refuted."
+    },
+    {
+      "judge": "naval",
+      "scores": {
+        "origin": 9,
+        "category": 9,
+        "leverage": 9,
+        "identity": 10,
+        "signal": 9
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-15-apple-362"
+        ],
+        "category": [
+          "2026-11-13-apple-176",
+          "2026-12-14-apple-354",
+          "2026-12-16-apple-380"
+        ],
+        "leverage": [
+          "2026-12-16-apple-370",
+          "2026-12-15-apple-362"
+        ],
+        "identity": [
+          "2026-12-14-apple-354",
+          "2026-11-18-apple-213",
+          "2026-11-30-apple-283"
+        ],
+        "signal": [
+          "2026-11-19-apple-212",
+          "2026-12-03-apple-293",
+          "2026-12-14-apple-354"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Origin stays at baseline: no verified evidence corrects the Jobs founding narrative. The Mac mini Houston assembly (company statement) is a supply-chain fact, not a founding-narrative fact — it neither raises nor lowers origin.",
+        "category": "Verified events are product-line maintenance and marketing rituals (HomeView launch, Health app redesign, Home Collection, annual App Store Awards, Podcasts lists). Company statements confirm only that Apple made them — these show the machine still ships, but nothing demonstrates a new category being defined. Baseline 9 unchanged; unverified adverse leads (Korea App Store admission, Watch import ban) bear on this lens and must be checked before any raise.",
+        "leverage": "Supply-chain deepening (Micron memory partnership, US Mac mini assembly, company statements) is consistent with full-stack integration leverage but is a marginal reinforcement, not a change in leverage quality. Code-and-media, network-effects, billion-device base all intact. 9 holds.",
+        "identity": "Apple's design identity remains the most consistent in tech; the steady cadence of awards, editorial curation, and a Health app redesign (all company statements) is exactly the compounding, earn-while-you-sleep media-leverage behavior I score highest. 10 holds.",
+        "signal": "Verified statements are the company's own announcements, so absence of adverse verified evidence is not good news — and multiple unresolved major adverse leads bear directly on this lens (Korea App Store admission of violations, Watch import-ban appeal rejection, repeated App Store/iCloud outages, Watch AI privacy disputes, Siri settlement). Per my own rule: signal stays at 9, not raised; the durability question (AI-era category definition) remains open."
+      },
+      "as_of": "2026-12-29",
+      "reason": "No lens moves. The verified evidence is Apple's own newsroom cadence — launches, awards, a Health redesign, and supply-chain reshoring (Micron, Houston Mac mini) — which confirms the compounding machine is intact but does not demonstrate new category creation, better leverage quality, or verified real-world outperformance. My lens reads the slope of leverage, and the slope is flat-continuation. I do not raise Signal while unresolved major adverse leads bear on it: a human must first verify (1) the Korea App Store admission-of-violations report, (2) the Apple Watch blood-oxygen import-ban appeal rejection, (3) the November–December service-outage reports and Apple's response, (4) the Watch AI-listening privacy dispute and indefinite delay, and (5) the Apple Account region-restriction backlash in China — plus the Siri AI / Apple Intelligence China rollout claims (unverified, direction mixed), before any Signal or Category re-pricing. Uncertainty is not demonstrated damage; 9/9/9/10/9 stands."
+    },
+    {
+      "judge": "rhoffman",
+      "scores": {
+        "origin": 9,
+        "category": 8,
+        "leverage": 9,
+        "identity": 9,
+        "signal": 8
+      },
+      "lens_evidence": {
+        "origin": [
+          "2026-12-15-apple-362"
+        ],
+        "category": [
+          "2026-11-13-apple-176",
+          "2026-12-16-apple-380",
+          "2026-12-14-apple-354"
+        ],
+        "leverage": [
+          "2026-12-16-apple-370"
+        ],
+        "identity": [
+          "2026-12-14-apple-354",
+          "2026-11-30-apple-283",
+          "2026-12-03-apple-293"
+        ],
+        "signal": [
+          "2026-11-13-apple-176",
+          "2026-11-19-apple-212"
+        ]
+      },
+      "lens_reasons": {
+        "origin": "Baseline 9 stands: the exile-and-return founding arc needs no correction, and this cycle's verified events (Mac mini Houston final assembly) are manufacturing-footprint news, not a correction to the founding narrative. My market-timing read of the 1976-1997 origin story is unchanged.",
+        "category": "Hold at 8. Verified evidence shows Apple still shipping new category-adjacent products (HomeView available 2026-11-13, Home Collection, redesigned Health app), but an official 'available today' statement confirms launch, not product-market fit — I score the demand curve, not the press release. Nothing verified here answers my v1/v2 reservation ('creating categories or defending them?'), and I will not credit the Apple-Intelligence-in-China or Siri-expansion headlines from the unverified lead pile toward category creation.",
+        "leverage": "Hold at 9. The Micron-Apple expanded partnership on American-made memory (verified official statement) modestly reinforces supply-chain depth, and the App Store Awards programming confirms the ecosystem flywheel is still spinning. Maintenance, not expansion, of the network-effects-plus-switching-costs moat — no change.",
+        "identity": "Hold at 9. The Health app redesign, annual Podcasts/App Store curation, and new Home hardware keep the design-language identity system consistent and legible. My v1 caveat stands: identity still leans on taste as moat while unresolved privacy-controversy leads bear on the Watch AI listening feature — uncertainty, not demonstrated damage, so no cut, and no raise.",
+        "signal": "Hold at 8, and explicitly not raising despite the positive Apple-Intelligence-China headlines. The only verified signal-relevant items are product/service launch statements (HomeView, F1 ACADEMY rights on Apple TV) — company claims of availability, not adoption or retention data. Meanwhile unresolved major adverse leads bear directly on Signal: repeated multi-service outages (Nov 17-18, Dec 9), the reported forced App Store illegality admission in Korea, and the Siri-delay class settlement. I cannot treat absence of verified bad news as good news, and I cannot treat unverified good news (Apple Intelligence China rollout) as fact. Signal stays where it was: strong installed base, unproven AI-era durability."
+      },
+      "as_of": "2026-12-29",
+      "reason": "All five lenses held at baseline. Verified evidence this cycle is entirely Apple's own announcements — product availability (HomeView, Home Collection, Health redesign, Selfie Sing), service curation (Podcasts/App Store Awards), F1 ACADEMY rights, and supply-chain moves (Mac mini Houston assembly, Micron memory partnership) — which confirm company statements, not demand, retention, or category disruption; none clears my PMF bar ('disruption occurs at the intersection of supply and demand'). I specifically decline to raise Signal for the Apple-Intelligence-in-China and Siri-27.3 headlines: those sit in the unverified lead pile, and a human must check them (plus the Korea App Store illegality admission, the Nov/Dec multi-service outages, the Siri-delay settlement, and the Apple Watch AI-listening privacy dispute and its reported indefinite postponement) before Signal moves in either direction. Absence of verified adverse evidence is not good news — most verified evidence here is the company's own voice. No Apple/Greylock conflict: Apple is not a Hoffman portfolio or governance company."
+    }
+  ]
+}
