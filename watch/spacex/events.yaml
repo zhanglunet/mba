@@ -7242,3 +7242,124 @@
   source_type: media
   note: "LLM 预分类建议(med):月球星链仅为申报计划阶段。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2027-01-01-spacex-477
+  date: 2027-01-01
+  dim: W5
+  severity: P0
+  direction: mixed
+  direction_by: model-judged
+  title: "2026 年最后一天，SpaceX 放出 Grok 5：1.8 万亿参数、API 半价，自评榜单却只排第三"
+  quote: "2026 年最后一天，SpaceX 放出 Grok 5：1.8 万亿参数、API 半价，自评榜单却只排第三"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE0xdG1tU1BUeEtWazlwWkcwZ29mVDhiYTlCN29TOGhaZVIyQ1k1TEstQkpFdkR4SUdkQmdLVnVFU2JMbFRJZ1ZKYmRaTzh5d1hmU3R5VG1kOFFnYXZm?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):旗舰大模型Grok 5正式发布，加严判P0。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-spacex-478
+  date: 2027-01-02
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克申请部署605颗卫星建月链"
+  quote: "马斯克申请部署605颗卫星建月链"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMic0FVX3lxTE9yNGJDQzUtQndvdWc2VGpQdUM3X2JkWERzX2dEdlR1N2RmVUZqMVEzMl9WSjZhVURnUkdQX00wbEpNa3dfVUhjdV9DZXB0RHdyQk5leGEzSlVweU1TNTgwTDh0al9URmZDWnRPMTQ1RVJTVW8?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):月链卫星部署申请，战略扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-spacex-479
+  date: 2027-01-01
+  dim: W6
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "不给中国空间：SpaceX要发100万颗卫星，占满6层轨道"
+  quote: "不给中国空间：SpaceX要发100万颗卫星，占满6层轨道"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTFBzTGtCSWNDem5CdTNqN2RFSFl0Q2kyOG5mYTN4azhEMFprNlFVS1ByY3R1ejE3ZklsQnZRSmNqNEtsc1BJSmpFYlhPcUxKTFAyVFRZ?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):轨道资源争议，涉中国对立叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-spacex-480
+  date: 2027-01-01
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SPACEX向FCC正式申请建设Lunarlink月链，全面覆盖环月以及地月空间"
+  quote: "SPACEX向FCC正式申请建设Lunarlink月链，全面覆盖环月以及地月空间"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fYUVOTndPMTNTT2hVSjFJZWt2QkRvbGY5UG1MZDJqLUk2MFdQbHNCemhHSlNxMHdhYkxQWUkwUUVCWHo4NmgtU0RXV3NNbWhCM1hvQkliX1FpRW8?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):月链正式申请，重大计划。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-spacex-481
+  date: 2027-01-01
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "馬斯克：SpaceX已部署超120萬Blackwell芯片"
+  quote: "馬斯克：SpaceX已部署超120萬Blackwell芯片"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE9nWEVIV0FqLVdtWjFuSTFkeXoxcWFqZkdDa1RWaXRMLTJLUlJOZlJVbUJ4NGhJbGt3amNkYkFvaTNXVk9CNjV6d0JuOVRmTlRiVnVEMW1TX01WUmFETFE40gFkQVVfeXFMTnF0MnZjTEdnTjlSNXBKaldyMGVLdXVwNHl2eXBwRTg5R0FGa0taTXpEVVpaTkU5blBqNUxTeGlQejhaeXBTMjN0MHZySlNpX3BiSUd4R1dHdy1zSTYwcEZCYmZXbQ?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):芯片部署规模披露，算力扩张。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-spacex-482
+  date: 2027-01-01
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试"
+  quote: "SpaceX称Grok 5用22万块英伟达GPU训练11天 已\"打满\"火箭制导测试"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtMXdUZEFQY3hXNmpNQnFYQm91ZjhnRVVuR3VvTkNEakxWODFhX19rMHhFUmJVVUpvdDAxYVhWVlVXM3lxZUtFcEVaczk2aks0QXYwT0hndllVZTRxT2NRUA?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):大模型训练披露，技术里程碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-spacex-483
+  date: 2027-01-02
+  dim: W2
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "22万张英伟达GPU、仅用11天！马斯克Grok 5完成训练：火箭导航测试得分飙至94.8%"
+  quote: "22万张英伟达GPU、仅用11天！马斯克Grok 5完成训练：火箭导航测试得分飙至94.8%"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTFA5aXhkVjJGT0xqS1lwaHAwZFBjSGxYYlJmUmNJU3BIcVhNWFJTRUs2Yk1Fbk0wWHhEMlVXc1lZZ1dOMUUwYmVnSXdUUTVJUXJHUm51cTIzb2E?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):Grok5完成训练，主力模型重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-spacex-484
+  date: 2026-12-31
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "马斯克旗下SpaceX被曝秘密使用Anthropic模型训练自家Grok"
+  quote: "马斯克旗下SpaceX被曝秘密使用Anthropic模型训练自家Grok"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aRzFxOXc5amktVTEwX1B0SHhQOXYySENqczVtWDB5Wl94R05PcVRfZlcxenZCSlFtTTRDOWdfa1A5TkVrYS1PR25JaXF0QkNzazYxWEVzZjZvdw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉嫌违规使用竞对模型，声誉风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

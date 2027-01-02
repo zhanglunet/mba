@@ -6209,3 +6209,64 @@
   source_type: media
   note: "LLM 预分类建议(med):华为高铁智能化合作案例，正面品牌实力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2027-01-01-huawei-409
+  date: 2027-01-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "全要素调度智能体加速推动青岛港从自动化向智能化跃迁- 华为"
+  quote: "全要素调度智能体加速推动青岛港从自动化向智能化跃迁- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMingFBVV95cUxObmhHVGtrcW5sWnpiOFRmQmZZdmc2VzJiNzZoZ3VmUUxPWU5rcjVJRl9FSDE4QkRWVGFNTWUwYklvWmFQbU9jaDFMQ1JUNW1XdnlYNjFlYXhyNnZZWmFWN2RhVWFraXpxMzYzM0VIZHVLRnZVUEJRNkJNSlJfZmo5OW9JV1pTSUZFOFB5OVBjM0FsM3c5REEzMVZkYWx3QQ?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):华为行业智能化落地案例，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-huawei-410
+  date: 2027-01-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "云南交投“绿美通道· 交通大模型”探索与实践- 华为"
+  quote: "云南交投“绿美通道· 交通大模型”探索与实践- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMinAFBVV95cUxQYW5WMjd6RlgydmQzeUdPNE9UYzhOREpWRnVaeFFXdG5Ic0JYS0RybEUwUXlVOUJxQ3FoSHFuc2tTSHZzSERtUkR0TUozSzE2OWJGdzhpVmI2M1ExcmdNcWJlVl91cUdfeFl3RGxnZ05mTThFODlBWlFpbi1mT2dEXzdHdGdCVzdnTW1ESTUzZDlyTjJjRE03TUFQZ2Q?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):交通大模型实践，正面案例。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-huawei-411
+  date: 2027-01-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "轨道交通“乐高范式”：让智能体像积木一样规模化生长- 华为"
+  quote: "轨道交通“乐高范式”：让智能体像积木一样规模化生长- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxPMXM5Y2NyQTUyS1pyajZpbGVQanFlZEpSQXFPcW14OU5oV2lKV2RSRlExSjg0SWFkbGJ2a19VOTRrS3dyMmVtSlc3YW1sTjlKcFNoZ0dja1Y1RUpiWEpsUmR0ZU5VdmpXWHNWcDlBbWdfWHFuRFNvbndtWUU3MHBNRFB4cE5JQm4tVERpdzExbw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):智能体方案宣传，正面但偏软文。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-huawei-412
+  date: 2027-01-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "人工智能赋能港口创新：智能体在泊位计划中的应用实践与经验总结- 华为"
+  quote: "人工智能赋能港口创新：智能体在泊位计划中的应用实践与经验总结- 华为"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimgFBVV95cUxOdkNod3dIVllCUjdUVEJSc3dPNENqWmJhVml2QzIycWtHUmthSjFhOG5sa21wTVFjMkp2UUg4QUJiZXhJYUlERE9yRlBKejBZNl83YTh0bHk2Ql9GOUVVMlRsTlczVHV4dWlaWU9GRHdORUh3QzBWclB2dFh3MzdfeGYyRHBfVFYwWUtJcW5jMC1pQlRlSGpNMWdR?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):港口智能体应用实践，正面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

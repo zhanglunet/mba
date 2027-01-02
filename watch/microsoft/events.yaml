@@ -6183,3 +6183,64 @@
   source_type: media
   note: "LLM 预分类建议(med):微软签署AI宣言，涉政策立场。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2027-01-02-microsoft-407
+  date: 2027-01-02
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "微软高管谈AI转型：不适应新工作方式的员工可以另谋出路- Microsoft 微软"
+  quote: "微软高管谈AI转型：不适应新工作方式的员工可以另谋出路- Microsoft 微软"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LNkZNMUJDT0FRTDctRDZVemZFUU5WQkZDa1hraVRNVDJsTW1iajJ0T09GVTg5TEh5Slg4U1ZnUkFqenZiR0VfRnJrN0gyY2xhSUZBODFhVDItRXpZenFrRA?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity, category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):高管涉员工言论引发争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-microsoft-408
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破"
+  quote: "微软只开源权重，Tiiny 连训练流水线也公开了：4B 编程 Agent 再现突破"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZdmN5cHZCcVVVVEVDOEE2UzBtb3pjUm5wbmdxS1V3RXlhd2JUbFNaYWF1TnhuNWVydzBnQ3Z3enVFSzREWC1feE9KMVh1X2ZoYmVTRXVoYi1SNk5tR3c?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):开源对比涉微软模型策略。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-microsoft-409
+  date: 2027-01-02
+  dim: W8
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "更新BIOS后正版Win 11无法启用 微软客服疑经非官方MAS工具处理"
+  quote: "更新BIOS后正版Win 11无法启用 微软客服疑经非官方MAS工具处理"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMilANBVV95cUxNTmNfcEhsYWYwZjlKR2x5UEJneE9yWExrTUZPU1VzSENlR1lSZVE4N004SDhnZDB1M1VIWVVSWWIzTHpIMGdHdzk3ZVI1WGtOazIwdXFhWVhoWk5ReGtQV29scl9KX0czMTZMMFQzY1ZsczA2djA1ZEdITThOc2pOS0pXT3ZVbm5mc25SMXZzRkZRQXRvQnlrOVI5V3JrZFVGTHY3UTdRSzU0N0duSXBTQTRPV182WWFqRFFScVgxTWFleXc4VDF4eGhROXJDMUc0U2ZRUXo4cFBxS192UjdLSXNEdWVpcmhCOHpjM2VNNFhVcm9GWEh0RU1RVjU0OWgxU3NWQjQ2RUtHM2w1T19DQ2E5ZTBTTGZWUXdYVHRiZTJkYzdnSzdXMld0TUt2ZlFNNWhSZjRRQ0FHOUhwbnJSSzRfQUlsMGdGLVotSGgxR2JNQ29ubTRSdWJsOXlhbzBKVE51bTBnOC1ybWlLQVg4QWI4dlM4UzhKSFdNU2x2TXlER0gza1FON0tYUGE4Z0NHQ0FlSw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):正版激活故障涉客服服务问题。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-microsoft-410
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "Windows 弃用传统 BIOS 启动，Insider 版 2027 年 1 月起仅支持 UEFI"
+  quote: "Windows 弃用传统 BIOS 启动，Insider 版 2027 年 1 月起仅支持 UEFI"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMirgFBVV95cUxObkZCRW1FRkFxWm8zaVNhenNyd29QcERZVnlXUDhySWEtclg4UDVKWlVLRDdMY2hiSE1TaTBtZ1F1T21aZ256cW9Uak5HU05vMVBYTXpCbEFwV3hhdW1ObWZFOWJfX042ai16MkNWUkZId1JsekRJRk9zRkpVRXdFbVcwRGViWGxmeFl0Nl9JV0FqeEdwSE5DODJncUdFOWpPbFM0MjRzOEsxc1owMVE?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, category]
+  source_type: media
+  note: "LLM 预分类建议(high):Windows重大技术路线变更公告。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
