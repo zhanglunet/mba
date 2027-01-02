@@ -8397,3 +8397,64 @@
   source_type: media
   note: "LLM 预分类建议(med):自研芯片进展传闻，战略信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(4 条)──
+- id: 2026-12-31-openai-552
+  date: 2026-12-31
+  dim: W6
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "OpenAI 确认 Codex 存在漏洞，关闭分析功能仍会上传本地代码，会带来哪些实际安全隐患？"
+  quote: "OpenAI 确认 Codex 存在漏洞，关闭分析功能仍会上传本地代码，会带来哪些实际安全隐患？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOUGZpbGVwVGNxWWZnV2loTnRyajZiR09UOU5jT20zNDlPcEc0TS1QVzJmaDZ1a3ROLW9yLXVyZEEzOVp1MU9IZjBmdWp1WHBkMnR1bGdNdWJSbTZ3UXBr?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Codex安全漏洞，用户数据风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-openai-553
+  date: 2027-01-02
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "被曝打包上传用户隐私数据，OpenAI回应：系程序错误，已存储但未使用，正分批删除"
+  quote: "被曝打包上传用户隐私数据，OpenAI回应：系程序错误，已存储但未使用，正分批删除"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBvY3dOVnR0TDFwV19kRDZfclRTQXd3XzVlelE0M1E4M3pGYzh3OW9rSEkzOTQ1RmNmUmdIc3VFOC1Sa0hHcUpHRFRRMG9hWTZmcnNzUmFRRmpscjdSNXNCOA?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):隐私数据上传事件，官方已回应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-openai-554
+  date: 2027-01-02
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "OpenAI再放4篇数学论文，宣称拿下比尔猜想，重证费马大定理"
+  quote: "OpenAI再放4篇数学论文，宣称拿下比尔猜想，重证费马大定理"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE50YksxbFZFWThaaVMxakZNTXJKN2Y2Uzl6d251NkZBb1J4UWJ2eVBCQ1RLWEpoUlRwVkRNa0JfcEh2ZEtKVjA0SGJwc0JqNEMzLVpn?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):模型数学能力成果，品牌技术信号。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-openai-555
+  date: 2027-01-02
+  dim: W1
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "亿粉游戏博主自制AI遭OpenAI反复封号 直言“我站中国AI这边”"
+  quote: "亿粉游戏博主自制AI遭OpenAI反复封号 直言“我站中国AI这边”"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE1VNmliTHlGaVlOeHZId3pmUGFlMTZDMnVpVVJFWUxmYmZXTFdZcTZmdnByNTRFbVhOaDI4Z21JdXdKMlZTVF82eTVfYWlNbVdpUlRtQkptZEw4Z1k2UG1Jaw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, identity]
+  source_type: media
+  note: "LLM 预分类建议(high):封号争议引发大V负面站队。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

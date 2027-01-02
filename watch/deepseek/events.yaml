@@ -4771,3 +4771,19 @@
   source_type: media
   note: "LLM 预分类建议(med):执照变更含业务布局，实质动向。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(1 条)──
+- id: 2026-12-30-deepseek-313
+  date: 2026-12-30
+  dim: W1
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "DeepSeek和豆包，悄悄改了营业执照"
+  quote: "DeepSeek和豆包，悄悄改了营业执照"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTkFVX3lxTFBJb2ttbm5xWTdvR3hnRWJvRkpxbTFUOWRGTUVvSHdsVnR2eXJmeGNubnVUN2dMRUpXYnhEWFlQeDlZNnVaYkhKMTVDNEFOZw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):品牌经营主体变更，涉企业动态。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

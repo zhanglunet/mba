@@ -6689,3 +6689,109 @@
   source_type: media
   note: "LLM 预分类建议(med):Robotaxi商业化进展，重要但非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(7 条)──
+- id: 2027-01-01-tesla-441
+  date: 2027-01-01
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "马斯克发布Grok 5，22万张GPU训练11天"
+  quote: "马斯克发布Grok 5，22万张GPU训练11天"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE9odVJSOFloUUszb2J2RWxCbksyNC0wS0l0ZFp3YzY4MS1mVXNOcnJMY18xU0lZZzRMcjdfWFVKR0Zwa3EzQXd2YXZvT0ZqeW9QcXlsenk5UGxjdG5q?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(high):xAI旗舰模型Grok 5正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-tesla-442
+  date: 2027-01-01
+  dim: W7
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉发布Optimus Gen 3视频 全自主运行无遥操作"
+  quote: "特斯拉发布Optimus Gen 3视频 全自主运行无遥操作"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMigAFBVV95cUxPUW1hak1FdlZ1SmdXOS0xcDlFZ1FfWHBuUXAyTmxDM21PcWRkMElxdjFpckxtckFaSXg4a2dkcnhKY3NNSkhXTTZhbDhpd0hmMG9wM3FqTXN2NnBQMG51a3M4LWhhWG4xWXcwbElZLXp0Tk45NEJ3emIwdC1fXzhWOA?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Optimus Gen 3旗舰产品重大发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-tesla-443
+  date: 2027-01-02
+  dim: W6
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "【视频】特斯拉的Cybercab在武汉展出：没有方向盘和踏板，只能静态看"
+  quote: "【视频】特斯拉的Cybercab在武汉展出：没有方向盘和踏板，只能静态看"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE11UFpISWN6WktfM2Y5dktaSVlMbjZTclVTNElDd0FKVWhKUlBDejh5M21DUW1EdVRXcF9jd1lrS3ZHdlZVQ210WE9HU3J1aWM1RWV0OWltMkRKdTQ?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Cybercab国内静态展出，信息一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-tesla-444
+  date: 2027-01-02
+  dim: W4
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "特斯拉Cybercab车门字样酷似《赛博朋克2077》标志引发侵权争议- Tesla 特斯拉"
+  quote: "特斯拉Cybercab车门字样酷似《赛博朋克2077》标志引发侵权争议- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9BWW9qV0ZMdDN5aW5PLWt2TTRjb1dtMWFuT2Q5ejRWbXZfVXo5ZXJBbXBjanJkVUE0a0xGcHFBeHhhMkYzMk9ObERUbHZKbzR2dXRINlFLcXNUemFITkljdg?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(med):外观设计涉侵权争议。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-tesla-445
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉汽车销量料结束连续两年下滑全年交付量有望突破180万辆- Tesla 特斯拉"
+  quote: "特斯拉汽车销量料结束连续两年下滑全年交付量有望突破180万辆- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDSUxvTVdnTV9RbFd3cG5qQlRZSkpvdEFROFJLcE1OQWx3OUlfVHZQU0hDNzRHb3R0VHVodjE2ZDJtcktSdXRwMTJDbFR1QUo0eFJMdUlIcG0wUExHWnJvZQ?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(med):销量预期回升，非正式财报。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-tesla-446
+  date: 2027-01-01
+  dim: W4
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "【视频】特斯拉Cybercab内地首秀！没有方向盘的无人驾驶量产车来了"
+  quote: "【视频】特斯拉Cybercab内地首秀！没有方向盘的无人驾驶量产车来了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiW0FVX3lxTE1BaGJMZDJrczFJemtxajFQbGVpWW5KN09EbUk4LWNlZDNrOThEcWFPbDRDZ0JUaG5ncl9reXBqWXF4M2tYTUxrRGhJLUxPTVQ2djFCbFJDSjFZZVk?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Cybercab内地首秀，重大产品事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-tesla-447
+  date: 2027-01-01
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品- Tesla 特斯拉"
+  quote: "特斯拉展示第三代擎天柱机器人：踢足球、搬沙发、分拣商品- Tesla 特斯拉"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTFBuRG4zX3JJSFhjLUU1Ykd4VHJIdDh4M3hLTi1vWi05X0hCUkNTdnhDQmFvN3RJdFdQMWY1ZzA5Wl9mVkhOY2Y4UGtVN0tqQ3VvS2Z5TnY4ZE9FTTM3RWU4bw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):Optimus三代实机展示，重大进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -7200,3 +7200,94 @@
   source_type: media
   note: "LLM 预分类建议(med):大客户集中度风险，涉经营依赖。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2026-12-30-nvidia-475
+  date: 2026-12-30
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "开源权重反杀闭源王牌？传英伟达 Nemotron 4 全线击败 Claude Fable 5.2，全网彻底沸腾"
+  quote: "开源权重反杀闭源王牌？传英伟达 Nemotron 4 全线击败 Claude Fable 5.2，全网彻底沸腾"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBSTXZGandBQXhhdVkwcHIyV2hoaWJuYmZmbVBXbExzMHFFRmo0U0Nob0xtbGh3TnE5UUxZOG8tb2lQNUZtRkRMaEZkMkhFYk5IblRXSWM1WG4yWUw3?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):传模型击败竞品，涉竞争力传闻。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-nvidia-476
+  date: 2027-01-01
+  dim: W7
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Meta租用谷歌TPU，替掉了多少英伟达订单？"
+  quote: "Meta租用谷歌TPU，替掉了多少英伟达订单？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWkxbVZPVTFnYTlFMFVjZU50b3RNbV9URm1zY0t0VGRYdmlkUE9oMFBzcmNHWTkySFJCeTg0Z2M1S1pqVXRSZFZNSVRhLVlXWDZ1N1VBQjJDdWt6NVdfVlZxckNjbWhxMVNaTjdMM0NzWkhCRGhIUUpJOVE2dkVrd05GZ1JMQnFpM2NtZjZha3JwZmJ6U1ZQNlNtSWVFaXZO?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):大客户转向TPU，涉订单替代。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-477
+  date: 2026-12-31
+  dim: W1
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道"
+  quote: "一段婚外情的开始：黄仁勋、黄乐与中国获取芯片的渠道"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMijwFBVV95cUxOU0FZMV9wUDZaN2V5RngyVEpESVM5V1NSMDU2S3NPVHp5aFYtY3phYjJMeUNnMFhZMjFUdTdESXhEbkZiSEVhRVlZSzNWSEc2M3FYQTdDTHVEM3Y0ZTRKU0RtOVV6alktM056VzdzTTNxX01Pel9IdU5KMGpaaVBvcm54WE1Nb1VFd2lENko4OA?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity, origin]
+  source_type: media
+  note: "LLM 预分类建议(med):涉芯片出口管制敏感报道。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-478
+  date: 2026-12-31
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "确保芯片基板供应：消息称英伟达将斥资9万亿韩元支持三星电机扩产"
+  quote: "确保芯片基板供应：消息称英伟达将斥资9万亿韩元支持三星电机扩产"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE94NldZakhRdGdIOElrUnJXUTJGeHRKd0xwNW10MjZsd3hreE0zQUh5SnVsREsyNWp3WGdrck04aTNBMUNtN08zR3gyU28?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):供应链投资传闻，金额待证。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-479
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "英伟达芯片走私案投资者诉讼指称检查员收受款项"
+  quote: "英伟达芯片走私案投资者诉讼指称检查员收受款项"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikAFBVV95cUxQNlpSYUMzby0taU1RcmZOeGs0NHpWWjIzUDRMMUZIQVRSV20xdnNOdnNDZjBwal9adlh0WEZPc2dhbEw5N2N3Y2JUenJHckI3VWRXQTNMbjQ4UUtPSVQwbG5hUGhrLWgzU2l3SVBiQUVFRlVsWGNhMTBaMzdqVXphUG1pVmMzYVE3OFVJVGpfWnQ?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):涉芯片走私诉讼,合规负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-nvidia-480
+  date: 2026-12-31
+  dim: W4
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "RTX 4080/5080实测：开源Linux驱动跑出英伟达官方60%性能"
+  quote: "RTX 4080/5080实测：开源Linux驱动跑出英伟达官方60%性能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE92ZVZ4UGlwVFBsLWRRcUc4SERjdmN3YlV5MEVVcFRGa2k0NlZwd0FDdkZTN3oxUzZXS3RWY0IxVlBKX0RWODNobA?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):开源驱动性能对比,技术口碑。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -7519,3 +7519,139 @@
   source_type: media
   note: "LLM 预分类建议(high):谷歌自曝AI模型代码被盗，安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(9 条)──
+- id: 2026-12-31-google-496
+  date: 2026-12-31
+  dim: W5
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "AI资讯|谷歌Gemini Live让 AI 直接操控安卓应用"
+  quote: "AI资讯|谷歌Gemini Live让 AI 直接操控安卓应用"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFA2Q3RmQXFXc0ZTUk05a3VIaTZsX3p2U1RHcG1jTDBlWTAtLXVlSEZ6MEhJWG00ZnBybFZTYTV0UnUxdDZod2lGSmpubE1mNWgzYzZYTjlKeENmcmVX?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):Gemini操控安卓应用，重要AI能力发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-google-497
+  date: 2027-01-01
+  dim: W7
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "Meta 广告收入为何能历史性反超 Google？“预测式推荐”如何击穿了“意图式搜索”的底层壁垒？"
+  quote: "Meta 广告收入为何能历史性反超 Google？“预测式推荐”如何击穿了“意图式搜索”的底层壁垒？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1BMXRZZUtseXJETWVNZFRMbHdwNTZRZ1hHaU9FSDVJZTRYWVg4NGl6WlM3ZEJNV1B6UHhUMGdyUjhhUW1FelAtNGs1OUNGb1ZrX2ZUQlMtcnZ0M29I?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):竞争格局对谷歌不利，业务壁垒被击穿。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-google-498
+  date: 2027-01-01
+  dim: W1
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "Meta租用谷歌TPU，替掉了多少英伟达订单？"
+  quote: "Meta租用谷歌TPU，替掉了多少英伟达订单？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMioAFBVV95cUxNYWkxbVZPVTFnYTlFMFVjZU50b3RNbV9URm1zY0t0VGRYdmlkUE9oMFBzcmNHWTkySFJCeTg0Z2M1S1pqVXRSZFZNSVRhLVlXWDZ1N1VBQjJDdWt6NVdfVlZxckNjbWhxMVNaTjdMM0NzWkhCRGhIUUpJOVE2dkVrd05GZ1JMQnFpM2NtZjZha3JwZmJ6U1ZQNlNtSWVFaXZO?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):谷歌TPU获大客户，商业信号显著。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-google-499
+  date: 2026-12-31
+  dim: W9
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！"
+  quote: "谷歌两款 Gemini 4 模型代码被盗，FBI 介入调查！"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXkFVX3lxTE1XRU42ZTBXbHFwUmVJeThzTk1XQXFxR2ZUN0FVRlFHamdrcXB6c1lOSkJwLXJYbkh2bnhCRTdrcWd3aDRSLXdyUURXRmc5clY5ZnpXUjdtRlktMGNySlE?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):核心模型代码被盗，重大安全事故。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-google-500
+  date: 2027-01-01
+  dim: W6
+  severity: P1
+  direction: pos
+  direction_by: model-judged
+  title: "谢尔盖·布林对谷歌的重塑"
+  quote: "谢尔盖·布林对谷歌的重塑"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE1BYi05Y0dmeEJORE1JRk9yVlN2WldoZDRyYTZKMl8xZUFNQ2RpZlhSTWwzd19TM2t3M1ZKSEdTcTVTd1BfZ2RsMkdMTGZTWjdRd0tn?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity]
+  source_type: media
+  note: "LLM 预分类建议(med):核心高管深度重塑公司叙事。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-google-501
+  date: 2026-12-31
+  dim: W8
+  severity: P2
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌Googlebook曝出尴尬Bug！开启辅助功能：鼠标悬停直接失效"
+  quote: "谷歌Googlebook曝出尴尬Bug！开启辅助功能：鼠标悬停直接失效"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE1TYXlVN29hem02NmM3VVYwcHE4OWc3djVQNzBqWExUTG5oVmp1N192Yy01dnBSVWpDdlpTblRRdVVPa3JjWVg0TXQ5MS15dnkzVF9NeVlIbHM?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category]
+  source_type: media
+  note: "LLM 预分类建议(med):产品功能缺陷舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-google-502
+  date: 2026-12-30
+  dim: W2
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "FBI 调查谷歌 Gemini 4 代码失窃案，Alphabet 向 SEC 申报重大网络安全事件"
+  quote: "FBI 调查谷歌 Gemini 4 代码失窃案，Alphabet 向 SEC 申报重大网络安全事件"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiSEFVX3lxTE9od2s5QkQ2bHJ4SXA4MGhPZXBoVzRBTWs5NHNQTXJJR1UxTFNqZzB2ekpOV1pjSFdDWWdvQ3lzQ1ZqOXllYmkzZw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):SEC申报重大安全事件+FBI调查。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-google-503
+  date: 2026-12-30
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "谷歌Gemini Live或将支持实时语音操控安卓应用，代码现前台控制功能"
+  quote: "谷歌Gemini Live或将支持实时语音操控安卓应用，代码现前台控制功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QRERiZm1aQmtDUG9sUGFpaV9fbkRIMGxkeEFLSV9qWUFnak9yRXJtZ3ZuS25VUXoyYTBaRFU0YzRyUTgzSnFGd1J2NU1FTEpFYjI5TktsWFhsUTR4bUFPMmliOWxLZw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品功能传闻，非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-30-google-504
+  date: 2026-12-30
+  dim: W2
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "谷歌披露网络入侵事件,两款Gemini AI模型代码遭窃"
+  quote: "谷歌披露网络入侵事件,两款Gemini AI模型代码遭窃"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMipwFBVV95cUxPMm0wbjc4bEVlUWFKVEg3aFNDSGo3Mm91aHpMamprR0duRzlza3Z4cTJIeGlkYTJobmwyem1BaU1MMjJiQjM3MWdJYXBfUEhrcC1uZUNxNG42YUxIbkt4RmxlT1NGXzBtTGNqTVNfZnBoUzhraXZLcFhyb2FYVzh4amRXYkF4RndtRGYwRFY3c1I0UGJNVTk0WlNPWVpJQjh0ZWZBWUtMVQ?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal]
+  source_type: media
+  note: "LLM 预分类建议(high):模型代码遭窃，重大安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

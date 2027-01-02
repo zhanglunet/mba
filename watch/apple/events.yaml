@@ -6784,3 +6784,124 @@
   source_type: media
   note: "LLM 预分类建议(med):供应链屏幕传闻，非正式发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(8 条)──
+- id: 2027-01-02-apple-447
+  date: 2027-01-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果芯片 Mac，又能接外置显卡了"
+  quote: "苹果芯片 Mac，又能接外置显卡了"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBUWmcxQmdMenZVelo4UklGMFY1LVJOS0Z1YTVGV0xSekF2TnZzUGpPTlNyRklQZEltTUNITzVzZDZXVWRIZzJULV9xMDMtVTdyeWxiTElwRk0wZ18z?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, signal]
+  source_type: social
+  note: "LLM 预分类建议(high):Mac外接显卡功能回归，产品能力更新。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-apple-448
+  date: 2027-01-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "一键生成专属歌单：代码显示苹果正计划为Apple Music引入AI荐歌功能"
+  quote: "一键生成专属歌单：代码显示苹果正计划为Apple Music引入AI荐歌功能"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTE00dVRxMlRZMmZrWDBXUjZiVEt4cDdaakVLT3dBNVFRQ3Q0bHZVX2k1MGFKclhhTGV3SzgtdmpHcWJZdkJDdUZGVWNPR0Y?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Apple Music拟引入AI功能，有信息量。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-apple-449
+  date: 2026-12-31
+  dim: W5
+  severity: P0
+  direction: pos
+  direction_by: model-judged
+  title: "苹果公司：Apple Home Collection（苹果家居系列）自今日起正式发售"
+  quote: "苹果公司：Apple Home Collection（苹果家居系列）自今日起正式发售"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE9HX291QjZwQ2xCSHltZm10MXZTdHR5Y0xHdUhRSWctb1RsMzR0TjF4OUxkYlQwS1B4SmVXaVAxVUZEZkVkRkJ1ekhDSkM3c3ZPbnhvYmtjcG5RNXdBanp0Yw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, identity]
+  source_type: media
+  note: "LLM 预分类建议(med):苹果家居系列正式发售，产品线发布。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-apple-450
+  date: 2027-01-01
+  dim: W2
+  severity: P2
+  direction: mixed
+  direction_by: model-judged
+  title: "苹果吃肉，千问喝汤"
+  quote: "苹果吃肉，千问喝汤"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiU0FVX3lxTE8wUUR0RTZnVXJHSnlMd2hNWHdJTTdneldKU1pjVXpwUkprbGhaMlRKSFNfeXNfWkRqczM4bDlMR0hoWTFNUEpKQXA0d3M3Yzg0dHc4?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):涉及苹果与千问市场格局比较。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-apple-451
+  date: 2027-01-01
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "Apple Silicon版Mac外接英伟达RTX PRO 6000，GB7跑分逼近M5 Ultra"
+  quote: "Apple Silicon版Mac外接英伟达RTX PRO 6000，GB7跑分逼近M5 Ultra"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMicEFVX3lxTFAtQlZFMTI0SnlBcHBwSVBrR2hRcjNXcGQtcnlMaFJHa0FZSTl3T2I2eFFXZU1KQUdPMzI0TFI5SEVqd1VuamdJOEpSOV93QkJheUtaWWpvM2JkQ3RWSm1wa29TVGFDOVZTTVlsdEFFNVk?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):Mac外接显卡跑分对比，性能信息。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-apple-452
+  date: 2027-01-01
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "苹果2027年产品阵容曝光：智能眼镜、二十周年版iPhone与更强Siri AI将接连登场- Apple 苹果"
+  quote: "苹果2027年产品阵容曝光：智能眼镜、二十周年版iPhone与更强Siri AI将接连登场- Apple 苹果"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiYEFVX3lxTE5sUlZlc2dRNzZHZmZGVkpyUXJVRjMwRUhIZ21FeGN0eEVsZThOMUx0SG1jTUQ0T2tsNWxUU1lidzFOQ0toQXNDTG5XaVdYZ21xcjdwZndvQzE0RTVvZHdERw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):未来产品爆料，未发布，信息量有限。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-apple-453
+  date: 2027-01-02
+  dim: W4
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "iPhone版Pegasus视频所用漏洞，苹果早已修复"
+  quote: "iPhone版Pegasus视频所用漏洞，苹果早已修复"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiowFBVV95cUxOcUhYN1VYR0s4WURTbUVuZWJkbVdpLURXZzd5S0FJd3lRYVJYQ2h6Y0VTQjhfWXdIakdRdkxvd0VCY1ZxRi1LLWotQm5Mb1JfZDlhX2N1SnlhQW0wS2JQV0dlZkNRTnZiSUxIbW9kekNocTZCbDQwU2szVUliSlJiYzVHYXJodnd4OURaaUpYYno1cDRZTlRsOWt1SThSZ3h0Q0tj?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):安全漏洞已修复，正面回应。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-apple-454
+  date: 2027-01-02
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "苹果测试Apple Music AI荐歌 一键生成约50首专属歌单"
+  quote: "苹果测试Apple Music AI荐歌 一键生成约50首专属歌单"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiTEFVX3lxTFBqY2lBR000akdPdDNOLUo4dk0zZHJ0WDlNa0JSRVZaa3FidUtEeHlWdkkxdWI1N2dFbXF1VHcyYkJRNHV3RF9KeVNldU8?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [signal, leverage]
+  source_type: media
+  note: "LLM 预分类建议(med):AI功能测试，产品动态一般。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

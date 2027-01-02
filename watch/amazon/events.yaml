@@ -5806,3 +5806,49 @@
   source_type: media
   note: "LLM 预分类建议(med):云GPU定价动向涉AWS算力业务。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(3 条)──
+- id: 2026-12-31-amazon-382
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "re:Invent 2026回顾：媒体娱乐游戏体育行业精要AI如何让创作更快、粉丝更近、广告更准"
+  quote: "re:Invent 2026回顾：媒体娱乐游戏体育行业精要AI如何让创作更快、粉丝更近、广告更准"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWV29XeHNHMTlhYTFIX1hRcHdRb0NkaUtjZlhWNzk3TmI5MWdreE9RNzh6VXdqS0F1WWYzY19JSGItWkpMOHhOdTFoZGM4REx0LXFha1pzc3ROTlEz?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [category, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):re:Invent行业回顾，展示AWS AI能力。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-amazon-383
+  date: 2027-01-01
+  dim: W2
+  severity: P2
+  direction: pos
+  direction_by: model-judged
+  title: "DP World Tour 利用亚马逊云科技实现全球赛事技术现代化"
+  quote: "DP World Tour 利用亚马逊云科技实现全球赛事技术现代化"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMif0FVX3lxTE5QbFdGZk1RRHRYVTBNNDlhRFVGOU9aNVVLMDd0aTNacU9tUlpLcnZCSEQtSGlLSzN3TDdiT2FVanM4RmwwRVBtb0ZLQTlRa2MtOV9abXdEbzJ3RnItSHJtTVVudjBlbFdNRE9xdGZXOG5yZUZVQ3ZYOXhUajlJdU0?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):AWS客户案例，品牌技术背书。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-amazon-384
+  date: 2026-12-31
+  dim: W5
+  severity: P2
+  direction: neutral
+  direction_by: model-judged
+  title: "亚马逊表示，下一次Leo任务将于1月7日发射"
+  quote: "亚马逊表示，下一次Leo任务将于1月7日发射"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMimAFBVV95cUxQV2FGVktqTzhmOXdDb2trX2M3YmNrUUVXVUVXVUx3YVJUdkhXZG9CbElYWVhMRURZWWx3NklHdzR5cnFHeWFYNTRpMVM1SlA5djJremhaUmp0RTBQNWdqTThCbmZPV3VpX1E1c3Z6UGRNRXc3WkVacllqdWV2TVZKYklZVUE3RTJkMWNDdm9IODJEOUdJbUIzSw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [leverage, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):Kuiper卫星任务计划，业务进展。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+

@@ -8825,3 +8825,94 @@
   source_type: media
   note: "LLM 预分类建议(med):IPO完成与负面争议并存，重大事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
 
+# ── 前台 triage 采纳折入(6 条)──
+- id: 2027-01-01-anthropic-582
+  date: 2027-01-01
+  dim: W5
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？"
+  quote: "怎么看待Anthropic 跨年道歉，Claude 把用户聊天发给第三方长达两年半，企业版也未能幸免？"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiX0FVX3lxTE1xZkN3ZWFlaG5ENzR1TXZyaFpKUWpwaWxlb21Ia0FiUlBCSHAyLXpWRGRfOTdsR0Y4WHNORENabkNTUU5wcEx2Y0liN3NqemxlVW12RWhKcE91SVEwQWhj?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, signal, leverage]
+  source_type: social
+  note: "LLM 预分类建议(med):隐私泄露重大负面舆情。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2026-12-31-anthropic-583
+  date: 2026-12-31
+  dim: W5
+  severity: P0
+  direction: neg
+  direction_by: model-judged
+  title: "信誉全无！Anthropic承认手机端也植入了木马"
+  quote: "信誉全无！Anthropic承认手机端也植入了木马"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE1tSlVDdnFjZzd0ay1LcS1QWnVRZ0J1ajEzMzBzeWN0bW9YOXUwUkZvaV9BNGdzaC1wRzdnN19MbWt4dWMyNmFtWjNsVnM2dFVNblRXeXRBbkh6ekEx?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, signal]
+  source_type: social
+  note: "LLM 预分类建议(med):若属实为重大安全事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-anthropic-584
+  date: 2027-01-02
+  dim: W2
+  severity: P1
+  direction: neutral
+  direction_by: model-judged
+  title: "未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证"
+  quote: "未满18岁禁用Claude！Anthropic升级年龄验证 甚至要上传身份证"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZR2gxRUtRRV9KN0lxV2NkR3ZQSXBQM3QtV1ZSbkFRZ3NjTHlFel92MUVEYVBmeVAxbUFEU3J2SVk3SlNFRkFxSU81MVlLQmFXYkVIUjdiUDI?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [identity, signal]
+  source_type: media
+  note: "LLM 预分类建议(high):年龄核验新规实质合规事件。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-anthropic-585
+  date: 2027-01-02
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic承认向反欺诈服务供应商Sift传输Claude用户隐私数据，持续长达两年半"
+  quote: "Anthropic承认向反欺诈服务供应商Sift传输Claude用户隐私数据，持续长达两年半"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiUkFVX3lxTE5qcDNoVkhJQ19fQ3RTZHd1YzFsNy1ES0ExbnUxNzg0RFNhQUtuVjFVYVBMeG1ZbXVya3g0VjN2N0ltWkZuV1ZfOWpLRmE2UWwtWnc?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, identity, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):隐私数据传输丑闻,实质负面。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-02-anthropic-586
+  date: 2027-01-02
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 禁用 Claude Desktop 中的隐藏设备检查"
+  quote: "Anthropic 禁用 Claude Desktop 中的隐藏设备检查"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMikgFBVV95cUxObDhqTUowY1BJbGMzWUtENjZINjhkcVNhaDNGN3NqZ1FUa0IzM0EwZG10LU9uczdLMjZCTWFfVmtKVGxjY3FfRU95aFVBS2VBWHB5OXhoSGhCc3dxemZBQks0TlJHOG95d2VGUUh1SGdTVllOYWp2VGVEY1gyMEM3dFJla1VzZmQ3aUV3UC02UE9xdw?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, signal]
+  source_type: media
+  note: "LLM 预分类建议(med):产品功能争议,涉隐私检查。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
+- id: 2027-01-01-anthropic-587
+  date: 2027-01-01
+  dim: W3
+  severity: P1
+  direction: neg
+  direction_by: model-judged
+  title: "Anthropic 披露误将 Claude 聊天标题共享给 Sift"
+  quote: "Anthropic 披露误将 Claude 聊天标题共享给 Sift"
+  quote_type: title
+  url: https://news.google.com/rss/articles/CBMiXEFVX3lxTE5JYmNoXzZlWGltQ244X1lBbEdnU0NRNFdJbklpZ1RhWG83SnVrQ3JHYTM2bWJaYmNRSXdVREoxZFlSVmljclFzS1pvX0hoS0M2V3Nkd3hGSk5YWFo5?oc=5
+  fetched_at: "2027-01-02T09:17:59Z"
+  lens_map: [origin, leverage]
+  source_type: media
+  note: "LLM 预分类建议(high):隐私数据共享披露,信任风险。标题/日期/URL 取自源 feed,分类 model-judged,合并前人工复核。"
+
